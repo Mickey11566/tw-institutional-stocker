@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T04:45:13.258990",
+  "updated": "2026-12-16T07:04:50.701703",
   "date": "2026-12-15",
-  "coverage": 301,
+  "coverage": 300,
   "note": "主力=每日前15大買超+前15大賣超分點合計(張)；僅涵蓋爬取清單(熱門股+法人榜活躍股)",
   "windows": {
     "3": [
@@ -932,14 +932,6 @@
         "net_lots": -1898,
         "n_brokers": 42,
         "days": 2
-      },
-      {
-        "code": "2317",
-        "name": "鴻海",
-        "market": "TWSE",
-        "net_lots": -1936,
-        "n_brokers": 30,
-        "days": 1
       },
       {
         "code": "1402",
@@ -2268,14 +2260,6 @@
         "name": "元大科技市值",
         "market": "TWSE",
         "net_lots": -1897,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2317",
-        "name": "鴻海",
-        "market": "TWSE",
-        "net_lots": -1936,
         "n_brokers": 30,
         "days": 1
       },
@@ -4166,14 +4150,6 @@
         "name": "元大科技市值",
         "market": "TWSE",
         "net_lots": -1897,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2317",
-        "name": "鴻海",
-        "market": "TWSE",
-        "net_lots": -1936,
         "n_brokers": 30,
         "days": 1
       },
@@ -6416,14 +6392,6 @@
         "name": "元大科技市值",
         "market": "TWSE",
         "net_lots": -1897,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
-        "code": "2317",
-        "name": "鴻海",
-        "market": "TWSE",
-        "net_lots": -1936,
         "n_brokers": 30,
         "days": 1
       },
