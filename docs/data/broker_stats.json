@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16T07:06:57.223689",
+  "updated": "2026-12-16T19:57:23.996301",
   "analysis_days": 60,
   "date_range": {
     "start": "2026-10-19T00:00:00",
-    "end": "2026-12-15T00:00:00"
+    "end": "2026-12-16T00:00:00"
   },
   "brokers_analyzed": 30,
-  "total_active_brokers": 563,
+  "total_active_brokers": 573,
   "results": [
     {
       "broker_id": "1470",
@@ -16,31 +16,31 @@
           "rank": 1,
           "stock_code": 5871.0,
           "stock_name": "",
-          "total_net_vol": 59701,
-          "total_buy_vol": 82584,
-          "total_sell_vol": 22883,
-          "trading_days": 22,
-          "avg_net_vol": 2713.68
+          "total_net_vol": 59029,
+          "total_buy_vol": 82958,
+          "total_sell_vol": 23929,
+          "trading_days": 23,
+          "avg_net_vol": 2566.48
         },
         {
           "rank": 2,
           "stock_code": 2610.0,
           "stock_name": "",
-          "total_net_vol": 50457,
-          "total_buy_vol": 162768,
-          "total_sell_vol": 112311,
-          "trading_days": 29,
-          "avg_net_vol": 1739.9
+          "total_net_vol": 48865,
+          "total_buy_vol": 164769,
+          "total_sell_vol": 115904,
+          "trading_days": 30,
+          "avg_net_vol": 1628.83
         },
         {
           "rank": 3,
-          "stock_code": 2883.0,
+          "stock_code": 2891.0,
           "stock_name": "",
-          "total_net_vol": 41550,
-          "total_buy_vol": 173225,
-          "total_sell_vol": 131675,
-          "trading_days": 35,
-          "avg_net_vol": 1187.14
+          "total_net_vol": 48462,
+          "total_buy_vol": 217428,
+          "total_sell_vol": 168966,
+          "trading_days": 37,
+          "avg_net_vol": 1309.78
         },
         {
           "rank": 4,
@@ -54,36 +54,26 @@
         },
         {
           "rank": 5,
-          "stock_code": 2891.0,
+          "stock_code": 6505.0,
           "stock_name": "",
-          "total_net_vol": 33140,
-          "total_buy_vol": 191455,
-          "total_sell_vol": 158315,
-          "trading_days": 36,
-          "avg_net_vol": 920.56
+          "total_net_vol": 35694,
+          "total_buy_vol": 84537,
+          "total_sell_vol": 48843,
+          "trading_days": 35,
+          "avg_net_vol": 1019.83
         },
         {
           "rank": 6,
-          "stock_code": 6505.0,
+          "stock_code": 2615.0,
           "stock_name": "",
-          "total_net_vol": 31843,
-          "total_buy_vol": 80408,
-          "total_sell_vol": 48565,
-          "trading_days": 34,
-          "avg_net_vol": 936.56
+          "total_net_vol": 25633,
+          "total_buy_vol": 87809,
+          "total_sell_vol": 62176,
+          "trading_days": 40,
+          "avg_net_vol": 640.83
         },
         {
           "rank": 7,
-          "stock_code": 2615.0,
-          "stock_name": "",
-          "total_net_vol": 26647,
-          "total_buy_vol": 86822,
-          "total_sell_vol": 60175,
-          "trading_days": 39,
-          "avg_net_vol": 683.26
-        },
-        {
-          "rank": 8,
           "stock_code": 2885.0,
           "stock_name": "",
           "total_net_vol": 24671,
@@ -93,7 +83,7 @@
           "avg_net_vol": 649.24
         },
         {
-          "rank": 9,
+          "rank": 8,
           "stock_code": 5880.0,
           "stock_name": "",
           "total_net_vol": 24286,
@@ -103,14 +93,24 @@
           "avg_net_vol": 867.36
         },
         {
-          "rank": 10,
+          "rank": 9,
           "stock_code": 2356.0,
           "stock_name": "",
-          "total_net_vol": 20989,
-          "total_buy_vol": 49755,
-          "total_sell_vol": 28766,
-          "trading_days": 19,
-          "avg_net_vol": 1104.68
+          "total_net_vol": 21631,
+          "total_buy_vol": 50979,
+          "total_sell_vol": 29348,
+          "trading_days": 20,
+          "avg_net_vol": 1081.55
+        },
+        {
+          "rank": 10,
+          "stock_code": 2883.0,
+          "stock_name": "",
+          "total_net_vol": 21075,
+          "total_buy_vol": 177848,
+          "total_sell_vol": 156773,
+          "trading_days": 36,
+          "avg_net_vol": 585.42
         }
       ],
       "top_sell_stocks": [
@@ -118,51 +118,51 @@
           "rank": 1,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": -129248,
-          "total_buy_vol": 66613,
-          "total_sell_vol": 195861,
-          "trading_days": 33,
-          "avg_net_vol": -3916.61
+          "total_net_vol": -132533,
+          "total_buy_vol": 68378,
+          "total_sell_vol": 200911,
+          "trading_days": 34,
+          "avg_net_vol": -3898.03
         },
         {
           "rank": 2,
-          "stock_code": 2892.0,
+          "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": -93582,
-          "total_buy_vol": 117348,
-          "total_sell_vol": 210930,
-          "trading_days": 36,
-          "avg_net_vol": -2599.5
+          "total_net_vol": -101991,
+          "total_buy_vol": 106593,
+          "total_sell_vol": 208584,
+          "trading_days": 39,
+          "avg_net_vol": -2615.15
         },
         {
           "rank": 3,
-          "stock_code": 2890.0,
+          "stock_code": 2892.0,
           "stock_name": "",
-          "total_net_vol": -86891,
-          "total_buy_vol": 105301,
-          "total_sell_vol": 192192,
-          "trading_days": 38,
-          "avg_net_vol": -2286.61
+          "total_net_vol": -92224,
+          "total_buy_vol": 121234,
+          "total_sell_vol": 213458,
+          "trading_days": 37,
+          "avg_net_vol": -2492.54
         },
         {
           "rank": 4,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": -77109,
-          "total_buy_vol": 275960,
-          "total_sell_vol": 353069,
-          "trading_days": 39,
-          "avg_net_vol": -1977.15
+          "total_net_vol": -74966,
+          "total_buy_vol": 281481,
+          "total_sell_vol": 356447,
+          "trading_days": 40,
+          "avg_net_vol": -1874.15
         },
         {
           "rank": 5,
           "stock_code": 2330.0,
           "stock_name": "",
-          "total_net_vol": -70281,
-          "total_buy_vol": 78391,
-          "total_sell_vol": 148672,
-          "trading_days": 37,
-          "avg_net_vol": -1899.49
+          "total_net_vol": -71279,
+          "total_buy_vol": 79267,
+          "total_sell_vol": 150546,
+          "trading_days": 38,
+          "avg_net_vol": -1875.76
         },
         {
           "rank": 6,
@@ -178,41 +178,41 @@
           "rank": 7,
           "stock_code": 2317.0,
           "stock_name": "",
-          "total_net_vol": -49002,
-          "total_buy_vol": 120323,
-          "total_sell_vol": 169325,
-          "trading_days": 39,
-          "avg_net_vol": -1256.46
+          "total_net_vol": -39769,
+          "total_buy_vol": 130612,
+          "total_sell_vol": 170381,
+          "trading_days": 40,
+          "avg_net_vol": -994.23
         },
         {
           "rank": 8,
           "stock_code": 3711.0,
           "stock_name": "",
-          "total_net_vol": -36165,
-          "total_buy_vol": 46902,
-          "total_sell_vol": 83067,
-          "trading_days": 39,
-          "avg_net_vol": -927.31
+          "total_net_vol": -37862,
+          "total_buy_vol": 48143,
+          "total_sell_vol": 86005,
+          "trading_days": 40,
+          "avg_net_vol": -946.55
         },
         {
           "rank": 9,
           "stock_code": 2027.0,
           "stock_name": "",
-          "total_net_vol": -27565,
-          "total_buy_vol": 13126,
-          "total_sell_vol": 40691,
-          "trading_days": 21,
-          "avg_net_vol": -1312.62
+          "total_net_vol": -28655,
+          "total_buy_vol": 13233,
+          "total_sell_vol": 41888,
+          "trading_days": 22,
+          "avg_net_vol": -1302.5
         },
         {
           "rank": 10,
-          "stock_code": 2449.0,
+          "stock_code": 2409.0,
           "stock_name": "",
-          "total_net_vol": -21230,
-          "total_buy_vol": 24177,
-          "total_sell_vol": 45407,
-          "trading_days": 19,
-          "avg_net_vol": -1117.37
+          "total_net_vol": -22711,
+          "total_buy_vol": 126868,
+          "total_sell_vol": 149579,
+          "trading_days": 25,
+          "avg_net_vol": -908.44
         }
       ]
     },
@@ -224,101 +224,101 @@
           "rank": 1,
           "stock_code": 2887.0,
           "stock_name": "",
-          "total_net_vol": 80561,
-          "total_buy_vol": 234299,
-          "total_sell_vol": 153738,
-          "trading_days": 37,
-          "avg_net_vol": 2177.32
+          "total_net_vol": 87267,
+          "total_buy_vol": 242695,
+          "total_sell_vol": 155428,
+          "trading_days": 38,
+          "avg_net_vol": 2296.5
         },
         {
           "rank": 2,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": 45496,
-          "total_buy_vol": 306895,
-          "total_sell_vol": 261399,
-          "trading_days": 39,
-          "avg_net_vol": 1166.56
+          "total_net_vol": 44170,
+          "total_buy_vol": 313610,
+          "total_sell_vol": 269440,
+          "trading_days": 40,
+          "avg_net_vol": 1104.25
         },
         {
           "rank": 3,
           "stock_code": 3481.0,
           "stock_name": "",
-          "total_net_vol": 41752,
-          "total_buy_vol": 172931,
-          "total_sell_vol": 131179,
-          "trading_days": 28,
-          "avg_net_vol": 1491.14
+          "total_net_vol": 41380,
+          "total_buy_vol": 175507,
+          "total_sell_vol": 134127,
+          "trading_days": 29,
+          "avg_net_vol": 1426.9
         },
         {
           "rank": 4,
           "stock_code": 5871.0,
           "stock_name": "",
-          "total_net_vol": 39431,
-          "total_buy_vol": 73043,
-          "total_sell_vol": 33612,
-          "trading_days": 21,
-          "avg_net_vol": 1877.67
+          "total_net_vol": 38770,
+          "total_buy_vol": 73380,
+          "total_sell_vol": 34610,
+          "trading_days": 22,
+          "avg_net_vol": 1762.27
         },
         {
           "rank": 5,
           "stock_code": 6505.0,
           "stock_name": "",
-          "total_net_vol": 20128,
-          "total_buy_vol": 75745,
-          "total_sell_vol": 55617,
-          "trading_days": 33,
-          "avg_net_vol": 609.94
+          "total_net_vol": 23269,
+          "total_buy_vol": 79393,
+          "total_sell_vol": 56124,
+          "trading_days": 34,
+          "avg_net_vol": 684.38
         },
         {
           "rank": 6,
           "stock_code": 2603.0,
           "stock_name": "",
-          "total_net_vol": 19761,
-          "total_buy_vol": 66252,
-          "total_sell_vol": 46491,
-          "trading_days": 37,
-          "avg_net_vol": 534.08
+          "total_net_vol": 18455,
+          "total_buy_vol": 66866,
+          "total_sell_vol": 48411,
+          "trading_days": 38,
+          "avg_net_vol": 485.66
         },
         {
           "rank": 7,
           "stock_code": 2610.0,
           "stock_name": "",
-          "total_net_vol": 19252,
-          "total_buy_vol": 106930,
-          "total_sell_vol": 87678,
-          "trading_days": 30,
-          "avg_net_vol": 641.73
+          "total_net_vol": 18400,
+          "total_buy_vol": 109612,
+          "total_sell_vol": 91212,
+          "trading_days": 31,
+          "avg_net_vol": 593.55
         },
         {
           "rank": 8,
-          "stock_code": 9904.0,
+          "stock_code": 3231.0,
           "stock_name": "",
-          "total_net_vol": 17257,
-          "total_buy_vol": 59458,
-          "total_sell_vol": 42201,
-          "trading_days": 37,
-          "avg_net_vol": 466.41
+          "total_net_vol": 17107,
+          "total_buy_vol": 49295,
+          "total_sell_vol": 32188,
+          "trading_days": 20,
+          "avg_net_vol": 855.35
         },
         {
           "rank": 9,
-          "stock_code": 1802.0,
+          "stock_code": 9904.0,
           "stock_name": "",
-          "total_net_vol": 14767,
-          "total_buy_vol": 271934,
-          "total_sell_vol": 257167,
-          "trading_days": 28,
-          "avg_net_vol": 527.39
+          "total_net_vol": 16953,
+          "total_buy_vol": 60775,
+          "total_sell_vol": 43822,
+          "trading_days": 38,
+          "avg_net_vol": 446.13
         },
         {
           "rank": 10,
-          "stock_code": 3231.0,
+          "stock_code": 1802.0,
           "stock_name": "",
-          "total_net_vol": 14453,
-          "total_buy_vol": 43834,
-          "total_sell_vol": 29381,
-          "trading_days": 19,
-          "avg_net_vol": 760.68
+          "total_net_vol": 16024,
+          "total_buy_vol": 277989,
+          "total_sell_vol": 261965,
+          "trading_days": 29,
+          "avg_net_vol": 552.55
         }
       ],
       "top_sell_stocks": [
@@ -326,84 +326,74 @@
           "rank": 1,
           "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": -81514,
-          "total_buy_vol": 140280,
-          "total_sell_vol": 221794,
-          "trading_days": 37,
-          "avg_net_vol": -2203.08
+          "total_net_vol": -77375,
+          "total_buy_vol": 146338,
+          "total_sell_vol": 223713,
+          "trading_days": 38,
+          "avg_net_vol": -2036.18
         },
         {
           "rank": 2,
           "stock_code": 2892.0,
           "stock_name": "",
-          "total_net_vol": -67300,
-          "total_buy_vol": 119367,
-          "total_sell_vol": 186667,
-          "trading_days": 37,
-          "avg_net_vol": -1818.92
+          "total_net_vol": -68767,
+          "total_buy_vol": 122372,
+          "total_sell_vol": 191139,
+          "trading_days": 38,
+          "avg_net_vol": -1809.66
         },
         {
           "rank": 3,
-          "stock_code": 50.0,
+          "stock_code": 2330.0,
           "stock_name": "",
-          "total_net_vol": -59250,
-          "total_buy_vol": 213241,
-          "total_sell_vol": 272491,
-          "trading_days": 29,
-          "avg_net_vol": -2043.1
+          "total_net_vol": -61202,
+          "total_buy_vol": 95501,
+          "total_sell_vol": 156703,
+          "trading_days": 39,
+          "avg_net_vol": -1569.28
         },
         {
           "rank": 4,
-          "stock_code": 2330.0,
+          "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": -58243,
-          "total_buy_vol": 93453,
-          "total_sell_vol": 151696,
-          "trading_days": 38,
-          "avg_net_vol": -1532.71
+          "total_net_vol": -46999,
+          "total_buy_vol": 230721,
+          "total_sell_vol": 277720,
+          "trading_days": 30,
+          "avg_net_vol": -1566.63
         },
         {
           "rank": 5,
-          "stock_code": 1303.0,
+          "stock_code": 2027.0,
           "stock_name": "",
-          "total_net_vol": -37705,
-          "total_buy_vol": 168588,
-          "total_sell_vol": 206293,
-          "trading_days": 37,
-          "avg_net_vol": -1019.05
+          "total_net_vol": -34896,
+          "total_buy_vol": 19147,
+          "total_sell_vol": 54043,
+          "trading_days": 22,
+          "avg_net_vol": -1586.18
         },
         {
           "rank": 6,
-          "stock_code": 2027.0,
+          "stock_code": 1303.0,
           "stock_name": "",
-          "total_net_vol": -34470,
-          "total_buy_vol": 18735,
-          "total_sell_vol": 53205,
-          "trading_days": 21,
-          "avg_net_vol": -1641.43
+          "total_net_vol": -34698,
+          "total_buy_vol": 177252,
+          "total_sell_vol": 211950,
+          "trading_days": 38,
+          "avg_net_vol": -913.11
         },
         {
           "rank": 7,
           "stock_code": 2002.0,
           "stock_name": "",
-          "total_net_vol": -32889,
-          "total_buy_vol": 85795,
-          "total_sell_vol": 118684,
-          "trading_days": 35,
-          "avg_net_vol": -939.69
+          "total_net_vol": -30490,
+          "total_buy_vol": 90526,
+          "total_sell_vol": 121016,
+          "trading_days": 36,
+          "avg_net_vol": -846.94
         },
         {
           "rank": 8,
-          "stock_code": 2883.0,
-          "stock_name": "",
-          "total_net_vol": -28246,
-          "total_buy_vol": 165446,
-          "total_sell_vol": 193692,
-          "trading_days": 34,
-          "avg_net_vol": -830.76
-        },
-        {
-          "rank": 9,
           "stock_code": 6770.0,
           "stock_name": "",
           "total_net_vol": -28117,
@@ -413,7 +403,7 @@
           "avg_net_vol": -907.0
         },
         {
-          "rank": 10,
+          "rank": 9,
           "stock_code": 1326.0,
           "stock_name": "",
           "total_net_vol": -26098,
@@ -421,6 +411,16 @@
           "total_sell_vol": 59651,
           "trading_days": 26,
           "avg_net_vol": -1003.77
+        },
+        {
+          "rank": 10,
+          "stock_code": 1605.0,
+          "stock_name": "",
+          "total_net_vol": -24938,
+          "total_buy_vol": 31599,
+          "total_sell_vol": 56537,
+          "trading_days": 33,
+          "avg_net_vol": -755.7
         }
       ]
     },
@@ -432,11 +432,11 @@
           "rank": 1,
           "stock_code": 3481.0,
           "stock_name": "",
-          "total_net_vol": 22241,
-          "total_buy_vol": 280223,
-          "total_sell_vol": 257982,
-          "trading_days": 29,
-          "avg_net_vol": 766.93
+          "total_net_vol": 16928,
+          "total_buy_vol": 291644,
+          "total_sell_vol": 274716,
+          "trading_days": 30,
+          "avg_net_vol": 564.27
         },
         {
           "rank": 2,
@@ -452,41 +452,41 @@
           "rank": 3,
           "stock_code": 5871.0,
           "stock_name": "",
-          "total_net_vol": 13496,
-          "total_buy_vol": 35539,
-          "total_sell_vol": 22043,
-          "trading_days": 22,
-          "avg_net_vol": 613.45
+          "total_net_vol": 13518,
+          "total_buy_vol": 36106,
+          "total_sell_vol": 22588,
+          "trading_days": 23,
+          "avg_net_vol": 587.74
         },
         {
           "rank": 4,
-          "stock_code": 9904.0,
+          "stock_code": 2891.0,
           "stock_name": "",
-          "total_net_vol": 12247,
-          "total_buy_vol": 47314,
-          "total_sell_vol": 35067,
-          "trading_days": 34,
-          "avg_net_vol": 360.21
+          "total_net_vol": 12239,
+          "total_buy_vol": 120166,
+          "total_sell_vol": 107927,
+          "trading_days": 39,
+          "avg_net_vol": 313.82
         },
         {
           "rank": 5,
-          "stock_code": 2882.0,
+          "stock_code": 9904.0,
           "stock_name": "",
-          "total_net_vol": 11725,
-          "total_buy_vol": 75185,
-          "total_sell_vol": 63460,
-          "trading_days": 39,
-          "avg_net_vol": 300.64
+          "total_net_vol": 12126,
+          "total_buy_vol": 48077,
+          "total_sell_vol": 35951,
+          "trading_days": 35,
+          "avg_net_vol": 346.46
         },
         {
           "rank": 6,
-          "stock_code": 2884.0,
+          "stock_code": 2882.0,
           "stock_name": "",
-          "total_net_vol": 8836,
-          "total_buy_vol": 106969,
-          "total_sell_vol": 98133,
-          "trading_days": 35,
-          "avg_net_vol": 252.46
+          "total_net_vol": 11578,
+          "total_buy_vol": 76156,
+          "total_sell_vol": 64578,
+          "trading_days": 40,
+          "avg_net_vol": 289.45
         },
         {
           "rank": 7,
@@ -500,13 +500,13 @@
         },
         {
           "rank": 8,
-          "stock_code": 2618.0,
+          "stock_code": 2884.0,
           "stock_name": "",
-          "total_net_vol": 7549,
-          "total_buy_vol": 88207,
-          "total_sell_vol": 80658,
-          "trading_days": 40,
-          "avg_net_vol": 188.72
+          "total_net_vol": 8361,
+          "total_buy_vol": 108745,
+          "total_sell_vol": 100384,
+          "trading_days": 36,
+          "avg_net_vol": 232.25
         },
         {
           "rank": 9,
@@ -522,11 +522,11 @@
           "rank": 10,
           "stock_code": 6505.0,
           "stock_name": "",
-          "total_net_vol": 6385,
-          "total_buy_vol": 54655,
-          "total_sell_vol": 48270,
-          "trading_days": 29,
-          "avg_net_vol": 220.17
+          "total_net_vol": 6691,
+          "total_buy_vol": 57098,
+          "total_sell_vol": 50407,
+          "trading_days": 30,
+          "avg_net_vol": 223.03
         }
       ],
       "top_sell_stocks": [
@@ -534,71 +534,71 @@
           "rank": 1,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": -649254,
-          "total_buy_vol": 397223,
-          "total_sell_vol": 1046477,
-          "trading_days": 38,
-          "avg_net_vol": -17085.63
+          "total_net_vol": -661391,
+          "total_buy_vol": 403485,
+          "total_sell_vol": 1064876,
+          "trading_days": 39,
+          "avg_net_vol": -16958.74
         },
         {
           "rank": 2,
           "stock_code": 56.0,
           "stock_name": "",
-          "total_net_vol": -99877,
-          "total_buy_vol": 120149,
-          "total_sell_vol": 220026,
-          "trading_days": 37,
-          "avg_net_vol": -2699.38
+          "total_net_vol": -101619,
+          "total_buy_vol": 123043,
+          "total_sell_vol": 224662,
+          "trading_days": 38,
+          "avg_net_vol": -2674.18
         },
         {
           "rank": 3,
           "stock_code": 2892.0,
           "stock_name": "",
-          "total_net_vol": -56348,
-          "total_buy_vol": 95885,
-          "total_sell_vol": 152233,
-          "trading_days": 34,
-          "avg_net_vol": -1657.29
+          "total_net_vol": -57923,
+          "total_buy_vol": 97842,
+          "total_sell_vol": 155765,
+          "trading_days": 35,
+          "avg_net_vol": -1654.94
         },
         {
           "rank": 4,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": -52165,
-          "total_buy_vol": 234527,
-          "total_sell_vol": 286692,
-          "trading_days": 38,
-          "avg_net_vol": -1372.76
+          "total_net_vol": -52846,
+          "total_buy_vol": 239382,
+          "total_sell_vol": 292228,
+          "trading_days": 39,
+          "avg_net_vol": -1355.03
         },
         {
           "rank": 5,
           "stock_code": 2886.0,
           "stock_name": "",
-          "total_net_vol": -25748,
-          "total_buy_vol": 72901,
-          "total_sell_vol": 98649,
-          "trading_days": 38,
-          "avg_net_vol": -677.58
+          "total_net_vol": -28460,
+          "total_buy_vol": 74806,
+          "total_sell_vol": 103266,
+          "trading_days": 39,
+          "avg_net_vol": -729.74
         },
         {
           "rank": 6,
           "stock_code": 2002.0,
           "stock_name": "",
-          "total_net_vol": -24811,
-          "total_buy_vol": 86364,
-          "total_sell_vol": 111175,
-          "trading_days": 35,
-          "avg_net_vol": -708.89
+          "total_net_vol": -26357,
+          "total_buy_vol": 87053,
+          "total_sell_vol": 113410,
+          "trading_days": 36,
+          "avg_net_vol": -732.14
         },
         {
           "rank": 7,
           "stock_code": 52.0,
           "stock_name": "",
-          "total_net_vol": -24168,
-          "total_buy_vol": 47199,
-          "total_sell_vol": 71367,
-          "trading_days": 31,
-          "avg_net_vol": -779.61
+          "total_net_vol": -22986,
+          "total_buy_vol": 50329,
+          "total_sell_vol": 73315,
+          "trading_days": 32,
+          "avg_net_vol": -718.31
         },
         {
           "rank": 8,
@@ -614,11 +614,11 @@
           "rank": 9,
           "stock_code": 2027.0,
           "stock_name": "",
-          "total_net_vol": -21091,
-          "total_buy_vol": 17492,
-          "total_sell_vol": 38583,
-          "trading_days": 18,
-          "avg_net_vol": -1171.72
+          "total_net_vol": -21475,
+          "total_buy_vol": 17806,
+          "total_sell_vol": 39281,
+          "trading_days": 19,
+          "avg_net_vol": -1130.26
         },
         {
           "rank": 10,
@@ -640,41 +640,41 @@
           "rank": 1,
           "stock_code": 2317.0,
           "stock_name": "",
-          "total_net_vol": 77773,
-          "total_buy_vol": 198306,
-          "total_sell_vol": 120533,
-          "trading_days": 39,
-          "avg_net_vol": 1994.18
+          "total_net_vol": 80816,
+          "total_buy_vol": 203918,
+          "total_sell_vol": 123102,
+          "trading_days": 40,
+          "avg_net_vol": 2020.4
         },
         {
           "rank": 2,
           "stock_code": 2618.0,
           "stock_name": "",
-          "total_net_vol": 44954,
-          "total_buy_vol": 104670,
-          "total_sell_vol": 59716,
-          "trading_days": 39,
-          "avg_net_vol": 1152.67
+          "total_net_vol": 45905,
+          "total_buy_vol": 107615,
+          "total_sell_vol": 61710,
+          "trading_days": 40,
+          "avg_net_vol": 1147.62
         },
         {
           "rank": 3,
           "stock_code": 2610.0,
           "stock_name": "",
-          "total_net_vol": 33681,
-          "total_buy_vol": 81924,
-          "total_sell_vol": 48243,
-          "trading_days": 26,
-          "avg_net_vol": 1295.42
+          "total_net_vol": 32174,
+          "total_buy_vol": 82496,
+          "total_sell_vol": 50322,
+          "trading_days": 27,
+          "avg_net_vol": 1191.63
         },
         {
           "rank": 4,
           "stock_code": 2891.0,
           "stock_name": "",
-          "total_net_vol": 28402,
-          "total_buy_vol": 151560,
-          "total_sell_vol": 123158,
-          "trading_days": 39,
-          "avg_net_vol": 728.26
+          "total_net_vol": 29379,
+          "total_buy_vol": 165078,
+          "total_sell_vol": 135699,
+          "trading_days": 40,
+          "avg_net_vol": 734.48
         },
         {
           "rank": 5,
@@ -700,11 +700,11 @@
           "rank": 7,
           "stock_code": 1216.0,
           "stock_name": "",
-          "total_net_vol": 20195,
-          "total_buy_vol": 51999,
-          "total_sell_vol": 31804,
-          "trading_days": 33,
-          "avg_net_vol": 611.97
+          "total_net_vol": 20124,
+          "total_buy_vol": 52759,
+          "total_sell_vol": 32635,
+          "trading_days": 34,
+          "avg_net_vol": 591.88
         },
         {
           "rank": 8,
@@ -720,21 +720,21 @@
           "rank": 9,
           "stock_code": 6505.0,
           "stock_name": "",
-          "total_net_vol": 14543,
-          "total_buy_vol": 40761,
-          "total_sell_vol": 26218,
-          "trading_days": 32,
-          "avg_net_vol": 454.47
+          "total_net_vol": 15137,
+          "total_buy_vol": 41626,
+          "total_sell_vol": 26489,
+          "trading_days": 33,
+          "avg_net_vol": 458.7
         },
         {
           "rank": 10,
-          "stock_code": 2408.0,
+          "stock_code": 1301.0,
           "stock_name": "",
-          "total_net_vol": 13441,
-          "total_buy_vol": 76125,
-          "total_sell_vol": 62684,
-          "trading_days": 35,
-          "avg_net_vol": 384.03
+          "total_net_vol": 13227,
+          "total_buy_vol": 68126,
+          "total_sell_vol": 54899,
+          "trading_days": 37,
+          "avg_net_vol": 357.49
         }
       ],
       "top_sell_stocks": [
@@ -742,81 +742,81 @@
           "rank": 1,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": -79922,
-          "total_buy_vol": 220179,
-          "total_sell_vol": 300101,
-          "trading_days": 38,
-          "avg_net_vol": -2103.21
+          "total_net_vol": -70075,
+          "total_buy_vol": 232326,
+          "total_sell_vol": 302401,
+          "trading_days": 39,
+          "avg_net_vol": -1796.79
         },
         {
           "rank": 2,
           "stock_code": 5871.0,
           "stock_name": "",
-          "total_net_vol": -66047,
-          "total_buy_vol": 28920,
-          "total_sell_vol": 94967,
-          "trading_days": 20,
-          "avg_net_vol": -3302.35
+          "total_net_vol": -66407,
+          "total_buy_vol": 29046,
+          "total_sell_vol": 95453,
+          "trading_days": 21,
+          "avg_net_vol": -3162.24
         },
         {
           "rank": 3,
           "stock_code": 2892.0,
           "stock_name": "",
-          "total_net_vol": -52630,
-          "total_buy_vol": 120080,
-          "total_sell_vol": 172710,
-          "trading_days": 36,
-          "avg_net_vol": -1461.94
+          "total_net_vol": -52504,
+          "total_buy_vol": 122002,
+          "total_sell_vol": 174506,
+          "trading_days": 37,
+          "avg_net_vol": -1419.03
         },
         {
           "rank": 4,
           "stock_code": 2002.0,
           "stock_name": "",
-          "total_net_vol": -45229,
-          "total_buy_vol": 66968,
-          "total_sell_vol": 112197,
-          "trading_days": 36,
-          "avg_net_vol": -1256.36
+          "total_net_vol": -46050,
+          "total_buy_vol": 67610,
+          "total_sell_vol": 113660,
+          "trading_days": 37,
+          "avg_net_vol": -1244.59
         },
         {
           "rank": 5,
           "stock_code": 2884.0,
           "stock_name": "",
-          "total_net_vol": -40386,
-          "total_buy_vol": 89861,
-          "total_sell_vol": 130247,
-          "trading_days": 35,
-          "avg_net_vol": -1153.89
+          "total_net_vol": -40169,
+          "total_buy_vol": 94662,
+          "total_sell_vol": 134831,
+          "trading_days": 36,
+          "avg_net_vol": -1115.81
         },
         {
           "rank": 6,
-          "stock_code": 3481.0,
+          "stock_code": 2883.0,
           "stock_name": "",
-          "total_net_vol": -38481,
-          "total_buy_vol": 106164,
-          "total_sell_vol": 144645,
-          "trading_days": 29,
-          "avg_net_vol": -1326.93
+          "total_net_vol": -38974,
+          "total_buy_vol": 100985,
+          "total_sell_vol": 139959,
+          "trading_days": 38,
+          "avg_net_vol": -1025.63
         },
         {
           "rank": 7,
-          "stock_code": 2883.0,
+          "stock_code": 3481.0,
           "stock_name": "",
-          "total_net_vol": -34779,
-          "total_buy_vol": 96705,
-          "total_sell_vol": 131484,
-          "trading_days": 37,
-          "avg_net_vol": -939.97
+          "total_net_vol": -38857,
+          "total_buy_vol": 109995,
+          "total_sell_vol": 148852,
+          "trading_days": 30,
+          "avg_net_vol": -1295.23
         },
         {
           "rank": 8,
           "stock_code": 2886.0,
           "stock_name": "",
-          "total_net_vol": -31706,
-          "total_buy_vol": 76566,
-          "total_sell_vol": 108272,
-          "trading_days": 36,
-          "avg_net_vol": -880.72
+          "total_net_vol": -32909,
+          "total_buy_vol": 77726,
+          "total_sell_vol": 110635,
+          "trading_days": 37,
+          "avg_net_vol": -889.43
         },
         {
           "rank": 9,
@@ -832,11 +832,11 @@
           "rank": 10,
           "stock_code": 2324.0,
           "stock_name": "",
-          "total_net_vol": -23939,
-          "total_buy_vol": 59841,
-          "total_sell_vol": 83780,
-          "trading_days": 36,
-          "avg_net_vol": -664.97
+          "total_net_vol": -23647,
+          "total_buy_vol": 60740,
+          "total_sell_vol": 84387,
+          "trading_days": 37,
+          "avg_net_vol": -639.11
         }
       ]
     },
@@ -846,6 +846,16 @@
       "top_buy_stocks": [
         {
           "rank": 1,
+          "stock_code": 2618.0,
+          "stock_name": "",
+          "total_net_vol": 46071,
+          "total_buy_vol": 128254,
+          "total_sell_vol": 82183,
+          "trading_days": 41,
+          "avg_net_vol": 1123.68
+        },
+        {
+          "rank": 2,
           "stock_code": 2885.0,
           "stock_name": "",
           "total_net_vol": 43933,
@@ -855,169 +865,169 @@
           "avg_net_vol": 1187.38
         },
         {
-          "rank": 2,
-          "stock_code": 2618.0,
-          "stock_name": "",
-          "total_net_vol": 40159,
-          "total_buy_vol": 120434,
-          "total_sell_vol": 80275,
-          "trading_days": 40,
-          "avg_net_vol": 1003.98
-        },
-        {
           "rank": 3,
           "stock_code": 2603.0,
           "stock_name": "",
-          "total_net_vol": 25676,
-          "total_buy_vol": 50583,
-          "total_sell_vol": 24907,
-          "trading_days": 38,
-          "avg_net_vol": 675.68
+          "total_net_vol": 24608,
+          "total_buy_vol": 50773,
+          "total_sell_vol": 26165,
+          "trading_days": 39,
+          "avg_net_vol": 630.97
         },
         {
           "rank": 4,
-          "stock_code": 9904.0,
+          "stock_code": 3481.0,
           "stock_name": "",
-          "total_net_vol": 24386,
-          "total_buy_vol": 52084,
-          "total_sell_vol": 27698,
-          "trading_days": 36,
-          "avg_net_vol": 677.39
+          "total_net_vol": 23451,
+          "total_buy_vol": 99831,
+          "total_sell_vol": 76380,
+          "trading_days": 28,
+          "avg_net_vol": 837.54
         },
         {
           "rank": 5,
-          "stock_code": 1802.0,
+          "stock_code": 9904.0,
           "stock_name": "",
-          "total_net_vol": 21211,
-          "total_buy_vol": 101573,
-          "total_sell_vol": 80362,
-          "trading_days": 25,
-          "avg_net_vol": 848.44
+          "total_net_vol": 23213,
+          "total_buy_vol": 53041,
+          "total_sell_vol": 29828,
+          "trading_days": 37,
+          "avg_net_vol": 627.38
         },
         {
           "rank": 6,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": 21196,
-          "total_buy_vol": 45657,
-          "total_sell_vol": 24461,
-          "trading_days": 15,
-          "avg_net_vol": 1413.07
+          "total_net_vol": 22616,
+          "total_buy_vol": 48996,
+          "total_sell_vol": 26380,
+          "trading_days": 16,
+          "avg_net_vol": 1413.5
         },
         {
           "rank": 7,
-          "stock_code": 3481.0,
+          "stock_code": 1802.0,
           "stock_name": "",
-          "total_net_vol": 16892,
-          "total_buy_vol": 89850,
-          "total_sell_vol": 72958,
-          "trading_days": 27,
-          "avg_net_vol": 625.63
+          "total_net_vol": 18759,
+          "total_buy_vol": 103995,
+          "total_sell_vol": 85236,
+          "trading_days": 26,
+          "avg_net_vol": 721.5
         },
         {
           "rank": 8,
           "stock_code": 2801.0,
           "stock_name": "",
-          "total_net_vol": 16138,
-          "total_buy_vol": 68970,
-          "total_sell_vol": 52832,
-          "trading_days": 34,
-          "avg_net_vol": 474.65
+          "total_net_vol": 17785,
+          "total_buy_vol": 72538,
+          "total_sell_vol": 54753,
+          "trading_days": 35,
+          "avg_net_vol": 508.14
         },
         {
           "rank": 9,
-          "stock_code": 2610.0,
+          "stock_code": 2892.0,
           "stock_name": "",
-          "total_net_vol": 13031,
-          "total_buy_vol": 68125,
-          "total_sell_vol": 55094,
-          "trading_days": 27,
-          "avg_net_vol": 482.63
+          "total_net_vol": 15543,
+          "total_buy_vol": 135655,
+          "total_sell_vol": 120112,
+          "trading_days": 36,
+          "avg_net_vol": 431.75
         },
         {
           "rank": 10,
-          "stock_code": 2412.0,
+          "stock_code": 2881.0,
           "stock_name": "",
-          "total_net_vol": 12020,
-          "total_buy_vol": 80897,
-          "total_sell_vol": 68877,
+          "total_net_vol": 12711,
+          "total_buy_vol": 80362,
+          "total_sell_vol": 67651,
           "trading_days": 38,
-          "avg_net_vol": 316.32
+          "avg_net_vol": 334.5
         }
       ],
       "top_sell_stocks": [
         {
           "rank": 1,
-          "stock_code": 2303.0,
+          "stock_code": 2883.0,
           "stock_name": "",
-          "total_net_vol": -56862,
-          "total_buy_vol": 174235,
-          "total_sell_vol": 231097,
-          "trading_days": 37,
-          "avg_net_vol": -1536.81
+          "total_net_vol": -60309,
+          "total_buy_vol": 124444,
+          "total_sell_vol": 184753,
+          "trading_days": 38,
+          "avg_net_vol": -1587.08
         },
         {
           "rank": 2,
-          "stock_code": 2883.0,
+          "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": -46677,
-          "total_buy_vol": 121745,
-          "total_sell_vol": 168422,
-          "trading_days": 37,
-          "avg_net_vol": -1261.54
+          "total_net_vol": -56349,
+          "total_buy_vol": 177890,
+          "total_sell_vol": 234239,
+          "trading_days": 38,
+          "avg_net_vol": -1482.87
         },
         {
           "rank": 3,
-          "stock_code": 2324.0,
+          "stock_code": 2330.0,
           "stock_name": "",
-          "total_net_vol": -40476,
-          "total_buy_vol": 52834,
-          "total_sell_vol": 93310,
-          "trading_days": 34,
-          "avg_net_vol": -1190.47
+          "total_net_vol": -40205,
+          "total_buy_vol": 100341,
+          "total_sell_vol": 140546,
+          "trading_days": 40,
+          "avg_net_vol": -1005.12
         },
         {
           "rank": 4,
-          "stock_code": 2890.0,
+          "stock_code": 2324.0,
           "stock_name": "",
-          "total_net_vol": -39901,
-          "total_buy_vol": 125569,
-          "total_sell_vol": 165470,
-          "trading_days": 38,
-          "avg_net_vol": -1050.03
+          "total_net_vol": -38058,
+          "total_buy_vol": 56908,
+          "total_sell_vol": 94966,
+          "trading_days": 35,
+          "avg_net_vol": -1087.37
         },
         {
           "rank": 5,
-          "stock_code": 2330.0,
+          "stock_code": 2886.0,
           "stock_name": "",
-          "total_net_vol": -39802,
-          "total_buy_vol": 96888,
-          "total_sell_vol": 136690,
+          "total_net_vol": -36744,
+          "total_buy_vol": 130987,
+          "total_sell_vol": 167731,
           "trading_days": 39,
-          "avg_net_vol": -1020.56
+          "avg_net_vol": -942.15
         },
         {
           "rank": 6,
-          "stock_code": 2886.0,
+          "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": -34214,
-          "total_buy_vol": 130540,
-          "total_sell_vol": 164754,
-          "trading_days": 38,
-          "avg_net_vol": -900.37
+          "total_net_vol": -34795,
+          "total_buy_vol": 132644,
+          "total_sell_vol": 167439,
+          "trading_days": 39,
+          "avg_net_vol": -892.18
         },
         {
           "rank": 7,
-          "stock_code": 1303.0,
+          "stock_code": 2884.0,
           "stock_name": "",
-          "total_net_vol": -22419,
-          "total_buy_vol": 54624,
-          "total_sell_vol": 77043,
-          "trading_days": 33,
-          "avg_net_vol": -679.36
+          "total_net_vol": -23393,
+          "total_buy_vol": 126905,
+          "total_sell_vol": 150298,
+          "trading_days": 39,
+          "avg_net_vol": -599.82
         },
         {
           "rank": 8,
+          "stock_code": 1303.0,
+          "stock_name": "",
+          "total_net_vol": -23337,
+          "total_buy_vol": 55883,
+          "total_sell_vol": 79220,
+          "trading_days": 34,
+          "avg_net_vol": -686.38
+        },
+        {
+          "rank": 9,
           "stock_code": 2337.0,
           "stock_name": "",
           "total_net_vol": -22404,
@@ -1027,24 +1037,14 @@
           "avg_net_vol": -933.5
         },
         {
-          "rank": 9,
-          "stock_code": 2884.0,
-          "stock_name": "",
-          "total_net_vol": -21010,
-          "total_buy_vol": 125064,
-          "total_sell_vol": 146074,
-          "trading_days": 38,
-          "avg_net_vol": -552.89
-        },
-        {
           "rank": 10,
           "stock_code": 3711.0,
           "stock_name": "",
-          "total_net_vol": -19634,
-          "total_buy_vol": 39809,
-          "total_sell_vol": 59443,
-          "trading_days": 37,
-          "avg_net_vol": -530.65
+          "total_net_vol": -19505,
+          "total_buy_vol": 40697,
+          "total_sell_vol": 60202,
+          "trading_days": 38,
+          "avg_net_vol": -513.29
         }
       ]
     },
@@ -1056,81 +1056,81 @@
           "rank": 1,
           "stock_code": 2887.0,
           "stock_name": "",
-          "total_net_vol": 115607,
-          "total_buy_vol": 323575,
-          "total_sell_vol": 207968,
-          "trading_days": 36,
-          "avg_net_vol": 3211.31
+          "total_net_vol": 124175,
+          "total_buy_vol": 340953,
+          "total_sell_vol": 216778,
+          "trading_days": 37,
+          "avg_net_vol": 3356.08
         },
         {
           "rank": 2,
           "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": 89433,
-          "total_buy_vol": 235107,
-          "total_sell_vol": 145674,
-          "trading_days": 38,
-          "avg_net_vol": 2353.5
+          "total_net_vol": 92714,
+          "total_buy_vol": 241703,
+          "total_sell_vol": 148989,
+          "trading_days": 39,
+          "avg_net_vol": 2377.28
         },
         {
           "rank": 3,
           "stock_code": 2883.0,
           "stock_name": "",
-          "total_net_vol": 80207,
-          "total_buy_vol": 215384,
-          "total_sell_vol": 135177,
-          "trading_days": 38,
-          "avg_net_vol": 2110.71
+          "total_net_vol": 73881,
+          "total_buy_vol": 223523,
+          "total_sell_vol": 149642,
+          "trading_days": 39,
+          "avg_net_vol": 1894.38
         },
         {
           "rank": 4,
           "stock_code": 2891.0,
           "stock_name": "",
-          "total_net_vol": 55214,
-          "total_buy_vol": 227041,
-          "total_sell_vol": 171827,
-          "trading_days": 40,
-          "avg_net_vol": 1380.35
+          "total_net_vol": 69596,
+          "total_buy_vol": 255579,
+          "total_sell_vol": 185983,
+          "trading_days": 41,
+          "avg_net_vol": 1697.46
         },
         {
           "rank": 5,
           "stock_code": 2880.0,
           "stock_name": "",
-          "total_net_vol": 48739,
-          "total_buy_vol": 85369,
-          "total_sell_vol": 36630,
-          "trading_days": 37,
-          "avg_net_vol": 1317.27
+          "total_net_vol": 48797,
+          "total_buy_vol": 88219,
+          "total_sell_vol": 39422,
+          "trading_days": 38,
+          "avg_net_vol": 1284.13
         },
         {
           "rank": 6,
           "stock_code": 2610.0,
           "stock_name": "",
-          "total_net_vol": 35476,
-          "total_buy_vol": 124952,
-          "total_sell_vol": 89476,
-          "trading_days": 29,
-          "avg_net_vol": 1223.31
+          "total_net_vol": 37838,
+          "total_buy_vol": 128633,
+          "total_sell_vol": 90795,
+          "trading_days": 30,
+          "avg_net_vol": 1261.27
         },
         {
           "rank": 7,
           "stock_code": 2317.0,
           "stock_name": "",
-          "total_net_vol": 28068,
-          "total_buy_vol": 164907,
-          "total_sell_vol": 136839,
-          "trading_days": 38,
-          "avg_net_vol": 738.63
+          "total_net_vol": 28950,
+          "total_buy_vol": 168365,
+          "total_sell_vol": 139415,
+          "trading_days": 39,
+          "avg_net_vol": 742.31
         },
         {
           "rank": 8,
           "stock_code": 2027.0,
           "stock_name": "",
-          "total_net_vol": 27167,
-          "total_buy_vol": 44507,
-          "total_sell_vol": 17340,
-          "trading_days": 20,
-          "avg_net_vol": 1358.35
+          "total_net_vol": 26867,
+          "total_buy_vol": 45199,
+          "total_sell_vol": 18332,
+          "trading_days": 21,
+          "avg_net_vol": 1279.38
         },
         {
           "rank": 9,
@@ -1146,11 +1146,11 @@
           "rank": 10,
           "stock_code": 2884.0,
           "stock_name": "",
-          "total_net_vol": 22455,
-          "total_buy_vol": 105410,
-          "total_sell_vol": 82955,
-          "trading_days": 38,
-          "avg_net_vol": 590.92
+          "total_net_vol": 22936,
+          "total_buy_vol": 107802,
+          "total_sell_vol": 84866,
+          "trading_days": 39,
+          "avg_net_vol": 588.1
         }
       ],
       "top_sell_stocks": [
@@ -1158,44 +1158,54 @@
           "rank": 1,
           "stock_code": 56.0,
           "stock_name": "",
-          "total_net_vol": -739124,
-          "total_buy_vol": 182395,
-          "total_sell_vol": 921519,
-          "trading_days": 37,
-          "avg_net_vol": -19976.32
+          "total_net_vol": -746079,
+          "total_buy_vol": 195555,
+          "total_sell_vol": 941634,
+          "trading_days": 38,
+          "avg_net_vol": -19633.66
         },
         {
           "rank": 2,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": -438397,
-          "total_buy_vol": 1355251,
-          "total_sell_vol": 1793648,
-          "trading_days": 37,
-          "avg_net_vol": -11848.57
+          "total_net_vol": -440247,
+          "total_buy_vol": 1393576,
+          "total_sell_vol": 1833823,
+          "trading_days": 38,
+          "avg_net_vol": -11585.45
         },
         {
           "rank": 3,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": -103949,
-          "total_buy_vol": 521196,
-          "total_sell_vol": 625145,
-          "trading_days": 37,
-          "avg_net_vol": -2809.43
+          "total_net_vol": -99638,
+          "total_buy_vol": 532953,
+          "total_sell_vol": 632591,
+          "trading_days": 38,
+          "avg_net_vol": -2622.05
         },
         {
           "rank": 4,
           "stock_code": 2409.0,
           "stock_name": "",
-          "total_net_vol": -84383,
-          "total_buy_vol": 562485,
-          "total_sell_vol": 646868,
-          "trading_days": 23,
-          "avg_net_vol": -3668.83
+          "total_net_vol": -82126,
+          "total_buy_vol": 585085,
+          "total_sell_vol": 667211,
+          "trading_days": 24,
+          "avg_net_vol": -3421.92
         },
         {
           "rank": 5,
+          "stock_code": 1301.0,
+          "stock_name": "",
+          "total_net_vol": -10497,
+          "total_buy_vol": 79902,
+          "total_sell_vol": 90399,
+          "trading_days": 32,
+          "avg_net_vol": -328.03
+        },
+        {
+          "rank": 6,
           "stock_code": 2355.0,
           "stock_name": "",
           "total_net_vol": -9416,
@@ -1205,54 +1215,44 @@
           "avg_net_vol": -3138.67
         },
         {
-          "rank": 6,
-          "stock_code": 1301.0,
-          "stock_name": "",
-          "total_net_vol": -9150,
-          "total_buy_vol": 77020,
-          "total_sell_vol": 86170,
-          "trading_days": 31,
-          "avg_net_vol": -295.16
-        },
-        {
           "rank": 7,
-          "stock_code": 9904.0,
+          "stock_code": 2615.0,
           "stock_name": "",
-          "total_net_vol": -8431,
-          "total_buy_vol": 27427,
-          "total_sell_vol": 35858,
-          "trading_days": 29,
-          "avg_net_vol": -290.72
+          "total_net_vol": -7784,
+          "total_buy_vol": 47062,
+          "total_sell_vol": 54846,
+          "trading_days": 37,
+          "avg_net_vol": -210.38
         },
         {
           "rank": 8,
-          "stock_code": 1605.0,
+          "stock_code": 52.0,
           "stock_name": "",
-          "total_net_vol": -7916,
-          "total_buy_vol": 31973,
-          "total_sell_vol": 39889,
-          "trading_days": 28,
-          "avg_net_vol": -282.71
+          "total_net_vol": -7717,
+          "total_buy_vol": 124469,
+          "total_sell_vol": 132186,
+          "trading_days": 30,
+          "avg_net_vol": -257.23
         },
         {
           "rank": 9,
-          "stock_code": 2615.0,
+          "stock_code": 9904.0,
           "stock_name": "",
-          "total_net_vol": -6143,
-          "total_buy_vol": 45900,
-          "total_sell_vol": 52043,
-          "trading_days": 36,
-          "avg_net_vol": -170.64
+          "total_net_vol": -7554,
+          "total_buy_vol": 28531,
+          "total_sell_vol": 36085,
+          "trading_days": 30,
+          "avg_net_vol": -251.8
         },
         {
           "rank": 10,
-          "stock_code": 52.0,
+          "stock_code": 1605.0,
           "stock_name": "",
-          "total_net_vol": -6083,
-          "total_buy_vol": 118547,
-          "total_sell_vol": 124630,
+          "total_net_vol": -7319,
+          "total_buy_vol": 33385,
+          "total_sell_vol": 40704,
           "trading_days": 29,
-          "avg_net_vol": -209.76
+          "avg_net_vol": -252.38
         }
       ]
     },
@@ -1264,21 +1264,21 @@
           "rank": 1,
           "stock_code": 2618.0,
           "stock_name": "",
-          "total_net_vol": 47741,
-          "total_buy_vol": 82671,
-          "total_sell_vol": 34930,
-          "trading_days": 39,
-          "avg_net_vol": 1224.13
+          "total_net_vol": 49951,
+          "total_buy_vol": 85026,
+          "total_sell_vol": 35075,
+          "trading_days": 40,
+          "avg_net_vol": 1248.78
         },
         {
           "rank": 2,
           "stock_code": 2409.0,
           "stock_name": "",
-          "total_net_vol": 24310,
-          "total_buy_vol": 89014,
-          "total_sell_vol": 64704,
-          "trading_days": 18,
-          "avg_net_vol": 1350.56
+          "total_net_vol": 29908,
+          "total_buy_vol": 97042,
+          "total_sell_vol": 67134,
+          "trading_days": 19,
+          "avg_net_vol": 1574.11
         },
         {
           "rank": 3,
@@ -1292,73 +1292,73 @@
         },
         {
           "rank": 4,
-          "stock_code": 9904.0,
+          "stock_code": 2886.0,
           "stock_name": "",
-          "total_net_vol": 13531,
-          "total_buy_vol": 16975,
-          "total_sell_vol": 3444,
-          "trading_days": 25,
-          "avg_net_vol": 541.24
+          "total_net_vol": 15947,
+          "total_buy_vol": 75374,
+          "total_sell_vol": 59427,
+          "trading_days": 34,
+          "avg_net_vol": 469.03
         },
         {
           "rank": 5,
-          "stock_code": 2886.0,
+          "stock_code": 9904.0,
           "stock_name": "",
-          "total_net_vol": 12419,
-          "total_buy_vol": 70977,
-          "total_sell_vol": 58558,
-          "trading_days": 33,
-          "avg_net_vol": 376.33
+          "total_net_vol": 12434,
+          "total_buy_vol": 17544,
+          "total_sell_vol": 5110,
+          "trading_days": 26,
+          "avg_net_vol": 478.23
         },
         {
           "rank": 6,
           "stock_code": 2801.0,
           "stock_name": "",
-          "total_net_vol": 12008,
-          "total_buy_vol": 39311,
-          "total_sell_vol": 27303,
-          "trading_days": 31,
-          "avg_net_vol": 387.35
+          "total_net_vol": 11770,
+          "total_buy_vol": 40055,
+          "total_sell_vol": 28285,
+          "trading_days": 32,
+          "avg_net_vol": 367.81
         },
         {
           "rank": 7,
-          "stock_code": 2610.0,
+          "stock_code": 2884.0,
           "stock_name": "",
-          "total_net_vol": 10684,
-          "total_buy_vol": 38385,
-          "total_sell_vol": 27701,
-          "trading_days": 25,
-          "avg_net_vol": 427.36
+          "total_net_vol": 11054,
+          "total_buy_vol": 69142,
+          "total_sell_vol": 58088,
+          "trading_days": 36,
+          "avg_net_vol": 307.06
         },
         {
           "rank": 8,
-          "stock_code": 2603.0,
+          "stock_code": 2609.0,
           "stock_name": "",
-          "total_net_vol": 10054,
-          "total_buy_vol": 26832,
-          "total_sell_vol": 16778,
-          "trading_days": 40,
-          "avg_net_vol": 251.35
+          "total_net_vol": 9791,
+          "total_buy_vol": 22161,
+          "total_sell_vol": 12370,
+          "trading_days": 38,
+          "avg_net_vol": 257.66
         },
         {
           "rank": 9,
-          "stock_code": 2609.0,
+          "stock_code": 2603.0,
           "stock_name": "",
-          "total_net_vol": 9859,
-          "total_buy_vol": 21671,
-          "total_sell_vol": 11812,
-          "trading_days": 37,
-          "avg_net_vol": 266.46
+          "total_net_vol": 9283,
+          "total_buy_vol": 26947,
+          "total_sell_vol": 17664,
+          "trading_days": 41,
+          "avg_net_vol": 226.41
         },
         {
           "rank": 10,
-          "stock_code": 2884.0,
+          "stock_code": 4915.0,
           "stock_name": "",
-          "total_net_vol": 9327,
-          "total_buy_vol": 65663,
-          "total_sell_vol": 56336,
-          "trading_days": 35,
-          "avg_net_vol": 266.49
+          "total_net_vol": 8982,
+          "total_buy_vol": 11165,
+          "total_sell_vol": 2183,
+          "trading_days": 29,
+          "avg_net_vol": 309.72
         }
       ],
       "top_sell_stocks": [
@@ -1366,54 +1366,44 @@
           "rank": 1,
           "stock_code": 2887.0,
           "stock_name": "",
-          "total_net_vol": -38424,
-          "total_buy_vol": 106771,
-          "total_sell_vol": 145195,
-          "trading_days": 35,
-          "avg_net_vol": -1097.83
+          "total_net_vol": -35457,
+          "total_buy_vol": 113210,
+          "total_sell_vol": 148667,
+          "trading_days": 36,
+          "avg_net_vol": -984.92
         },
         {
           "rank": 2,
           "stock_code": 2883.0,
           "stock_name": "",
-          "total_net_vol": -35538,
-          "total_buy_vol": 75358,
-          "total_sell_vol": 110896,
-          "trading_days": 35,
-          "avg_net_vol": -1015.37
+          "total_net_vol": -32602,
+          "total_buy_vol": 80182,
+          "total_sell_vol": 112784,
+          "trading_days": 36,
+          "avg_net_vol": -905.61
         },
         {
           "rank": 3,
           "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": -27691,
-          "total_buy_vol": 59462,
-          "total_sell_vol": 87153,
-          "trading_days": 36,
-          "avg_net_vol": -769.19
+          "total_net_vol": -31112,
+          "total_buy_vol": 60122,
+          "total_sell_vol": 91234,
+          "trading_days": 37,
+          "avg_net_vol": -840.86
         },
         {
           "rank": 4,
-          "stock_code": 2891.0,
+          "stock_code": 3711.0,
           "stock_name": "",
-          "total_net_vol": -22927,
-          "total_buy_vol": 106190,
-          "total_sell_vol": 129117,
-          "trading_days": 39,
-          "avg_net_vol": -587.87
+          "total_net_vol": -22270,
+          "total_buy_vol": 23493,
+          "total_sell_vol": 45763,
+          "trading_days": 41,
+          "avg_net_vol": -543.17
         },
         {
           "rank": 5,
-          "stock_code": 3711.0,
-          "stock_name": "",
-          "total_net_vol": -20928,
-          "total_buy_vol": 23089,
-          "total_sell_vol": 44017,
-          "trading_days": 40,
-          "avg_net_vol": -523.2
-        },
-        {
-          "rank": 6,
           "stock_code": 2330.0,
           "stock_name": "",
           "total_net_vol": -19980,
@@ -1423,7 +1413,7 @@
           "avg_net_vol": -540.0
         },
         {
-          "rank": 7,
+          "rank": 6,
           "stock_code": 6770.0,
           "stock_name": "",
           "total_net_vol": -17321,
@@ -1433,7 +1423,7 @@
           "avg_net_vol": -577.37
         },
         {
-          "rank": 8,
+          "rank": 7,
           "stock_code": 2344.0,
           "stock_name": "",
           "total_net_vol": -16251,
@@ -1443,7 +1433,7 @@
           "avg_net_vol": -580.39
         },
         {
-          "rank": 9,
+          "rank": 8,
           "stock_code": 2337.0,
           "stock_name": "",
           "total_net_vol": -15889,
@@ -1453,7 +1443,7 @@
           "avg_net_vol": -690.83
         },
         {
-          "rank": 10,
+          "rank": 9,
           "stock_code": 1303.0,
           "stock_name": "",
           "total_net_vol": -15085,
@@ -1461,6 +1451,16 @@
           "total_sell_vol": 64304,
           "trading_days": 33,
           "avg_net_vol": -457.12
+        },
+        {
+          "rank": 10,
+          "stock_code": 2891.0,
+          "stock_name": "",
+          "total_net_vol": -14931,
+          "total_buy_vol": 116867,
+          "total_sell_vol": 131798,
+          "trading_days": 40,
+          "avg_net_vol": -373.27
         }
       ]
     },
@@ -1472,81 +1472,81 @@
           "rank": 1,
           "stock_code": 2886.0,
           "stock_name": "",
-          "total_net_vol": 111773,
-          "total_buy_vol": 145559,
-          "total_sell_vol": 33786,
-          "trading_days": 36,
-          "avg_net_vol": 3104.81
+          "total_net_vol": 114437,
+          "total_buy_vol": 148707,
+          "total_sell_vol": 34270,
+          "trading_days": 37,
+          "avg_net_vol": 3092.89
         },
         {
           "rank": 2,
           "stock_code": 2892.0,
           "stock_name": "",
-          "total_net_vol": 78753,
-          "total_buy_vol": 95018,
-          "total_sell_vol": 16265,
-          "trading_days": 37,
-          "avg_net_vol": 2128.46
+          "total_net_vol": 80872,
+          "total_buy_vol": 97484,
+          "total_sell_vol": 16612,
+          "trading_days": 38,
+          "avg_net_vol": 2128.21
         },
         {
           "rank": 3,
           "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": 76925,
-          "total_buy_vol": 93149,
-          "total_sell_vol": 16224,
-          "trading_days": 32,
-          "avg_net_vol": 2403.91
+          "total_net_vol": 77843,
+          "total_buy_vol": 94251,
+          "total_sell_vol": 16408,
+          "trading_days": 33,
+          "avg_net_vol": 2358.88
         },
         {
           "rank": 4,
           "stock_code": 2883.0,
           "stock_name": "",
-          "total_net_vol": 66538,
-          "total_buy_vol": 77594,
-          "total_sell_vol": 11056,
-          "trading_days": 37,
-          "avg_net_vol": 1798.32
+          "total_net_vol": 63573,
+          "total_buy_vol": 80940,
+          "total_sell_vol": 17367,
+          "trading_days": 38,
+          "avg_net_vol": 1672.97
         },
         {
           "rank": 5,
           "stock_code": 2330.0,
           "stock_name": "",
-          "total_net_vol": 47038,
-          "total_buy_vol": 73330,
-          "total_sell_vol": 26292,
-          "trading_days": 38,
-          "avg_net_vol": 1237.84
+          "total_net_vol": 47290,
+          "total_buy_vol": 75540,
+          "total_sell_vol": 28250,
+          "trading_days": 39,
+          "avg_net_vol": 1212.56
         },
         {
           "rank": 6,
-          "stock_code": 2027.0,
+          "stock_code": 2884.0,
           "stock_name": "",
-          "total_net_vol": 40514,
-          "total_buy_vol": 43737,
-          "total_sell_vol": 3223,
-          "trading_days": 16,
-          "avg_net_vol": 2532.12
+          "total_net_vol": 43424,
+          "total_buy_vol": 64903,
+          "total_sell_vol": 21479,
+          "trading_days": 38,
+          "avg_net_vol": 1142.74
         },
         {
           "rank": 7,
-          "stock_code": 2884.0,
+          "stock_code": 2027.0,
           "stock_name": "",
-          "total_net_vol": 37351,
-          "total_buy_vol": 58576,
-          "total_sell_vol": 21225,
-          "trading_days": 37,
-          "avg_net_vol": 1009.49
+          "total_net_vol": 42656,
+          "total_buy_vol": 45946,
+          "total_sell_vol": 3290,
+          "trading_days": 17,
+          "avg_net_vol": 2509.18
         },
         {
           "rank": 8,
           "stock_code": 2880.0,
           "stock_name": "",
-          "total_net_vol": 29741,
-          "total_buy_vol": 46621,
-          "total_sell_vol": 16880,
-          "trading_days": 38,
-          "avg_net_vol": 782.66
+          "total_net_vol": 32616,
+          "total_buy_vol": 49909,
+          "total_sell_vol": 17293,
+          "trading_days": 39,
+          "avg_net_vol": 836.31
         },
         {
           "rank": 9,
@@ -1562,11 +1562,11 @@
           "rank": 10,
           "stock_code": 1303.0,
           "stock_name": "",
-          "total_net_vol": 22271,
-          "total_buy_vol": 53961,
-          "total_sell_vol": 31690,
-          "trading_days": 28,
-          "avg_net_vol": 795.39
+          "total_net_vol": 23203,
+          "total_buy_vol": 56427,
+          "total_sell_vol": 33224,
+          "trading_days": 29,
+          "avg_net_vol": 800.1
         }
       ],
       "top_sell_stocks": [
@@ -1574,61 +1574,61 @@
           "rank": 1,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": -1827753,
-          "total_buy_vol": 304685,
-          "total_sell_vol": 2132438,
-          "trading_days": 36,
-          "avg_net_vol": -50770.92
+          "total_net_vol": -1876545,
+          "total_buy_vol": 311253,
+          "total_sell_vol": 2187798,
+          "trading_days": 37,
+          "avg_net_vol": -50717.43
         },
         {
           "rank": 2,
           "stock_code": 56.0,
           "stock_name": "",
-          "total_net_vol": -445673,
-          "total_buy_vol": 57846,
-          "total_sell_vol": 503519,
-          "trading_days": 38,
-          "avg_net_vol": -11728.24
+          "total_net_vol": -456294,
+          "total_buy_vol": 60256,
+          "total_sell_vol": 516550,
+          "trading_days": 39,
+          "avg_net_vol": -11699.85
         },
         {
           "rank": 3,
-          "stock_code": 2882.0,
+          "stock_code": 3481.0,
           "stock_name": "",
-          "total_net_vol": -20588,
-          "total_buy_vol": 35691,
-          "total_sell_vol": 56279,
-          "trading_days": 39,
-          "avg_net_vol": -527.9
+          "total_net_vol": -19282,
+          "total_buy_vol": 32601,
+          "total_sell_vol": 51883,
+          "trading_days": 21,
+          "avg_net_vol": -918.19
         },
         {
           "rank": 4,
           "stock_code": 52.0,
           "stock_name": "",
-          "total_net_vol": -19779,
-          "total_buy_vol": 38964,
-          "total_sell_vol": 58743,
-          "trading_days": 32,
-          "avg_net_vol": -618.09
+          "total_net_vol": -19027,
+          "total_buy_vol": 40988,
+          "total_sell_vol": 60015,
+          "trading_days": 33,
+          "avg_net_vol": -576.58
         },
         {
           "rank": 5,
-          "stock_code": 3481.0,
+          "stock_code": 2882.0,
           "stock_name": "",
-          "total_net_vol": -19711,
-          "total_buy_vol": 30575,
-          "total_sell_vol": 50286,
-          "trading_days": 20,
-          "avg_net_vol": -985.55
+          "total_net_vol": -18605,
+          "total_buy_vol": 37771,
+          "total_sell_vol": 56376,
+          "trading_days": 40,
+          "avg_net_vol": -465.12
         },
         {
           "rank": 6,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": -17353,
-          "total_buy_vol": 71871,
-          "total_sell_vol": 89224,
-          "trading_days": 33,
-          "avg_net_vol": -525.85
+          "total_net_vol": -16415,
+          "total_buy_vol": 74760,
+          "total_sell_vol": 91175,
+          "trading_days": 34,
+          "avg_net_vol": -482.79
         },
         {
           "rank": 7,
@@ -1642,16 +1642,6 @@
         },
         {
           "rank": 8,
-          "stock_code": 6505.0,
-          "stock_name": "",
-          "total_net_vol": -4527,
-          "total_buy_vol": 12145,
-          "total_sell_vol": 16672,
-          "trading_days": 28,
-          "avg_net_vol": -161.68
-        },
-        {
-          "rank": 9,
           "stock_code": 6770.0,
           "stock_name": "",
           "total_net_vol": -4308,
@@ -1661,14 +1651,24 @@
           "avg_net_vol": -215.4
         },
         {
-          "rank": 10,
-          "stock_code": 2609.0,
+          "rank": 9,
+          "stock_code": 6505.0,
           "stock_name": "",
-          "total_net_vol": -4012,
-          "total_buy_vol": 4815,
-          "total_sell_vol": 8827,
+          "total_net_vol": -4198,
+          "total_buy_vol": 12498,
+          "total_sell_vol": 16696,
           "trading_days": 29,
-          "avg_net_vol": -138.34
+          "avg_net_vol": -144.76
+        },
+        {
+          "rank": 10,
+          "stock_code": 2492.0,
+          "stock_name": "",
+          "total_net_vol": -3688,
+          "total_buy_vol": 6174,
+          "total_sell_vol": 9862,
+          "trading_days": 12,
+          "avg_net_vol": -307.33
         }
       ]
     },
@@ -1690,51 +1690,51 @@
           "rank": 2,
           "stock_code": 2618.0,
           "stock_name": "",
-          "total_net_vol": 11354,
-          "total_buy_vol": 21820,
-          "total_sell_vol": 10466,
-          "trading_days": 32,
-          "avg_net_vol": 354.81
+          "total_net_vol": 10917,
+          "total_buy_vol": 22357,
+          "total_sell_vol": 11440,
+          "trading_days": 33,
+          "avg_net_vol": 330.82
         },
         {
           "rank": 3,
           "stock_code": 2610.0,
           "stock_name": "",
-          "total_net_vol": 8806,
+          "total_net_vol": 8554,
           "total_buy_vol": 15197,
-          "total_sell_vol": 6391,
-          "trading_days": 21,
-          "avg_net_vol": 419.33
+          "total_sell_vol": 6643,
+          "trading_days": 22,
+          "avg_net_vol": 388.82
         },
         {
           "rank": 4,
           "stock_code": 2412.0,
           "stock_name": "",
-          "total_net_vol": 8304,
-          "total_buy_vol": 12237,
-          "total_sell_vol": 3933,
-          "trading_days": 24,
-          "avg_net_vol": 346.0
+          "total_net_vol": 8191,
+          "total_buy_vol": 12249,
+          "total_sell_vol": 4058,
+          "trading_days": 25,
+          "avg_net_vol": 327.64
         },
         {
           "rank": 5,
           "stock_code": 2324.0,
           "stock_name": "",
-          "total_net_vol": 7957,
-          "total_buy_vol": 47982,
-          "total_sell_vol": 40025,
-          "trading_days": 31,
-          "avg_net_vol": 256.68
+          "total_net_vol": 8148,
+          "total_buy_vol": 48221,
+          "total_sell_vol": 40073,
+          "trading_days": 32,
+          "avg_net_vol": 254.62
         },
         {
           "rank": 6,
           "stock_code": 3006.0,
           "stock_name": "",
-          "total_net_vol": 6665,
-          "total_buy_vol": 15267,
-          "total_sell_vol": 8602,
-          "trading_days": 39,
-          "avg_net_vol": 170.9
+          "total_net_vol": 6793,
+          "total_buy_vol": 15627,
+          "total_sell_vol": 8834,
+          "trading_days": 40,
+          "avg_net_vol": 169.82
         },
         {
           "rank": 7,
@@ -1748,78 +1748,68 @@
         },
         {
           "rank": 8,
-          "stock_code": 2882.0,
+          "stock_code": 3037.0,
           "stock_name": "",
-          "total_net_vol": 4455,
-          "total_buy_vol": 24567,
-          "total_sell_vol": 20112,
-          "trading_days": 35,
-          "avg_net_vol": 127.29
+          "total_net_vol": 4727,
+          "total_buy_vol": 17471,
+          "total_sell_vol": 12744,
+          "trading_days": 36,
+          "avg_net_vol": 131.31
         },
         {
           "rank": 9,
-          "stock_code": 3037.0,
+          "stock_code": 2882.0,
           "stock_name": "",
-          "total_net_vol": 4266,
-          "total_buy_vol": 16797,
-          "total_sell_vol": 12531,
-          "trading_days": 35,
-          "avg_net_vol": 121.89
+          "total_net_vol": 4100,
+          "total_buy_vol": 24612,
+          "total_sell_vol": 20512,
+          "trading_days": 36,
+          "avg_net_vol": 113.89
         },
         {
           "rank": 10,
-          "stock_code": 2408.0,
+          "stock_code": 2603.0,
           "stock_name": "",
-          "total_net_vol": 3458,
-          "total_buy_vol": 14698,
-          "total_sell_vol": 11240,
-          "trading_days": 31,
-          "avg_net_vol": 111.55
+          "total_net_vol": 3739,
+          "total_buy_vol": 7448,
+          "total_sell_vol": 3709,
+          "trading_days": 36,
+          "avg_net_vol": 103.86
         }
       ],
       "top_sell_stocks": [
         {
           "rank": 1,
-          "stock_code": 2891.0,
+          "stock_code": 1301.0,
           "stock_name": "",
-          "total_net_vol": -16689,
-          "total_buy_vol": 21401,
-          "total_sell_vol": 38090,
-          "trading_days": 33,
-          "avg_net_vol": -505.73
+          "total_net_vol": -17137,
+          "total_buy_vol": 7762,
+          "total_sell_vol": 24899,
+          "trading_days": 37,
+          "avg_net_vol": -463.16
         },
         {
           "rank": 2,
-          "stock_code": 2409.0,
+          "stock_code": 2891.0,
           "stock_name": "",
-          "total_net_vol": -16639,
-          "total_buy_vol": 29459,
-          "total_sell_vol": 46098,
-          "trading_days": 21,
-          "avg_net_vol": -792.33
+          "total_net_vol": -17033,
+          "total_buy_vol": 21644,
+          "total_sell_vol": 38677,
+          "trading_days": 34,
+          "avg_net_vol": -500.97
         },
         {
           "rank": 3,
-          "stock_code": 1301.0,
+          "stock_code": 2313.0,
           "stock_name": "",
-          "total_net_vol": -15889,
-          "total_buy_vol": 7562,
-          "total_sell_vol": 23451,
-          "trading_days": 36,
-          "avg_net_vol": -441.36
+          "total_net_vol": -14119,
+          "total_buy_vol": 6953,
+          "total_sell_vol": 21072,
+          "trading_days": 25,
+          "avg_net_vol": -564.76
         },
         {
           "rank": 4,
-          "stock_code": 2313.0,
-          "stock_name": "",
-          "total_net_vol": -13193,
-          "total_buy_vol": 6455,
-          "total_sell_vol": 19648,
-          "trading_days": 24,
-          "avg_net_vol": -549.71
-        },
-        {
-          "rank": 5,
           "stock_code": 2885.0,
           "stock_name": "",
           "total_net_vol": -12337,
@@ -1829,17 +1819,37 @@
           "avg_net_vol": -342.69
         },
         {
+          "rank": 5,
+          "stock_code": 2409.0,
+          "stock_name": "",
+          "total_net_vol": -10564,
+          "total_buy_vol": 37327,
+          "total_sell_vol": 47891,
+          "trading_days": 22,
+          "avg_net_vol": -480.18
+        },
+        {
           "rank": 6,
           "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": -10957,
-          "total_buy_vol": 11176,
-          "total_sell_vol": 22133,
-          "trading_days": 28,
-          "avg_net_vol": -391.32
+          "total_net_vol": -9930,
+          "total_buy_vol": 12221,
+          "total_sell_vol": 22151,
+          "trading_days": 29,
+          "avg_net_vol": -342.41
         },
         {
           "rank": 7,
+          "stock_code": 2801.0,
+          "stock_name": "",
+          "total_net_vol": -7905,
+          "total_buy_vol": 10783,
+          "total_sell_vol": 18688,
+          "trading_days": 25,
+          "avg_net_vol": -316.2
+        },
+        {
+          "rank": 8,
           "stock_code": 3481.0,
           "stock_name": "",
           "total_net_vol": -7878,
@@ -1849,7 +1859,17 @@
           "avg_net_vol": -414.63
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "stock_code": 2884.0,
+          "stock_name": "",
+          "total_net_vol": -7590,
+          "total_buy_vol": 12207,
+          "total_sell_vol": 19797,
+          "trading_days": 33,
+          "avg_net_vol": -230.0
+        },
+        {
+          "rank": 10,
           "stock_code": 1102.0,
           "stock_name": "",
           "total_net_vol": -7287,
@@ -1857,26 +1877,6 @@
           "total_sell_vol": 8215,
           "trading_days": 25,
           "avg_net_vol": -291.48
-        },
-        {
-          "rank": 9,
-          "stock_code": 2884.0,
-          "stock_name": "",
-          "total_net_vol": -7129,
-          "total_buy_vol": 12203,
-          "total_sell_vol": 19332,
-          "trading_days": 32,
-          "avg_net_vol": -222.78
-        },
-        {
-          "rank": 10,
-          "stock_code": 6505.0,
-          "stock_name": "",
-          "total_net_vol": -7064,
-          "total_buy_vol": 3886,
-          "total_sell_vol": 10950,
-          "trading_days": 25,
-          "avg_net_vol": -282.56
         }
       ]
     },
@@ -1888,61 +1888,61 @@
           "rank": 1,
           "stock_code": 2610.0,
           "stock_name": "",
-          "total_net_vol": 38092,
-          "total_buy_vol": 43330,
-          "total_sell_vol": 5238,
-          "trading_days": 22,
-          "avg_net_vol": 1731.45
+          "total_net_vol": 38592,
+          "total_buy_vol": 43907,
+          "total_sell_vol": 5315,
+          "trading_days": 23,
+          "avg_net_vol": 1677.91
         },
         {
           "rank": 2,
-          "stock_code": 2409.0,
+          "stock_code": 2891.0,
           "stock_name": "",
-          "total_net_vol": 27773,
-          "total_buy_vol": 48485,
-          "total_sell_vol": 20712,
-          "trading_days": 15,
-          "avg_net_vol": 1851.53
+          "total_net_vol": 31482,
+          "total_buy_vol": 103252,
+          "total_sell_vol": 71770,
+          "trading_days": 39,
+          "avg_net_vol": 807.23
         },
         {
           "rank": 3,
-          "stock_code": 2891.0,
+          "stock_code": 2409.0,
           "stock_name": "",
-          "total_net_vol": 27169,
-          "total_buy_vol": 93344,
-          "total_sell_vol": 66175,
-          "trading_days": 38,
-          "avg_net_vol": 714.97
+          "total_net_vol": 30083,
+          "total_buy_vol": 50825,
+          "total_sell_vol": 20742,
+          "trading_days": 16,
+          "avg_net_vol": 1880.19
         },
         {
           "rank": 4,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": 27062,
-          "total_buy_vol": 67431,
-          "total_sell_vol": 40369,
-          "trading_days": 31,
-          "avg_net_vol": 872.97
+          "total_net_vol": 28668,
+          "total_buy_vol": 69656,
+          "total_sell_vol": 40988,
+          "trading_days": 32,
+          "avg_net_vol": 895.88
         },
         {
           "rank": 5,
           "stock_code": 2618.0,
           "stock_name": "",
-          "total_net_vol": 20635,
-          "total_buy_vol": 45357,
-          "total_sell_vol": 24722,
-          "trading_days": 33,
-          "avg_net_vol": 625.3
+          "total_net_vol": 22469,
+          "total_buy_vol": 47403,
+          "total_sell_vol": 24934,
+          "trading_days": 34,
+          "avg_net_vol": 660.85
         },
         {
           "rank": 6,
           "stock_code": 2882.0,
           "stock_name": "",
-          "total_net_vol": 20507,
-          "total_buy_vol": 38304,
-          "total_sell_vol": 17797,
-          "trading_days": 35,
-          "avg_net_vol": 585.91
+          "total_net_vol": 20240,
+          "total_buy_vol": 38514,
+          "total_sell_vol": 18274,
+          "trading_days": 36,
+          "avg_net_vol": 562.22
         },
         {
           "rank": 7,
@@ -1968,11 +1968,11 @@
           "rank": 9,
           "stock_code": 1216.0,
           "stock_name": "",
-          "total_net_vol": 14939,
-          "total_buy_vol": 20718,
-          "total_sell_vol": 5779,
-          "trading_days": 33,
-          "avg_net_vol": 452.7
+          "total_net_vol": 15112,
+          "total_buy_vol": 20936,
+          "total_sell_vol": 5824,
+          "trading_days": 34,
+          "avg_net_vol": 444.47
         },
         {
           "rank": 10,
@@ -1988,6 +1988,16 @@
       "top_sell_stocks": [
         {
           "rank": 1,
+          "stock_code": 2887.0,
+          "stock_name": "",
+          "total_net_vol": -62647,
+          "total_buy_vol": 46751,
+          "total_sell_vol": 109398,
+          "trading_days": 32,
+          "avg_net_vol": -1957.72
+        },
+        {
+          "rank": 2,
           "stock_code": 2324.0,
           "stock_name": "",
           "total_net_vol": -44959,
@@ -1997,44 +2007,34 @@
           "avg_net_vol": -1550.31
         },
         {
-          "rank": 2,
+          "rank": 3,
           "stock_code": 2884.0,
           "stock_name": "",
-          "total_net_vol": -40909,
-          "total_buy_vol": 37233,
-          "total_sell_vol": 78142,
-          "trading_days": 34,
-          "avg_net_vol": -1203.21
-        },
-        {
-          "rank": 3,
-          "stock_code": 2887.0,
-          "stock_name": "",
-          "total_net_vol": -40276,
-          "total_buy_vol": 45691,
-          "total_sell_vol": 85967,
-          "trading_days": 31,
-          "avg_net_vol": -1299.23
+          "total_net_vol": -40332,
+          "total_buy_vol": 37998,
+          "total_sell_vol": 78330,
+          "trading_days": 35,
+          "avg_net_vol": -1152.34
         },
         {
           "rank": 4,
           "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": -35782,
-          "total_buy_vol": 38863,
-          "total_sell_vol": 74645,
-          "trading_days": 34,
-          "avg_net_vol": -1052.41
+          "total_net_vol": -37699,
+          "total_buy_vol": 40107,
+          "total_sell_vol": 77806,
+          "trading_days": 35,
+          "avg_net_vol": -1077.11
         },
         {
           "rank": 5,
           "stock_code": 1303.0,
           "stock_name": "",
-          "total_net_vol": -28592,
-          "total_buy_vol": 16297,
-          "total_sell_vol": 44889,
-          "trading_days": 29,
-          "avg_net_vol": -985.93
+          "total_net_vol": -27659,
+          "total_buy_vol": 17535,
+          "total_sell_vol": 45194,
+          "trading_days": 30,
+          "avg_net_vol": -921.97
         },
         {
           "rank": 6,
@@ -2050,11 +2050,11 @@
           "rank": 7,
           "stock_code": 2881.0,
           "stock_name": "",
-          "total_net_vol": -15435,
-          "total_buy_vol": 22847,
-          "total_sell_vol": 38282,
-          "trading_days": 36,
-          "avg_net_vol": -428.75
+          "total_net_vol": -17040,
+          "total_buy_vol": 24165,
+          "total_sell_vol": 41205,
+          "trading_days": 37,
+          "avg_net_vol": -460.54
         },
         {
           "rank": 8,
@@ -2080,11 +2080,11 @@
           "rank": 10,
           "stock_code": 2308.0,
           "stock_name": "",
-          "total_net_vol": -11192,
-          "total_buy_vol": 7840,
-          "total_sell_vol": 19032,
-          "trading_days": 33,
-          "avg_net_vol": -339.15
+          "total_net_vol": -11292,
+          "total_buy_vol": 8025,
+          "total_sell_vol": 19317,
+          "trading_days": 34,
+          "avg_net_vol": -332.12
         }
       ]
     },
@@ -2096,11 +2096,11 @@
           "rank": 1,
           "stock_code": 2886.0,
           "stock_name": "",
-          "total_net_vol": 39275,
-          "total_buy_vol": 51984,
-          "total_sell_vol": 12709,
-          "trading_days": 32,
-          "avg_net_vol": 1227.34
+          "total_net_vol": 38527,
+          "total_buy_vol": 52198,
+          "total_sell_vol": 13671,
+          "trading_days": 33,
+          "avg_net_vol": 1167.48
         },
         {
           "rank": 2,
@@ -2116,34 +2116,44 @@
           "rank": 3,
           "stock_code": 2412.0,
           "stock_name": "",
-          "total_net_vol": 17341,
-          "total_buy_vol": 28490,
+          "total_net_vol": 17437,
+          "total_buy_vol": 28586,
           "total_sell_vol": 11149,
-          "trading_days": 38,
-          "avg_net_vol": 456.34
+          "trading_days": 39,
+          "avg_net_vol": 447.1
         },
         {
           "rank": 4,
           "stock_code": 1802.0,
           "stock_name": "",
-          "total_net_vol": 14299,
-          "total_buy_vol": 126308,
-          "total_sell_vol": 112009,
-          "trading_days": 24,
-          "avg_net_vol": 595.79
+          "total_net_vol": 17106,
+          "total_buy_vol": 129218,
+          "total_sell_vol": 112112,
+          "trading_days": 25,
+          "avg_net_vol": 684.24
         },
         {
           "rank": 5,
           "stock_code": 2618.0,
           "stock_name": "",
-          "total_net_vol": 14038,
-          "total_buy_vol": 43613,
-          "total_sell_vol": 29575,
-          "trading_days": 29,
-          "avg_net_vol": 484.07
+          "total_net_vol": 15799,
+          "total_buy_vol": 45639,
+          "total_sell_vol": 29840,
+          "trading_days": 30,
+          "avg_net_vol": 526.63
         },
         {
           "rank": 6,
+          "stock_code": 2883.0,
+          "stock_name": "",
+          "total_net_vol": 14412,
+          "total_buy_vol": 26155,
+          "total_sell_vol": 11743,
+          "trading_days": 32,
+          "avg_net_vol": 450.38
+        },
+        {
+          "rank": 7,
           "stock_code": 1303.0,
           "stock_name": "",
           "total_net_vol": 12385,
@@ -2151,16 +2161,6 @@
           "total_sell_vol": 42702,
           "trading_days": 31,
           "avg_net_vol": 399.52
-        },
-        {
-          "rank": 7,
-          "stock_code": 2883.0,
-          "stock_name": "",
-          "total_net_vol": 11234,
-          "total_buy_vol": 22911,
-          "total_sell_vol": 11677,
-          "trading_days": 31,
-          "avg_net_vol": 362.39
         },
         {
           "rank": 8,
@@ -2174,23 +2174,23 @@
         },
         {
           "rank": 9,
-          "stock_code": 2881.0,
+          "stock_code": 3711.0,
           "stock_name": "",
-          "total_net_vol": 6594,
-          "total_buy_vol": 16717,
-          "total_sell_vol": 10123,
-          "trading_days": 31,
-          "avg_net_vol": 212.71
+          "total_net_vol": 7053,
+          "total_buy_vol": 28399,
+          "total_sell_vol": 21346,
+          "trading_days": 37,
+          "avg_net_vol": 190.62
         },
         {
           "rank": 10,
-          "stock_code": 3711.0,
+          "stock_code": 2881.0,
           "stock_name": "",
-          "total_net_vol": 6563,
-          "total_buy_vol": 27370,
-          "total_sell_vol": 20807,
-          "trading_days": 36,
-          "avg_net_vol": 182.31
+          "total_net_vol": 6664,
+          "total_buy_vol": 16790,
+          "total_sell_vol": 10126,
+          "trading_days": 32,
+          "avg_net_vol": 208.25
         }
       ],
       "top_sell_stocks": [
@@ -2198,74 +2198,64 @@
           "rank": 1,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": -112816,
-          "total_buy_vol": 101232,
-          "total_sell_vol": 214048,
-          "trading_days": 32,
-          "avg_net_vol": -3525.5
+          "total_net_vol": -124200,
+          "total_buy_vol": 103750,
+          "total_sell_vol": 227950,
+          "trading_days": 33,
+          "avg_net_vol": -3763.64
         },
         {
           "rank": 2,
           "stock_code": 2330.0,
           "stock_name": "",
-          "total_net_vol": -42975,
-          "total_buy_vol": 31695,
-          "total_sell_vol": 74670,
-          "trading_days": 35,
-          "avg_net_vol": -1227.86
+          "total_net_vol": -44152,
+          "total_buy_vol": 32163,
+          "total_sell_vol": 76315,
+          "trading_days": 36,
+          "avg_net_vol": -1226.44
         },
         {
           "rank": 3,
           "stock_code": 6505.0,
           "stock_name": "",
-          "total_net_vol": -16249,
-          "total_buy_vol": 7333,
-          "total_sell_vol": 23582,
-          "trading_days": 25,
-          "avg_net_vol": -649.96
+          "total_net_vol": -16338,
+          "total_buy_vol": 7336,
+          "total_sell_vol": 23674,
+          "trading_days": 26,
+          "avg_net_vol": -628.38
         },
         {
           "rank": 4,
-          "stock_code": 52.0,
+          "stock_code": 2887.0,
           "stock_name": "",
-          "total_net_vol": -13123,
-          "total_buy_vol": 20845,
-          "total_sell_vol": 33968,
-          "trading_days": 30,
-          "avg_net_vol": -437.43
+          "total_net_vol": -15550,
+          "total_buy_vol": 45231,
+          "total_sell_vol": 60781,
+          "trading_days": 32,
+          "avg_net_vol": -485.94
         },
         {
           "rank": 5,
-          "stock_code": 2327.0,
+          "stock_code": 1301.0,
           "stock_name": "",
-          "total_net_vol": -12557,
-          "total_buy_vol": 13609,
-          "total_sell_vol": 26166,
-          "trading_days": 27,
-          "avg_net_vol": -465.07
+          "total_net_vol": -13537,
+          "total_buy_vol": 6412,
+          "total_sell_vol": 19949,
+          "trading_days": 14,
+          "avg_net_vol": -966.93
         },
         {
           "rank": 6,
-          "stock_code": 1301.0,
+          "stock_code": 2327.0,
           "stock_name": "",
-          "total_net_vol": -12136,
-          "total_buy_vol": 6390,
-          "total_sell_vol": 18526,
-          "trading_days": 13,
-          "avg_net_vol": -933.54
+          "total_net_vol": -13437,
+          "total_buy_vol": 13709,
+          "total_sell_vol": 27146,
+          "trading_days": 28,
+          "avg_net_vol": -479.89
         },
         {
           "rank": 7,
-          "stock_code": 2603.0,
-          "stock_name": "",
-          "total_net_vol": -10599,
-          "total_buy_vol": 8042,
-          "total_sell_vol": 18641,
-          "trading_days": 26,
-          "avg_net_vol": -407.65
-        },
-        {
-          "rank": 8,
           "stock_code": 1815.0,
           "stock_name": "",
           "total_net_vol": -10473,
@@ -2275,24 +2265,34 @@
           "avg_net_vol": -581.83
         },
         {
-          "rank": 9,
-          "stock_code": 2303.0,
+          "rank": 8,
+          "stock_code": 2454.0,
           "stock_name": "",
-          "total_net_vol": -10034,
-          "total_buy_vol": 113932,
-          "total_sell_vol": 123966,
-          "trading_days": 31,
-          "avg_net_vol": -323.68
+          "total_net_vol": -10451,
+          "total_buy_vol": 10574,
+          "total_sell_vol": 21025,
+          "trading_days": 35,
+          "avg_net_vol": -298.6
+        },
+        {
+          "rank": 9,
+          "stock_code": 2603.0,
+          "stock_name": "",
+          "total_net_vol": -10420,
+          "total_buy_vol": 8270,
+          "total_sell_vol": 18690,
+          "trading_days": 27,
+          "avg_net_vol": -385.93
         },
         {
           "rank": 10,
-          "stock_code": 2454.0,
+          "stock_code": 52.0,
           "stock_name": "",
-          "total_net_vol": -10013,
-          "total_buy_vol": 10422,
-          "total_sell_vol": 20435,
-          "trading_days": 34,
-          "avg_net_vol": -294.5
+          "total_net_vol": -10135,
+          "total_buy_vol": 24143,
+          "total_sell_vol": 34278,
+          "trading_days": 31,
+          "avg_net_vol": -326.94
         }
       ]
     },
@@ -2304,21 +2304,21 @@
           "rank": 1,
           "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": 59611,
-          "total_buy_vol": 70544,
-          "total_sell_vol": 10933,
-          "trading_days": 25,
-          "avg_net_vol": 2384.44
+          "total_net_vol": 63086,
+          "total_buy_vol": 74171,
+          "total_sell_vol": 11085,
+          "trading_days": 26,
+          "avg_net_vol": 2426.38
         },
         {
           "rank": 2,
           "stock_code": 2412.0,
           "stock_name": "",
-          "total_net_vol": 41879,
-          "total_buy_vol": 54083,
-          "total_sell_vol": 12204,
-          "trading_days": 37,
-          "avg_net_vol": 1131.86
+          "total_net_vol": 44157,
+          "total_buy_vol": 56366,
+          "total_sell_vol": 12209,
+          "trading_days": 38,
+          "avg_net_vol": 1162.03
         },
         {
           "rank": 3,
@@ -2334,31 +2334,31 @@
           "rank": 4,
           "stock_code": 2881.0,
           "stock_name": "",
-          "total_net_vol": 21230,
-          "total_buy_vol": 39962,
-          "total_sell_vol": 18732,
-          "trading_days": 33,
-          "avg_net_vol": 643.33
+          "total_net_vol": 21289,
+          "total_buy_vol": 40734,
+          "total_sell_vol": 19445,
+          "trading_days": 34,
+          "avg_net_vol": 626.15
         },
         {
           "rank": 5,
           "stock_code": 2882.0,
           "stock_name": "",
-          "total_net_vol": 21180,
-          "total_buy_vol": 33967,
-          "total_sell_vol": 12787,
-          "trading_days": 34,
-          "avg_net_vol": 622.94
+          "total_net_vol": 21271,
+          "total_buy_vol": 34894,
+          "total_sell_vol": 13623,
+          "trading_days": 35,
+          "avg_net_vol": 607.74
         },
         {
           "rank": 6,
           "stock_code": 2887.0,
           "stock_name": "",
-          "total_net_vol": 18991,
-          "total_buy_vol": 47620,
-          "total_sell_vol": 28629,
-          "trading_days": 29,
-          "avg_net_vol": 654.86
+          "total_net_vol": 19781,
+          "total_buy_vol": 50417,
+          "total_sell_vol": 30636,
+          "trading_days": 30,
+          "avg_net_vol": 659.37
         },
         {
           "rank": 7,
@@ -2382,23 +2382,23 @@
         },
         {
           "rank": 9,
-          "stock_code": 2027.0,
+          "stock_code": 1301.0,
           "stock_name": "",
-          "total_net_vol": 10964,
-          "total_buy_vol": 11746,
-          "total_sell_vol": 782,
-          "trading_days": 12,
-          "avg_net_vol": 913.67
+          "total_net_vol": 10930,
+          "total_buy_vol": 13223,
+          "total_sell_vol": 2293,
+          "trading_days": 13,
+          "avg_net_vol": 840.77
         },
         {
           "rank": 10,
-          "stock_code": 1301.0,
+          "stock_code": 2027.0,
           "stock_name": "",
-          "total_net_vol": 10765,
-          "total_buy_vol": 13058,
-          "total_sell_vol": 2293,
-          "trading_days": 12,
-          "avg_net_vol": 897.08
+          "total_net_vol": 10781,
+          "total_buy_vol": 11841,
+          "total_sell_vol": 1060,
+          "trading_days": 13,
+          "avg_net_vol": 829.31
         }
       ],
       "top_sell_stocks": [
@@ -2406,54 +2406,44 @@
           "rank": 1,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": -132405,
-          "total_buy_vol": 88511,
-          "total_sell_vol": 220916,
-          "trading_days": 33,
-          "avg_net_vol": -4012.27
+          "total_net_vol": -142746,
+          "total_buy_vol": 89254,
+          "total_sell_vol": 232000,
+          "trading_days": 34,
+          "avg_net_vol": -4198.41
         },
         {
           "rank": 2,
           "stock_code": 2409.0,
           "stock_name": "",
-          "total_net_vol": -48770,
-          "total_buy_vol": 14019,
+          "total_net_vol": -46594,
+          "total_buy_vol": 16195,
           "total_sell_vol": 62789,
-          "trading_days": 17,
-          "avg_net_vol": -2868.82
+          "trading_days": 18,
+          "avg_net_vol": -2588.56
         },
         {
           "rank": 3,
-          "stock_code": 2891.0,
+          "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": -27607,
-          "total_buy_vol": 47129,
-          "total_sell_vol": 74736,
-          "trading_days": 31,
-          "avg_net_vol": -890.55
+          "total_net_vol": -28005,
+          "total_buy_vol": 89752,
+          "total_sell_vol": 117757,
+          "trading_days": 35,
+          "avg_net_vol": -800.14
         },
         {
           "rank": 4,
-          "stock_code": 2303.0,
+          "stock_code": 2603.0,
           "stock_name": "",
-          "total_net_vol": -25666,
-          "total_buy_vol": 89219,
-          "total_sell_vol": 114885,
-          "trading_days": 34,
-          "avg_net_vol": -754.88
+          "total_net_vol": -19757,
+          "total_buy_vol": 15799,
+          "total_sell_vol": 35556,
+          "trading_days": 37,
+          "avg_net_vol": -533.97
         },
         {
           "rank": 5,
-          "stock_code": 2603.0,
-          "stock_name": "",
-          "total_net_vol": -19577,
-          "total_buy_vol": 15016,
-          "total_sell_vol": 34593,
-          "trading_days": 36,
-          "avg_net_vol": -543.81
-        },
-        {
-          "rank": 6,
           "stock_code": 56.0,
           "stock_name": "",
           "total_net_vol": -17833,
@@ -2461,6 +2451,16 @@
           "total_sell_vol": 28183,
           "trading_days": 23,
           "avg_net_vol": -775.35
+        },
+        {
+          "rank": 6,
+          "stock_code": 2891.0,
+          "stock_name": "",
+          "total_net_vol": -17291,
+          "total_buy_vol": 58157,
+          "total_sell_vol": 75448,
+          "trading_days": 32,
+          "avg_net_vol": -540.34
         },
         {
           "rank": 7,
@@ -2476,31 +2476,31 @@
           "rank": 8,
           "stock_code": 6505.0,
           "stock_name": "",
-          "total_net_vol": -11841,
-          "total_buy_vol": 9542,
-          "total_sell_vol": 21383,
-          "trading_days": 29,
-          "avg_net_vol": -408.31
+          "total_net_vol": -11989,
+          "total_buy_vol": 9608,
+          "total_sell_vol": 21597,
+          "trading_days": 30,
+          "avg_net_vol": -399.63
         },
         {
           "rank": 9,
-          "stock_code": 2883.0,
+          "stock_code": 2327.0,
           "stock_name": "",
-          "total_net_vol": -10914,
-          "total_buy_vol": 29130,
-          "total_sell_vol": 40044,
-          "trading_days": 22,
-          "avg_net_vol": -496.09
+          "total_net_vol": -10989,
+          "total_buy_vol": 2323,
+          "total_sell_vol": 13312,
+          "trading_days": 27,
+          "avg_net_vol": -407.0
         },
         {
           "rank": 10,
-          "stock_code": 2327.0,
+          "stock_code": 2885.0,
           "stock_name": "",
-          "total_net_vol": -10184,
-          "total_buy_vol": 2283,
-          "total_sell_vol": 12467,
-          "trading_days": 26,
-          "avg_net_vol": -391.69
+          "total_net_vol": -9898,
+          "total_buy_vol": 29522,
+          "total_sell_vol": 39420,
+          "trading_days": 32,
+          "avg_net_vol": -309.31
         }
       ]
     },
@@ -2512,41 +2512,41 @@
           "rank": 1,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": 250066,
-          "total_buy_vol": 430740,
-          "total_sell_vol": 180674,
-          "trading_days": 37,
-          "avg_net_vol": 6758.54
+          "total_net_vol": 254020,
+          "total_buy_vol": 440911,
+          "total_sell_vol": 186891,
+          "trading_days": 38,
+          "avg_net_vol": 6684.74
         },
         {
           "rank": 2,
           "stock_code": 56.0,
           "stock_name": "",
-          "total_net_vol": 61335,
-          "total_buy_vol": 102739,
-          "total_sell_vol": 41404,
-          "trading_days": 35,
-          "avg_net_vol": 1752.43
+          "total_net_vol": 61682,
+          "total_buy_vol": 104907,
+          "total_sell_vol": 43225,
+          "trading_days": 36,
+          "avg_net_vol": 1713.39
         },
         {
           "rank": 3,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": 17884,
-          "total_buy_vol": 67393,
-          "total_sell_vol": 49509,
-          "trading_days": 24,
-          "avg_net_vol": 745.17
+          "total_net_vol": 17271,
+          "total_buy_vol": 68700,
+          "total_sell_vol": 51429,
+          "trading_days": 25,
+          "avg_net_vol": 690.84
         },
         {
           "rank": 4,
-          "stock_code": 2409.0,
+          "stock_code": 2330.0,
           "stock_name": "",
-          "total_net_vol": 5992,
-          "total_buy_vol": 140972,
-          "total_sell_vol": 134980,
-          "trading_days": 19,
-          "avg_net_vol": 315.37
+          "total_net_vol": 5580,
+          "total_buy_vol": 14220,
+          "total_sell_vol": 8640,
+          "trading_days": 29,
+          "avg_net_vol": 192.41
         },
         {
           "rank": 5,
@@ -2560,13 +2560,13 @@
         },
         {
           "rank": 6,
-          "stock_code": 2330.0,
+          "stock_code": 2409.0,
           "stock_name": "",
-          "total_net_vol": 5442,
-          "total_buy_vol": 13812,
-          "total_sell_vol": 8370,
-          "trading_days": 28,
-          "avg_net_vol": 194.36
+          "total_net_vol": 4742,
+          "total_buy_vol": 143638,
+          "total_sell_vol": 138896,
+          "trading_days": 20,
+          "avg_net_vol": 237.1
         },
         {
           "rank": 7,
@@ -2600,13 +2600,13 @@
         },
         {
           "rank": 10,
-          "stock_code": 3037.0,
+          "stock_code": 2313.0,
           "stock_name": "",
-          "total_net_vol": 2030,
-          "total_buy_vol": 18469,
-          "total_sell_vol": 16439,
-          "trading_days": 28,
-          "avg_net_vol": 72.5
+          "total_net_vol": 2051,
+          "total_buy_vol": 14753,
+          "total_sell_vol": 12702,
+          "trading_days": 16,
+          "avg_net_vol": 128.19
         }
       ],
       "top_sell_stocks": [
@@ -2632,36 +2632,26 @@
         },
         {
           "rank": 3,
-          "stock_code": 1802.0,
+          "stock_code": 2609.0,
           "stock_name": "",
-          "total_net_vol": -2279,
-          "total_buy_vol": 184805,
-          "total_sell_vol": 187084,
-          "trading_days": 26,
-          "avg_net_vol": -87.65
+          "total_net_vol": -1922,
+          "total_buy_vol": 4554,
+          "total_sell_vol": 6476,
+          "trading_days": 27,
+          "avg_net_vol": -71.19
         },
         {
           "rank": 4,
           "stock_code": 9904.0,
           "stock_name": "",
-          "total_net_vol": -2006,
-          "total_buy_vol": 3908,
-          "total_sell_vol": 5914,
-          "trading_days": 21,
-          "avg_net_vol": -95.52
+          "total_net_vol": -1877,
+          "total_buy_vol": 4115,
+          "total_sell_vol": 5992,
+          "trading_days": 22,
+          "avg_net_vol": -85.32
         },
         {
           "rank": 5,
-          "stock_code": 2609.0,
-          "stock_name": "",
-          "total_net_vol": -1850,
-          "total_buy_vol": 4452,
-          "total_sell_vol": 6302,
-          "trading_days": 26,
-          "avg_net_vol": -71.15
-        },
-        {
-          "rank": 6,
           "stock_code": 5880.0,
           "stock_name": "",
           "total_net_vol": -1816,
@@ -2669,6 +2659,16 @@
           "total_sell_vol": 2504,
           "trading_days": 12,
           "avg_net_vol": -151.33
+        },
+        {
+          "rank": 6,
+          "stock_code": 1802.0,
+          "stock_name": "",
+          "total_net_vol": -1760,
+          "total_buy_vol": 192902,
+          "total_sell_vol": 194662,
+          "trading_days": 27,
+          "avg_net_vol": -65.19
         },
         {
           "rank": 7,
@@ -2684,11 +2684,11 @@
           "rank": 8,
           "stock_code": 2886.0,
           "stock_name": "",
-          "total_net_vol": -1511,
-          "total_buy_vol": 2202,
-          "total_sell_vol": 3713,
-          "trading_days": 19,
-          "avg_net_vol": -79.53
+          "total_net_vol": -1560,
+          "total_buy_vol": 2424,
+          "total_sell_vol": 3984,
+          "trading_days": 20,
+          "avg_net_vol": -78.0
         },
         {
           "rank": 9,
@@ -2702,13 +2702,13 @@
         },
         {
           "rank": 10,
-          "stock_code": 2542.0,
+          "stock_code": 2317.0,
           "stock_name": "",
-          "total_net_vol": -1197,
-          "total_buy_vol": 1233,
-          "total_sell_vol": 2430,
-          "trading_days": 14,
-          "avg_net_vol": -85.5
+          "total_net_vol": -1325,
+          "total_buy_vol": 11038,
+          "total_sell_vol": 12363,
+          "trading_days": 28,
+          "avg_net_vol": -47.32
         }
       ]
     },
@@ -2720,31 +2720,31 @@
           "rank": 1,
           "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": 26090,
-          "total_buy_vol": 42431,
-          "total_sell_vol": 16341,
-          "trading_days": 29,
-          "avg_net_vol": 899.66
+          "total_net_vol": 29032,
+          "total_buy_vol": 45796,
+          "total_sell_vol": 16764,
+          "trading_days": 30,
+          "avg_net_vol": 967.73
         },
         {
           "rank": 2,
           "stock_code": 2412.0,
           "stock_name": "",
-          "total_net_vol": 25639,
-          "total_buy_vol": 31557,
-          "total_sell_vol": 5918,
-          "trading_days": 27,
-          "avg_net_vol": 949.59
+          "total_net_vol": 25113,
+          "total_buy_vol": 31645,
+          "total_sell_vol": 6532,
+          "trading_days": 28,
+          "avg_net_vol": 896.89
         },
         {
           "rank": 3,
           "stock_code": 2886.0,
           "stock_name": "",
-          "total_net_vol": 22121,
-          "total_buy_vol": 34677,
-          "total_sell_vol": 12556,
-          "trading_days": 29,
-          "avg_net_vol": 762.79
+          "total_net_vol": 22285,
+          "total_buy_vol": 35028,
+          "total_sell_vol": 12743,
+          "trading_days": 30,
+          "avg_net_vol": 742.83
         },
         {
           "rank": 4,
@@ -2768,6 +2768,16 @@
         },
         {
           "rank": 6,
+          "stock_code": 2881.0,
+          "stock_name": "",
+          "total_net_vol": 16779,
+          "total_buy_vol": 30096,
+          "total_sell_vol": 13317,
+          "trading_days": 30,
+          "avg_net_vol": 559.3
+        },
+        {
+          "rank": 7,
           "stock_code": 2883.0,
           "stock_name": "",
           "total_net_vol": 15958,
@@ -2777,44 +2787,34 @@
           "avg_net_vol": 693.83
         },
         {
-          "rank": 7,
-          "stock_code": 2881.0,
-          "stock_name": "",
-          "total_net_vol": 15917,
-          "total_buy_vol": 28914,
-          "total_sell_vol": 12997,
-          "trading_days": 29,
-          "avg_net_vol": 548.86
-        },
-        {
           "rank": 8,
           "stock_code": 2884.0,
           "stock_name": "",
-          "total_net_vol": 14165,
-          "total_buy_vol": 24897,
-          "total_sell_vol": 10732,
-          "trading_days": 29,
-          "avg_net_vol": 488.45
+          "total_net_vol": 14418,
+          "total_buy_vol": 25430,
+          "total_sell_vol": 11012,
+          "trading_days": 30,
+          "avg_net_vol": 480.6
         },
         {
           "rank": 9,
-          "stock_code": 2330.0,
+          "stock_code": 2027.0,
           "stock_name": "",
-          "total_net_vol": 12681,
-          "total_buy_vol": 22864,
-          "total_sell_vol": 10183,
-          "trading_days": 37,
-          "avg_net_vol": 342.73
+          "total_net_vol": 13133,
+          "total_buy_vol": 13976,
+          "total_sell_vol": 843,
+          "trading_days": 5,
+          "avg_net_vol": 2626.6
         },
         {
           "rank": 10,
-          "stock_code": 2409.0,
+          "stock_code": 2330.0,
           "stock_name": "",
-          "total_net_vol": 11730,
-          "total_buy_vol": 29330,
-          "total_sell_vol": 17600,
-          "trading_days": 9,
-          "avg_net_vol": 1303.33
+          "total_net_vol": 12980,
+          "total_buy_vol": 23506,
+          "total_sell_vol": 10526,
+          "trading_days": 38,
+          "avg_net_vol": 341.58
         }
       ],
       "top_sell_stocks": [
@@ -2822,21 +2822,21 @@
           "rank": 1,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": -258862,
-          "total_buy_vol": 74374,
-          "total_sell_vol": 333236,
-          "trading_days": 37,
-          "avg_net_vol": -6996.27
+          "total_net_vol": -267094,
+          "total_buy_vol": 80728,
+          "total_sell_vol": 347822,
+          "trading_days": 38,
+          "avg_net_vol": -7028.79
         },
         {
           "rank": 2,
           "stock_code": 2891.0,
           "stock_name": "",
-          "total_net_vol": -23478,
-          "total_buy_vol": 26942,
-          "total_sell_vol": 50420,
-          "trading_days": 30,
-          "avg_net_vol": -782.6
+          "total_net_vol": -22243,
+          "total_buy_vol": 28873,
+          "total_sell_vol": 51116,
+          "trading_days": 31,
+          "avg_net_vol": -717.52
         },
         {
           "rank": 3,
@@ -2852,24 +2852,34 @@
           "rank": 4,
           "stock_code": 2882.0,
           "stock_name": "",
-          "total_net_vol": -20317,
-          "total_buy_vol": 30709,
-          "total_sell_vol": 51026,
-          "trading_days": 29,
-          "avg_net_vol": -700.59
+          "total_net_vol": -19486,
+          "total_buy_vol": 32054,
+          "total_sell_vol": 51540,
+          "trading_days": 30,
+          "avg_net_vol": -649.53
         },
         {
           "rank": 5,
           "stock_code": 2356.0,
           "stock_name": "",
-          "total_net_vol": -14495,
-          "total_buy_vol": 1093,
-          "total_sell_vol": 15588,
-          "trading_days": 9,
-          "avg_net_vol": -1610.56
+          "total_net_vol": -14379,
+          "total_buy_vol": 1222,
+          "total_sell_vol": 15601,
+          "trading_days": 10,
+          "avg_net_vol": -1437.9
         },
         {
           "rank": 6,
+          "stock_code": 1802.0,
+          "stock_name": "",
+          "total_net_vol": -7799,
+          "total_buy_vol": 46639,
+          "total_sell_vol": 54438,
+          "trading_days": 15,
+          "avg_net_vol": -519.93
+        },
+        {
+          "rank": 7,
           "stock_code": 5871.0,
           "stock_name": "",
           "total_net_vol": -7016,
@@ -2879,7 +2889,7 @@
           "avg_net_vol": -1169.33
         },
         {
-          "rank": 7,
+          "rank": 8,
           "stock_code": 2542.0,
           "stock_name": "",
           "total_net_vol": -5941,
@@ -2889,34 +2899,24 @@
           "avg_net_vol": -660.11
         },
         {
-          "rank": 8,
+          "rank": 9,
           "stock_code": 2408.0,
           "stock_name": "",
-          "total_net_vol": -5136,
-          "total_buy_vol": 13911,
-          "total_sell_vol": 19047,
-          "trading_days": 23,
-          "avg_net_vol": -223.3
-        },
-        {
-          "rank": 9,
-          "stock_code": 2002.0,
-          "stock_name": "",
-          "total_net_vol": -4773,
-          "total_buy_vol": 538,
-          "total_sell_vol": 5311,
-          "trading_days": 5,
-          "avg_net_vol": -954.6
+          "total_net_vol": -4808,
+          "total_buy_vol": 14667,
+          "total_sell_vol": 19475,
+          "trading_days": 24,
+          "avg_net_vol": -200.33
         },
         {
           "rank": 10,
-          "stock_code": 52.0,
+          "stock_code": 2002.0,
           "stock_name": "",
-          "total_net_vol": -4669,
-          "total_buy_vol": 24381,
-          "total_sell_vol": 29050,
-          "trading_days": 29,
-          "avg_net_vol": -161.0
+          "total_net_vol": -4629,
+          "total_buy_vol": 687,
+          "total_sell_vol": 5316,
+          "trading_days": 6,
+          "avg_net_vol": -771.5
         }
       ]
     },
@@ -2928,11 +2928,11 @@
           "rank": 1,
           "stock_code": 2002.0,
           "stock_name": "",
-          "total_net_vol": 25462,
-          "total_buy_vol": 30991,
-          "total_sell_vol": 5529,
-          "trading_days": 22,
-          "avg_net_vol": 1157.36
+          "total_net_vol": 24207,
+          "total_buy_vol": 31039,
+          "total_sell_vol": 6832,
+          "trading_days": 23,
+          "avg_net_vol": 1052.48
         },
         {
           "rank": 2,
@@ -2948,54 +2948,74 @@
           "rank": 3,
           "stock_code": 2618.0,
           "stock_name": "",
-          "total_net_vol": 15851,
+          "total_net_vol": 15675,
           "total_buy_vol": 18678,
-          "total_sell_vol": 2827,
-          "trading_days": 23,
-          "avg_net_vol": 689.17
+          "total_sell_vol": 3003,
+          "trading_days": 24,
+          "avg_net_vol": 653.12
         },
         {
           "rank": 4,
           "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": 15569,
-          "total_buy_vol": 34895,
-          "total_sell_vol": 19326,
-          "trading_days": 31,
-          "avg_net_vol": 502.23
+          "total_net_vol": 15384,
+          "total_buy_vol": 35143,
+          "total_sell_vol": 19759,
+          "trading_days": 32,
+          "avg_net_vol": 480.75
         },
         {
           "rank": 5,
-          "stock_code": 2880.0,
+          "stock_code": 2409.0,
           "stock_name": "",
-          "total_net_vol": 6552,
-          "total_buy_vol": 14295,
-          "total_sell_vol": 7743,
-          "trading_days": 29,
-          "avg_net_vol": 225.93
+          "total_net_vol": 11694,
+          "total_buy_vol": 25609,
+          "total_sell_vol": 13915,
+          "trading_days": 12,
+          "avg_net_vol": 974.5
         },
         {
           "rank": 6,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": 5945,
-          "total_buy_vol": 20773,
-          "total_sell_vol": 14828,
-          "trading_days": 19,
-          "avg_net_vol": 312.89
+          "total_net_vol": 6636,
+          "total_buy_vol": 21471,
+          "total_sell_vol": 14835,
+          "trading_days": 20,
+          "avg_net_vol": 331.8
         },
         {
           "rank": 7,
           "stock_code": 3045.0,
           "stock_name": "",
-          "total_net_vol": 5646,
-          "total_buy_vol": 9442,
-          "total_sell_vol": 3796,
-          "trading_days": 16,
-          "avg_net_vol": 352.88
+          "total_net_vol": 6445,
+          "total_buy_vol": 10255,
+          "total_sell_vol": 3810,
+          "trading_days": 17,
+          "avg_net_vol": 379.12
         },
         {
           "rank": 8,
+          "stock_code": 2880.0,
+          "stock_name": "",
+          "total_net_vol": 6154,
+          "total_buy_vol": 14496,
+          "total_sell_vol": 8342,
+          "trading_days": 30,
+          "avg_net_vol": 205.13
+        },
+        {
+          "rank": 9,
+          "stock_code": 5876.0,
+          "stock_name": "",
+          "total_net_vol": 5684,
+          "total_buy_vol": 7649,
+          "total_sell_vol": 1965,
+          "trading_days": 17,
+          "avg_net_vol": 334.35
+        },
+        {
+          "rank": 10,
           "stock_code": 2609.0,
           "stock_name": "",
           "total_net_vol": 5298,
@@ -3003,31 +3023,21 @@
           "total_sell_vol": 1333,
           "trading_days": 14,
           "avg_net_vol": 378.43
-        },
-        {
-          "rank": 9,
-          "stock_code": 5876.0,
-          "stock_name": "",
-          "total_net_vol": 4960,
-          "total_buy_vol": 6925,
-          "total_sell_vol": 1965,
-          "trading_days": 16,
-          "avg_net_vol": 310.0
-        },
-        {
-          "rank": 10,
-          "stock_code": 3231.0,
-          "stock_name": "",
-          "total_net_vol": 4293,
-          "total_buy_vol": 6323,
-          "total_sell_vol": 2030,
-          "trading_days": 16,
-          "avg_net_vol": 268.31
         }
       ],
       "top_sell_stocks": [
         {
           "rank": 1,
+          "stock_code": 2891.0,
+          "stock_name": "",
+          "total_net_vol": -75952,
+          "total_buy_vol": 38508,
+          "total_sell_vol": 114460,
+          "trading_days": 38,
+          "avg_net_vol": -1998.74
+        },
+        {
+          "rank": 2,
           "stock_code": 2887.0,
           "stock_name": "",
           "total_net_vol": -63611,
@@ -3035,16 +3045,6 @@
           "total_sell_vol": 89296,
           "trading_days": 34,
           "avg_net_vol": -1870.91
-        },
-        {
-          "rank": 2,
-          "stock_code": 2891.0,
-          "stock_name": "",
-          "total_net_vol": -36353,
-          "total_buy_vol": 38414,
-          "total_sell_vol": 74767,
-          "trading_days": 37,
-          "avg_net_vol": -982.51
         },
         {
           "rank": 3,
@@ -3068,23 +3068,23 @@
         },
         {
           "rank": 5,
-          "stock_code": 2330.0,
+          "stock_code": 2317.0,
           "stock_name": "",
-          "total_net_vol": -21877,
-          "total_buy_vol": 28538,
-          "total_sell_vol": 50415,
-          "trading_days": 33,
-          "avg_net_vol": -662.94
+          "total_net_vol": -21713,
+          "total_buy_vol": 30243,
+          "total_sell_vol": 51956,
+          "trading_days": 38,
+          "avg_net_vol": -571.39
         },
         {
           "rank": 6,
-          "stock_code": 2317.0,
+          "stock_code": 2330.0,
           "stock_name": "",
-          "total_net_vol": -20870,
-          "total_buy_vol": 30238,
-          "total_sell_vol": 51108,
-          "trading_days": 37,
-          "avg_net_vol": -564.05
+          "total_net_vol": -21527,
+          "total_buy_vol": 29079,
+          "total_sell_vol": 50606,
+          "trading_days": 34,
+          "avg_net_vol": -633.15
         },
         {
           "rank": 7,
@@ -3100,21 +3100,21 @@
           "rank": 8,
           "stock_code": 2615.0,
           "stock_name": "",
-          "total_net_vol": -13875,
-          "total_buy_vol": 3959,
-          "total_sell_vol": 17834,
-          "trading_days": 26,
-          "avg_net_vol": -533.65
+          "total_net_vol": -13957,
+          "total_buy_vol": 3966,
+          "total_sell_vol": 17923,
+          "trading_days": 27,
+          "avg_net_vol": -516.93
         },
         {
           "rank": 9,
           "stock_code": 2881.0,
           "stock_name": "",
-          "total_net_vol": -13828,
-          "total_buy_vol": 17111,
-          "total_sell_vol": 30939,
-          "trading_days": 37,
-          "avg_net_vol": -373.73
+          "total_net_vol": -13460,
+          "total_buy_vol": 17551,
+          "total_sell_vol": 31011,
+          "trading_days": 38,
+          "avg_net_vol": -354.21
         },
         {
           "rank": 10,
@@ -3156,21 +3156,21 @@
           "rank": 3,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": 20047,
-          "total_buy_vol": 50629,
-          "total_sell_vol": 30582,
-          "trading_days": 23,
-          "avg_net_vol": 871.61
+          "total_net_vol": 24921,
+          "total_buy_vol": 55994,
+          "total_sell_vol": 31073,
+          "trading_days": 24,
+          "avg_net_vol": 1038.38
         },
         {
           "rank": 4,
           "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": 17958,
-          "total_buy_vol": 35586,
-          "total_sell_vol": 17628,
-          "trading_days": 25,
-          "avg_net_vol": 718.32
+          "total_net_vol": 19497,
+          "total_buy_vol": 37225,
+          "total_sell_vol": 17728,
+          "trading_days": 26,
+          "avg_net_vol": 749.88
         },
         {
           "rank": 5,
@@ -3196,24 +3196,34 @@
           "rank": 7,
           "stock_code": 2882.0,
           "stock_name": "",
-          "total_net_vol": 4179,
-          "total_buy_vol": 10400,
-          "total_sell_vol": 6221,
-          "trading_days": 21,
-          "avg_net_vol": 199.0
+          "total_net_vol": 4556,
+          "total_buy_vol": 10838,
+          "total_sell_vol": 6282,
+          "trading_days": 22,
+          "avg_net_vol": 207.09
         },
         {
           "rank": 8,
-          "stock_code": 3105.0,
+          "stock_code": 2317.0,
           "stock_name": "",
-          "total_net_vol": 3992,
-          "total_buy_vol": 10478,
-          "total_sell_vol": 6486,
-          "trading_days": 19,
-          "avg_net_vol": 210.11
+          "total_net_vol": 4097,
+          "total_buy_vol": 8719,
+          "total_sell_vol": 4622,
+          "trading_days": 15,
+          "avg_net_vol": 273.13
         },
         {
           "rank": 9,
+          "stock_code": 3105.0,
+          "stock_name": "",
+          "total_net_vol": 3875,
+          "total_buy_vol": 10872,
+          "total_sell_vol": 6997,
+          "trading_days": 20,
+          "avg_net_vol": 193.75
+        },
+        {
+          "rank": 10,
           "stock_code": 2344.0,
           "stock_name": "",
           "total_net_vol": 3800,
@@ -3221,16 +3231,6 @@
           "total_sell_vol": 7090,
           "trading_days": 18,
           "avg_net_vol": 211.11
-        },
-        {
-          "rank": 10,
-          "stock_code": 2317.0,
-          "stock_name": "",
-          "total_net_vol": 3770,
-          "total_buy_vol": 8321,
-          "total_sell_vol": 4551,
-          "trading_days": 14,
-          "avg_net_vol": 269.29
         }
       ],
       "top_sell_stocks": [
@@ -3238,11 +3238,11 @@
           "rank": 1,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": -52517,
-          "total_buy_vol": 27475,
-          "total_sell_vol": 79992,
-          "trading_days": 24,
-          "avg_net_vol": -2188.21
+          "total_net_vol": -52160,
+          "total_buy_vol": 28341,
+          "total_sell_vol": 80501,
+          "trading_days": 25,
+          "avg_net_vol": -2086.4
         },
         {
           "rank": 2,
@@ -3258,11 +3258,11 @@
           "rank": 3,
           "stock_code": 2883.0,
           "stock_name": "",
-          "total_net_vol": -25409,
-          "total_buy_vol": 5553,
-          "total_sell_vol": 30962,
-          "trading_days": 11,
-          "avg_net_vol": -2309.91
+          "total_net_vol": -25709,
+          "total_buy_vol": 6345,
+          "total_sell_vol": 32054,
+          "trading_days": 12,
+          "avg_net_vol": -2142.42
         },
         {
           "rank": 4,
@@ -3286,53 +3286,53 @@
         },
         {
           "rank": 6,
-          "stock_code": 2887.0,
+          "stock_code": 2880.0,
           "stock_name": "",
-          "total_net_vol": -22472,
-          "total_buy_vol": 5603,
-          "total_sell_vol": 28075,
-          "trading_days": 12,
-          "avg_net_vol": -1872.67
+          "total_net_vol": -11220,
+          "total_buy_vol": 3591,
+          "total_sell_vol": 14811,
+          "trading_days": 14,
+          "avg_net_vol": -801.43
         },
         {
           "rank": 7,
-          "stock_code": 2880.0,
+          "stock_code": 2881.0,
           "stock_name": "",
-          "total_net_vol": -10253,
-          "total_buy_vol": 3509,
-          "total_sell_vol": 13762,
-          "trading_days": 13,
-          "avg_net_vol": -788.69
+          "total_net_vol": -8733,
+          "total_buy_vol": 3385,
+          "total_sell_vol": 12118,
+          "trading_days": 24,
+          "avg_net_vol": -363.88
         },
         {
           "rank": 8,
-          "stock_code": 2881.0,
+          "stock_code": 6505.0,
           "stock_name": "",
-          "total_net_vol": -9414,
-          "total_buy_vol": 2645,
-          "total_sell_vol": 12059,
-          "trading_days": 23,
-          "avg_net_vol": -409.3
+          "total_net_vol": -8732,
+          "total_buy_vol": 4117,
+          "total_sell_vol": 12849,
+          "trading_days": 15,
+          "avg_net_vol": -582.13
         },
         {
           "rank": 9,
-          "stock_code": 6505.0,
+          "stock_code": 2887.0,
           "stock_name": "",
-          "total_net_vol": -8641,
-          "total_buy_vol": 4054,
-          "total_sell_vol": 12695,
-          "trading_days": 14,
-          "avg_net_vol": -617.21
+          "total_net_vol": -7494,
+          "total_buy_vol": 20630,
+          "total_sell_vol": 28124,
+          "trading_days": 13,
+          "avg_net_vol": -576.46
         },
         {
           "rank": 10,
-          "stock_code": 2618.0,
+          "stock_code": 2886.0,
           "stock_name": "",
-          "total_net_vol": -7546,
-          "total_buy_vol": 2823,
-          "total_sell_vol": 10369,
-          "trading_days": 18,
-          "avg_net_vol": -419.22
+          "total_net_vol": -7449,
+          "total_buy_vol": 3936,
+          "total_sell_vol": 11385,
+          "trading_days": 16,
+          "avg_net_vol": -465.56
         }
       ]
     },
@@ -3354,44 +3354,54 @@
           "rank": 2,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": 87058,
-          "total_buy_vol": 93743,
-          "total_sell_vol": 6685,
-          "trading_days": 31,
-          "avg_net_vol": 2808.32
+          "total_net_vol": 88893,
+          "total_buy_vol": 99234,
+          "total_sell_vol": 10341,
+          "trading_days": 32,
+          "avg_net_vol": 2777.91
         },
         {
           "rank": 3,
           "stock_code": 56.0,
           "stock_name": "",
-          "total_net_vol": 29943,
-          "total_buy_vol": 31262,
-          "total_sell_vol": 1319,
-          "trading_days": 32,
-          "avg_net_vol": 935.72
+          "total_net_vol": 30851,
+          "total_buy_vol": 32172,
+          "total_sell_vol": 1321,
+          "trading_days": 33,
+          "avg_net_vol": 934.88
         },
         {
           "rank": 4,
           "stock_code": 2886.0,
           "stock_name": "",
-          "total_net_vol": 24726,
-          "total_buy_vol": 28237,
+          "total_net_vol": 24792,
+          "total_buy_vol": 28303,
           "total_sell_vol": 3511,
-          "trading_days": 24,
-          "avg_net_vol": 1030.25
+          "trading_days": 25,
+          "avg_net_vol": 991.68
         },
         {
           "rank": 5,
-          "stock_code": 3045.0,
+          "stock_code": 2883.0,
           "stock_name": "",
-          "total_net_vol": 10149,
-          "total_buy_vol": 10572,
-          "total_sell_vol": 423,
-          "trading_days": 9,
-          "avg_net_vol": 1127.67
+          "total_net_vol": 24354,
+          "total_buy_vol": 28780,
+          "total_sell_vol": 4426,
+          "trading_days": 11,
+          "avg_net_vol": 2214.0
         },
         {
           "rank": 6,
+          "stock_code": 3045.0,
+          "stock_name": "",
+          "total_net_vol": 10462,
+          "total_buy_vol": 10894,
+          "total_sell_vol": 432,
+          "trading_days": 10,
+          "avg_net_vol": 1046.2
+        },
+        {
+          "rank": 7,
           "stock_code": 6770.0,
           "stock_name": "",
           "total_net_vol": 9306,
@@ -3401,7 +3411,7 @@
           "avg_net_vol": 1551.0
         },
         {
-          "rank": 7,
+          "rank": 8,
           "stock_code": 2890.0,
           "stock_name": "",
           "total_net_vol": 8841,
@@ -3411,7 +3421,7 @@
           "avg_net_vol": 421.0
         },
         {
-          "rank": 8,
+          "rank": 9,
           "stock_code": 2884.0,
           "stock_name": "",
           "total_net_vol": 8723,
@@ -3421,24 +3431,14 @@
           "avg_net_vol": 545.19
         },
         {
-          "rank": 9,
+          "rank": 10,
           "stock_code": 3711.0,
           "stock_name": "",
-          "total_net_vol": 8161,
-          "total_buy_vol": 9866,
-          "total_sell_vol": 1705,
-          "trading_days": 22,
-          "avg_net_vol": 370.95
-        },
-        {
-          "rank": 10,
-          "stock_code": 2880.0,
-          "stock_name": "",
-          "total_net_vol": 6985,
-          "total_buy_vol": 8694,
-          "total_sell_vol": 1709,
-          "trading_days": 16,
-          "avg_net_vol": 436.56
+          "total_net_vol": 7802,
+          "total_buy_vol": 9918,
+          "total_sell_vol": 2116,
+          "trading_days": 23,
+          "avg_net_vol": 339.22
         }
       ],
       "top_sell_stocks": [
@@ -3446,21 +3446,21 @@
           "rank": 1,
           "stock_code": 2882.0,
           "stock_name": "",
-          "total_net_vol": -68471,
-          "total_buy_vol": 14090,
-          "total_sell_vol": 82561,
-          "trading_days": 19,
-          "avg_net_vol": -3603.74
+          "total_net_vol": -68760,
+          "total_buy_vol": 14110,
+          "total_sell_vol": 82870,
+          "trading_days": 20,
+          "avg_net_vol": -3438.0
         },
         {
           "rank": 2,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": -60650,
-          "total_buy_vol": 25273,
-          "total_sell_vol": 85923,
-          "trading_days": 30,
-          "avg_net_vol": -2021.67
+          "total_net_vol": -61722,
+          "total_buy_vol": 26001,
+          "total_sell_vol": 87723,
+          "trading_days": 31,
+          "avg_net_vol": -1991.03
         },
         {
           "rank": 3,
@@ -3474,33 +3474,33 @@
         },
         {
           "rank": 4,
-          "stock_code": 2603.0,
+          "stock_code": 6505.0,
           "stock_name": "",
-          "total_net_vol": -16284,
-          "total_buy_vol": 3928,
-          "total_sell_vol": 20212,
-          "trading_days": 16,
-          "avg_net_vol": -1017.75
+          "total_net_vol": -23712,
+          "total_buy_vol": 1411,
+          "total_sell_vol": 25123,
+          "trading_days": 23,
+          "avg_net_vol": -1030.96
         },
         {
           "rank": 5,
           "stock_code": 1301.0,
           "stock_name": "",
-          "total_net_vol": -15410,
-          "total_buy_vol": 1032,
-          "total_sell_vol": 16442,
-          "trading_days": 8,
-          "avg_net_vol": -1926.25
+          "total_net_vol": -15159,
+          "total_buy_vol": 1360,
+          "total_sell_vol": 16519,
+          "trading_days": 9,
+          "avg_net_vol": -1684.33
         },
         {
           "rank": 6,
-          "stock_code": 6505.0,
+          "stock_code": 2603.0,
           "stock_name": "",
-          "total_net_vol": -11908,
-          "total_buy_vol": 1411,
-          "total_sell_vol": 13319,
-          "trading_days": 22,
-          "avg_net_vol": -541.27
+          "total_net_vol": -14678,
+          "total_buy_vol": 5535,
+          "total_sell_vol": 20213,
+          "trading_days": 17,
+          "avg_net_vol": -863.41
         },
         {
           "rank": 7,
@@ -3516,31 +3516,31 @@
           "rank": 8,
           "stock_code": 52.0,
           "stock_name": "",
-          "total_net_vol": -11349,
-          "total_buy_vol": 11754,
-          "total_sell_vol": 23103,
-          "trading_days": 28,
-          "avg_net_vol": -405.32
+          "total_net_vol": -11022,
+          "total_buy_vol": 12092,
+          "total_sell_vol": 23114,
+          "trading_days": 29,
+          "avg_net_vol": -380.07
         },
         {
           "rank": 9,
           "stock_code": 2356.0,
           "stock_name": "",
-          "total_net_vol": -10063,
-          "total_buy_vol": 2277,
-          "total_sell_vol": 12340,
-          "trading_days": 7,
-          "avg_net_vol": -1437.57
+          "total_net_vol": -9758,
+          "total_buy_vol": 2584,
+          "total_sell_vol": 12342,
+          "trading_days": 8,
+          "avg_net_vol": -1219.75
         },
         {
           "rank": 10,
-          "stock_code": 2618.0,
+          "stock_code": 1303.0,
           "stock_name": "",
-          "total_net_vol": -7503,
-          "total_buy_vol": 17329,
-          "total_sell_vol": 24832,
-          "trading_days": 21,
-          "avg_net_vol": -357.29
+          "total_net_vol": -7456,
+          "total_buy_vol": 17931,
+          "total_sell_vol": 25387,
+          "trading_days": 25,
+          "avg_net_vol": -298.24
         }
       ]
     },
@@ -3620,6 +3620,16 @@
         },
         {
           "rank": 8,
+          "stock_code": 2883.0,
+          "stock_name": "",
+          "total_net_vol": 5524,
+          "total_buy_vol": 16353,
+          "total_sell_vol": 10829,
+          "trading_days": 25,
+          "avg_net_vol": 220.96
+        },
+        {
+          "rank": 9,
           "stock_code": 2603.0,
           "stock_name": "",
           "total_net_vol": 4655,
@@ -3627,16 +3637,6 @@
           "total_sell_vol": 729,
           "trading_days": 21,
           "avg_net_vol": 221.67
-        },
-        {
-          "rank": 9,
-          "stock_code": 2883.0,
-          "stock_name": "",
-          "total_net_vol": 4533,
-          "total_buy_vol": 15362,
-          "total_sell_vol": 10829,
-          "trading_days": 24,
-          "avg_net_vol": 188.88
         },
         {
           "rank": 10,
@@ -3692,6 +3692,26 @@
         },
         {
           "rank": 5,
+          "stock_code": 1402.0,
+          "stock_name": "",
+          "total_net_vol": -7861,
+          "total_buy_vol": 753,
+          "total_sell_vol": 8614,
+          "trading_days": 7,
+          "avg_net_vol": -1123.0
+        },
+        {
+          "rank": 6,
+          "stock_code": 1303.0,
+          "stock_name": "",
+          "total_net_vol": -7561,
+          "total_buy_vol": 1864,
+          "total_sell_vol": 9425,
+          "trading_days": 11,
+          "avg_net_vol": -687.36
+        },
+        {
+          "rank": 7,
           "stock_code": 2886.0,
           "stock_name": "",
           "total_net_vol": -5582,
@@ -3701,7 +3721,7 @@
           "avg_net_vol": -214.69
         },
         {
-          "rank": 6,
+          "rank": 8,
           "stock_code": 2327.0,
           "stock_name": "",
           "total_net_vol": -4568,
@@ -3711,27 +3731,17 @@
           "avg_net_vol": -240.42
         },
         {
-          "rank": 7,
-          "stock_code": 1303.0,
-          "stock_name": "",
-          "total_net_vol": -4094,
-          "total_buy_vol": 1861,
-          "total_sell_vol": 5955,
-          "trading_days": 10,
-          "avg_net_vol": -409.4
-        },
-        {
-          "rank": 8,
+          "rank": 9,
           "stock_code": 3711.0,
           "stock_name": "",
-          "total_net_vol": -4061,
-          "total_buy_vol": 8474,
-          "total_sell_vol": 12535,
-          "trading_days": 37,
-          "avg_net_vol": -109.76
+          "total_net_vol": -3874,
+          "total_buy_vol": 8776,
+          "total_sell_vol": 12650,
+          "trading_days": 38,
+          "avg_net_vol": -101.95
         },
         {
-          "rank": 9,
+          "rank": 10,
           "stock_code": 2337.0,
           "stock_name": "",
           "total_net_vol": -3787,
@@ -3739,16 +3749,6 @@
           "total_sell_vol": 4861,
           "trading_days": 12,
           "avg_net_vol": -315.58
-        },
-        {
-          "rank": 10,
-          "stock_code": 2308.0,
-          "stock_name": "",
-          "total_net_vol": -2825,
-          "total_buy_vol": 1670,
-          "total_sell_vol": 4495,
-          "trading_days": 18,
-          "avg_net_vol": -156.94
         }
       ]
     },
@@ -3760,24 +3760,44 @@
           "rank": 1,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": 46244,
-          "total_buy_vol": 102710,
-          "total_sell_vol": 56466,
-          "trading_days": 31,
-          "avg_net_vol": 1491.74
+          "total_net_vol": 47911,
+          "total_buy_vol": 107158,
+          "total_sell_vol": 59247,
+          "trading_days": 32,
+          "avg_net_vol": 1497.22
         },
         {
           "rank": 2,
           "stock_code": 56.0,
           "stock_name": "",
-          "total_net_vol": 16511,
-          "total_buy_vol": 22973,
-          "total_sell_vol": 6462,
-          "trading_days": 30,
-          "avg_net_vol": 550.37
+          "total_net_vol": 17081,
+          "total_buy_vol": 23935,
+          "total_sell_vol": 6854,
+          "trading_days": 31,
+          "avg_net_vol": 551.0
         },
         {
           "rank": 3,
+          "stock_code": 2887.0,
+          "stock_name": "",
+          "total_net_vol": 11662,
+          "total_buy_vol": 22092,
+          "total_sell_vol": 10430,
+          "trading_days": 23,
+          "avg_net_vol": 507.04
+        },
+        {
+          "rank": 4,
+          "stock_code": 2890.0,
+          "stock_name": "",
+          "total_net_vol": 9935,
+          "total_buy_vol": 12405,
+          "total_sell_vol": 2470,
+          "trading_days": 10,
+          "avg_net_vol": 993.5
+        },
+        {
+          "rank": 5,
           "stock_code": 2884.0,
           "stock_name": "",
           "total_net_vol": 5578,
@@ -3787,17 +3807,7 @@
           "avg_net_vol": 253.55
         },
         {
-          "rank": 4,
-          "stock_code": 2887.0,
-          "stock_name": "",
-          "total_net_vol": 5273,
-          "total_buy_vol": 15202,
-          "total_sell_vol": 9929,
-          "trading_days": 22,
-          "avg_net_vol": 239.68
-        },
-        {
-          "rank": 5,
+          "rank": 6,
           "stock_code": 2882.0,
           "stock_name": "",
           "total_net_vol": 5259,
@@ -3807,7 +3817,7 @@
           "avg_net_vol": 751.29
         },
         {
-          "rank": 6,
+          "rank": 7,
           "stock_code": 2801.0,
           "stock_name": "",
           "total_net_vol": 4314,
@@ -3817,7 +3827,7 @@
           "avg_net_vol": 862.8
         },
         {
-          "rank": 7,
+          "rank": 8,
           "stock_code": 2886.0,
           "stock_name": "",
           "total_net_vol": 3954,
@@ -3827,27 +3837,7 @@
           "avg_net_vol": 247.12
         },
         {
-          "rank": 8,
-          "stock_code": 2890.0,
-          "stock_name": "",
-          "total_net_vol": 3912,
-          "total_buy_vol": 6375,
-          "total_sell_vol": 2463,
-          "trading_days": 9,
-          "avg_net_vol": 434.67
-        },
-        {
           "rank": 9,
-          "stock_code": 2618.0,
-          "stock_name": "",
-          "total_net_vol": 3630,
-          "total_buy_vol": 24584,
-          "total_sell_vol": 20954,
-          "trading_days": 15,
-          "avg_net_vol": 242.0
-        },
-        {
-          "rank": 10,
           "stock_code": 1101.0,
           "stock_name": "",
           "total_net_vol": 3574,
@@ -3855,6 +3845,16 @@
           "total_sell_vol": 2244,
           "trading_days": 7,
           "avg_net_vol": 510.57
+        },
+        {
+          "rank": 10,
+          "stock_code": 2618.0,
+          "stock_name": "",
+          "total_net_vol": 3520,
+          "total_buy_vol": 24599,
+          "total_sell_vol": 21079,
+          "trading_days": 16,
+          "avg_net_vol": 220.0
         }
       ],
       "top_sell_stocks": [
@@ -3862,11 +3862,11 @@
           "rank": 1,
           "stock_code": 52.0,
           "stock_name": "",
-          "total_net_vol": -34425,
-          "total_buy_vol": 50469,
-          "total_sell_vol": 84894,
-          "trading_days": 31,
-          "avg_net_vol": -1110.48
+          "total_net_vol": -34180,
+          "total_buy_vol": 53249,
+          "total_sell_vol": 87429,
+          "trading_days": 32,
+          "avg_net_vol": -1068.12
         },
         {
           "rank": 2,
@@ -3922,24 +3922,34 @@
           "rank": 7,
           "stock_code": 2002.0,
           "stock_name": "",
-          "total_net_vol": -2287,
-          "total_buy_vol": 1743,
-          "total_sell_vol": 4030,
-          "trading_days": 7,
-          "avg_net_vol": -326.71
+          "total_net_vol": -2126,
+          "total_buy_vol": 1928,
+          "total_sell_vol": 4054,
+          "trading_days": 8,
+          "avg_net_vol": -265.75
         },
         {
           "rank": 8,
-          "stock_code": 2408.0,
+          "stock_code": 53.0,
           "stock_name": "",
-          "total_net_vol": -2257,
-          "total_buy_vol": 6500,
-          "total_sell_vol": 8757,
-          "trading_days": 20,
-          "avg_net_vol": -112.85
+          "total_net_vol": -2124,
+          "total_buy_vol": 515,
+          "total_sell_vol": 2639,
+          "trading_days": 5,
+          "avg_net_vol": -424.8
         },
         {
           "rank": 9,
+          "stock_code": 2408.0,
+          "stock_name": "",
+          "total_net_vol": -2099,
+          "total_buy_vol": 7141,
+          "total_sell_vol": 9240,
+          "trading_days": 21,
+          "avg_net_vol": -99.95
+        },
+        {
+          "rank": 10,
           "stock_code": 3481.0,
           "stock_name": "",
           "total_net_vol": -2007,
@@ -3947,16 +3957,214 @@
           "total_sell_vol": 7236,
           "trading_days": 9,
           "avg_net_vol": -223.0
+        }
+      ]
+    },
+    {
+      "broker_id": "6160",
+      "broker_name": "中國信託",
+      "top_buy_stocks": [
+        {
+          "rank": 1,
+          "stock_code": 2892.0,
+          "stock_name": "",
+          "total_net_vol": 58420,
+          "total_buy_vol": 62098,
+          "total_sell_vol": 3678,
+          "trading_days": 16,
+          "avg_net_vol": 3651.25
+        },
+        {
+          "rank": 2,
+          "stock_code": 50.0,
+          "stock_name": "",
+          "total_net_vol": 28837,
+          "total_buy_vol": 125808,
+          "total_sell_vol": 96971,
+          "trading_days": 35,
+          "avg_net_vol": 823.91
+        },
+        {
+          "rank": 3,
+          "stock_code": 56.0,
+          "stock_name": "",
+          "total_net_vol": 21924,
+          "total_buy_vol": 40924,
+          "total_sell_vol": 19000,
+          "trading_days": 32,
+          "avg_net_vol": 685.12
+        },
+        {
+          "rank": 4,
+          "stock_code": 2313.0,
+          "stock_name": "",
+          "total_net_vol": 10174,
+          "total_buy_vol": 13102,
+          "total_sell_vol": 2928,
+          "trading_days": 12,
+          "avg_net_vol": 847.83
+        },
+        {
+          "rank": 5,
+          "stock_code": 2883.0,
+          "stock_name": "",
+          "total_net_vol": 9577,
+          "total_buy_vol": 11114,
+          "total_sell_vol": 1537,
+          "trading_days": 11,
+          "avg_net_vol": 870.64
+        },
+        {
+          "rank": 6,
+          "stock_code": 1303.0,
+          "stock_name": "",
+          "total_net_vol": 6850,
+          "total_buy_vol": 17767,
+          "total_sell_vol": 10917,
+          "trading_days": 23,
+          "avg_net_vol": 297.83
+        },
+        {
+          "rank": 7,
+          "stock_code": 1326.0,
+          "stock_name": "",
+          "total_net_vol": 5390,
+          "total_buy_vol": 5682,
+          "total_sell_vol": 292,
+          "trading_days": 3,
+          "avg_net_vol": 1796.67
+        },
+        {
+          "rank": 8,
+          "stock_code": 1802.0,
+          "stock_name": "",
+          "total_net_vol": 5229,
+          "total_buy_vol": 22901,
+          "total_sell_vol": 17672,
+          "trading_days": 12,
+          "avg_net_vol": 435.75
+        },
+        {
+          "rank": 9,
+          "stock_code": 2609.0,
+          "stock_name": "",
+          "total_net_vol": 5148,
+          "total_buy_vol": 5938,
+          "total_sell_vol": 790,
+          "trading_days": 7,
+          "avg_net_vol": 735.43
         },
         {
           "rank": 10,
-          "stock_code": 2481.0,
+          "stock_code": 1402.0,
           "stock_name": "",
-          "total_net_vol": -1999,
-          "total_buy_vol": 450,
-          "total_sell_vol": 2449,
+          "total_net_vol": 4514,
+          "total_buy_vol": 4517,
+          "total_sell_vol": 3,
+          "trading_days": 3,
+          "avg_net_vol": 1504.67
+        }
+      ],
+      "top_sell_stocks": [
+        {
+          "rank": 1,
+          "stock_code": 2887.0,
+          "stock_name": "",
+          "total_net_vol": -37133,
+          "total_buy_vol": 20152,
+          "total_sell_vol": 57285,
           "trading_days": 16,
-          "avg_net_vol": -124.94
+          "avg_net_vol": -2320.81
+        },
+        {
+          "rank": 2,
+          "stock_code": 2618.0,
+          "stock_name": "",
+          "total_net_vol": -17122,
+          "total_buy_vol": 3335,
+          "total_sell_vol": 20457,
+          "trading_days": 20,
+          "avg_net_vol": -856.1
+        },
+        {
+          "rank": 3,
+          "stock_code": 2890.0,
+          "stock_name": "",
+          "total_net_vol": -14615,
+          "total_buy_vol": 7363,
+          "total_sell_vol": 21978,
+          "trading_days": 29,
+          "avg_net_vol": -503.97
+        },
+        {
+          "rank": 4,
+          "stock_code": 2891.0,
+          "stock_name": "",
+          "total_net_vol": -12609,
+          "total_buy_vol": 16470,
+          "total_sell_vol": 29079,
+          "trading_days": 33,
+          "avg_net_vol": -382.09
+        },
+        {
+          "rank": 5,
+          "stock_code": 5347.0,
+          "stock_name": "",
+          "total_net_vol": -7307,
+          "total_buy_vol": 4229,
+          "total_sell_vol": 11536,
+          "trading_days": 7,
+          "avg_net_vol": -1043.86
+        },
+        {
+          "rank": 6,
+          "stock_code": 3037.0,
+          "stock_name": "",
+          "total_net_vol": -6572,
+          "total_buy_vol": 4423,
+          "total_sell_vol": 10995,
+          "trading_days": 26,
+          "avg_net_vol": -252.77
+        },
+        {
+          "rank": 7,
+          "stock_code": 2886.0,
+          "stock_name": "",
+          "total_net_vol": -6265,
+          "total_buy_vol": 10368,
+          "total_sell_vol": 16633,
+          "trading_days": 26,
+          "avg_net_vol": -240.96
+        },
+        {
+          "rank": 8,
+          "stock_code": 2882.0,
+          "stock_name": "",
+          "total_net_vol": -3096,
+          "total_buy_vol": 3216,
+          "total_sell_vol": 6312,
+          "trading_days": 18,
+          "avg_net_vol": -172.0
+        },
+        {
+          "rank": 9,
+          "stock_code": 2880.0,
+          "stock_name": "",
+          "total_net_vol": -2785,
+          "total_buy_vol": 1625,
+          "total_sell_vol": 4410,
+          "trading_days": 18,
+          "avg_net_vol": -154.72
+        },
+        {
+          "rank": 10,
+          "stock_code": 9904.0,
+          "stock_name": "",
+          "total_net_vol": -2374,
+          "total_buy_vol": 473,
+          "total_sell_vol": 2847,
+          "trading_days": 7,
+          "avg_net_vol": -339.14
         }
       ]
     },
@@ -3998,34 +4206,24 @@
           "rank": 4,
           "stock_code": 2834.0,
           "stock_name": "",
-          "total_net_vol": 2149,
-          "total_buy_vol": 4013,
-          "total_sell_vol": 1864,
-          "trading_days": 9,
-          "avg_net_vol": 238.78
+          "total_net_vol": 1833,
+          "total_buy_vol": 4115,
+          "total_sell_vol": 2282,
+          "trading_days": 10,
+          "avg_net_vol": 183.3
         },
         {
           "rank": 5,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": 1693,
-          "total_buy_vol": 18148,
-          "total_sell_vol": 16455,
-          "trading_days": 15,
-          "avg_net_vol": 112.87
+          "total_net_vol": 1327,
+          "total_buy_vol": 18831,
+          "total_sell_vol": 17504,
+          "trading_days": 16,
+          "avg_net_vol": 82.94
         },
         {
           "rank": 6,
-          "stock_code": 2409.0,
-          "stock_name": "",
-          "total_net_vol": 1250,
-          "total_buy_vol": 30957,
-          "total_sell_vol": 29707,
-          "trading_days": 13,
-          "avg_net_vol": 96.15
-        },
-        {
-          "rank": 7,
           "stock_code": 2324.0,
           "stock_name": "",
           "total_net_vol": 1156,
@@ -4033,6 +4231,16 @@
           "total_sell_vol": 885,
           "trading_days": 7,
           "avg_net_vol": 165.14
+        },
+        {
+          "rank": 7,
+          "stock_code": 2880.0,
+          "stock_name": "",
+          "total_net_vol": 1143,
+          "total_buy_vol": 3292,
+          "total_sell_vol": 2149,
+          "trading_days": 16,
+          "avg_net_vol": 71.44
         },
         {
           "rank": 8,
@@ -4046,16 +4254,6 @@
         },
         {
           "rank": 9,
-          "stock_code": 2880.0,
-          "stock_name": "",
-          "total_net_vol": 1090,
-          "total_buy_vol": 3157,
-          "total_sell_vol": 2067,
-          "trading_days": 15,
-          "avg_net_vol": 72.67
-        },
-        {
-          "rank": 10,
           "stock_code": 1815.0,
           "stock_name": "",
           "total_net_vol": 934,
@@ -4063,6 +4261,16 @@
           "total_sell_vol": 11114,
           "trading_days": 13,
           "avg_net_vol": 71.85
+        },
+        {
+          "rank": 10,
+          "stock_code": 2409.0,
+          "stock_name": "",
+          "total_net_vol": 822,
+          "total_buy_vol": 32197,
+          "total_sell_vol": 31375,
+          "trading_days": 14,
+          "avg_net_vol": 58.71
         }
       ],
       "top_sell_stocks": [
@@ -4070,21 +4278,21 @@
           "rank": 1,
           "stock_code": 2027.0,
           "stock_name": "",
-          "total_net_vol": -7762,
-          "total_buy_vol": 925,
-          "total_sell_vol": 8687,
-          "trading_days": 10,
-          "avg_net_vol": -776.2
+          "total_net_vol": -7707,
+          "total_buy_vol": 997,
+          "total_sell_vol": 8704,
+          "trading_days": 11,
+          "avg_net_vol": -700.64
         },
         {
           "rank": 2,
           "stock_code": 2610.0,
           "stock_name": "",
-          "total_net_vol": -4849,
-          "total_buy_vol": 2302,
-          "total_sell_vol": 7151,
-          "trading_days": 13,
-          "avg_net_vol": -373.0
+          "total_net_vol": -5348,
+          "total_buy_vol": 2485,
+          "total_sell_vol": 7833,
+          "trading_days": 14,
+          "avg_net_vol": -382.0
         },
         {
           "rank": 3,
@@ -4158,221 +4366,13 @@
         },
         {
           "rank": 10,
-          "stock_code": 2886.0,
+          "stock_code": 3481.0,
           "stock_name": "",
-          "total_net_vol": -1048,
-          "total_buy_vol": 2631,
-          "total_sell_vol": 3679,
-          "trading_days": 23,
-          "avg_net_vol": -45.57
-        }
-      ]
-    },
-    {
-      "broker_id": "6160",
-      "broker_name": "中國信託",
-      "top_buy_stocks": [
-        {
-          "rank": 1,
-          "stock_code": 2892.0,
-          "stock_name": "",
-          "total_net_vol": 58307,
-          "total_buy_vol": 61971,
-          "total_sell_vol": 3664,
-          "trading_days": 15,
-          "avg_net_vol": 3887.13
-        },
-        {
-          "rank": 2,
-          "stock_code": 50.0,
-          "stock_name": "",
-          "total_net_vol": 28048,
-          "total_buy_vol": 123170,
-          "total_sell_vol": 95122,
-          "trading_days": 34,
-          "avg_net_vol": 824.94
-        },
-        {
-          "rank": 3,
-          "stock_code": 56.0,
-          "stock_name": "",
-          "total_net_vol": 21924,
-          "total_buy_vol": 40924,
-          "total_sell_vol": 19000,
-          "trading_days": 32,
-          "avg_net_vol": 685.12
-        },
-        {
-          "rank": 4,
-          "stock_code": 2313.0,
-          "stock_name": "",
-          "total_net_vol": 9430,
-          "total_buy_vol": 12229,
-          "total_sell_vol": 2799,
-          "trading_days": 11,
-          "avg_net_vol": 857.27
-        },
-        {
-          "rank": 5,
-          "stock_code": 2883.0,
-          "stock_name": "",
-          "total_net_vol": 9097,
-          "total_buy_vol": 10449,
-          "total_sell_vol": 1352,
-          "trading_days": 10,
-          "avg_net_vol": 909.7
-        },
-        {
-          "rank": 6,
-          "stock_code": 1303.0,
-          "stock_name": "",
-          "total_net_vol": 7004,
-          "total_buy_vol": 17449,
-          "total_sell_vol": 10445,
-          "trading_days": 22,
-          "avg_net_vol": 318.36
-        },
-        {
-          "rank": 7,
-          "stock_code": 1326.0,
-          "stock_name": "",
-          "total_net_vol": 5390,
-          "total_buy_vol": 5682,
-          "total_sell_vol": 292,
-          "trading_days": 3,
-          "avg_net_vol": 1796.67
-        },
-        {
-          "rank": 8,
-          "stock_code": 1802.0,
-          "stock_name": "",
-          "total_net_vol": 5229,
-          "total_buy_vol": 22901,
-          "total_sell_vol": 17672,
-          "trading_days": 12,
-          "avg_net_vol": 435.75
-        },
-        {
-          "rank": 9,
-          "stock_code": 2609.0,
-          "stock_name": "",
-          "total_net_vol": 5148,
-          "total_buy_vol": 5938,
-          "total_sell_vol": 790,
-          "trading_days": 7,
-          "avg_net_vol": 735.43
-        },
-        {
-          "rank": 10,
-          "stock_code": 2885.0,
-          "stock_name": "",
-          "total_net_vol": 4496,
-          "total_buy_vol": 9547,
-          "total_sell_vol": 5051,
-          "trading_days": 14,
-          "avg_net_vol": 321.14
-        }
-      ],
-      "top_sell_stocks": [
-        {
-          "rank": 1,
-          "stock_code": 2887.0,
-          "stock_name": "",
-          "total_net_vol": -37133,
-          "total_buy_vol": 20152,
-          "total_sell_vol": 57285,
-          "trading_days": 16,
-          "avg_net_vol": -2320.81
-        },
-        {
-          "rank": 2,
-          "stock_code": 2890.0,
-          "stock_name": "",
-          "total_net_vol": -14615,
-          "total_buy_vol": 7363,
-          "total_sell_vol": 21978,
-          "trading_days": 29,
-          "avg_net_vol": -503.97
-        },
-        {
-          "rank": 3,
-          "stock_code": 5347.0,
-          "stock_name": "",
-          "total_net_vol": -7228,
-          "total_buy_vol": 4204,
-          "total_sell_vol": 11432,
-          "trading_days": 6,
-          "avg_net_vol": -1204.67
-        },
-        {
-          "rank": 4,
-          "stock_code": 2886.0,
-          "stock_name": "",
-          "total_net_vol": -6380,
-          "total_buy_vol": 10225,
-          "total_sell_vol": 16605,
-          "trading_days": 25,
-          "avg_net_vol": -255.2
-        },
-        {
-          "rank": 5,
-          "stock_code": 3037.0,
-          "stock_name": "",
-          "total_net_vol": -6268,
-          "total_buy_vol": 4333,
-          "total_sell_vol": 10601,
-          "trading_days": 25,
-          "avg_net_vol": -250.72
-        },
-        {
-          "rank": 6,
-          "stock_code": 2882.0,
-          "stock_name": "",
-          "total_net_vol": -3211,
-          "total_buy_vol": 2965,
-          "total_sell_vol": 6176,
-          "trading_days": 17,
-          "avg_net_vol": -188.88
-        },
-        {
-          "rank": 7,
-          "stock_code": 2880.0,
-          "stock_name": "",
-          "total_net_vol": -2863,
-          "total_buy_vol": 1544,
-          "total_sell_vol": 4407,
-          "trading_days": 17,
-          "avg_net_vol": -168.41
-        },
-        {
-          "rank": 8,
-          "stock_code": 9904.0,
-          "stock_name": "",
-          "total_net_vol": -2499,
-          "total_buy_vol": 348,
-          "total_sell_vol": 2847,
-          "trading_days": 6,
-          "avg_net_vol": -416.5
-        },
-        {
-          "rank": 9,
-          "stock_code": 2884.0,
-          "stock_name": "",
-          "total_net_vol": -2409,
-          "total_buy_vol": 1706,
-          "total_sell_vol": 4115,
-          "trading_days": 13,
-          "avg_net_vol": -185.31
-        },
-        {
-          "rank": 10,
-          "stock_code": 2002.0,
-          "stock_name": "",
-          "total_net_vol": -2369,
-          "total_buy_vol": 3723,
-          "total_sell_vol": 6092,
+          "total_net_vol": -1069,
+          "total_buy_vol": 6345,
+          "total_sell_vol": 7414,
           "trading_days": 8,
-          "avg_net_vol": -296.12
+          "avg_net_vol": -133.62
         }
       ]
     },
@@ -4384,51 +4384,51 @@
           "rank": 1,
           "stock_code": 2883.0,
           "stock_name": "",
-          "total_net_vol": 19622,
-          "total_buy_vol": 22958,
+          "total_net_vol": 19969,
+          "total_buy_vol": 23305,
           "total_sell_vol": 3336,
-          "trading_days": 20,
-          "avg_net_vol": 981.1
+          "trading_days": 21,
+          "avg_net_vol": 950.9
         },
         {
           "rank": 2,
           "stock_code": 2891.0,
           "stock_name": "",
-          "total_net_vol": 16201,
-          "total_buy_vol": 24814,
-          "total_sell_vol": 8613,
-          "trading_days": 24,
-          "avg_net_vol": 675.04
+          "total_net_vol": 16725,
+          "total_buy_vol": 25341,
+          "total_sell_vol": 8616,
+          "trading_days": 25,
+          "avg_net_vol": 669.0
         },
         {
           "rank": 3,
           "stock_code": 2887.0,
           "stock_name": "",
-          "total_net_vol": 12237,
-          "total_buy_vol": 15541,
-          "total_sell_vol": 3304,
-          "trading_days": 17,
-          "avg_net_vol": 719.82
+          "total_net_vol": 12676,
+          "total_buy_vol": 15992,
+          "total_sell_vol": 3316,
+          "trading_days": 18,
+          "avg_net_vol": 704.22
         },
         {
           "rank": 4,
           "stock_code": 2317.0,
           "stock_name": "",
-          "total_net_vol": 7556,
-          "total_buy_vol": 15016,
+          "total_net_vol": 8067,
+          "total_buy_vol": 15527,
           "total_sell_vol": 7460,
-          "trading_days": 23,
-          "avg_net_vol": 328.52
+          "trading_days": 24,
+          "avg_net_vol": 336.12
         },
         {
           "rank": 5,
           "stock_code": 2881.0,
           "stock_name": "",
-          "total_net_vol": 6416,
-          "total_buy_vol": 12733,
-          "total_sell_vol": 6317,
-          "trading_days": 25,
-          "avg_net_vol": 256.64
+          "total_net_vol": 6812,
+          "total_buy_vol": 13131,
+          "total_sell_vol": 6319,
+          "trading_days": 26,
+          "avg_net_vol": 262.0
         },
         {
           "rank": 6,
@@ -4442,6 +4442,16 @@
         },
         {
           "rank": 7,
+          "stock_code": 2880.0,
+          "stock_name": "",
+          "total_net_vol": 5016,
+          "total_buy_vol": 8003,
+          "total_sell_vol": 2987,
+          "trading_days": 28,
+          "avg_net_vol": 179.14
+        },
+        {
+          "rank": 8,
           "stock_code": 2002.0,
           "stock_name": "",
           "total_net_vol": 4787,
@@ -4451,24 +4461,14 @@
           "avg_net_vol": 531.89
         },
         {
-          "rank": 8,
-          "stock_code": 2880.0,
-          "stock_name": "",
-          "total_net_vol": 4718,
-          "total_buy_vol": 7705,
-          "total_sell_vol": 2987,
-          "trading_days": 27,
-          "avg_net_vol": 174.74
-        },
-        {
           "rank": 9,
           "stock_code": 2882.0,
           "stock_name": "",
-          "total_net_vol": 3406,
-          "total_buy_vol": 6639,
+          "total_net_vol": 3775,
+          "total_buy_vol": 7008,
           "total_sell_vol": 3233,
-          "trading_days": 23,
-          "avg_net_vol": 148.09
+          "trading_days": 24,
+          "avg_net_vol": 157.29
         },
         {
           "rank": 10,
@@ -4486,61 +4486,61 @@
           "rank": 1,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": -102921,
+          "total_net_vol": -108524,
           "total_buy_vol": 28,
-          "total_sell_vol": 102949,
-          "trading_days": 23,
-          "avg_net_vol": -4474.83
+          "total_sell_vol": 108552,
+          "trading_days": 24,
+          "avg_net_vol": -4521.83
         },
         {
           "rank": 2,
           "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": -25584,
-          "total_buy_vol": 6654,
+          "total_net_vol": -25050,
+          "total_buy_vol": 7188,
           "total_sell_vol": 32238,
-          "trading_days": 18,
-          "avg_net_vol": -1421.33
+          "trading_days": 19,
+          "avg_net_vol": -1318.42
         },
         {
           "rank": 3,
           "stock_code": 2330.0,
           "stock_name": "",
-          "total_net_vol": -9799,
-          "total_buy_vol": 19847,
-          "total_sell_vol": 29646,
-          "trading_days": 29,
-          "avg_net_vol": -337.9
+          "total_net_vol": -10670,
+          "total_buy_vol": 19984,
+          "total_sell_vol": 30654,
+          "trading_days": 30,
+          "avg_net_vol": -355.67
         },
         {
           "rank": 4,
           "stock_code": 5871.0,
           "stock_name": "",
-          "total_net_vol": -7016,
+          "total_net_vol": -7049,
           "total_buy_vol": 751,
-          "total_sell_vol": 7767,
-          "trading_days": 14,
-          "avg_net_vol": -501.14
+          "total_sell_vol": 7800,
+          "trading_days": 15,
+          "avg_net_vol": -469.93
         },
         {
           "rank": 5,
           "stock_code": 2382.0,
           "stock_name": "",
-          "total_net_vol": -4551,
-          "total_buy_vol": 1681,
+          "total_net_vol": -4503,
+          "total_buy_vol": 1729,
           "total_sell_vol": 6232,
-          "trading_days": 27,
-          "avg_net_vol": -168.56
+          "trading_days": 28,
+          "avg_net_vol": -160.82
         },
         {
           "rank": 6,
           "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": -3984,
-          "total_buy_vol": 7871,
+          "total_net_vol": -3641,
+          "total_buy_vol": 8214,
           "total_sell_vol": 11855,
-          "trading_days": 28,
-          "avg_net_vol": -142.29
+          "trading_days": 29,
+          "avg_net_vol": -125.55
         },
         {
           "rank": 7,
@@ -4564,16 +4564,6 @@
         },
         {
           "rank": 9,
-          "stock_code": 1303.0,
-          "stock_name": "",
-          "total_net_vol": -2482,
-          "total_buy_vol": 747,
-          "total_sell_vol": 3229,
-          "trading_days": 8,
-          "avg_net_vol": -310.25
-        },
-        {
-          "rank": 10,
           "stock_code": 3665.0,
           "stock_name": "",
           "total_net_vol": -2098,
@@ -4581,6 +4571,16 @@
           "total_sell_vol": 2245,
           "trading_days": 13,
           "avg_net_vol": -161.38
+        },
+        {
+          "rank": 10,
+          "stock_code": 2885.0,
+          "stock_name": "",
+          "total_net_vol": -2034,
+          "total_buy_vol": 6296,
+          "total_sell_vol": 8330,
+          "trading_days": 25,
+          "avg_net_vol": -81.36
         }
       ]
     },
@@ -4592,14 +4592,24 @@
           "rank": 1,
           "stock_code": 2618.0,
           "stock_name": "",
-          "total_net_vol": 18147,
-          "total_buy_vol": 29525,
+          "total_net_vol": 19974,
+          "total_buy_vol": 31352,
           "total_sell_vol": 11378,
-          "trading_days": 24,
-          "avg_net_vol": 756.12
+          "trading_days": 25,
+          "avg_net_vol": 798.96
         },
         {
           "rank": 2,
+          "stock_code": 2609.0,
+          "stock_name": "",
+          "total_net_vol": 16302,
+          "total_buy_vol": 18205,
+          "total_sell_vol": 1903,
+          "trading_days": 18,
+          "avg_net_vol": 905.67
+        },
+        {
+          "rank": 3,
           "stock_code": 2610.0,
           "stock_name": "",
           "total_net_vol": 15435,
@@ -4609,37 +4619,37 @@
           "avg_net_vol": 1543.5
         },
         {
-          "rank": 3,
-          "stock_code": 2609.0,
-          "stock_name": "",
-          "total_net_vol": 15079,
-          "total_buy_vol": 16982,
-          "total_sell_vol": 1903,
-          "trading_days": 17,
-          "avg_net_vol": 887.0
-        },
-        {
           "rank": 4,
           "stock_code": 2882.0,
           "stock_name": "",
-          "total_net_vol": 10490,
-          "total_buy_vol": 15864,
-          "total_sell_vol": 5374,
-          "trading_days": 24,
-          "avg_net_vol": 437.08
+          "total_net_vol": 10043,
+          "total_buy_vol": 15880,
+          "total_sell_vol": 5837,
+          "trading_days": 25,
+          "avg_net_vol": 401.72
         },
         {
           "rank": 5,
-          "stock_code": 2317.0,
+          "stock_code": 2412.0,
           "stock_name": "",
-          "total_net_vol": 8536,
-          "total_buy_vol": 34095,
-          "total_sell_vol": 25559,
-          "trading_days": 30,
-          "avg_net_vol": 284.53
+          "total_net_vol": 5692,
+          "total_buy_vol": 11330,
+          "total_sell_vol": 5638,
+          "trading_days": 21,
+          "avg_net_vol": 271.05
         },
         {
           "rank": 6,
+          "stock_code": 2317.0,
+          "stock_name": "",
+          "total_net_vol": 5228,
+          "total_buy_vol": 34129,
+          "total_sell_vol": 28901,
+          "trading_days": 31,
+          "avg_net_vol": 168.65
+        },
+        {
+          "rank": 7,
           "stock_code": 2892.0,
           "stock_name": "",
           "total_net_vol": 4691,
@@ -4649,7 +4659,7 @@
           "avg_net_vol": 260.61
         },
         {
-          "rank": 7,
+          "rank": 8,
           "stock_code": 2379.0,
           "stock_name": "",
           "total_net_vol": 4432,
@@ -4659,7 +4669,17 @@
           "avg_net_vol": 152.83
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "stock_code": 3045.0,
+          "stock_name": "",
+          "total_net_vol": 3594,
+          "total_buy_vol": 4918,
+          "total_sell_vol": 1324,
+          "trading_days": 11,
+          "avg_net_vol": 326.73
+        },
+        {
+          "rank": 10,
           "stock_code": 2603.0,
           "stock_name": "",
           "total_net_vol": 3512,
@@ -4667,61 +4687,51 @@
           "total_sell_vol": 1270,
           "trading_days": 22,
           "avg_net_vol": 159.64
-        },
-        {
-          "rank": 9,
-          "stock_code": 2412.0,
-          "stock_name": "",
-          "total_net_vol": 3228,
-          "total_buy_vol": 8843,
-          "total_sell_vol": 5615,
-          "trading_days": 20,
-          "avg_net_vol": 161.4
-        },
-        {
-          "rank": 10,
-          "stock_code": 2615.0,
-          "stock_name": "",
-          "total_net_vol": 2849,
-          "total_buy_vol": 3455,
-          "total_sell_vol": 606,
-          "trading_days": 16,
-          "avg_net_vol": 178.06
         }
       ],
       "top_sell_stocks": [
         {
           "rank": 1,
-          "stock_code": 2324.0,
+          "stock_code": 2890.0,
           "stock_name": "",
-          "total_net_vol": -35098,
-          "total_buy_vol": 704,
-          "total_sell_vol": 35802,
-          "trading_days": 14,
-          "avg_net_vol": -2507.0
+          "total_net_vol": -43089,
+          "total_buy_vol": 1771,
+          "total_sell_vol": 44860,
+          "trading_days": 17,
+          "avg_net_vol": -2534.65
         },
         {
           "rank": 2,
-          "stock_code": 2890.0,
+          "stock_code": 2324.0,
           "stock_name": "",
-          "total_net_vol": -31031,
-          "total_buy_vol": 1760,
-          "total_sell_vol": 32791,
-          "trading_days": 16,
-          "avg_net_vol": -1939.44
+          "total_net_vol": -43031,
+          "total_buy_vol": 710,
+          "total_sell_vol": 43741,
+          "trading_days": 15,
+          "avg_net_vol": -2868.73
         },
         {
           "rank": 3,
           "stock_code": 2330.0,
           "stock_name": "",
-          "total_net_vol": -21541,
-          "total_buy_vol": 23586,
-          "total_sell_vol": 45127,
-          "trading_days": 37,
-          "avg_net_vol": -582.19
+          "total_net_vol": -22343,
+          "total_buy_vol": 23773,
+          "total_sell_vol": 46116,
+          "trading_days": 38,
+          "avg_net_vol": -587.97
         },
         {
           "rank": 4,
+          "stock_code": 2891.0,
+          "stock_name": "",
+          "total_net_vol": -20606,
+          "total_buy_vol": 14055,
+          "total_sell_vol": 34661,
+          "trading_days": 32,
+          "avg_net_vol": -643.94
+        },
+        {
+          "rank": 5,
           "stock_code": 2887.0,
           "stock_name": "",
           "total_net_vol": -19092,
@@ -4731,27 +4741,27 @@
           "avg_net_vol": -1468.62
         },
         {
-          "rank": 5,
-          "stock_code": 2891.0,
-          "stock_name": "",
-          "total_net_vol": -17262,
-          "total_buy_vol": 13957,
-          "total_sell_vol": 31219,
-          "trading_days": 31,
-          "avg_net_vol": -556.84
-        },
-        {
           "rank": 6,
           "stock_code": 3711.0,
           "stock_name": "",
-          "total_net_vol": -16168,
-          "total_buy_vol": 13068,
-          "total_sell_vol": 29236,
-          "trading_days": 36,
-          "avg_net_vol": -449.11
+          "total_net_vol": -16308,
+          "total_buy_vol": 13168,
+          "total_sell_vol": 29476,
+          "trading_days": 37,
+          "avg_net_vol": -440.76
         },
         {
           "rank": 7,
+          "stock_code": 2884.0,
+          "stock_name": "",
+          "total_net_vol": -14306,
+          "total_buy_vol": 3337,
+          "total_sell_vol": 17643,
+          "trading_days": 21,
+          "avg_net_vol": -681.24
+        },
+        {
+          "rank": 8,
           "stock_code": 1303.0,
           "stock_name": "",
           "total_net_vol": -12392,
@@ -4761,34 +4771,24 @@
           "avg_net_vol": -826.13
         },
         {
-          "rank": 8,
+          "rank": 9,
           "stock_code": 2883.0,
           "stock_name": "",
-          "total_net_vol": -8851,
-          "total_buy_vol": 11921,
-          "total_sell_vol": 20772,
-          "trading_days": 18,
-          "avg_net_vol": -491.72
-        },
-        {
-          "rank": 9,
-          "stock_code": 5871.0,
-          "stock_name": "",
-          "total_net_vol": -8848,
-          "total_buy_vol": 911,
-          "total_sell_vol": 9759,
-          "trading_days": 11,
-          "avg_net_vol": -804.36
+          "total_net_vol": -9605,
+          "total_buy_vol": 11939,
+          "total_sell_vol": 21544,
+          "trading_days": 19,
+          "avg_net_vol": -505.53
         },
         {
           "rank": 10,
-          "stock_code": 2884.0,
+          "stock_code": 5871.0,
           "stock_name": "",
-          "total_net_vol": -8046,
-          "total_buy_vol": 3320,
-          "total_sell_vol": 11366,
-          "trading_days": 20,
-          "avg_net_vol": -402.3
+          "total_net_vol": -8571,
+          "total_buy_vol": 1188,
+          "total_sell_vol": 9759,
+          "trading_days": 12,
+          "avg_net_vol": -714.25
         }
       ]
     },
@@ -4868,16 +4868,6 @@
         },
         {
           "rank": 8,
-          "stock_code": 1802.0,
-          "stock_name": "",
-          "total_net_vol": 3157,
-          "total_buy_vol": 4956,
-          "total_sell_vol": 1799,
-          "trading_days": 4,
-          "avg_net_vol": 789.25
-        },
-        {
-          "rank": 9,
           "stock_code": 5880.0,
           "stock_name": "",
           "total_net_vol": 2468,
@@ -4887,14 +4877,24 @@
           "avg_net_vol": 617.0
         },
         {
-          "rank": 10,
-          "stock_code": 3037.0,
+          "rank": 9,
+          "stock_code": 2603.0,
           "stock_name": "",
-          "total_net_vol": 2356,
-          "total_buy_vol": 5963,
-          "total_sell_vol": 3607,
-          "trading_days": 25,
-          "avg_net_vol": 94.24
+          "total_net_vol": 2255,
+          "total_buy_vol": 2878,
+          "total_sell_vol": 623,
+          "trading_days": 9,
+          "avg_net_vol": 250.56
+        },
+        {
+          "rank": 10,
+          "stock_code": 3711.0,
+          "stock_name": "",
+          "total_net_vol": 2107,
+          "total_buy_vol": 3761,
+          "total_sell_vol": 1654,
+          "trading_days": 20,
+          "avg_net_vol": 105.35
         }
       ],
       "top_sell_stocks": [
@@ -4942,14 +4942,24 @@
           "rank": 5,
           "stock_code": 2880.0,
           "stock_name": "",
-          "total_net_vol": -11733,
-          "total_buy_vol": 2106,
-          "total_sell_vol": 13839,
-          "trading_days": 16,
-          "avg_net_vol": -733.31
+          "total_net_vol": -11651,
+          "total_buy_vol": 2220,
+          "total_sell_vol": 13871,
+          "trading_days": 17,
+          "avg_net_vol": -685.35
         },
         {
           "rank": 6,
+          "stock_code": 2891.0,
+          "stock_name": "",
+          "total_net_vol": -10743,
+          "total_buy_vol": 9029,
+          "total_sell_vol": 19772,
+          "trading_days": 20,
+          "avg_net_vol": -537.15
+        },
+        {
+          "rank": 7,
           "stock_code": 2881.0,
           "stock_name": "",
           "total_net_vol": -9000,
@@ -4959,7 +4969,7 @@
           "avg_net_vol": -750.0
         },
         {
-          "rank": 7,
+          "rank": 8,
           "stock_code": 2412.0,
           "stock_name": "",
           "total_net_vol": -4089,
@@ -4967,16 +4977,6 @@
           "total_sell_vol": 5877,
           "trading_days": 13,
           "avg_net_vol": -314.54
-        },
-        {
-          "rank": 8,
-          "stock_code": 2891.0,
-          "stock_name": "",
-          "total_net_vol": -3017,
-          "total_buy_vol": 8872,
-          "total_sell_vol": 11889,
-          "trading_days": 19,
-          "avg_net_vol": -158.79
         },
         {
           "rank": 9,
@@ -5008,11 +5008,11 @@
           "rank": 1,
           "stock_code": 2886.0,
           "stock_name": "",
-          "total_net_vol": 44774,
-          "total_buy_vol": 53812,
+          "total_net_vol": 50330,
+          "total_buy_vol": 59368,
           "total_sell_vol": 9038,
-          "trading_days": 14,
-          "avg_net_vol": 3198.14
+          "trading_days": 15,
+          "avg_net_vol": 3355.33
         },
         {
           "rank": 2,
@@ -5036,16 +5036,36 @@
         },
         {
           "rank": 4,
-          "stock_code": 2002.0,
+          "stock_code": 2883.0,
           "stock_name": "",
-          "total_net_vol": 11097,
-          "total_buy_vol": 11997,
-          "total_sell_vol": 900,
-          "trading_days": 29,
-          "avg_net_vol": 382.66
+          "total_net_vol": 16974,
+          "total_buy_vol": 17478,
+          "total_sell_vol": 504,
+          "trading_days": 4,
+          "avg_net_vol": 4243.5
         },
         {
           "rank": 5,
+          "stock_code": 2610.0,
+          "stock_name": "",
+          "total_net_vol": 13736,
+          "total_buy_vol": 17952,
+          "total_sell_vol": 4216,
+          "trading_days": 8,
+          "avg_net_vol": 1717.0
+        },
+        {
+          "rank": 6,
+          "stock_code": 2002.0,
+          "stock_name": "",
+          "total_net_vol": 11385,
+          "total_buy_vol": 12287,
+          "total_sell_vol": 902,
+          "trading_days": 30,
+          "avg_net_vol": 379.5
+        },
+        {
+          "rank": 7,
           "stock_code": 50.0,
           "stock_name": "",
           "total_net_vol": 9191,
@@ -5053,26 +5073,6 @@
           "total_sell_vol": 2570,
           "trading_days": 10,
           "avg_net_vol": 919.1
-        },
-        {
-          "rank": 6,
-          "stock_code": 2610.0,
-          "stock_name": "",
-          "total_net_vol": 8390,
-          "total_buy_vol": 12605,
-          "total_sell_vol": 4215,
-          "trading_days": 7,
-          "avg_net_vol": 1198.57
-        },
-        {
-          "rank": 7,
-          "stock_code": 1802.0,
-          "stock_name": "",
-          "total_net_vol": 8338,
-          "total_buy_vol": 9937,
-          "total_sell_vol": 1599,
-          "trading_days": 4,
-          "avg_net_vol": 2084.5
         },
         {
           "rank": 8,
@@ -5096,18 +5096,28 @@
         },
         {
           "rank": 10,
-          "stock_code": 2409.0,
+          "stock_code": 1802.0,
           "stock_name": "",
-          "total_net_vol": 5714,
-          "total_buy_vol": 8647,
-          "total_sell_vol": 2933,
-          "trading_days": 4,
-          "avg_net_vol": 1428.5
+          "total_net_vol": 5857,
+          "total_buy_vol": 9967,
+          "total_sell_vol": 4110,
+          "trading_days": 5,
+          "avg_net_vol": 1171.4
         }
       ],
       "top_sell_stocks": [
         {
           "rank": 1,
+          "stock_code": 2303.0,
+          "stock_name": "",
+          "total_net_vol": -17253,
+          "total_buy_vol": 3211,
+          "total_sell_vol": 20464,
+          "trading_days": 13,
+          "avg_net_vol": -1327.15
+        },
+        {
+          "rank": 2,
           "stock_code": 5871.0,
           "stock_name": "",
           "total_net_vol": -17027,
@@ -5115,16 +5125,6 @@
           "total_sell_vol": 17363,
           "trading_days": 7,
           "avg_net_vol": -2432.43
-        },
-        {
-          "rank": 2,
-          "stock_code": 2303.0,
-          "stock_name": "",
-          "total_net_vol": -16534,
-          "total_buy_vol": 3188,
-          "total_sell_vol": 19722,
-          "trading_days": 12,
-          "avg_net_vol": -1377.83
         },
         {
           "rank": 3,
@@ -5160,11 +5160,11 @@
           "rank": 6,
           "stock_code": 5347.0,
           "stock_name": "",
-          "total_net_vol": -4186,
-          "total_buy_vol": 3,
-          "total_sell_vol": 4189,
-          "trading_days": 3,
-          "avg_net_vol": -1395.33
+          "total_net_vol": -4091,
+          "total_buy_vol": 133,
+          "total_sell_vol": 4224,
+          "trading_days": 4,
+          "avg_net_vol": -1022.75
         },
         {
           "rank": 7,
@@ -5294,16 +5294,6 @@
         },
         {
           "rank": 9,
-          "stock_code": 3711.0,
-          "stock_name": "",
-          "total_net_vol": 2904,
-          "total_buy_vol": 3735,
-          "total_sell_vol": 831,
-          "trading_days": 15,
-          "avg_net_vol": 193.6
-        },
-        {
-          "rank": 10,
           "stock_code": 2883.0,
           "stock_name": "",
           "total_net_vol": 2830,
@@ -5311,6 +5301,16 @@
           "total_sell_vol": 188,
           "trading_days": 5,
           "avg_net_vol": 566.0
+        },
+        {
+          "rank": 10,
+          "stock_code": 6770.0,
+          "stock_name": "",
+          "total_net_vol": 2819,
+          "total_buy_vol": 4545,
+          "total_sell_vol": 1726,
+          "trading_days": 6,
+          "avg_net_vol": 469.83
         }
       ],
       "top_sell_stocks": [
@@ -5326,6 +5326,16 @@
         },
         {
           "rank": 2,
+          "stock_code": 1301.0,
+          "stock_name": "",
+          "total_net_vol": -6938,
+          "total_buy_vol": 3161,
+          "total_sell_vol": 10099,
+          "trading_days": 6,
+          "avg_net_vol": -1156.33
+        },
+        {
+          "rank": 3,
           "stock_code": 3231.0,
           "stock_name": "",
           "total_net_vol": -5771,
@@ -5335,7 +5345,7 @@
           "avg_net_vol": -1923.67
         },
         {
-          "rank": 3,
+          "rank": 4,
           "stock_code": 1802.0,
           "stock_name": "",
           "total_net_vol": -5318,
@@ -5345,7 +5355,7 @@
           "avg_net_vol": -443.17
         },
         {
-          "rank": 4,
+          "rank": 5,
           "stock_code": 50.0,
           "stock_name": "",
           "total_net_vol": -5150,
@@ -5355,7 +5365,7 @@
           "avg_net_vol": -1030.0
         },
         {
-          "rank": 5,
+          "rank": 6,
           "stock_code": 2308.0,
           "stock_name": "",
           "total_net_vol": -3391,
@@ -5365,7 +5375,17 @@
           "avg_net_vol": -169.55
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "stock_code": 2303.0,
+          "stock_name": "",
+          "total_net_vol": -3105,
+          "total_buy_vol": 8947,
+          "total_sell_vol": 12052,
+          "trading_days": 17,
+          "avg_net_vol": -182.65
+        },
+        {
+          "rank": 8,
           "stock_code": 2891.0,
           "stock_name": "",
           "total_net_vol": -2748,
@@ -5375,7 +5395,7 @@
           "avg_net_vol": -211.38
         },
         {
-          "rank": 7,
+          "rank": 9,
           "stock_code": 2408.0,
           "stock_name": "",
           "total_net_vol": -2377,
@@ -5385,7 +5405,7 @@
           "avg_net_vol": -237.7
         },
         {
-          "rank": 8,
+          "rank": 10,
           "stock_code": 2313.0,
           "stock_name": "",
           "total_net_vol": -2052,
@@ -5393,26 +5413,6 @@
           "total_sell_vol": 2633,
           "trading_days": 5,
           "avg_net_vol": -410.4
-        },
-        {
-          "rank": 9,
-          "stock_code": 2327.0,
-          "stock_name": "",
-          "total_net_vol": -1869,
-          "total_buy_vol": 1574,
-          "total_sell_vol": 3443,
-          "trading_days": 14,
-          "avg_net_vol": -133.5
-        },
-        {
-          "rank": 10,
-          "stock_code": 2481.0,
-          "stock_name": "",
-          "total_net_vol": -1720,
-          "total_buy_vol": 0,
-          "total_sell_vol": 1720,
-          "trading_days": 4,
-          "avg_net_vol": -430.0
         }
       ]
     },
@@ -5424,11 +5424,11 @@
           "rank": 1,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": 14681,
-          "total_buy_vol": 19692,
-          "total_sell_vol": 5011,
-          "trading_days": 12,
-          "avg_net_vol": 1223.42
+          "total_net_vol": 15456,
+          "total_buy_vol": 21026,
+          "total_sell_vol": 5570,
+          "trading_days": 13,
+          "avg_net_vol": 1188.92
         },
         {
           "rank": 2,
@@ -5442,6 +5442,16 @@
         },
         {
           "rank": 3,
+          "stock_code": 2890.0,
+          "stock_name": "",
+          "total_net_vol": 2716,
+          "total_buy_vol": 2965,
+          "total_sell_vol": 249,
+          "trading_days": 5,
+          "avg_net_vol": 543.2
+        },
+        {
+          "rank": 4,
           "stock_code": 1605.0,
           "stock_name": "",
           "total_net_vol": 2049,
@@ -5451,7 +5461,7 @@
           "avg_net_vol": 186.27
         },
         {
-          "rank": 4,
+          "rank": 5,
           "stock_code": 6770.0,
           "stock_name": "",
           "total_net_vol": 1731,
@@ -5461,7 +5471,7 @@
           "avg_net_vol": 144.25
         },
         {
-          "rank": 5,
+          "rank": 6,
           "stock_code": 2882.0,
           "stock_name": "",
           "total_net_vol": 1295,
@@ -5471,7 +5481,7 @@
           "avg_net_vol": 99.62
         },
         {
-          "rank": 6,
+          "rank": 7,
           "stock_code": 1802.0,
           "stock_name": "",
           "total_net_vol": 1037,
@@ -5481,7 +5491,7 @@
           "avg_net_vol": 129.62
         },
         {
-          "rank": 7,
+          "rank": 8,
           "stock_code": 9904.0,
           "stock_name": "",
           "total_net_vol": 909,
@@ -5491,7 +5501,17 @@
           "avg_net_vol": 39.52
         },
         {
-          "rank": 8,
+          "rank": 9,
+          "stock_code": 2409.0,
+          "stock_name": "",
+          "total_net_vol": 865,
+          "total_buy_vol": 15427,
+          "total_sell_vol": 14562,
+          "trading_days": 12,
+          "avg_net_vol": 72.08
+        },
+        {
+          "rank": 10,
           "stock_code": 1815.0,
           "stock_name": "",
           "total_net_vol": 688,
@@ -5499,26 +5519,6 @@
           "total_sell_vol": 1234,
           "trading_days": 7,
           "avg_net_vol": 98.29
-        },
-        {
-          "rank": 9,
-          "stock_code": 2603.0,
-          "stock_name": "",
-          "total_net_vol": 608,
-          "total_buy_vol": 1153,
-          "total_sell_vol": 545,
-          "trading_days": 10,
-          "avg_net_vol": 60.8
-        },
-        {
-          "rank": 10,
-          "stock_code": 52.0,
-          "stock_name": "",
-          "total_net_vol": 526,
-          "total_buy_vol": 1069,
-          "total_sell_vol": 543,
-          "trading_days": 9,
-          "avg_net_vol": 58.44
         }
       ],
       "top_sell_stocks": [
@@ -5536,11 +5536,11 @@
           "rank": 2,
           "stock_code": 2002.0,
           "stock_name": "",
-          "total_net_vol": -6561,
-          "total_buy_vol": 1501,
-          "total_sell_vol": 8062,
-          "trading_days": 15,
-          "avg_net_vol": -437.4
+          "total_net_vol": -6349,
+          "total_buy_vol": 1805,
+          "total_sell_vol": 8154,
+          "trading_days": 16,
+          "avg_net_vol": -396.81
         },
         {
           "rank": 3,
@@ -5554,26 +5554,6 @@
         },
         {
           "rank": 4,
-          "stock_code": 2409.0,
-          "stock_name": "",
-          "total_net_vol": -774,
-          "total_buy_vol": 13468,
-          "total_sell_vol": 14242,
-          "trading_days": 11,
-          "avg_net_vol": -70.36
-        },
-        {
-          "rank": 5,
-          "stock_code": 2892.0,
-          "stock_name": "",
-          "total_net_vol": -580,
-          "total_buy_vol": 978,
-          "total_sell_vol": 1558,
-          "trading_days": 8,
-          "avg_net_vol": -72.5
-        },
-        {
-          "rank": 6,
           "stock_code": 3037.0,
           "stock_name": "",
           "total_net_vol": -546,
@@ -5583,7 +5563,7 @@
           "avg_net_vol": -68.25
         },
         {
-          "rank": 7,
+          "rank": 5,
           "stock_code": 3481.0,
           "stock_name": "",
           "total_net_vol": -515,
@@ -5593,7 +5573,7 @@
           "avg_net_vol": -73.57
         },
         {
-          "rank": 8,
+          "rank": 6,
           "stock_code": 2408.0,
           "stock_name": "",
           "total_net_vol": -388,
@@ -5603,7 +5583,7 @@
           "avg_net_vol": -55.43
         },
         {
-          "rank": 9,
+          "rank": 7,
           "stock_code": 3105.0,
           "stock_name": "",
           "total_net_vol": -372,
@@ -5613,7 +5593,7 @@
           "avg_net_vol": -53.14
         },
         {
-          "rank": 10,
+          "rank": 8,
           "stock_code": 2317.0,
           "stock_name": "",
           "total_net_vol": -368,
@@ -5621,6 +5601,26 @@
           "total_sell_vol": 529,
           "trading_days": 4,
           "avg_net_vol": -92.0
+        },
+        {
+          "rank": 9,
+          "stock_code": 3264.0,
+          "stock_name": "",
+          "total_net_vol": -365,
+          "total_buy_vol": 408,
+          "total_sell_vol": 773,
+          "trading_days": 9,
+          "avg_net_vol": -40.56
+        },
+        {
+          "rank": 10,
+          "stock_code": 2454.0,
+          "stock_name": "",
+          "total_net_vol": -351,
+          "total_buy_vol": 385,
+          "total_sell_vol": 736,
+          "trading_days": 10,
+          "avg_net_vol": -35.1
         }
       ]
     },
@@ -5630,16 +5630,26 @@
       "top_buy_stocks": [
         {
           "rank": 1,
-          "stock_code": 2886.0,
+          "stock_code": 2887.0,
           "stock_name": "",
-          "total_net_vol": 13027,
-          "total_buy_vol": 24684,
-          "total_sell_vol": 11657,
-          "trading_days": 14,
-          "avg_net_vol": 930.5
+          "total_net_vol": 17553,
+          "total_buy_vol": 19042,
+          "total_sell_vol": 1489,
+          "trading_days": 5,
+          "avg_net_vol": 3510.6
         },
         {
           "rank": 2,
+          "stock_code": 2886.0,
+          "stock_name": "",
+          "total_net_vol": 13046,
+          "total_buy_vol": 24738,
+          "total_sell_vol": 11692,
+          "trading_days": 15,
+          "avg_net_vol": 869.73
+        },
+        {
+          "rank": 3,
           "stock_code": 50.0,
           "stock_name": "",
           "total_net_vol": 12086,
@@ -5649,7 +5659,7 @@
           "avg_net_vol": 805.73
         },
         {
-          "rank": 3,
+          "rank": 4,
           "stock_code": 2884.0,
           "stock_name": "",
           "total_net_vol": 9169,
@@ -5659,17 +5669,17 @@
           "avg_net_vol": 366.76
         },
         {
-          "rank": 4,
+          "rank": 5,
           "stock_code": 2883.0,
           "stock_name": "",
-          "total_net_vol": 7594,
-          "total_buy_vol": 8838,
-          "total_sell_vol": 1244,
-          "trading_days": 6,
-          "avg_net_vol": 1265.67
+          "total_net_vol": 6336,
+          "total_buy_vol": 8955,
+          "total_sell_vol": 2619,
+          "trading_days": 7,
+          "avg_net_vol": 905.14
         },
         {
-          "rank": 5,
+          "rank": 6,
           "stock_code": 2610.0,
           "stock_name": "",
           "total_net_vol": 5278,
@@ -5679,7 +5689,17 @@
           "avg_net_vol": 879.67
         },
         {
-          "rank": 6,
+          "rank": 7,
+          "stock_code": 3702.0,
+          "stock_name": "",
+          "total_net_vol": 4752,
+          "total_buy_vol": 5312,
+          "total_sell_vol": 560,
+          "trading_days": 3,
+          "avg_net_vol": 1584.0
+        },
+        {
+          "rank": 8,
           "stock_code": 3231.0,
           "stock_name": "",
           "total_net_vol": 4048,
@@ -5689,7 +5709,7 @@
           "avg_net_vol": 1349.33
         },
         {
-          "rank": 7,
+          "rank": 9,
           "stock_code": 56.0,
           "stock_name": "",
           "total_net_vol": 3183,
@@ -5699,7 +5719,7 @@
           "avg_net_vol": 397.88
         },
         {
-          "rank": 8,
+          "rank": 10,
           "stock_code": 3045.0,
           "stock_name": "",
           "total_net_vol": 2645,
@@ -5707,31 +5727,21 @@
           "total_sell_vol": 1320,
           "trading_days": 4,
           "avg_net_vol": 661.25
-        },
-        {
-          "rank": 9,
-          "stock_code": 1802.0,
-          "stock_name": "",
-          "total_net_vol": 1977,
-          "total_buy_vol": 3408,
-          "total_sell_vol": 1431,
-          "trading_days": 4,
-          "avg_net_vol": 494.25
-        },
-        {
-          "rank": 10,
-          "stock_code": 1303.0,
-          "stock_name": "",
-          "total_net_vol": 1957,
-          "total_buy_vol": 5345,
-          "total_sell_vol": 3388,
-          "trading_days": 10,
-          "avg_net_vol": 195.7
         }
       ],
       "top_sell_stocks": [
         {
           "rank": 1,
+          "stock_code": 2891.0,
+          "stock_name": "",
+          "total_net_vol": -15419,
+          "total_buy_vol": 12019,
+          "total_sell_vol": 27438,
+          "trading_days": 19,
+          "avg_net_vol": -811.53
+        },
+        {
+          "rank": 2,
           "stock_code": 2603.0,
           "stock_name": "",
           "total_net_vol": -15077,
@@ -5741,7 +5751,7 @@
           "avg_net_vol": -1675.22
         },
         {
-          "rank": 2,
+          "rank": 3,
           "stock_code": 5871.0,
           "stock_name": "",
           "total_net_vol": -14068,
@@ -5751,7 +5761,7 @@
           "avg_net_vol": -3517.0
         },
         {
-          "rank": 3,
+          "rank": 4,
           "stock_code": 1216.0,
           "stock_name": "",
           "total_net_vol": -13466,
@@ -5761,24 +5771,14 @@
           "avg_net_vol": -961.86
         },
         {
-          "rank": 4,
-          "stock_code": 2891.0,
-          "stock_name": "",
-          "total_net_vol": -7202,
-          "total_buy_vol": 11790,
-          "total_sell_vol": 18992,
-          "trading_days": 18,
-          "avg_net_vol": -400.11
-        },
-        {
           "rank": 5,
           "stock_code": 2618.0,
           "stock_name": "",
-          "total_net_vol": -7107,
-          "total_buy_vol": 1950,
-          "total_sell_vol": 9057,
-          "trading_days": 11,
-          "avg_net_vol": -646.09
+          "total_net_vol": -5533,
+          "total_buy_vol": 3560,
+          "total_sell_vol": 9093,
+          "trading_days": 12,
+          "avg_net_vol": -461.08
         },
         {
           "rank": 6,
@@ -5802,26 +5802,16 @@
         },
         {
           "rank": 8,
-          "stock_code": 2609.0,
+          "stock_code": 2303.0,
           "stock_name": "",
-          "total_net_vol": -2200,
-          "total_buy_vol": 212,
-          "total_sell_vol": 2412,
-          "trading_days": 3,
-          "avg_net_vol": -733.33
+          "total_net_vol": -2473,
+          "total_buy_vol": 2271,
+          "total_sell_vol": 4744,
+          "trading_days": 8,
+          "avg_net_vol": -309.12
         },
         {
           "rank": 9,
-          "stock_code": 2303.0,
-          "stock_name": "",
-          "total_net_vol": -2105,
-          "total_buy_vol": 2229,
-          "total_sell_vol": 4334,
-          "trading_days": 7,
-          "avg_net_vol": -300.71
-        },
-        {
-          "rank": 10,
           "stock_code": 2356.0,
           "stock_name": "",
           "total_net_vol": -1955,
@@ -5829,6 +5819,16 @@
           "total_sell_vol": 2161,
           "trading_days": 3,
           "avg_net_vol": -651.67
+        },
+        {
+          "rank": 10,
+          "stock_code": 3034.0,
+          "stock_name": "",
+          "total_net_vol": -1670,
+          "total_buy_vol": 124,
+          "total_sell_vol": 1794,
+          "trading_days": 9,
+          "avg_net_vol": -185.56
         }
       ]
     },
@@ -5880,11 +5880,11 @@
           "rank": 5,
           "stock_code": 3711.0,
           "stock_name": "",
-          "total_net_vol": 3104,
-          "total_buy_vol": 4604,
-          "total_sell_vol": 1500,
-          "trading_days": 20,
-          "avg_net_vol": 155.2
+          "total_net_vol": 3199,
+          "total_buy_vol": 4705,
+          "total_sell_vol": 1506,
+          "trading_days": 21,
+          "avg_net_vol": 152.33
         },
         {
           "rank": 6,
@@ -5910,11 +5910,11 @@
           "rank": 8,
           "stock_code": 8299.0,
           "stock_name": "",
-          "total_net_vol": 1379,
-          "total_buy_vol": 1390,
-          "total_sell_vol": 11,
-          "trading_days": 3,
-          "avg_net_vol": 459.67
+          "total_net_vol": 1718,
+          "total_buy_vol": 1751,
+          "total_sell_vol": 33,
+          "trading_days": 4,
+          "avg_net_vol": 429.5
         },
         {
           "rank": 9,
@@ -5942,11 +5942,11 @@
           "rank": 1,
           "stock_code": 2891.0,
           "stock_name": "",
-          "total_net_vol": -34938,
+          "total_net_vol": -57658,
           "total_buy_vol": 10228,
-          "total_sell_vol": 45166,
-          "trading_days": 11,
-          "avg_net_vol": -3176.18
+          "total_sell_vol": 67886,
+          "trading_days": 12,
+          "avg_net_vol": -4804.83
         },
         {
           "rank": 2,
@@ -5962,11 +5962,11 @@
           "rank": 3,
           "stock_code": 50.0,
           "stock_name": "",
-          "total_net_vol": -7556,
-          "total_buy_vol": 26693,
-          "total_sell_vol": 34249,
-          "trading_days": 27,
-          "avg_net_vol": -279.85
+          "total_net_vol": -6427,
+          "total_buy_vol": 27891,
+          "total_sell_vol": 34318,
+          "trading_days": 28,
+          "avg_net_vol": -229.54
         },
         {
           "rank": 4,
@@ -6096,16 +6096,6 @@
         },
         {
           "rank": 6,
-          "stock_code": 2891.0,
-          "stock_name": "",
-          "total_net_vol": 4758,
-          "total_buy_vol": 8930,
-          "total_sell_vol": 4172,
-          "trading_days": 17,
-          "avg_net_vol": 279.88
-        },
-        {
-          "rank": 7,
           "stock_code": 3711.0,
           "stock_name": "",
           "total_net_vol": 4402,
@@ -6115,7 +6105,7 @@
           "avg_net_vol": 244.56
         },
         {
-          "rank": 8,
+          "rank": 7,
           "stock_code": 4938.0,
           "stock_name": "",
           "total_net_vol": 3409,
@@ -6123,6 +6113,16 @@
           "total_sell_vol": 0,
           "trading_days": 5,
           "avg_net_vol": 681.8
+        },
+        {
+          "rank": 8,
+          "stock_code": 2891.0,
+          "stock_name": "",
+          "total_net_vol": 2849,
+          "total_buy_vol": 8930,
+          "total_sell_vol": 6081,
+          "trading_days": 18,
+          "avg_net_vol": 158.28
         },
         {
           "rank": 9,
@@ -6160,11 +6160,11 @@
           "rank": 2,
           "stock_code": 2308.0,
           "stock_name": "",
-          "total_net_vol": -5852,
-          "total_buy_vol": 1415,
-          "total_sell_vol": 7267,
-          "trading_days": 23,
-          "avg_net_vol": -254.43
+          "total_net_vol": -5762,
+          "total_buy_vol": 1515,
+          "total_sell_vol": 7277,
+          "trading_days": 24,
+          "avg_net_vol": -240.08
         },
         {
           "rank": 3,
@@ -6198,13 +6198,13 @@
         },
         {
           "rank": 6,
-          "stock_code": 2408.0,
+          "stock_code": 2330.0,
           "stock_name": "",
-          "total_net_vol": -4359,
-          "total_buy_vol": 150,
-          "total_sell_vol": 4509,
-          "trading_days": 6,
-          "avg_net_vol": -726.5
+          "total_net_vol": -3674,
+          "total_buy_vol": 4378,
+          "total_sell_vol": 8052,
+          "trading_days": 23,
+          "avg_net_vol": -159.74
         },
         {
           "rank": 7,
@@ -6218,16 +6218,6 @@
         },
         {
           "rank": 8,
-          "stock_code": 2330.0,
-          "stock_name": "",
-          "total_net_vol": -3421,
-          "total_buy_vol": 4293,
-          "total_sell_vol": 7714,
-          "trading_days": 22,
-          "avg_net_vol": -155.5
-        },
-        {
-          "rank": 9,
           "stock_code": 4915.0,
           "stock_name": "",
           "total_net_vol": -3251,
@@ -6237,7 +6227,7 @@
           "avg_net_vol": -650.2
         },
         {
-          "rank": 10,
+          "rank": 9,
           "stock_code": 2412.0,
           "stock_name": "",
           "total_net_vol": -2638,
@@ -6245,6 +6235,16 @@
           "total_sell_vol": 2760,
           "trading_days": 4,
           "avg_net_vol": -659.5
+        },
+        {
+          "rank": 10,
+          "stock_code": 1216.0,
+          "stock_name": "",
+          "total_net_vol": -2521,
+          "total_buy_vol": 79,
+          "total_sell_vol": 2600,
+          "trading_days": 3,
+          "avg_net_vol": -840.33
         }
       ]
     }
