@@ -4284,17 +4284,31 @@
     "three_inst_ratio_change_20": 0.08426566981455702
   },
   {
-    "date": "2026-12-15",
+    "date": "2026-12-14",
     "code": "6188",
     "name": "廣明",
     "market": "TPEX",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.05400617497747782,
-    "dealer_ratio": -0.4237651311395062,
-    "three_inst_ratio": -0.36975895616202836,
+    "dealer_ratio": -0.424042111675175,
+    "three_inst_ratio": -0.3700359366976972,
+    "foreign_net": -183617,
+    "trust_net": -1000,
+    "dealer_net": 6066,
+    "three_inst_ratio_change_20": 0.0864976802790326
+  },
+  {
+    "date": "2026-12-15",
+    "code": "6188",
+    "name": "廣明",
+    "market": "TPEX",
+    "foreign_ratio": 0.0,
+    "trust_ratio": 0.05364692655248578,
+    "dealer_ratio": -0.42158593019350454,
+    "three_inst_ratio": -0.3679390036410188,
     "foreign_net": 6307,
     "trust_net": -1000,
     "dealer_net": 6837,
-    "three_inst_ratio_change_20": 0.08677466081470142
+    "three_inst_ratio_change_20": 0.06625295378545631
   }
 ]

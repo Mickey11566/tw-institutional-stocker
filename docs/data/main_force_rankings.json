@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-15T11:21:29.307916",
+  "updated": "2026-12-16T04:45:13.258990",
   "date": "2026-12-15",
-  "coverage": 300,
+  "coverage": 301,
   "note": "主力=每日前15大買超+前15大賣超分點合計(張)；僅涵蓋爬取清單(熱門股+法人榜活躍股)",
   "windows": {
     "3": [
@@ -996,6 +996,14 @@
         "net_lots": -2561,
         "n_brokers": 44,
         "days": 2
+      },
+      {
+        "code": "1605",
+        "name": "華新",
+        "market": "TWSE",
+        "net_lots": -2598,
+        "n_brokers": 30,
+        "days": 1
       },
       {
         "code": "6505",
@@ -2334,6 +2342,14 @@
         "net_lots": -2524,
         "n_brokers": 54,
         "days": 4
+      },
+      {
+        "code": "1605",
+        "name": "華新",
+        "market": "TWSE",
+        "net_lots": -2598,
+        "n_brokers": 30,
+        "days": 1
       },
       {
         "code": "5871",
@@ -4240,6 +4256,14 @@
         "net_lots": -2394,
         "n_brokers": 128,
         "days": 8
+      },
+      {
+        "code": "1605",
+        "name": "華新",
+        "market": "TWSE",
+        "net_lots": -2598,
+        "n_brokers": 30,
+        "days": 1
       },
       {
         "code": "2812",
@@ -6432,6 +6456,14 @@
         "name": "富邦科技",
         "market": "TWSE",
         "net_lots": -2317,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
+        "code": "1605",
+        "name": "華新",
+        "market": "TWSE",
+        "net_lots": -2598,
         "n_brokers": 30,
         "days": 1
       },

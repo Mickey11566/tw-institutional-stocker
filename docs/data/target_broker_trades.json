@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T11:21:27.902205",
+  "updated": "2026-12-16T04:45:12.460341",
   "brokers": {
     "元大-三民": [
       {
@@ -50,6 +50,13 @@
       }
     ],
     "元大-中山北路": [
+      {
+        "stock_code": "1605",
+        "net_vol": 98,
+        "side": "buy",
+        "pct": 0.91,
+        "rank": 12
+      },
       {
         "stock_code": "2889",
         "net_vol": -190,
@@ -288,6 +295,15 @@
         "side": "sell",
         "pct": 0.18,
         "rank": 15
+      }
+    ],
+    "元大-北府": [
+      {
+        "stock_code": "1605",
+        "net_vol": 134,
+        "side": "buy",
+        "pct": 1.25,
+        "rank": 4
       }
     ],
     "元大-南京": [
@@ -1716,6 +1732,13 @@
     ],
     "元大-館前": [
       {
+        "stock_code": "1605",
+        "net_vol": -240,
+        "side": "sell",
+        "pct": 2.24,
+        "rank": 7
+      },
+      {
         "stock_code": "1301",
         "net_vol": 92,
         "side": "buy",
@@ -2025,6 +2048,13 @@
         "rank": 5
       },
       {
+        "stock_code": "1605",
+        "net_vol": -199,
+        "side": "sell",
+        "pct": 1.86,
+        "rank": 10
+      },
+      {
         "stock_code": "2801",
         "net_vol": 151,
         "side": "buy",
@@ -2228,13 +2258,6 @@
         "rank": 1
       },
       {
-        "stock_code": "5347",
-        "net_vol": 160,
-        "side": "buy",
-        "pct": 1.93,
-        "rank": 6
-      },
-      {
         "stock_code": "2368",
         "net_vol": -343,
         "side": "sell",
@@ -2247,6 +2270,13 @@
         "side": "buy",
         "pct": 0.76,
         "rank": 14
+      },
+      {
+        "stock_code": "5347",
+        "net_vol": 160,
+        "side": "buy",
+        "pct": 1.93,
+        "rank": 6
       },
       {
         "stock_code": "4915",
@@ -2654,6 +2684,13 @@
         "rank": 11
       },
       {
+        "stock_code": "1605",
+        "net_vol": -81,
+        "side": "sell",
+        "pct": 0.76,
+        "rank": 15
+      },
+      {
         "stock_code": "2880",
         "net_vol": 70,
         "side": "buy",
@@ -2953,6 +2990,13 @@
         "rank": 6
       },
       {
+        "stock_code": "1605",
+        "net_vol": -1271,
+        "side": "sell",
+        "pct": 11.86,
+        "rank": 1
+      },
+      {
         "stock_code": "2801",
         "net_vol": 571,
         "side": "buy",
@@ -3170,13 +3214,6 @@
         "rank": 5
       },
       {
-        "stock_code": "5347",
-        "net_vol": 95,
-        "side": "buy",
-        "pct": 1.15,
-        "rank": 7
-      },
-      {
         "stock_code": "2368",
         "net_vol": -30,
         "side": "sell",
@@ -3189,6 +3226,13 @@
         "side": "buy",
         "pct": 7.16,
         "rank": 2
+      },
+      {
+        "stock_code": "5347",
+        "net_vol": 95,
+        "side": "buy",
+        "pct": 1.15,
+        "rank": 7
       },
       {
         "stock_code": "4915",
@@ -3985,6 +4029,13 @@
         "rank": 7
       },
       {
+        "stock_code": "1605",
+        "net_vol": -100,
+        "side": "sell",
+        "pct": 0.93,
+        "rank": 13
+      },
+      {
         "stock_code": "2801",
         "net_vol": -285,
         "side": "sell",
@@ -4223,13 +4274,6 @@
         "rank": 2
       },
       {
-        "stock_code": "5347",
-        "net_vol": 832,
-        "side": "buy",
-        "pct": 10.04,
-        "rank": 1
-      },
-      {
         "stock_code": "2368",
         "net_vol": 167,
         "side": "buy",
@@ -4242,6 +4286,13 @@
         "side": "sell",
         "pct": 0.71,
         "rank": 14
+      },
+      {
+        "stock_code": "5347",
+        "net_vol": 832,
+        "side": "buy",
+        "pct": 10.04,
+        "rank": 1
       },
       {
         "stock_code": "4915",
@@ -4446,6 +4497,13 @@
         "side": "sell",
         "pct": 0.75,
         "rank": 11
+      },
+      {
+        "stock_code": "1605",
+        "net_vol": 75,
+        "side": "buy",
+        "pct": 0.7,
+        "rank": 15
       },
       {
         "stock_code": "2356",
@@ -4778,18 +4836,18 @@
         "rank": 6
       },
       {
-        "stock_code": "5347",
-        "net_vol": 19,
-        "side": "buy",
-        "pct": 0.23,
-        "rank": 12
-      },
-      {
         "stock_code": "2633",
         "net_vol": 19,
         "side": "buy",
         "pct": 0.96,
         "rank": 11
+      },
+      {
+        "stock_code": "5347",
+        "net_vol": 19,
+        "side": "buy",
+        "pct": 0.23,
+        "rank": 12
       }
     ],
     "富邦-嘉義": [
@@ -4962,6 +5020,13 @@
         "side": "sell",
         "pct": 0.27,
         "rank": 13
+      },
+      {
+        "stock_code": "1605",
+        "net_vol": 202,
+        "side": "buy",
+        "pct": 1.88,
+        "rank": 2
       },
       {
         "stock_code": "1402",
@@ -5364,6 +5429,13 @@
         "rank": 14
       },
       {
+        "stock_code": "1605",
+        "net_vol": 105,
+        "side": "buy",
+        "pct": 0.98,
+        "rank": 9
+      },
+      {
         "stock_code": "8046",
         "net_vol": 28,
         "side": "buy",
@@ -5646,18 +5718,18 @@
         "rank": 12
       },
       {
-        "stock_code": "5347",
-        "net_vol": -130,
-        "side": "sell",
-        "pct": 1.57,
-        "rank": 6
-      },
-      {
         "stock_code": "2368",
         "net_vol": -228,
         "side": "sell",
         "pct": 1.51,
         "rank": 5
+      },
+      {
+        "stock_code": "5347",
+        "net_vol": -130,
+        "side": "sell",
+        "pct": 1.57,
+        "rank": 6
       },
       {
         "stock_code": "4915",
@@ -5914,6 +5986,13 @@
         "rank": 2
       },
       {
+        "stock_code": "1605",
+        "net_vol": -493,
+        "side": "sell",
+        "pct": 4.6,
+        "rank": 3
+      },
+      {
         "stock_code": "2889",
         "net_vol": -175,
         "side": "sell",
@@ -6138,13 +6217,6 @@
         "rank": 4
       },
       {
-        "stock_code": "5347",
-        "net_vol": 256,
-        "side": "buy",
-        "pct": 3.09,
-        "rank": 4
-      },
-      {
         "stock_code": "2368",
         "net_vol": 376,
         "side": "buy",
@@ -6157,6 +6229,13 @@
         "side": "buy",
         "pct": 4.67,
         "rank": 5
+      },
+      {
+        "stock_code": "5347",
+        "net_vol": 256,
+        "side": "buy",
+        "pct": 3.09,
+        "rank": 4
       },
       {
         "stock_code": "4915",
@@ -6427,6 +6506,13 @@
         "rank": 1
       },
       {
+        "stock_code": "1605",
+        "net_vol": -355,
+        "side": "sell",
+        "pct": 3.31,
+        "rank": 4
+      },
+      {
         "stock_code": "2801",
         "net_vol": -1878,
         "side": "sell",
@@ -6644,18 +6730,18 @@
         "rank": 6
       },
       {
-        "stock_code": "5347",
-        "net_vol": -558,
-        "side": "sell",
-        "pct": 6.73,
-        "rank": 2
-      },
-      {
         "stock_code": "2633",
         "net_vol": -69,
         "side": "sell",
         "pct": 3.5,
         "rank": 4
+      },
+      {
+        "stock_code": "5347",
+        "net_vol": -558,
+        "side": "sell",
+        "pct": 6.73,
+        "rank": 2
       },
       {
         "stock_code": "4915",
@@ -6898,6 +6984,13 @@
         "rank": 3
       },
       {
+        "stock_code": "1605",
+        "net_vol": -587,
+        "side": "sell",
+        "pct": 5.48,
+        "rank": 2
+      },
+      {
         "stock_code": "2801",
         "net_vol": -2559,
         "side": "sell",
@@ -7073,18 +7166,18 @@
         "rank": 4
       },
       {
-        "stock_code": "5347",
-        "net_vol": 588,
-        "side": "buy",
-        "pct": 7.1,
-        "rank": 2
-      },
-      {
         "stock_code": "2368",
         "net_vol": -652,
         "side": "sell",
         "pct": 4.31,
         "rank": 1
+      },
+      {
+        "stock_code": "5347",
+        "net_vol": 588,
+        "side": "buy",
+        "pct": 7.1,
+        "rank": 2
       },
       {
         "stock_code": "4915",
@@ -7250,6 +7343,13 @@
         "rank": 8
       },
       {
+        "stock_code": "1605",
+        "net_vol": -298,
+        "side": "sell",
+        "pct": 2.78,
+        "rank": 5
+      },
+      {
         "stock_code": "5876",
         "net_vol": -55,
         "side": "sell",
@@ -7390,18 +7490,18 @@
         "rank": 10
       },
       {
-        "stock_code": "5347",
-        "net_vol": -25,
-        "side": "sell",
-        "pct": 0.3,
-        "rank": 13
-      },
-      {
         "stock_code": "2368",
         "net_vol": 32,
         "side": "buy",
         "pct": 0.21,
         "rank": 9
+      },
+      {
+        "stock_code": "5347",
+        "net_vol": -25,
+        "side": "sell",
+        "pct": 0.3,
+        "rank": 13
       },
       {
         "stock_code": "4915",
@@ -7630,6 +7730,13 @@
         "rank": 6
       },
       {
+        "stock_code": "1605",
+        "net_vol": -254,
+        "side": "sell",
+        "pct": 2.37,
+        "rank": 6
+      },
+      {
         "stock_code": "2889",
         "net_vol": -114,
         "side": "sell",
@@ -7840,13 +7947,6 @@
         "rank": 10
       },
       {
-        "stock_code": "5347",
-        "net_vol": 364,
-        "side": "buy",
-        "pct": 4.39,
-        "rank": 3
-      },
-      {
         "stock_code": "2368",
         "net_vol": 287,
         "side": "buy",
@@ -7859,6 +7959,13 @@
         "side": "sell",
         "pct": 11.83,
         "rank": 1
+      },
+      {
+        "stock_code": "5347",
+        "net_vol": 364,
+        "side": "buy",
+        "pct": 4.39,
+        "rank": 3
       },
       {
         "stock_code": "4915",
@@ -8122,6 +8229,13 @@
         "rank": 2
       },
       {
+        "stock_code": "1605",
+        "net_vol": -205,
+        "side": "sell",
+        "pct": 1.91,
+        "rank": 9
+      },
+      {
         "stock_code": "2801",
         "net_vol": -467,
         "side": "sell",
@@ -8353,13 +8467,6 @@
         "rank": 2
       },
       {
-        "stock_code": "5347",
-        "net_vol": 225,
-        "side": "buy",
-        "pct": 2.72,
-        "rank": 5
-      },
-      {
         "stock_code": "2368",
         "net_vol": 636,
         "side": "buy",
@@ -8372,6 +8479,13 @@
         "side": "buy",
         "pct": 3.91,
         "rank": 6
+      },
+      {
+        "stock_code": "5347",
+        "net_vol": 225,
+        "side": "buy",
+        "pct": 2.72,
+        "rank": 5
       },
       {
         "stock_code": "4915",
