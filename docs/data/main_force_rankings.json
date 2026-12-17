@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-17T16:24:35.283377",
+  "updated": "2026-12-17T18:58:28.416624",
   "date": "2026-12-17",
-  "coverage": 304,
+  "coverage": 305,
   "note": "主力=每日前15大買超+前15大賣超分點合計(張)；僅涵蓋爬取清單(熱門股+法人榜活躍股)",
   "windows": {
     "3": [
@@ -1314,6 +1314,14 @@
         "name": "友達",
         "market": "TWSE",
         "net_lots": -13542,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "market": "TWSE",
+        "net_lots": -20608,
         "n_brokers": 30,
         "days": 1
       },
@@ -2702,6 +2710,14 @@
         "net_lots": -15795,
         "n_brokers": 75,
         "days": 4
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "market": "TWSE",
+        "net_lots": -20608,
+        "n_brokers": 30,
+        "days": 1
       },
       {
         "code": "2313",
@@ -4712,6 +4728,14 @@
         "net_lots": -17481,
         "n_brokers": 129,
         "days": 8
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "market": "TWSE",
+        "net_lots": -20608,
+        "n_brokers": 30,
+        "days": 1
       },
       {
         "code": "1303",
@@ -6922,6 +6946,14 @@
         "net_lots": -20094,
         "n_brokers": 111,
         "days": 19
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "market": "TWSE",
+        "net_lots": -20608,
+        "n_brokers": 30,
+        "days": 1
       },
       {
         "code": "1314",
