@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-18T16:16:07.651443",
+  "updated": "2026-12-18T18:46:51.683913",
   "date": "2026-12-18",
-  "coverage": 305,
+  "coverage": 308,
   "note": "主力=每日前15大買超+前15大賣超分點合計(張)；僅涵蓋爬取清單(熱門股+法人榜活躍股)",
   "windows": {
     "3": [
@@ -338,6 +338,14 @@
         "name": "文曄",
         "market": "TWSE",
         "net_lots": 1904,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "market": "TWSE",
+        "net_lots": 1813,
         "n_brokers": 30,
         "days": 1
       },
@@ -838,6 +846,14 @@
         "days": 1
       },
       {
+        "code": "2615",
+        "name": "萬海",
+        "market": "TWSE",
+        "net_lots": -317,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
         "code": "6505",
         "name": "台塑化",
         "market": "TWSE",
@@ -1186,6 +1202,14 @@
         "name": "彰銀",
         "market": "TWSE",
         "net_lots": -3073,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "market": "TWSE",
+        "net_lots": -3636,
         "n_brokers": 30,
         "days": 1
       },
@@ -1704,6 +1728,14 @@
         "days": 1
       },
       {
+        "code": "2308",
+        "name": "台達電",
+        "market": "TWSE",
+        "net_lots": 1813,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
         "code": "3260",
         "name": "威剛",
         "market": "TPEX",
@@ -2208,6 +2240,14 @@
         "days": 1
       },
       {
+        "code": "2615",
+        "name": "萬海",
+        "market": "TWSE",
+        "net_lots": -317,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
         "code": "0055",
         "name": "元大MSCI金融",
         "market": "TWSE",
@@ -2566,6 +2606,14 @@
         "net_lots": -3201,
         "n_brokers": 59,
         "days": 3
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "market": "TWSE",
+        "net_lots": -3636,
+        "n_brokers": 30,
+        "days": 1
       },
       {
         "code": "2002",
@@ -3138,6 +3186,14 @@
         "days": 9
       },
       {
+        "code": "2308",
+        "name": "台達電",
+        "market": "TWSE",
+        "net_lots": 1813,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
         "code": "2301",
         "name": "光寶科",
         "market": "TWSE",
@@ -3570,6 +3626,14 @@
         "days": 1
       },
       {
+        "code": "2615",
+        "name": "萬海",
+        "market": "TWSE",
+        "net_lots": -317,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
         "code": "0055",
         "name": "元大MSCI金融",
         "market": "TWSE",
@@ -3902,6 +3966,14 @@
         "name": "彰銀",
         "market": "TWSE",
         "net_lots": -3073,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "market": "TWSE",
+        "net_lots": -3636,
         "n_brokers": 30,
         "days": 1
       },
@@ -4674,6 +4746,14 @@
         "net_lots": 1875,
         "n_brokers": 180,
         "days": 14
+      },
+      {
+        "code": "2308",
+        "name": "台達電",
+        "market": "TWSE",
+        "net_lots": 1813,
+        "n_brokers": 30,
+        "days": 1
       },
       {
         "code": "2327",
@@ -5732,6 +5812,14 @@
         "days": 1
       },
       {
+        "code": "2615",
+        "name": "萬海",
+        "market": "TWSE",
+        "net_lots": -317,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
         "code": "4991",
         "name": "環宇-KY",
         "market": "TPEX",
@@ -6090,6 +6178,14 @@
         "net_lots": -3636,
         "n_brokers": 113,
         "days": 7
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "market": "TWSE",
+        "net_lots": -3636,
+        "n_brokers": 30,
+        "days": 1
       },
       {
         "code": "4915",
