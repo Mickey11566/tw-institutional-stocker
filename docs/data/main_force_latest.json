@@ -1,579 +1,558 @@
 {
-  "updated": "2026-12-17T18:58:27.685115",
-  "date": "2026-12-17",
+  "updated": "2026-12-18T16:16:06.389461",
+  "date": "2026-12-18",
   "data": [
     {
-      "code": "1802",
-      "main_net_lots": 26751,
-      "buy_lots": 33792,
-      "sell_lots": -7041,
-      "n_brokers": 30
-    },
-    {
       "code": "0050",
-      "main_net_lots": 21481,
-      "buy_lots": 29686,
-      "sell_lots": -8205,
-      "n_brokers": 30
-    },
-    {
-      "code": "6285",
-      "main_net_lots": 9540,
-      "buy_lots": 12493,
-      "sell_lots": -2953,
-      "n_brokers": 30
-    },
-    {
-      "code": "1303",
-      "main_net_lots": 7158,
-      "buy_lots": 16092,
-      "sell_lots": -8934,
-      "n_brokers": 30
-    },
-    {
-      "code": "2609",
-      "main_net_lots": 6871,
-      "buy_lots": 10635,
-      "sell_lots": -3764,
-      "n_brokers": 30
-    },
-    {
-      "code": "2027",
-      "main_net_lots": 6804,
-      "buy_lots": 11104,
-      "sell_lots": -4300,
-      "n_brokers": 30
-    },
-    {
-      "code": "1301",
-      "main_net_lots": 6228,
-      "buy_lots": 14352,
-      "sell_lots": -8124,
-      "n_brokers": 30
-    },
-    {
-      "code": "3105",
-      "main_net_lots": 5781,
-      "buy_lots": 9157,
-      "sell_lots": -3376,
+      "main_net_lots": 15701,
+      "buy_lots": 30928,
+      "sell_lots": -15227,
       "n_brokers": 30
     },
     {
       "code": "2317",
-      "main_net_lots": 4680,
-      "buy_lots": 10800,
-      "sell_lots": -6120,
-      "n_brokers": 30
-    },
-    {
-      "code": "2881",
-      "main_net_lots": 4482,
-      "buy_lots": 12287,
-      "sell_lots": -7805,
-      "n_brokers": 30
-    },
-    {
-      "code": "2303",
-      "main_net_lots": 4479,
-      "buy_lots": 16608,
-      "sell_lots": -12129,
-      "n_brokers": 30
-    },
-    {
-      "code": "2615",
-      "main_net_lots": 3529,
-      "buy_lots": 6509,
-      "sell_lots": -2980,
-      "n_brokers": 30
-    },
-    {
-      "code": "2344",
-      "main_net_lots": 3519,
-      "buy_lots": 20409,
-      "sell_lots": -16890,
-      "n_brokers": 30
-    },
-    {
-      "code": "2002",
-      "main_net_lots": 3349,
-      "buy_lots": 7244,
-      "sell_lots": -3895,
-      "n_brokers": 30
-    },
-    {
-      "code": "2301",
-      "main_net_lots": 3128,
-      "buy_lots": 4833,
-      "sell_lots": -1705,
-      "n_brokers": 30
-    },
-    {
-      "code": "2618",
-      "main_net_lots": 2991,
-      "buy_lots": 22366,
-      "sell_lots": -19375,
-      "n_brokers": 30
-    },
-    {
-      "code": "3037",
-      "main_net_lots": 2661,
-      "buy_lots": 5843,
-      "sell_lots": -3182,
-      "n_brokers": 30
-    },
-    {
-      "code": "2890",
-      "main_net_lots": 2530,
-      "buy_lots": 13089,
-      "sell_lots": -10559,
-      "n_brokers": 30
-    },
-    {
-      "code": "2610",
-      "main_net_lots": 2223,
-      "buy_lots": 9387,
-      "sell_lots": -7164,
-      "n_brokers": 30
-    },
-    {
-      "code": "0052",
-      "main_net_lots": 2179,
-      "buy_lots": 8799,
-      "sell_lots": -6620,
-      "n_brokers": 30
-    },
-    {
-      "code": "3711",
-      "main_net_lots": 2107,
-      "buy_lots": 6064,
-      "sell_lots": -3957,
-      "n_brokers": 30
-    },
-    {
-      "code": "3036",
-      "main_net_lots": 1904,
-      "buy_lots": 17044,
-      "sell_lots": -15140,
-      "n_brokers": 30
-    },
-    {
-      "code": "2882",
-      "main_net_lots": 1861,
-      "buy_lots": 12038,
-      "sell_lots": -10177,
-      "n_brokers": 30
-    },
-    {
-      "code": "3260",
-      "main_net_lots": 1589,
-      "buy_lots": 6268,
-      "sell_lots": -4679,
-      "n_brokers": 30
-    },
-    {
-      "code": "2603",
-      "main_net_lots": 1579,
-      "buy_lots": 3132,
-      "sell_lots": -1553,
-      "n_brokers": 30
-    },
-    {
-      "code": "2633",
-      "main_net_lots": 1506,
-      "buy_lots": 5123,
-      "sell_lots": -3617,
-      "n_brokers": 30
-    },
-    {
-      "code": "2885",
-      "main_net_lots": 1477,
-      "buy_lots": 8053,
-      "sell_lots": -6576,
-      "n_brokers": 30
-    },
-    {
-      "code": "6505",
-      "main_net_lots": 1439,
-      "buy_lots": 5391,
-      "sell_lots": -3952,
-      "n_brokers": 30
-    },
-    {
-      "code": "1605",
-      "main_net_lots": 1059,
-      "buy_lots": 5306,
-      "sell_lots": -4247,
-      "n_brokers": 30
-    },
-    {
-      "code": "2382",
-      "main_net_lots": 994,
-      "buy_lots": 6730,
-      "sell_lots": -5736,
-      "n_brokers": 30
-    },
-    {
-      "code": "2345",
-      "main_net_lots": 651,
-      "buy_lots": 2087,
-      "sell_lots": -1436,
-      "n_brokers": 30
-    },
-    {
-      "code": "2368",
-      "main_net_lots": 649,
-      "buy_lots": 3854,
-      "sell_lots": -3205,
-      "n_brokers": 30
-    },
-    {
-      "code": "2855",
-      "main_net_lots": 648,
-      "buy_lots": 1933,
-      "sell_lots": -1285,
-      "n_brokers": 30
-    },
-    {
-      "code": "2330",
-      "main_net_lots": 522,
-      "buy_lots": 6990,
-      "sell_lots": -6468,
-      "n_brokers": 30
-    },
-    {
-      "code": "2308",
-      "main_net_lots": 510,
-      "buy_lots": 1934,
-      "sell_lots": -1424,
-      "n_brokers": 30
-    },
-    {
-      "code": "2327",
-      "main_net_lots": 467,
-      "buy_lots": 3696,
-      "sell_lots": -3229,
-      "n_brokers": 30
-    },
-    {
-      "code": "5347",
-      "main_net_lots": 413,
-      "buy_lots": 1790,
-      "sell_lots": -1377,
-      "n_brokers": 30
-    },
-    {
-      "code": "3006",
-      "main_net_lots": 405,
-      "buy_lots": 2102,
-      "sell_lots": -1697,
-      "n_brokers": 30
-    },
-    {
-      "code": "2347",
-      "main_net_lots": 383,
-      "buy_lots": 3168,
-      "sell_lots": -2785,
-      "n_brokers": 30
-    },
-    {
-      "code": "2412",
-      "main_net_lots": 316,
-      "buy_lots": 3662,
-      "sell_lots": -3346,
-      "n_brokers": 30
-    },
-    {
-      "code": "2324",
-      "main_net_lots": 285,
-      "buy_lots": 9884,
-      "sell_lots": -9599,
-      "n_brokers": 30
-    },
-    {
-      "code": "2454",
-      "main_net_lots": 237,
-      "buy_lots": 1979,
-      "sell_lots": -1742,
-      "n_brokers": 30
-    },
-    {
-      "code": "5871",
-      "main_net_lots": 139,
-      "buy_lots": 2671,
-      "sell_lots": -2532,
-      "n_brokers": 30
-    },
-    {
-      "code": "2356",
-      "main_net_lots": 99,
-      "buy_lots": 1329,
-      "sell_lots": -1230,
-      "n_brokers": 30
-    },
-    {
-      "code": "6531",
-      "main_net_lots": 72,
-      "buy_lots": 489,
-      "sell_lots": -417,
-      "n_brokers": 30
-    },
-    {
-      "code": "2379",
-      "main_net_lots": 20,
-      "buy_lots": 3236,
-      "sell_lots": -3216,
-      "n_brokers": 30
-    },
-    {
-      "code": "3034",
-      "main_net_lots": -22,
-      "buy_lots": 1042,
-      "sell_lots": -1064,
-      "n_brokers": 30
-    },
-    {
-      "code": "4915",
-      "main_net_lots": -85,
-      "buy_lots": 3900,
-      "sell_lots": -3985,
-      "n_brokers": 30
-    },
-    {
-      "code": "0055",
-      "main_net_lots": -256,
-      "buy_lots": 257,
-      "sell_lots": -513,
-      "n_brokers": 30
-    },
-    {
-      "code": "4763",
-      "main_net_lots": -298,
-      "buy_lots": 3162,
-      "sell_lots": -3460,
-      "n_brokers": 30
-    },
-    {
-      "code": "3045",
-      "main_net_lots": -431,
-      "buy_lots": 6700,
-      "sell_lots": -7131,
-      "n_brokers": 30
-    },
-    {
-      "code": "8046",
-      "main_net_lots": -446,
-      "buy_lots": 742,
-      "sell_lots": -1188,
-      "n_brokers": 30
-    },
-    {
-      "code": "3702",
-      "main_net_lots": -450,
-      "buy_lots": 17453,
-      "sell_lots": -17903,
-      "n_brokers": 30
-    },
-    {
-      "code": "8299",
-      "main_net_lots": -555,
-      "buy_lots": 524,
-      "sell_lots": -1079,
-      "n_brokers": 30
-    },
-    {
-      "code": "2851",
-      "main_net_lots": -734,
-      "buy_lots": 6467,
-      "sell_lots": -7201,
-      "n_brokers": 30
-    },
-    {
-      "code": "5876",
-      "main_net_lots": -765,
-      "buy_lots": 2938,
-      "sell_lots": -3703,
-      "n_brokers": 30
-    },
-    {
-      "code": "0053",
-      "main_net_lots": -788,
-      "buy_lots": 1537,
-      "sell_lots": -2325,
-      "n_brokers": 30
-    },
-    {
-      "code": "1314",
-      "main_net_lots": -809,
-      "buy_lots": 1933,
-      "sell_lots": -2742,
-      "n_brokers": 30
-    },
-    {
-      "code": "2884",
-      "main_net_lots": -975,
-      "buy_lots": 12125,
-      "sell_lots": -13100,
-      "n_brokers": 30
-    },
-    {
-      "code": "2887",
-      "main_net_lots": -1028,
-      "buy_lots": 21208,
-      "sell_lots": -22236,
-      "n_brokers": 30
-    },
-    {
-      "code": "2889",
-      "main_net_lots": -1062,
-      "buy_lots": 2595,
-      "sell_lots": -3657,
-      "n_brokers": 30
-    },
-    {
-      "code": "2912",
-      "main_net_lots": -1078,
-      "buy_lots": 1212,
-      "sell_lots": -2290,
-      "n_brokers": 30
-    },
-    {
-      "code": "2105",
-      "main_net_lots": -1253,
-      "buy_lots": 1317,
-      "sell_lots": -2570,
-      "n_brokers": 30
-    },
-    {
-      "code": "1101",
-      "main_net_lots": -1755,
-      "buy_lots": 7063,
-      "sell_lots": -8818,
-      "n_brokers": 30
-    },
-    {
-      "code": "2903",
-      "main_net_lots": -1838,
-      "buy_lots": 2048,
-      "sell_lots": -3886,
-      "n_brokers": 30
-    },
-    {
-      "code": "2886",
-      "main_net_lots": -2055,
-      "buy_lots": 7214,
-      "sell_lots": -9269,
-      "n_brokers": 30
-    },
-    {
-      "code": "1216",
-      "main_net_lots": -2129,
-      "buy_lots": 4560,
-      "sell_lots": -6689,
-      "n_brokers": 30
-    },
-    {
-      "code": "9904",
-      "main_net_lots": -2280,
-      "buy_lots": 2511,
-      "sell_lots": -4791,
-      "n_brokers": 30
-    },
-    {
-      "code": "1102",
-      "main_net_lots": -2567,
-      "buy_lots": 3135,
-      "sell_lots": -5702,
-      "n_brokers": 30
-    },
-    {
-      "code": "2801",
-      "main_net_lots": -2627,
-      "buy_lots": 8597,
-      "sell_lots": -11224,
-      "n_brokers": 30
-    },
-    {
-      "code": "2812",
-      "main_net_lots": -2729,
-      "buy_lots": 1517,
-      "sell_lots": -4246,
-      "n_brokers": 30
-    },
-    {
-      "code": "2892",
-      "main_net_lots": -2764,
-      "buy_lots": 7668,
-      "sell_lots": -10432,
-      "n_brokers": 30
-    },
-    {
-      "code": "0056",
-      "main_net_lots": -2994,
-      "buy_lots": 7453,
-      "sell_lots": -10447,
-      "n_brokers": 30
-    },
-    {
-      "code": "2880",
-      "main_net_lots": -3170,
-      "buy_lots": 7474,
-      "sell_lots": -10644,
+      "main_net_lots": 12940,
+      "buy_lots": 21920,
+      "sell_lots": -8980,
       "n_brokers": 30
     },
     {
       "code": "2883",
-      "main_net_lots": -3325,
-      "buy_lots": 22191,
-      "sell_lots": -25516,
+      "main_net_lots": 7745,
+      "buy_lots": 39980,
+      "sell_lots": -32235,
       "n_brokers": 30
     },
     {
-      "code": "2834",
-      "main_net_lots": -4203,
-      "buy_lots": 3958,
-      "sell_lots": -8161,
+      "code": "2324",
+      "main_net_lots": 5722,
+      "buy_lots": 28913,
+      "sell_lots": -23191,
+      "n_brokers": 30
+    },
+    {
+      "code": "2887",
+      "main_net_lots": 4685,
+      "buy_lots": 59502,
+      "sell_lots": -54817,
+      "n_brokers": 30
+    },
+    {
+      "code": "2382",
+      "main_net_lots": 4468,
+      "buy_lots": 32656,
+      "sell_lots": -28188,
+      "n_brokers": 30
+    },
+    {
+      "code": "3036",
+      "main_net_lots": 3943,
+      "buy_lots": 19674,
+      "sell_lots": -15731,
+      "n_brokers": 30
+    },
+    {
+      "code": "1101",
+      "main_net_lots": 3729,
+      "buy_lots": 13140,
+      "sell_lots": -9411,
+      "n_brokers": 30
+    },
+    {
+      "code": "1402",
+      "main_net_lots": 3583,
+      "buy_lots": 26460,
+      "sell_lots": -22877,
+      "n_brokers": 30
+    },
+    {
+      "code": "3105",
+      "main_net_lots": 3421,
+      "buy_lots": 11150,
+      "sell_lots": -7729,
+      "n_brokers": 30
+    },
+    {
+      "code": "2609",
+      "main_net_lots": 3318,
+      "buy_lots": 6493,
+      "sell_lots": -3175,
+      "n_brokers": 30
+    },
+    {
+      "code": "0052",
+      "main_net_lots": 2959,
+      "buy_lots": 9075,
+      "sell_lots": -6116,
+      "n_brokers": 30
+    },
+    {
+      "code": "2356",
+      "main_net_lots": 2921,
+      "buy_lots": 12427,
+      "sell_lots": -9506,
+      "n_brokers": 30
+    },
+    {
+      "code": "3260",
+      "main_net_lots": 2894,
+      "buy_lots": 7458,
+      "sell_lots": -4564,
+      "n_brokers": 30
+    },
+    {
+      "code": "2027",
+      "main_net_lots": 2891,
+      "buy_lots": 17152,
+      "sell_lots": -14261,
       "n_brokers": 30
     },
     {
       "code": "2313",
-      "main_net_lots": -4970,
-      "buy_lots": 11882,
-      "sell_lots": -16852,
+      "main_net_lots": 2702,
+      "buy_lots": 9250,
+      "sell_lots": -6548,
       "n_brokers": 30
     },
     {
-      "code": "2845",
-      "main_net_lots": -7617,
-      "buy_lots": 5189,
-      "sell_lots": -12806,
+      "code": "2330",
+      "main_net_lots": 2550,
+      "buy_lots": 20823,
+      "sell_lots": -18273,
       "n_brokers": 30
     },
     {
-      "code": "3231",
-      "main_net_lots": -7717,
-      "buy_lots": 6452,
-      "sell_lots": -14169,
+      "code": "2884",
+      "main_net_lots": 2514,
+      "buy_lots": 40789,
+      "sell_lots": -38275,
+      "n_brokers": 30
+    },
+    {
+      "code": "2885",
+      "main_net_lots": 2261,
+      "buy_lots": 20208,
+      "sell_lots": -17947,
+      "n_brokers": 30
+    },
+    {
+      "code": "3706",
+      "main_net_lots": 2134,
+      "buy_lots": 16196,
+      "sell_lots": -14062,
+      "n_brokers": 30
+    },
+    {
+      "code": "2327",
+      "main_net_lots": 1583,
+      "buy_lots": 4519,
+      "sell_lots": -2936,
+      "n_brokers": 30
+    },
+    {
+      "code": "8926",
+      "main_net_lots": 1553,
+      "buy_lots": 7462,
+      "sell_lots": -5909,
+      "n_brokers": 30
+    },
+    {
+      "code": "6285",
+      "main_net_lots": 1463,
+      "buy_lots": 13610,
+      "sell_lots": -12147,
       "n_brokers": 30
     },
     {
       "code": "3481",
-      "main_net_lots": -7895,
-      "buy_lots": 6440,
-      "sell_lots": -14335,
+      "main_net_lots": 1199,
+      "buy_lots": 18447,
+      "sell_lots": -17248,
       "n_brokers": 30
     },
     {
-      "code": "2409",
-      "main_net_lots": -13542,
-      "buy_lots": 8229,
-      "sell_lots": -21771,
+      "code": "2603",
+      "main_net_lots": 1158,
+      "buy_lots": 6028,
+      "sell_lots": -4870,
+      "n_brokers": 30
+    },
+    {
+      "code": "5876",
+      "main_net_lots": 829,
+      "buy_lots": 6039,
+      "sell_lots": -5210,
+      "n_brokers": 30
+    },
+    {
+      "code": "2379",
+      "main_net_lots": 813,
+      "buy_lots": 4447,
+      "sell_lots": -3634,
+      "n_brokers": 30
+    },
+    {
+      "code": "5871",
+      "main_net_lots": 785,
+      "buy_lots": 4787,
+      "sell_lots": -4002,
+      "n_brokers": 30
+    },
+    {
+      "code": "4938",
+      "main_net_lots": 737,
+      "buy_lots": 4089,
+      "sell_lots": -3352,
+      "n_brokers": 30
+    },
+    {
+      "code": "3711",
+      "main_net_lots": 732,
+      "buy_lots": 12926,
+      "sell_lots": -12194,
+      "n_brokers": 30
+    },
+    {
+      "code": "2882",
+      "main_net_lots": 665,
+      "buy_lots": 13870,
+      "sell_lots": -13205,
+      "n_brokers": 30
+    },
+    {
+      "code": "1229",
+      "main_net_lots": 659,
+      "buy_lots": 5264,
+      "sell_lots": -4605,
+      "n_brokers": 30
+    },
+    {
+      "code": "2454",
+      "main_net_lots": 623,
+      "buy_lots": 3061,
+      "sell_lots": -2438,
+      "n_brokers": 30
+    },
+    {
+      "code": "2345",
+      "main_net_lots": 622,
+      "buy_lots": 2224,
+      "sell_lots": -1602,
+      "n_brokers": 30
+    },
+    {
+      "code": "2412",
+      "main_net_lots": 371,
+      "buy_lots": 6414,
+      "sell_lots": -6043,
+      "n_brokers": 30
+    },
+    {
+      "code": "1314",
+      "main_net_lots": 318,
+      "buy_lots": 3169,
+      "sell_lots": -2851,
+      "n_brokers": 30
+    },
+    {
+      "code": "5347",
+      "main_net_lots": 285,
+      "buy_lots": 2373,
+      "sell_lots": -2088,
+      "n_brokers": 30
+    },
+    {
+      "code": "9904",
+      "main_net_lots": 268,
+      "buy_lots": 5366,
+      "sell_lots": -5098,
+      "n_brokers": 30
+    },
+    {
+      "code": "2851",
+      "main_net_lots": 138,
+      "buy_lots": 7286,
+      "sell_lots": -7148,
+      "n_brokers": 30
+    },
+    {
+      "code": "3006",
+      "main_net_lots": 126,
+      "buy_lots": 1276,
+      "sell_lots": -1150,
+      "n_brokers": 30
+    },
+    {
+      "code": "3034",
+      "main_net_lots": 101,
+      "buy_lots": 945,
+      "sell_lots": -844,
+      "n_brokers": 30
+    },
+    {
+      "code": "2301",
+      "main_net_lots": 100,
+      "buy_lots": 9812,
+      "sell_lots": -9712,
+      "n_brokers": 30
+    },
+    {
+      "code": "1216",
+      "main_net_lots": 86,
+      "buy_lots": 10971,
+      "sell_lots": -10885,
+      "n_brokers": 30
+    },
+    {
+      "code": "2633",
+      "main_net_lots": 83,
+      "buy_lots": 4420,
+      "sell_lots": -4337,
+      "n_brokers": 30
+    },
+    {
+      "code": "2903",
+      "main_net_lots": 79,
+      "buy_lots": 4631,
+      "sell_lots": -4552,
+      "n_brokers": 30
+    },
+    {
+      "code": "4763",
+      "main_net_lots": 21,
+      "buy_lots": 4408,
+      "sell_lots": -4387,
+      "n_brokers": 30
+    },
+    {
+      "code": "3045",
+      "main_net_lots": -76,
+      "buy_lots": 9193,
+      "sell_lots": -9269,
+      "n_brokers": 30
+    },
+    {
+      "code": "2347",
+      "main_net_lots": -248,
+      "buy_lots": 4973,
+      "sell_lots": -5221,
+      "n_brokers": 30
+    },
+    {
+      "code": "2912",
+      "main_net_lots": -259,
+      "buy_lots": 1998,
+      "sell_lots": -2257,
+      "n_brokers": 30
+    },
+    {
+      "code": "2889",
+      "main_net_lots": -262,
+      "buy_lots": 2959,
+      "sell_lots": -3221,
+      "n_brokers": 30
+    },
+    {
+      "code": "8046",
+      "main_net_lots": -281,
+      "buy_lots": 475,
+      "sell_lots": -756,
+      "n_brokers": 30
+    },
+    {
+      "code": "2855",
+      "main_net_lots": -306,
+      "buy_lots": 2113,
+      "sell_lots": -2419,
+      "n_brokers": 30
+    },
+    {
+      "code": "0055",
+      "main_net_lots": -411,
+      "buy_lots": 235,
+      "sell_lots": -646,
+      "n_brokers": 30
+    },
+    {
+      "code": "4915",
+      "main_net_lots": -416,
+      "buy_lots": 4756,
+      "sell_lots": -5172,
+      "n_brokers": 30
+    },
+    {
+      "code": "2618",
+      "main_net_lots": -435,
+      "buy_lots": 33055,
+      "sell_lots": -33490,
+      "n_brokers": 30
+    },
+    {
+      "code": "1301",
+      "main_net_lots": -675,
+      "buy_lots": 131541,
+      "sell_lots": -132216,
+      "n_brokers": 30
+    },
+    {
+      "code": "2368",
+      "main_net_lots": -735,
+      "buy_lots": 2235,
+      "sell_lots": -2970,
+      "n_brokers": 30
+    },
+    {
+      "code": "2892",
+      "main_net_lots": -833,
+      "buy_lots": 17701,
+      "sell_lots": -18534,
+      "n_brokers": 30
+    },
+    {
+      "code": "3264",
+      "main_net_lots": -902,
+      "buy_lots": 3931,
+      "sell_lots": -4833,
+      "n_brokers": 30
+    },
+    {
+      "code": "3702",
+      "main_net_lots": -953,
+      "buy_lots": 23045,
+      "sell_lots": -23998,
+      "n_brokers": 30
+    },
+    {
+      "code": "2834",
+      "main_net_lots": -978,
+      "buy_lots": 7555,
+      "sell_lots": -8533,
+      "n_brokers": 30
+    },
+    {
+      "code": "0053",
+      "main_net_lots": -1061,
+      "buy_lots": 8571,
+      "sell_lots": -9632,
+      "n_brokers": 30
+    },
+    {
+      "code": "2881",
+      "main_net_lots": -1148,
+      "buy_lots": 12132,
+      "sell_lots": -13280,
+      "n_brokers": 30
+    },
+    {
+      "code": "2105",
+      "main_net_lots": -1282,
+      "buy_lots": 30344,
+      "sell_lots": -31626,
+      "n_brokers": 30
+    },
+    {
+      "code": "6505",
+      "main_net_lots": -1472,
+      "buy_lots": 28777,
+      "sell_lots": -30249,
+      "n_brokers": 30
+    },
+    {
+      "code": "2845",
+      "main_net_lots": -1704,
+      "buy_lots": 15219,
+      "sell_lots": -16923,
+      "n_brokers": 30
+    },
+    {
+      "code": "2449",
+      "main_net_lots": -1995,
+      "buy_lots": 38005,
+      "sell_lots": -40000,
+      "n_brokers": 30
+    },
+    {
+      "code": "2610",
+      "main_net_lots": -2743,
+      "buy_lots": 9146,
+      "sell_lots": -11889,
+      "n_brokers": 30
+    },
+    {
+      "code": "2801",
+      "main_net_lots": -3073,
+      "buy_lots": 9725,
+      "sell_lots": -12798,
+      "n_brokers": 30
+    },
+    {
+      "code": "3037",
+      "main_net_lots": -4313,
+      "buy_lots": 8997,
+      "sell_lots": -13310,
+      "n_brokers": 30
+    },
+    {
+      "code": "3189",
+      "main_net_lots": -4628,
+      "buy_lots": 6502,
+      "sell_lots": -11130,
+      "n_brokers": 30
+    },
+    {
+      "code": "2890",
+      "main_net_lots": -5143,
+      "buy_lots": 45289,
+      "sell_lots": -50432,
+      "n_brokers": 30
+    },
+    {
+      "code": "2886",
+      "main_net_lots": -7134,
+      "buy_lots": 101725,
+      "sell_lots": -108859,
+      "n_brokers": 30
+    },
+    {
+      "code": "2880",
+      "main_net_lots": -7719,
+      "buy_lots": 141328,
+      "sell_lots": -149047,
+      "n_brokers": 30
+    },
+    {
+      "code": "0056",
+      "main_net_lots": -10719,
+      "buy_lots": 5839,
+      "sell_lots": -16558,
+      "n_brokers": 30
+    },
+    {
+      "code": "1303",
+      "main_net_lots": -14477,
+      "buy_lots": 20812,
+      "sell_lots": -35289,
+      "n_brokers": 30
+    },
+    {
+      "code": "2344",
+      "main_net_lots": -27850,
+      "buy_lots": 7045,
+      "sell_lots": -34895,
       "n_brokers": 30
     },
     {
       "code": "2891",
-      "main_net_lots": -20608,
-      "buy_lots": 61715,
-      "sell_lots": -82323,
+      "main_net_lots": -31677,
+      "buy_lots": 175742,
+      "sell_lots": -207419,
+      "n_brokers": 30
+    },
+    {
+      "code": "1802",
+      "main_net_lots": -44448,
+      "buy_lots": 10305,
+      "sell_lots": -54753,
       "n_brokers": 30
     }
   ]
