@@ -1400,16 +1400,6 @@
     "date": "2026-12-22"
   },
   {
-    "code": "7856",
-    "name": "漢測",
-    "market": "TPEX",
-    "net_shares": -6000,
-    "net_lots": -6,
-    "pct_cap": -0.0182,
-    "change": -0.0182,
-    "date": "2026-12-22"
-  },
-  {
     "code": "3708",
     "name": "上緯控股",
     "market": "TWSE",
@@ -1417,6 +1407,16 @@
     "net_lots": -6,
     "pct_cap": -0.0067,
     "change": -0.0067,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "7856",
+    "name": "漢測",
+    "market": "TPEX",
+    "net_shares": -6000,
+    "net_lots": -6,
+    "pct_cap": -0.0182,
+    "change": -0.0182,
     "date": "2026-12-22"
   },
   {
@@ -1470,16 +1470,6 @@
     "date": "2026-12-22"
   },
   {
-    "code": "2439",
-    "name": "美律",
-    "market": "TWSE",
-    "net_shares": -2000,
-    "net_lots": -2,
-    "pct_cap": -0.0008,
-    "change": -0.0008,
-    "date": "2026-12-22"
-  },
-  {
     "code": "2495",
     "name": "普安",
     "market": "TWSE",
@@ -1487,6 +1477,16 @@
     "net_lots": -2,
     "pct_cap": -0.0007,
     "change": -0.0007,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "2439",
+    "name": "美律",
+    "market": "TWSE",
+    "net_shares": -2000,
+    "net_lots": -2,
+    "pct_cap": -0.0008,
+    "change": -0.0008,
     "date": "2026-12-22"
   },
   {
@@ -1510,6 +1510,56 @@
     "date": "2026-12-22"
   },
   {
+    "code": "5222",
+    "name": "全訊",
+    "market": "TWSE",
+    "net_shares": -1000,
+    "net_lots": -1,
+    "pct_cap": -0.001,
+    "change": -0.001,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "6188",
+    "name": "廣明",
+    "market": "TPEX",
+    "net_shares": -1000,
+    "net_lots": -1,
+    "pct_cap": -0.0004,
+    "change": -0.0004,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "6873",
+    "name": "泓德能源",
+    "market": "TWSE",
+    "net_shares": -1000,
+    "net_lots": -1,
+    "pct_cap": -0.0007,
+    "change": -0.0007,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "6284",
+    "name": "佳邦",
+    "market": "TPEX",
+    "net_shares": -1000,
+    "net_lots": -1,
+    "pct_cap": -0.0007,
+    "change": -0.0007,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "2480",
+    "name": "敦陽科",
+    "market": "TWSE",
+    "net_shares": -1000,
+    "net_lots": -1,
+    "pct_cap": -0.0009,
+    "change": -0.0009,
+    "date": "2026-12-22"
+  },
+  {
     "code": "00741B",
     "name": "富邦全球非投等債",
     "market": "TPEX",
@@ -1527,56 +1577,6 @@
     "net_lots": -1,
     "pct_cap": -0.0003,
     "change": -0.0003,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "2480",
-    "name": "敦陽科",
-    "market": "TWSE",
-    "net_shares": -1000,
-    "net_lots": -1,
-    "pct_cap": -0.0009,
-    "change": -0.0009,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "6188",
-    "name": "廣明",
-    "market": "TPEX",
-    "net_shares": -1000,
-    "net_lots": -1,
-    "pct_cap": -0.0004,
-    "change": -0.0004,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "6284",
-    "name": "佳邦",
-    "market": "TPEX",
-    "net_shares": -1000,
-    "net_lots": -1,
-    "pct_cap": -0.0007,
-    "change": -0.0007,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "5222",
-    "name": "全訊",
-    "market": "TWSE",
-    "net_shares": -1000,
-    "net_lots": -1,
-    "pct_cap": -0.001,
-    "change": -0.001,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "6873",
-    "name": "泓德能源",
-    "market": "TWSE",
-    "net_shares": -1000,
-    "net_lots": -1,
-    "pct_cap": -0.0007,
-    "change": -0.0007,
     "date": "2026-12-22"
   },
   {
@@ -1750,13 +1750,13 @@
     "date": "2026-12-22"
   },
   {
-    "code": "3718",
-    "name": "中光電投控",
-    "market": "TPEX",
+    "code": "2493",
+    "name": "揚博",
+    "market": "TWSE",
     "net_shares": 1000,
     "net_lots": 1,
-    "pct_cap": 0.0003,
-    "change": 0.0003,
+    "pct_cap": 0.0008,
+    "change": 0.0008,
     "date": "2026-12-22"
   },
   {
@@ -1767,86 +1767,6 @@
     "net_lots": 1,
     "pct_cap": 0.0006,
     "change": 0.0006,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "4772",
-    "name": "台特化",
-    "market": "TPEX",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.0007,
-    "change": 0.0007,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "3022",
-    "name": "威強電",
-    "market": "TWSE",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.0006,
-    "change": 0.0006,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "3062",
-    "name": "建漢",
-    "market": "TWSE",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.0003,
-    "change": 0.0003,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "2486",
-    "name": "一詮",
-    "market": "TWSE",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.0004,
-    "change": 0.0004,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "5285",
-    "name": "界霖",
-    "market": "TWSE",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.001,
-    "change": 0.001,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "5471",
-    "name": "松翰",
-    "market": "TWSE",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.0006,
-    "change": 0.0006,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "4942",
-    "name": "嘉彰",
-    "market": "TWSE",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.0007,
-    "change": 0.0007,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "6115",
-    "name": "鎰勝",
-    "market": "TWSE",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.0005,
-    "change": 0.0005,
     "date": "2026-12-22"
   },
   {
@@ -1880,18 +1800,8 @@
     "date": "2026-12-22"
   },
   {
-    "code": "5515",
-    "name": "建國",
-    "market": "TWSE",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.0005,
-    "change": 0.0005,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "6189",
-    "name": "豐藝",
+    "code": "2373",
+    "name": "震旦行",
     "market": "TWSE",
     "net_shares": 1000,
     "net_lots": 1,
@@ -1910,8 +1820,8 @@
     "date": "2026-12-22"
   },
   {
-    "code": "2373",
-    "name": "震旦行",
+    "code": "2486",
+    "name": "一詮",
     "market": "TWSE",
     "net_shares": 1000,
     "net_lots": 1,
@@ -1920,8 +1830,18 @@
     "date": "2026-12-22"
   },
   {
-    "code": "8163",
-    "name": "達方",
+    "code": "5285",
+    "name": "界霖",
+    "market": "TWSE",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.001,
+    "change": 0.001,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "6189",
+    "name": "豐藝",
     "market": "TWSE",
     "net_shares": 1000,
     "net_lots": 1,
@@ -1930,38 +1850,8 @@
     "date": "2026-12-22"
   },
   {
-    "code": "8932",
-    "name": "智通*",
-    "market": "TPEX",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.0002,
-    "change": 0.0002,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "2493",
-    "name": "揚博",
-    "market": "TWSE",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.0008,
-    "change": 0.0008,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "8114",
-    "name": "振樺電",
-    "market": "TWSE",
-    "net_shares": 1000,
-    "net_lots": 1,
-    "pct_cap": 0.0013,
-    "change": 0.0013,
-    "date": "2026-12-22"
-  },
-  {
-    "code": "3003",
-    "name": "健和興",
+    "code": "5471",
+    "name": "松翰",
     "market": "TWSE",
     "net_shares": 1000,
     "net_lots": 1,
@@ -1970,13 +1860,53 @@
     "date": "2026-12-22"
   },
   {
-    "code": "3455",
-    "name": "由田",
+    "code": "5515",
+    "name": "建國",
+    "market": "TWSE",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.0005,
+    "change": 0.0005,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "6115",
+    "name": "鎰勝",
+    "market": "TWSE",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.0005,
+    "change": 0.0005,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "4942",
+    "name": "嘉彰",
+    "market": "TWSE",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.0007,
+    "change": 0.0007,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "4772",
+    "name": "台特化",
     "market": "TPEX",
     "net_shares": 1000,
     "net_lots": 1,
-    "pct_cap": 0.0017,
-    "change": 0.0017,
+    "pct_cap": 0.0007,
+    "change": 0.0007,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "3718",
+    "name": "中光電投控",
+    "market": "TPEX",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.0003,
+    "change": 0.0003,
     "date": "2026-12-22"
   },
   {
@@ -1990,6 +1920,16 @@
     "date": "2026-12-22"
   },
   {
+    "code": "8163",
+    "name": "達方",
+    "market": "TWSE",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.0004,
+    "change": 0.0004,
+    "date": "2026-12-22"
+  },
+  {
     "code": "3048",
     "name": "益登",
     "market": "TWSE",
@@ -1997,6 +1937,66 @@
     "net_lots": 1,
     "pct_cap": 0.0004,
     "change": 0.0004,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "3062",
+    "name": "建漢",
+    "market": "TWSE",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.0003,
+    "change": 0.0003,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "8114",
+    "name": "振樺電",
+    "market": "TWSE",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.0013,
+    "change": 0.0013,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "8932",
+    "name": "智通*",
+    "market": "TPEX",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.0002,
+    "change": 0.0002,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "3455",
+    "name": "由田",
+    "market": "TPEX",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.0017,
+    "change": 0.0017,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "3003",
+    "name": "健和興",
+    "market": "TWSE",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.0006,
+    "change": 0.0006,
+    "date": "2026-12-22"
+  },
+  {
+    "code": "3022",
+    "name": "威強電",
+    "market": "TWSE",
+    "net_shares": 1000,
+    "net_lots": 1,
+    "pct_cap": 0.0006,
+    "change": 0.0006,
     "date": "2026-12-22"
   }
 ]
