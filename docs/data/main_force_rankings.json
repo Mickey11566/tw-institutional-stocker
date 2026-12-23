@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23T10:20:03.679487",
+  "updated": "2026-12-23T17:17:10.665115",
   "date": "2026-12-23",
-  "coverage": 313,
+  "coverage": 314,
   "note": "主力=每日前15大買超+前15大賣超分點合計(張)；僅涵蓋爬取清單(熱門股+法人榜活躍股)",
   "windows": {
     "3": [
@@ -858,6 +858,14 @@
         "name": "鴻海",
         "market": "TWSE",
         "net_lots": -628,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
+        "code": "5871",
+        "name": "中租-KY",
+        "market": "TWSE",
+        "net_lots": -669,
         "n_brokers": 30,
         "days": 1
       },
@@ -2276,6 +2284,14 @@
         "name": "鴻海",
         "market": "TWSE",
         "net_lots": -628,
+        "n_brokers": 30,
+        "days": 1
+      },
+      {
+        "code": "5871",
+        "name": "中租-KY",
+        "market": "TWSE",
+        "net_lots": -669,
         "n_brokers": 30,
         "days": 1
       },
@@ -3744,6 +3760,14 @@
         "net_lots": -642,
         "n_brokers": 80,
         "days": 5
+      },
+      {
+        "code": "5871",
+        "name": "中租-KY",
+        "market": "TWSE",
+        "net_lots": -669,
+        "n_brokers": 30,
+        "days": 1
       },
       {
         "code": "2481",
@@ -6010,6 +6034,14 @@
         "net_lots": -647,
         "n_brokers": 52,
         "days": 2
+      },
+      {
+        "code": "5871",
+        "name": "中租-KY",
+        "market": "TWSE",
+        "net_lots": -669,
+        "n_brokers": 30,
+        "days": 1
       },
       {
         "code": "6182",
