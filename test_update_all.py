@@ -54,6 +54,18 @@ class FinalDataTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 u.fetch_twse_t86(date(2026, 12, 24))
 
+    def test_外資持股_數字跑到隔壁欄的不存_太多就當作沒抓到(self):
+        def fetch(n_bad):
+            rows = [(c, "1,000", "250", "25.00") for c in range(1101, 1201 - n_bad)] + [(c, "750", "1,000", "250") for c in range(1201 - n_bad, 1201)]
+            text = '"115年12月24日 外資及陸資投資持股統計"\n"證券代號","證券名稱","發行股數","全體外資及陸資持有股數","全體外資及陸資持股比率",\n'
+            text += "".join(f'"{c}","名","{a}","{b}","{r}",\n' for c, a, b, r in rows)
+            with mock.patch.object(u.SESSION, "get", return_value=mock.Mock(content=text.encode("cp950"))):
+                return u.fetch_twse_mi_qfiis(date(2026, 12, 24))
+
+        self.assertEqual([len(fetch(0)), len(fetch(5))], [100, 95])
+        with self.assertRaisesRegex(ValueError, "6 列數字對不上"):
+            fetch(6)
+
     def test_有最終版之後又拿到初版_當作沒抓到(self):
         head = '"115年12月24日 三大法人買賣超日報"\n"證券代號","證券名稱","外陸資買賣超股數(不含外資自營商)","外資自營商買賣超股數","投信買賣超股數","自營商買賣超股數","三大法人買賣超股數",\n'
         body = "".join(f'"{c}","名","1","0","0","0","1",\n' for c in range(1101, 2201))

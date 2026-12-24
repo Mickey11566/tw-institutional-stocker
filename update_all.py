@@ -468,6 +468,18 @@ def _fetch_twse_t86_once(trade_date: date):
     return out[FLOW_COLUMNS], n_bad
 
 
+def drop_shifted_rows(df: pd.DataFrame, trade_date: date) -> pd.DataFrame:
+    """證交所忙的時候，有些列的數字會跑到隔壁欄。持有股數 ÷ 發行股數要等於官方寫的比率，對不上的不存。"""
+    gap = (df["foreign_shares"] / df["total_shares"] * 100 - df["foreign_ratio"]).abs()
+    good = gap <= 0.02  # 正常只有四捨五入的 0.01
+    n_bad = int((~good).sum())
+    if n_bad > 0.05 * len(df):
+        raise ValueError(f"{trade_date} 的外資持股有 {n_bad} 列數字對不上（共 {len(df)} 列）")
+    if n_bad:
+        print(f"[WARN] {trade_date} 的外資持股有 {n_bad} 列數字對不上，這幾檔先用前一次的比率估")
+    return df[good]
+
+
 # ---------- TWSE: MI_QFIIS (foreign holdings) ----------
 
 def fetch_twse_mi_qfiis(trade_date: date) -> pd.DataFrame:
@@ -522,7 +534,7 @@ def fetch_twse_mi_qfiis(trade_date: date) -> pd.DataFrame:
     out["date"] = trade_date
     out["market"] = "TWSE"
 
-    return out[FOREIGN_COLUMNS]
+    return drop_shifted_rows(out, trade_date)[FOREIGN_COLUMNS]
 
 
 # ---------- TPEX helpers ----------
@@ -683,7 +695,7 @@ def fetch_tpex_qfii(trade_date: date) -> pd.DataFrame:
     out["date"] = trade_date
     out["market"] = "TPEX"
 
-    return out[FOREIGN_COLUMNS]
+    return drop_shifted_rows(out, trade_date)[FOREIGN_COLUMNS]
 
 
 # ---------- history append helpers ----------
