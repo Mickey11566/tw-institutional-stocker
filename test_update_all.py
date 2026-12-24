@@ -5,6 +5,7 @@ import os
 import tempfile
 import unittest
 from datetime import date
+from unittest import mock
 
 import pandas as pd
 
@@ -31,6 +32,24 @@ class FinalDataTest(unittest.TestCase):
 
     def test_從說明分辨初版和最終版(self):
         self.assertEqual([u.is_final_t86(t) for t in (FINAL, EARLY, "沒有說明")], [True, False, False])
+
+    def test_報表上的日期不對就不能用(self):
+        d = date(2026, 12, 24)
+        for right in ('"115年12月24日 三大法人買賣超日報"', "115/12/24", "1151224", 1151224):
+            u.check_report_date(right, d)
+        for wrong in ('"114年12月18日 三大法人買賣超日報"', "115/12/23", "", None):
+            with self.assertRaises(ValueError):
+                u.check_report_date(wrong, d)
+
+    def test_證交所回了別天的報表_當作沒抓到(self):
+        head = '"證券代號","證券名稱","外陸資買賣超股數(不含外資自營商)","外資自營商買賣超股數","投信買賣超股數","自營商買賣超股數","三大法人買賣超股數",\n'
+        body = "".join(f'"{c}","名","1","0","0","0","1",\n' for c in range(1101, 2201))
+        reply = lambda title: mock.Mock(content=(f'"{title} 三大法人買賣超日報"\n' + head + body).encode("cp950"))
+        with mock.patch.object(u.SESSION, "get", return_value=reply("115年12月24日")):
+            self.assertEqual(len(u.fetch_twse_t86(date(2026, 12, 24))), 1100)
+        with mock.patch.object(u.SESSION, "get", return_value=reply("114年12月18日")), mock.patch.object(u.time, "sleep"):
+            with self.assertRaises(ValueError):
+                u.fetch_twse_t86(date(2026, 12, 24))
 
     def test_百分號不會變成0(self):
         self.assertEqual(u.numeric_series(pd.Series(["87.79%", "1,234", "--"]), to_float=True).tolist(), [87.79, 1234.0, 0.0])

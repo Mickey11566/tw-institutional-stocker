@@ -10,6 +10,7 @@
 """
 import json
 import os
+import re
 import csv
 import time
 from io import StringIO
@@ -301,6 +302,17 @@ def calc_fetch_dates(
     return sorted(forward_dates | missing_dates | recheck_dates)
 
 
+def check_report_date(reported: str, trade_date: date) -> None:
+    """報表上寫的日期要是我們要的那天，不然就當作抓取失敗（外面會重試，或保留原本的）。
+
+    證交所忙的時候會回「別天的報表」：2026-05-14、18、20 曾經存到同一份。
+    reported 可以是標題（115年12月24日…）、115/12/24 或 1151224。
+    """
+    digits = "".join(re.findall(r"\d+", str(reported).split("日")[0]))
+    if digits != f"{trade_date.year - 1911}{trade_date:%m%d}":
+        raise ValueError(f"要的是 {trade_date}，拿到的報表寫 {str(reported).strip()[:30]}")
+
+
 # ---------- TWSE: T86 (daily flows) ----------
 
 # 抓到的 T86 是不是最終版：日期 → True / False
@@ -367,6 +379,7 @@ def _fetch_twse_t86_once(trade_date: date):
 
     if df.empty or len(df.columns) == 0:
         return empty_flows_df(), 0
+    check_report_date(csv_text.splitlines()[0], trade_date)
 
     code_col = find_col_any(df, ["證券代號"])
     name_col = find_col_any(df, ["證券名稱"])
@@ -468,6 +481,7 @@ def fetch_twse_mi_qfiis(trade_date: date) -> pd.DataFrame:
 
     if df.empty or len(df.columns) == 0:
         return empty_foreign_df()
+    check_report_date(csv_text.splitlines()[0], trade_date)
 
     code_col = find_col_any(df, ["證券代號"])
     name_col = find_col_any(df, ["證券名稱"])
@@ -552,9 +566,8 @@ def fetch_tpex_flows(trade_date: date) -> pd.DataFrame:
     if isinstance(payload.get("tables"), list) and payload["tables"]:
         rows = payload["tables"][0].get("data") or []
     if not rows:
-        rows = payload.get("aaData") or []
-    if not rows:
         return empty_flows_df()
+    check_report_date(payload["tables"][0].get("date"), trade_date)
 
     records = []
     dropped = 0
@@ -645,6 +658,7 @@ def fetch_tpex_qfii(trade_date: date) -> pd.DataFrame:
     # 還沒公布的日子會回傳一兩列空殼，存起來會被當成已經有資料（正常約 900 列）
     if len(out) < 600:
         return empty_foreign_df()
+    check_report_date(df[find_col_any(df, ["資料日期"])].iloc[0], trade_date)
 
     out["total_shares"] = numeric_series(df.loc[mask, shares_col])
     out["foreign_shares"] = numeric_series(df.loc[mask, foreign_shares_col])
@@ -728,7 +742,7 @@ def fill_unpublished_foreign(merged: pd.DataFrame) -> pd.DataFrame:
 
     merged["total_shares"] = merged["total_shares"].groupby(codes).ffill()
     estimate = ratio.groupby(codes).ffill() + since / merged["total_shares"].where(merged["total_shares"] > 0) * 100
-    merged["foreign_ratio"] = ratio.fillna(estimate.clip(0, 100))
+    merged["foreign_ratio"] = ratio.fillna(estimate.clip(0, 100).astype("float64"))
     return merged
 
 
