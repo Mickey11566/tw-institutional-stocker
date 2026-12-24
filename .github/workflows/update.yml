@@ -3,7 +3,8 @@ name: Update TW Institutional Data
 on:
   schedule:
     # 每個交易日（週一～週五）台北時間 18:00 執行，抓到的是初版：
-    #   法人買賣超 16:00 前先公布初版（不含鉅額、投信綜合帳戶），約 19:30 更新成最終版；外資持股 20:00 才公布。
+    #   法人買賣超 16:00 前先公布初版（不含鉅額、投信綜合帳戶），約 19:30～19:45 更新成最終版；
+    #   外資持股官方寫 20:00，實際可能更晚（2026-12-24 到 20:30 還沒有）。
     #   時間表：https://www.twse.com.tw/zh/report-index.html
     - cron: "0 10 * * 1-5"  # 10:00 UTC = 18:00 Taipei, Mon-Fri
     # 22:00 Taipei 補跑，這時都是最終版。準時的那次由 TWSE 的 twse-scheduler 在 20:10 觸發（final=true）
@@ -11,7 +12,7 @@ on:
   workflow_dispatch:
     inputs:
       final:
-        description: "晚上補抓最終版用：true＝只更新法人資料、不重抓券商分點；抓到的還是初版就失敗，讓排程再試"
+        description: "晚上補抓最終版用：true＝只更新法人資料、不重抓券商分點；會等外資持股公布後再更新一次"
         required: false
         default: "false"
 
@@ -66,25 +67,22 @@ jobs:
           python analyze_broker_stats.py
 
       - name: Commit and push changes
+        run: bash save.sh
+
+      # 買賣超的最終版先存好，網站就能先用；再等外資持股公布，公布了就更新一次
+      - name: Wait for foreign holdings
+        id: wait
+        if: inputs.final == 'true'
+        run: python wait_for_foreign.py | tail -1 >> "$GITHUB_OUTPUT"
+
+      - name: Update again with foreign holdings
+        if: steps.wait.outputs.again == 'true'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          MODE=$(python what_to_save.py)  # 抓到的比已經存的舊會失敗，不會存
-          git add data docs/data
-          if [ "$MODE" = light ]; then
-            git restore --staged --worktree -- docs/data/timeseries data/twse_flows.csv data/tpex_flows.csv data/twse_foreign.csv data/tpex_foreign.csv
-          fi
+          python update_all.py
+          python build_stock_three_inst_latest.py
+          bash save.sh
 
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: update data ($(date -u '+%Y-%m-%d'))"
-            # 一般 commit + push（不再 --amend / --force，避免被分支保護擋下導致資料不更新）
-            git pull --rebase --autostash origin main || true
-            git push origin HEAD:main
-          else
-            echo "No changes to commit."
-          fi
-
-      # 已經抓到的先存好，再檢查；失敗的話排程會再試一次
+      # 等太久還是沒公布就讓這次失敗，排程會再試一次
       - name: Check final version
         if: inputs.final == 'true'
         run: |

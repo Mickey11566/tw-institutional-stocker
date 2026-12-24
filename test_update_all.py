@@ -26,6 +26,9 @@ class FinalDataTest(unittest.TestCase):
         self.dir = tempfile.TemporaryDirectory()
         self.path = os.path.join(self.dir.name, "file")
         u.T86_IS_FINAL.clear()
+        patch = mock.patch.object(u, "META_PATH", os.path.join(self.dir.name, "meta.json"))  # 不要讀到真的 meta.json
+        patch.start()
+        self.addCleanup(patch.stop)
 
     def tearDown(self):
         self.dir.cleanup()
@@ -50,6 +53,26 @@ class FinalDataTest(unittest.TestCase):
         with mock.patch.object(u.SESSION, "get", return_value=reply("114年12月18日")), mock.patch.object(u.time, "sleep"):
             with self.assertRaises(ValueError):
                 u.fetch_twse_t86(date(2026, 12, 24))
+
+    def test_有最終版之後又拿到初版_當作沒抓到(self):
+        head = '"115年12月24日 三大法人買賣超日報"\n"證券代號","證券名稱","外陸資買賣超股數(不含外資自營商)","外資自營商買賣超股數","投信買賣超股數","自營商買賣超股數","三大法人買賣超股數",\n'
+        body = "".join(f'"{c}","名","1","0","0","0","1",\n' for c in range(1101, 2201))
+        with open(u.META_PATH, "w", encoding="utf-8") as f:
+            json.dump({"date": "2026-12-24", "flows_final": True}, f)
+        fetch = lambda note: mock.patch.object(u.SESSION, "get", return_value=mock.Mock(content=(head + body + note).encode("cp950")))
+        with fetch(EARLY), mock.patch.object(u.time, "sleep"), self.assertRaises(ValueError):
+            u.fetch_twse_t86(date(2026, 12, 24))
+        with fetch(FINAL):
+            self.assertEqual(len(u.fetch_twse_t86(date(2026, 12, 24))), 1100)
+
+    def test_有最終版的日子不能換回初版(self):
+        with open(self.path, "w", encoding="utf-8") as f:
+            json.dump({"date": "2026-12-24", "flows_final": True}, f)
+        self.assertEqual([u.must_be_final(date(2026, 12, d), self.path) for d in (23, 24, 25)], [True, True, False])
+        with open(self.path, "w", encoding="utf-8") as f:
+            json.dump({"date": "2026-12-24", "flows_final": False}, f)
+        self.assertEqual([u.must_be_final(date(2026, 12, d), self.path) for d in (23, 24)], [True, False])
+        self.assertFalse(u.must_be_final(date(2026, 12, 23), self.path + "不存在"))
 
     def test_百分號不會變成0(self):
         self.assertEqual(u.numeric_series(pd.Series(["87.79%", "1,234", "--"]), to_float=True).tolist(), [87.79, 1234.0, 0.0])

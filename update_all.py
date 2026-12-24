@@ -326,6 +326,20 @@ def is_final_t86(csv_text: str) -> bool:
     return "鉅額" in included
 
 
+def must_be_final(trade_date: date, path: str = None) -> bool:
+    """這天已經有最終版了，不能再換回初版。
+
+    證交所換版的時候會新舊交錯：2026-12-24 19:45 拿到最終版，19:50 又拿到初版。
+    """
+    path = path or META_PATH
+    if not os.path.exists(path):
+        return False
+    with open(path, encoding="utf-8") as f:
+        meta = json.load(f)
+    day = trade_date.isoformat()
+    return day < meta["date"] or (day == meta["date"] and bool(meta.get("flows_final")))
+
+
 def fetch_twse_t86(trade_date: date, max_attempts: int = 3) -> pd.DataFrame:
     """三大法人買賣超統計資訊 (T86) for TWSE，含「回應損壞自動重試」。
 
@@ -433,7 +447,10 @@ def _fetch_twse_t86_once(trade_date: date):
         print(f"[WARN] TWSE T86 {trade_date}: only {len(out)} rows (<1000), "
               f"discarding partial snapshot")
         return empty_flows_df(), 0
-    T86_IS_FINAL[trade_date] = is_final_t86(csv_text)
+    is_final = is_final_t86(csv_text)
+    if not is_final and must_be_final(trade_date):
+        raise ValueError(f"{trade_date} 已經有最終版，這次拿到的是初版，不用")
+    T86_IS_FINAL[trade_date] = is_final
 
     # 逐列驗證：外資 + 投信 + 自營商 == 官方「三大法人買賣超股數」。
     # 雙重目的：(1) 防欄位飄移（2026-07 前 dealer 曾因子字串比對抓成
