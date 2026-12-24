@@ -298,14 +298,14 @@
     "code": "2838A",
     "name": "聯邦銀甲特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.11,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "dealer_ratio": -0.015,
+    "three_inst_ratio": 0.095,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -10000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.095
   },
   {
     "date": "2026-04-07",
@@ -585,7 +585,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.19
+    "three_inst_ratio_change_20": 0.095
   },
   {
     "date": "2026-11-20",

@@ -1320,14 +1320,14 @@
     "code": "00673R",
     "name": "期元大S&P原油反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 25.775364542941205,
-    "three_inst_ratio": 25.775364542941205,
+    "three_inst_ratio": 25.785364542941206,
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 4483332,
-    "three_inst_ratio_change_20": -186.41391885964663
+    "three_inst_ratio_change_20": -186.4039188596466
   },
   {
     "date": "2026-02-04",
@@ -1607,7 +1607,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 177979,
-    "three_inst_ratio_change_20": -35.11176826685703
+    "three_inst_ratio_change_20": -35.12176826685703
   },
   {
     "date": "2026-03-16",
@@ -1810,14 +1810,14 @@
     "code": "00673R",
     "name": "期元大S&P原油反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.19,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "dealer_ratio": -12.681890232413984,
+    "three_inst_ratio": -12.491890232413985,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -59000,
-    "three_inst_ratio_change_20": 3.406008737080168
+    "three_inst_ratio_change_20": -9.085881495333817
   },
   {
     "date": "2026-04-07",
@@ -2078,12 +2078,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "dealer_ratio": -51.26648804191307,
+    "three_inst_ratio": -51.26648804191307,
     "foreign_net": -1934000,
     "trust_net": 0,
     "dealer_net": -22051591,
-    "three_inst_ratio_change_20": 12.468247737014476
+    "three_inst_ratio_change_20": -38.7982403048986
   },
   {
     "date": "2026-05-04",
@@ -2097,7 +2097,7 @@
     "foreign_net": 1806000,
     "trust_net": 0,
     "dealer_net": 5533544,
-    "three_inst_ratio_change_20": -50.18481074452041
+    "three_inst_ratio_change_20": -37.692920512106426
   },
   {
     "date": "2026-05-05",
@@ -2363,7 +2363,7 @@
     "foreign_net": 54000,
     "trust_net": 0,
     "dealer_net": 24095601,
-    "three_inst_ratio_change_20": -58.61650642307735
+    "three_inst_ratio_change_20": -7.350018381164276
   },
   {
     "date": "2026-06-01",
@@ -2566,14 +2566,14 @@
     "code": "00673R",
     "name": "期元大S&P原油反1",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 1.7379734231328192,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "dealer_ratio": -50.265486006713125,
+    "three_inst_ratio": -48.527512583580304,
     "foreign_net": 2050000,
     "trust_net": 0,
     "dealer_net": 11618323,
-    "three_inst_ratio_change_20": 62.0878746847785
+    "three_inst_ratio_change_20": 13.560362101198194
   },
   {
     "date": "2026-06-22",
@@ -2853,7 +2853,7 @@
     "foreign_net": -1671000,
     "trust_net": 0,
     "dealer_net": -4202634,
-    "three_inst_ratio_change_20": -37.555350923989806
+    "three_inst_ratio_change_20": 10.972161659590498
   },
   {
     "date": "2026-07-21",

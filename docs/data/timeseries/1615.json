@@ -1866,14 +1866,14 @@
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "foreign_ratio": 1.0,
+    "trust_ratio": -0.00854250165594869,
+    "dealer_ratio": 0.030406221072763088,
+    "three_inst_ratio": 1.0218637194168143,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 11000,
-    "three_inst_ratio_change_20": -1.1130171453804933
+    "three_inst_ratio_change_20": -0.09115342596367904
   },
   {
     "date": "2026-04-07",
@@ -2132,14 +2132,14 @@
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "foreign_ratio": 1.099821202491144,
+    "trust_ratio": -0.00854250165594869,
+    "dealer_ratio": 0.030431645184834363,
+    "three_inst_ratio": 1.1217103460200297,
     "foreign_net": -20018,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -1.0162704147611337
+    "three_inst_ratio_change_20": 0.10543993125889606
   },
   {
     "date": "2026-05-04",
@@ -2153,7 +2153,7 @@
     "foreign_net": 42000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 1.1508721790460346
+    "three_inst_ratio_change_20": 0.12900845962922025
   },
   {
     "date": "2026-05-05",
@@ -2419,7 +2419,7 @@
     "foreign_net": 100161,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 1.004261909907503
+    "three_inst_ratio_change_20": -0.11744843611252676
   },
   {
     "date": "2026-06-01",
@@ -2622,14 +2622,14 @@
     "code": "1615",
     "name": "大山",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "foreign_ratio": 1.0342578420495716,
+    "trust_ratio": -0.00854250165594869,
+    "dealer_ratio": 0.022295929322026085,
+    "three_inst_ratio": 1.0480112697156492,
     "foreign_net": 28040,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.9739230724945876
+    "three_inst_ratio_change_20": 0.07408819722106152
   },
   {
     "date": "2026-06-22",
@@ -2909,7 +2909,7 @@
     "foreign_net": -42673,
     "trust_net": 5000,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": 1.0898556668072892
+    "three_inst_ratio_change_20": 0.04184439709164001
   },
   {
     "date": "2026-07-21",

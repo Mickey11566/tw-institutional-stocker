@@ -32,10 +32,10 @@
     "code": "7760",
     "name": "享溫馨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "three_inst_ratio": 0.01,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -48,8 +48,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "dealer_ratio": -0.01665455426356589,
+    "three_inst_ratio": -0.01665455426356589,
     "foreign_net": -10000,
     "trust_net": 0,
     "dealer_net": -11000,
@@ -319,7 +319,7 @@
     "foreign_net": 54000,
     "trust_net": 0,
     "dealer_net": -42000,
-    "three_inst_ratio_change_20": -0.7689250242248062
+    "three_inst_ratio_change_20": -0.7789250242248063
   },
   {
     "date": "2026-06-02",
@@ -333,7 +333,7 @@
     "foreign_net": 29000,
     "trust_net": 0,
     "dealer_net": -25000,
-    "three_inst_ratio_change_20": -0.7667762839147287
+    "three_inst_ratio_change_20": -0.7501217296511629
   },
   {
     "date": "2026-06-03",
@@ -508,14 +508,14 @@
     "code": "7760",
     "name": "享溫馨",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.548781492248062,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "dealer_ratio": -1.4016624273255813,
+    "three_inst_ratio": -0.8528809350775193,
     "foreign_net": 5800,
     "trust_net": 0,
     "dealer_net": -26000,
-    "three_inst_ratio_change_20": 0.30031310562015506
+    "three_inst_ratio_change_20": -0.5525678294573642
   },
   {
     "date": "2026-06-22",
@@ -795,7 +795,7 @@
     "foreign_net": 10030,
     "trust_net": 0,
     "dealer_net": 9000,
-    "three_inst_ratio_change_20": -1.0847898498062016
+    "three_inst_ratio_change_20": -0.23190891472868236
   },
   {
     "date": "2026-07-21",

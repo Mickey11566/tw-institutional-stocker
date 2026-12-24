@@ -214,10 +214,10 @@
     "code": "2881A",
     "name": "富邦特",
     "market": "TWSE",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "dealer_ratio": -0.045,
+    "three_inst_ratio": -0.034999999999999996,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -90000,
@@ -501,7 +501,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.08583333333333333
+    "three_inst_ratio_change_20": -0.050833333333333335
   },
   {
     "date": "2026-09-14",

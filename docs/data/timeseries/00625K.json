@@ -370,12 +370,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "dealer_ratio": -3.303303303303303,
+    "three_inst_ratio": -3.303303303303303,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -3.303303303303303
   },
   {
     "date": "2026-04-08",
@@ -630,7 +630,7 @@
     "three_inst_ratio_change_20": 17.71771771771772
   },
   {
-    "date": "2026-07-20",
+    "date": "2026-07-14",
     "code": "00625K",
     "name": "富邦上証+R",
     "market": "TWSE",
@@ -644,6 +644,34 @@
     "three_inst_ratio_change_20": 17.71771771771772
   },
   {
+    "date": "2026-07-17",
+    "code": "00625K",
+    "name": "富邦上証+R",
+    "market": "TWSE",
+    "foreign_ratio": 0.0,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 14.414414414414415,
+    "three_inst_ratio": 14.414414414414415,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 17.71771771771772
+  },
+  {
+    "date": "2026-07-20",
+    "code": "00625K",
+    "name": "富邦上証+R",
+    "market": "TWSE",
+    "foreign_ratio": 0.0,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 14.414414414414415,
+    "three_inst_ratio": 14.414414414414415,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 18.01801801801802
+  },
+  {
     "date": "2026-07-21",
     "code": "00625K",
     "name": "富邦上証+R",
@@ -655,7 +683,21 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 14.414414414414415
+    "three_inst_ratio_change_20": 18.01801801801802
+  },
+  {
+    "date": "2026-07-22",
+    "code": "00625K",
+    "name": "富邦上証+R",
+    "market": "TWSE",
+    "foreign_ratio": 0.0,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 14.414414414414415,
+    "three_inst_ratio": 14.414414414414415,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 18.01801801801802
   },
   {
     "date": "2026-07-27",
@@ -683,7 +725,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 18.01801801801802
+    "three_inst_ratio_change_20": 12.012012012012011
   },
   {
     "date": "2026-08-06",
@@ -697,7 +739,35 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 18.01801801801802
+    "three_inst_ratio_change_20": 9.00900900900901
+  },
+  {
+    "date": "2026-08-10",
+    "code": "00625K",
+    "name": "富邦上証+R",
+    "market": "TWSE",
+    "foreign_ratio": 0.0,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 14.414414414414415,
+    "three_inst_ratio": 14.414414414414415,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 6.006006006006006
+  },
+  {
+    "date": "2026-08-14",
+    "code": "00625K",
+    "name": "富邦上証+R",
+    "market": "TWSE",
+    "foreign_ratio": 0.0,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 14.414414414414415,
+    "three_inst_ratio": 14.414414414414415,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-09-11",
@@ -711,7 +781,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 18.01801801801802
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-09-16",
@@ -725,7 +795,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 12.012012012012011
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-10-16",
@@ -739,7 +809,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 9.00900900900901
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-10-28",
@@ -753,7 +823,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 6.006006006006006
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-10-30",

@@ -234,6 +234,19 @@
     "date": "2026-12-23"
   },
   {
+    "code": "2451",
+    "name": "創見",
+    "market": "TWSE",
+    "net_shares": 15943912,
+    "net_lots": 15944,
+    "pct_cap": 3.6968,
+    "foreign_lots": -7732,
+    "trust_lots": 23544,
+    "dealer_lots": 132,
+    "change": 3.6968,
+    "date": "2026-12-23"
+  },
+  {
     "code": "00405A",
     "name": "主動富邦台灣龍耀",
     "market": "TWSE",
@@ -244,19 +257,6 @@
     "trust_lots": 0,
     "dealer_lots": 45473,
     "change": 0.5205,
-    "date": "2026-12-23"
-  },
-  {
-    "code": "2451",
-    "name": "創見",
-    "market": "TWSE",
-    "net_shares": 14458912,
-    "net_lots": 14459,
-    "pct_cap": 3.3524,
-    "foreign_lots": -7732,
-    "trust_lots": 22059,
-    "dealer_lots": 132,
-    "change": 3.3524,
     "date": "2026-12-23"
   },
   {
@@ -341,13 +341,13 @@
     "code": "2548",
     "name": "華固",
     "market": "TWSE",
-    "net_shares": 11531770,
-    "net_lots": 11532,
-    "pct_cap": 3.4351,
+    "net_shares": 11718770,
+    "net_lots": 11719,
+    "pct_cap": 3.4908,
     "foreign_lots": -7853,
-    "trust_lots": 18951,
+    "trust_lots": 19138,
     "dealer_lots": 434,
-    "change": 3.4351,
+    "change": 3.4908,
     "date": "2026-12-23"
   },
   {
@@ -835,13 +835,26 @@
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "net_shares": 5398525,
-    "net_lots": 5399,
-    "pct_cap": 0.0208,
-    "foreign_lots": 2028,
+    "net_shares": 5421525,
+    "net_lots": 5422,
+    "pct_cap": 0.0209,
+    "foreign_lots": 2051,
     "trust_lots": -1448,
     "dealer_lots": 4819,
-    "change": 0.0208,
+    "change": 0.0209,
+    "date": "2026-12-23"
+  },
+  {
+    "code": "2379",
+    "name": "瑞昱",
+    "market": "TWSE",
+    "net_shares": 5379142,
+    "net_lots": 5379,
+    "pct_cap": 1.0435,
+    "foreign_lots": 15285,
+    "trust_lots": -10270,
+    "dealer_lots": 365,
+    "change": 1.0435,
     "date": "2026-12-23"
   },
   {
@@ -884,19 +897,6 @@
     "date": "2026-12-23"
   },
   {
-    "code": "2379",
-    "name": "瑞昱",
-    "market": "TWSE",
-    "net_shares": 4883142,
-    "net_lots": 4883,
-    "pct_cap": 0.9472,
-    "foreign_lots": 15285,
-    "trust_lots": -10766,
-    "dealer_lots": 365,
-    "change": 0.9472,
-    "date": "2026-12-23"
-  },
-  {
     "code": "2316",
     "name": "楠梓電",
     "market": "TWSE",
@@ -926,13 +926,13 @@
     "code": "1795",
     "name": "美時",
     "market": "TWSE",
-    "net_shares": 4468355,
-    "net_lots": 4468,
-    "pct_cap": 1.655,
+    "net_shares": 4565355,
+    "net_lots": 4565,
+    "pct_cap": 1.6909,
     "foreign_lots": 2981,
-    "trust_lots": 1384,
+    "trust_lots": 1481,
     "dealer_lots": 104,
-    "change": 1.655,
+    "change": 1.6909,
     "date": "2026-12-23"
   },
   {
@@ -1014,6 +1014,19 @@
     "date": "2026-12-23"
   },
   {
+    "code": "6446",
+    "name": "藥華藥",
+    "market": "TWSE",
+    "net_shares": 3994763,
+    "net_lots": 3995,
+    "pct_cap": 0.9457,
+    "foreign_lots": 2533,
+    "trust_lots": 1359,
+    "dealer_lots": 103,
+    "change": 0.9457,
+    "date": "2026-12-23"
+  },
+  {
     "code": "4576",
     "name": "大銀微系統",
     "market": "TWSE",
@@ -1030,13 +1043,13 @@
     "code": "2454",
     "name": "聯發科",
     "market": "TWSE",
-    "net_shares": 3952674,
-    "net_lots": 3953,
-    "pct_cap": 0.2463,
+    "net_shares": 3954334,
+    "net_lots": 3954,
+    "pct_cap": 0.2464,
     "foreign_lots": 6000,
-    "trust_lots": -2390,
+    "trust_lots": -2388,
     "dealer_lots": 342,
-    "change": 0.2463,
+    "change": 0.2464,
     "date": "2026-12-23"
   },
   {
@@ -1063,19 +1076,6 @@
     "trust_lots": -63,
     "dealer_lots": 337,
     "change": 0.2405,
-    "date": "2026-12-23"
-  },
-  {
-    "code": "6446",
-    "name": "藥華藥",
-    "market": "TWSE",
-    "net_shares": 3582763,
-    "net_lots": 3583,
-    "pct_cap": 0.8481,
-    "foreign_lots": 2533,
-    "trust_lots": 947,
-    "dealer_lots": 103,
-    "change": 0.8481,
     "date": "2026-12-23"
   },
   {
@@ -1287,19 +1287,6 @@
     "date": "2026-12-23"
   },
   {
-    "code": "6669",
-    "name": "緯穎",
-    "market": "TWSE",
-    "net_shares": 2601835,
-    "net_lots": 2602,
-    "pct_cap": 0.4644,
-    "foreign_lots": -17173,
-    "trust_lots": 20180,
-    "dealer_lots": -406,
-    "change": 0.4644,
-    "date": "2026-12-23"
-  },
-  {
     "code": "00989B",
     "name": "台新美國非投等債",
     "market": "TPEX",
@@ -1388,6 +1375,19 @@
     "trust_lots": 3266,
     "dealer_lots": 439,
     "change": 0.2811,
+    "date": "2026-12-23"
+  },
+  {
+    "code": "6669",
+    "name": "緯穎",
+    "market": "TWSE",
+    "net_shares": 2427835,
+    "net_lots": 2428,
+    "pct_cap": 0.4334,
+    "foreign_lots": -17173,
+    "trust_lots": 20006,
+    "dealer_lots": -406,
+    "change": 0.4334,
     "date": "2026-12-23"
   },
   {
@@ -1651,6 +1651,19 @@
     "date": "2026-12-23"
   },
   {
+    "code": "2883",
+    "name": "凱基金",
+    "market": "TWSE",
+    "net_shares": 1925021,
+    "net_lots": 1925,
+    "pct_cap": 0.0113,
+    "foreign_lots": 23773,
+    "trust_lots": -26952,
+    "dealer_lots": 5104,
+    "change": 0.0113,
+    "date": "2026-12-23"
+  },
+  {
     "code": "00965",
     "name": "元大航太防衛科技",
     "market": "TWSE",
@@ -1908,19 +1921,6 @@
     "trust_lots": -13333,
     "dealer_lots": 384,
     "change": 0.0295,
-    "date": "2026-12-23"
-  },
-  {
-    "code": "2883",
-    "name": "凱基金",
-    "market": "TWSE",
-    "net_shares": 1643021,
-    "net_lots": 1643,
-    "pct_cap": 0.0097,
-    "foreign_lots": 23773,
-    "trust_lots": -27234,
-    "dealer_lots": 5104,
-    "change": 0.0097,
     "date": "2026-12-23"
   },
   {
@@ -2301,6 +2301,19 @@
     "date": "2026-12-23"
   },
   {
+    "code": "6472",
+    "name": "保瑞",
+    "market": "TWSE",
+    "net_shares": 1222240,
+    "net_lots": 1222,
+    "pct_cap": 0.9548,
+    "foreign_lots": 226,
+    "trust_lots": 911,
+    "dealer_lots": 85,
+    "change": 0.9548,
+    "date": "2026-12-23"
+  },
+  {
     "code": "2426",
     "name": "鼎元",
     "market": "TWSE",
@@ -2337,19 +2350,6 @@
     "trust_lots": 540,
     "dealer_lots": 58,
     "change": 0.7069,
-    "date": "2026-12-23"
-  },
-  {
-    "code": "3661",
-    "name": "世芯-KY",
-    "market": "TWSE",
-    "net_shares": 1176935,
-    "net_lots": 1177,
-    "pct_cap": 1.3625,
-    "foreign_lots": 602,
-    "trust_lots": 574,
-    "dealer_lots": 0,
-    "change": 1.3625,
     "date": "2026-12-23"
   },
   {
@@ -2428,6 +2428,19 @@
     "trust_lots": -2723,
     "dealer_lots": 290,
     "change": 0.1501,
+    "date": "2026-12-23"
+  },
+  {
+    "code": "3661",
+    "name": "世芯-KY",
+    "market": "TWSE",
+    "net_shares": 1109935,
+    "net_lots": 1110,
+    "pct_cap": 1.2849,
+    "foreign_lots": 602,
+    "trust_lots": 507,
+    "dealer_lots": 0,
+    "change": 1.2849,
     "date": "2026-12-23"
   },
   {
@@ -2584,19 +2597,6 @@
     "trust_lots": 1068,
     "dealer_lots": 27,
     "change": 0.0554,
-    "date": "2026-12-23"
-  },
-  {
-    "code": "6139",
-    "name": "亞翔",
-    "market": "TWSE",
-    "net_shares": 1040052,
-    "net_lots": 1040,
-    "pct_cap": 0.4415,
-    "foreign_lots": -100,
-    "trust_lots": 1112,
-    "dealer_lots": 29,
-    "change": 0.4415,
     "date": "2026-12-23"
   }
 ]
