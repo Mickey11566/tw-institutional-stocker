@@ -84,6 +84,22 @@ def get_latest_trade_date() -> str:
         return date.today().isoformat()
 
 
+def page_trade_date(trades: pd.DataFrame, today: Optional[date] = None) -> str:
+    """分點頁面上寫的成交日（例如 "12/23"），補上年份。讀不到才用官方最新的交易日。
+
+    分點 15:00 後就換成當天的，三大法人要到 16:00 後才有；只看法人的日期，中間那段時間會把
+    當天的分點標成前一天，還把前一天的蓋掉（2026-11-27、12-04 都發生過）。
+    """
+    texts = trades["date"].dropna().astype(str)
+    texts = texts[texts.str.match(r"^\d{1,2}/\d{1,2}$")]
+    if texts.empty:
+        return get_latest_trade_date()
+    month, day = map(int, texts.mode().iloc[0].split("/"))
+    today = today or date.today()
+    year = today.year if (month, day) <= (today.month, today.day) else today.year - 1  # 跨年：1 月初看到 12/31
+    return date(year, month, day).isoformat()
+
+
 def get_active_codes(cap: int = 150) -> list[str]:
     """熱門股 + 近 20 日法人買賣超榜上的活躍股（各榜前 30），去重、上限 cap 檔。
 
@@ -354,7 +370,7 @@ def export_main_force_latest(df: pd.DataFrame, output_path: str):
     rows.sort(key=lambda r: r["main_net_lots"], reverse=True)
     result = {
         "updated": datetime.now().isoformat(),
-        "date": get_latest_trade_date(),
+        "date": page_trade_date(df),
         "data": rows,
     }
     with open(output_path, "w", encoding="utf-8") as f:
@@ -472,14 +488,16 @@ def build_broker_history(new_trades: pd.DataFrame, history_path: str,
     Returns:
         合併後的歷史數據
     """
-    # 以「成交日」標記（最近一個官方已公布交易日），非爬取日
-    trade_date = trade_date or get_latest_trade_date()
-    new_trades = new_trades.copy()
+    # 以頁面上寫的「成交日」標記，非爬取日；有幾檔還停在前一天的不收，免得混到兩天的資料
+    trade_date = trade_date or page_trade_date(new_trades)
+    month_day = new_trades["date"].astype(str).str.replace(r"\b(\d)\b", r"0\1", regex=True)  # 1/5 → 01/05
+    new_trades = new_trades[month_day == trade_date[5:].replace("-", "/")].copy()
     new_trades["full_date"] = trade_date
 
     # 載入歷史數據
     if os.path.exists(history_path):
-        history = pd.read_csv(history_path)
+        # 代號一律當文字：不然讀出來是數字，和今天新抓的（文字）會被當成兩檔
+        history = pd.read_csv(history_path, dtype={"stock_code": str})
         # 移除同一成交日的舊數據（重跑覆蓋）
         history = history[history["full_date"] != trade_date]
         # 合併
@@ -707,7 +725,7 @@ def main():
                                    max_days=args.backfill_days,
                                    ref_stocks=int(all_trades["stock_code"].nunique()))
     if filled:
-        history_df = pd.read_csv(history_path)
+        history_df = pd.read_csv(history_path, dtype={"stock_code": str})
     print(f"Broker history: {len(history_df)} records from {history_df['full_date'].nunique()} days")
     
     # 4.5 匯出券商趨勢數據
