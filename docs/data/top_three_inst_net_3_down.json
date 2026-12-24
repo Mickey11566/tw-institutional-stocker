@@ -120,13 +120,13 @@
     "code": "2886",
     "name": "兆豐金",
     "market": "TWSE",
-    "net_shares": -34581719,
-    "net_lots": -34582,
-    "pct_cap": -0.2331,
+    "net_shares": -34853719,
+    "net_lots": -34854,
+    "pct_cap": -0.235,
     "foreign_lots": 267867,
-    "trust_lots": -303833,
+    "trust_lots": -304105,
     "dealer_lots": 1384,
-    "change": -0.2331,
+    "change": -0.235,
     "date": "2026-12-24"
   },
   {
@@ -952,13 +952,13 @@
     "code": "8069",
     "name": "元太",
     "market": "TPEX",
-    "net_shares": -3307816,
-    "net_lots": -3308,
-    "pct_cap": -0.2865,
+    "net_shares": -3302816,
+    "net_lots": -3303,
+    "pct_cap": -0.2861,
     "foreign_lots": -3766,
-    "trust_lots": 554,
+    "trust_lots": 559,
     "dealer_lots": -96,
-    "change": -0.2865,
+    "change": -0.2861,
     "date": "2026-12-24"
   },
   {
@@ -1193,6 +1193,19 @@
     "trust_lots": 0,
     "dealer_lots": -2137,
     "change": -0.7141,
+    "date": "2026-12-24"
+  },
+  {
+    "code": "1303",
+    "name": "南亞",
+    "market": "TWSE",
+    "net_shares": -2440747,
+    "net_lots": -2441,
+    "pct_cap": -0.0308,
+    "foreign_lots": 65727,
+    "trust_lots": -71630,
+    "dealer_lots": 3462,
+    "change": -0.0308,
     "date": "2026-12-24"
   },
   {
@@ -1518,6 +1531,19 @@
     "trust_lots": 0,
     "dealer_lots": 53,
     "change": -0.946,
+    "date": "2026-12-24"
+  },
+  {
+    "code": "3081",
+    "name": "聯亞",
+    "market": "TPEX",
+    "net_shares": -1753537,
+    "net_lots": -1754,
+    "pct_cap": -1.7214,
+    "foreign_lots": -635,
+    "trust_lots": -1078,
+    "dealer_lots": -41,
+    "change": -1.7214,
     "date": "2026-12-24"
   },
   {
@@ -1898,19 +1924,6 @@
     "date": "2026-12-24"
   },
   {
-    "code": "3081",
-    "name": "聯亞",
-    "market": "TPEX",
-    "net_shares": -1214699,
-    "net_lots": -1215,
-    "pct_cap": -1.1924,
-    "foreign_lots": -635,
-    "trust_lots": -540,
-    "dealer_lots": -41,
-    "change": -1.1924,
-    "date": "2026-12-24"
-  },
-  {
     "code": "3576",
     "name": "聯合再生",
     "market": "TWSE",
@@ -2044,13 +2057,13 @@
     "code": "2345",
     "name": "智邦",
     "market": "TWSE",
-    "net_shares": -1119521,
-    "net_lots": -1120,
-    "pct_cap": -0.1995,
+    "net_shares": -1118821,
+    "net_lots": -1119,
+    "pct_cap": -0.1994,
     "foreign_lots": 2140,
     "trust_lots": -3205,
     "dealer_lots": -54,
-    "change": -0.1995,
+    "change": -0.1994,
     "date": "2026-12-24"
   },
   {
@@ -2584,19 +2597,6 @@
     "trust_lots": 0,
     "dealer_lots": 344,
     "change": -0.1124,
-    "date": "2026-12-24"
-  },
-  {
-    "code": "5202",
-    "name": "力新",
-    "market": "TPEX",
-    "net_shares": -813898,
-    "net_lots": -814,
-    "pct_cap": -0.9135,
-    "foreign_lots": -811,
-    "trust_lots": 0,
-    "dealer_lots": -3,
-    "change": -0.9135,
     "date": "2026-12-24"
   }
 ]
