@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:37:53.809967",
+  "updated": "2026-12-24T17:16:50.290004",
   "date": "2026-12-24",
   "coverage": 153,
   "note": "主力=每日前15大買超+前15大賣超分點合計(張)；僅涵蓋爬取清單(熱門股+法人榜活躍股)",
@@ -110,19 +110,19 @@
         "days": 3
       },
       {
-        "code": "6285",
-        "name": "啟碁",
-        "market": "TWSE",
-        "net_lots": 4786,
-        "n_brokers": 44,
-        "days": 2
-      },
-      {
         "code": "2353",
         "name": "宏碁",
         "market": "TWSE",
         "net_lots": 4489,
         "n_brokers": 60,
+        "days": 3
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "market": "TWSE",
+        "net_lots": 4085,
+        "n_brokers": 55,
         "days": 3
       },
       {
@@ -246,20 +246,20 @@
         "days": 3
       },
       {
+        "code": "2535",
+        "name": "達欣工",
+        "market": "TWSE",
+        "net_lots": 296,
+        "n_brokers": 73,
+        "days": 3
+      },
+      {
         "code": "4763",
         "name": "材料*-KY",
         "market": "TWSE",
         "net_lots": 289,
         "n_brokers": 65,
         "days": 3
-      },
-      {
-        "code": "2535",
-        "name": "達欣工",
-        "market": "TWSE",
-        "net_lots": 251,
-        "n_brokers": 52,
-        "days": 2
       },
       {
         "code": "2376",
@@ -276,6 +276,14 @@
         "net_lots": -73,
         "n_brokers": 30,
         "days": 1
+      },
+      {
+        "code": "2603",
+        "name": "長榮",
+        "market": "TWSE",
+        "net_lots": -95,
+        "n_brokers": 57,
+        "days": 3
       },
       {
         "code": "3006",
@@ -300,14 +308,6 @@
         "net_lots": -177,
         "n_brokers": 30,
         "days": 1
-      },
-      {
-        "code": "2603",
-        "name": "長榮",
-        "market": "TWSE",
-        "net_lots": -209,
-        "n_brokers": 44,
-        "days": 2
       },
       {
         "code": "0052",
@@ -382,19 +382,19 @@
         "days": 3
       },
       {
-        "code": "3045",
-        "name": "台灣大",
-        "market": "TWSE",
-        "net_lots": -716,
-        "n_brokers": 42,
-        "days": 2
-      },
-      {
         "code": "2105",
         "name": "正新",
         "market": "TWSE",
         "net_lots": -755,
         "n_brokers": 61,
+        "days": 3
+      },
+      {
+        "code": "3045",
+        "name": "台灣大",
+        "market": "TWSE",
+        "net_lots": -909,
+        "n_brokers": 53,
         "days": 3
       },
       {
@@ -787,9 +787,9 @@
         "code": "6285",
         "name": "啟碁",
         "market": "TWSE",
-        "net_lots": 20838,
-        "n_brokers": 66,
-        "days": 4
+        "net_lots": 20137,
+        "n_brokers": 74,
+        "days": 5
       },
       {
         "code": "2324",
@@ -968,20 +968,20 @@
         "days": 3
       },
       {
+        "code": "2603",
+        "name": "長榮",
+        "market": "TWSE",
+        "net_lots": 3818,
+        "n_brokers": 76,
+        "days": 5
+      },
+      {
         "code": "2379",
         "name": "瑞昱",
         "market": "TWSE",
         "net_lots": 3731,
         "n_brokers": 65,
         "days": 5
-      },
-      {
-        "code": "2603",
-        "name": "長榮",
-        "market": "TWSE",
-        "net_lots": 3704,
-        "n_brokers": 64,
-        "days": 4
       },
       {
         "code": "1229",
@@ -1112,20 +1112,20 @@
         "days": 2
       },
       {
+        "code": "2535",
+        "name": "達欣工",
+        "market": "TWSE",
+        "net_lots": 493,
+        "n_brokers": 87,
+        "days": 4
+      },
+      {
         "code": "5876",
         "name": "上海商銀",
         "market": "TWSE",
         "net_lots": 481,
         "n_brokers": 67,
         "days": 5
-      },
-      {
-        "code": "2535",
-        "name": "達欣工",
-        "market": "TWSE",
-        "net_lots": 448,
-        "n_brokers": 68,
-        "days": 3
       },
       {
         "code": "1314",
@@ -1283,9 +1283,9 @@
         "code": "3045",
         "name": "台灣大",
         "market": "TWSE",
-        "net_lots": -1038,
-        "n_brokers": 56,
-        "days": 4
+        "net_lots": -1231,
+        "n_brokers": 65,
+        "days": 5
       },
       {
         "code": "2368",
@@ -1581,9 +1581,9 @@
         "code": "6285",
         "name": "啟碁",
         "market": "TWSE",
-        "net_lots": 37502,
-        "n_brokers": 112,
-        "days": 9
+        "net_lots": 36801,
+        "n_brokers": 118,
+        "days": 10
       },
       {
         "code": "3706",
@@ -1890,6 +1890,14 @@
         "days": 1
       },
       {
+        "code": "2603",
+        "name": "長榮",
+        "market": "TWSE",
+        "net_lots": 608,
+        "n_brokers": 113,
+        "days": 10
+      },
+      {
         "code": "6669",
         "name": "緯穎",
         "market": "TWSE",
@@ -1898,20 +1906,12 @@
         "days": 3
       },
       {
-        "code": "2603",
-        "name": "長榮",
-        "market": "TWSE",
-        "net_lots": 494,
-        "n_brokers": 106,
-        "days": 9
-      },
-      {
         "code": "2535",
         "name": "達欣工",
         "market": "TWSE",
-        "net_lots": 448,
-        "n_brokers": 68,
-        "days": 3
+        "net_lots": 493,
+        "n_brokers": 87,
+        "days": 4
       },
       {
         "code": "3105",
@@ -1978,14 +1978,6 @@
         "days": 8
       },
       {
-        "code": "3045",
-        "name": "台灣大",
-        "market": "TWSE",
-        "net_lots": 40,
-        "n_brokers": 90,
-        "days": 9
-      },
-      {
         "code": "2606",
         "name": "裕民",
         "market": "TWSE",
@@ -2008,6 +2000,14 @@
         "net_lots": -149,
         "n_brokers": 30,
         "days": 1
+      },
+      {
+        "code": "3045",
+        "name": "台灣大",
+        "market": "TWSE",
+        "net_lots": -153,
+        "n_brokers": 98,
+        "days": 10
       },
       {
         "code": "0052",
@@ -2548,20 +2548,20 @@
         "days": 19
       },
       {
-        "code": "6285",
-        "name": "啟碁",
-        "market": "TWSE",
-        "net_lots": 34929,
-        "n_brokers": 170,
-        "days": 18
-      },
-      {
         "code": "2409",
         "name": "友達",
         "market": "TWSE",
         "net_lots": 34579,
         "n_brokers": 60,
         "days": 3
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "market": "TWSE",
+        "net_lots": 34228,
+        "n_brokers": 174,
+        "days": 19
       },
       {
         "code": "3706",
@@ -2735,9 +2735,9 @@
         "code": "2603",
         "name": "長榮",
         "market": "TWSE",
-        "net_lots": 4691,
-        "n_brokers": 168,
-        "days": 19
+        "net_lots": 4805,
+        "n_brokers": 173,
+        "days": 20
       },
       {
         "code": "2353",
@@ -2844,14 +2844,6 @@
         "days": 10
       },
       {
-        "code": "3045",
-        "name": "台灣大",
-        "market": "TWSE",
-        "net_lots": 1349,
-        "n_brokers": 133,
-        "days": 19
-      },
-      {
         "code": "8112",
         "name": "至上",
         "market": "TWSE",
@@ -2865,6 +2857,14 @@
         "market": "TWSE",
         "net_lots": 1223,
         "n_brokers": 179,
+        "days": 20
+      },
+      {
+        "code": "3045",
+        "name": "台灣大",
+        "market": "TWSE",
+        "net_lots": 1156,
+        "n_brokers": 141,
         "days": 20
       },
       {
@@ -2919,9 +2919,9 @@
         "code": "2535",
         "name": "達欣工",
         "market": "TWSE",
-        "net_lots": 433,
-        "n_brokers": 102,
-        "days": 5
+        "net_lots": 478,
+        "n_brokers": 119,
+        "days": 6
       },
       {
         "code": "6669",
