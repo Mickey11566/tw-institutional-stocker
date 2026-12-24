@@ -1,0 +1,91 @@
+# -*- coding: utf-8 -*-
+"""執行：python -m unittest test_update_all（不會連網路）"""
+import json
+import os
+import tempfile
+import unittest
+from datetime import date
+
+import pandas as pd
+
+import build_stock_three_inst_latest as latest
+import update_all as u
+
+FINAL = '"說明:"\n"本統計資訊含一般、零股、盤後定價、鉅額，不含拍賣、標購。"\n'
+EARLY = '"說明:"\n"本統計資訊含一般、零股、盤後定價，不含鉅額、拍賣、標購。"\n'
+
+
+def flows(rows):
+    df = pd.DataFrame(rows, columns=["date", "code", "foreign_net", "trust_net", "dealer_net"])
+    return df.assign(date=pd.to_datetime(df["date"]).dt.date, name="", market="TWSE")
+
+
+class FinalDataTest(unittest.TestCase):
+    def setUp(self):
+        self.dir = tempfile.TemporaryDirectory()
+        self.path = os.path.join(self.dir.name, "file")
+        u.T86_IS_FINAL.clear()
+
+    def tearDown(self):
+        self.dir.cleanup()
+
+    def test_從說明分辨初版和最終版(self):
+        self.assertEqual([u.is_final_t86(t) for t in (FINAL, EARLY, "沒有說明")], [True, False, False])
+
+    def test_百分號不會變成0(self):
+        self.assertEqual(u.numeric_series(pd.Series(["87.79%", "1,234", "--"]), to_float=True).tolist(), [87.79, 1234.0, 0.0])
+
+    def test_最近三個交易日每次都重抓(self):
+        pd.DataFrame({"date": ["2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23"]}).to_csv(self.path, index=False)
+        days = u.calc_fetch_dates(self.path, date(2026, 12, 24))
+        self.assertEqual([d.day for d in days], [21, 22, 23, 24])
+
+    def test_重抓到的蓋掉舊的_沒抓到的保留(self):
+        flows([["2026-12-23", "3037", 1, 100, 0], ["2026-12-23", "1101", 5, 0, 0]]).to_csv(self.path, index=False)
+        out = u.append_history(flows([["2026-12-23", "3037", 1, -1666, 0]]), self.path, ["date", "code", "market"])
+        self.assertEqual(out.set_index("code")["trust_net"].to_dict(), {"1101": 0, "3037": -1666})
+
+    def test_外資持股還沒公布時用前一天加買賣超估(self):
+        f = flows([["2026-12-22", "2330", 10, 0, 0], ["2026-12-23", "2330", -20, 0, 0], ["2026-12-23", "0050", 99, 0, 0]])
+        foreign = pd.DataFrame({"date": [date(2026, 12, 22)], "code": ["2330"], "market": ["TWSE"], "total_shares": [1000], "foreign_ratio": [70.0]})
+        out = u.build_estimated_holdings(f, foreign).set_index(["code", "date"])
+        self.assertAlmostEqual(out.loc[("2330", date(2026, 12, 23)), "foreign_ratio"], 68.0)
+        self.assertEqual(out.loc[("2330", date(2026, 12, 23)), "total_shares"], 1000)
+        self.assertEqual(out.loc[("0050", date(2026, 12, 23)), "foreign_ratio"], 0)  # 從來沒有外資資料的維持 0
+
+    def test_舊資料裡存成0的上櫃比率用股數算回來(self):
+        rows = [["8455", 200, 100, 0.0], ["5274", 200, 0, 0.0], ["3498", 200, 50, 25.5]]
+        df = pd.DataFrame(rows, columns=["code", "total_shares", "foreign_shares", "foreign_ratio"]).assign(date="2026-12-23", market="TPEX", name="")
+        out = u.build_foreign_master(df.iloc[0:0], df).set_index("code")["foreign_ratio"].to_dict()
+        self.assertEqual(out, {"8455": 50.0, "5274": 0.0, "3498": 25.5})
+
+    def test_全部股票都有近20日增減_算不準的不給(self):
+        rows = [(3.21456, 68.0), (-45.0, 50.0), (2.0, 388.0), (None, 10.0)]
+        self.assertEqual([latest.reliable_change({"three_inst_ratio_change_20": c, "three_inst_ratio": r}) for c, r in rows], [3.2146, None, None, None])
+
+    def meta(self, twse, tpex="2026-12-23"):
+        f = flows([["2026-12-23", "2330", 0, 0, 0]])
+        foreign = pd.DataFrame({"date": [twse, tpex, "2026-12-24"], "code": ["2330", "8455", "0000"], "market": ["TWSE", "TPEX", "TPEX"]})
+        return u.export_meta(f, foreign, self.path)
+
+    def test_上市的買賣超和外資持股都到齊才算最終版(self):
+        d = date(2026, 12, 23)
+        u.T86_IS_FINAL[d] = True
+        self.assertTrue(self.meta("2026-12-23")["final"])
+        self.assertFalse(self.meta("2026-12-22")["final"])
+        late = self.meta("2026-12-23", tpex="2026-12-22")  # 上櫃公布得很晚，不等它
+        self.assertEqual([late["final"], late["foreign_date"], late["otc_foreign_date"]], [True, "2026-12-23", "2026-12-22"])
+        u.T86_IS_FINAL[d] = False
+        self.assertFalse(self.meta("2026-12-23")["final"])
+
+    def test_這次沒抓到時沿用上次的判斷(self):
+        u.T86_IS_FINAL[date(2026, 12, 23)] = True
+        self.meta("2026-12-23")
+        u.T86_IS_FINAL.clear()
+        self.assertTrue(self.meta("2026-12-23")["final"])
+        with open(self.path, encoding="utf-8") as f:
+            self.assertEqual(json.load(f)["date"], "2026-12-23")
+
+
+if __name__ == "__main__":
+    unittest.main()

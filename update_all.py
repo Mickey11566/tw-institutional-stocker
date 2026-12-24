@@ -63,6 +63,9 @@ FOREIGN_COLUMNS = ["date", "code", "name", "market", "total_shares", "foreign_sh
 # 首次抓取回溯天數 / 逐日抓取間隔秒數，可用環境變數覆寫（歷史重建時放大）
 INIT_FETCH_DAYS = int(os.environ.get("TW_INST_INIT_DAYS", "60"))
 BACKFILL_LOOKBACK_DAYS = 120
+# 每次都重抓最近幾個交易日：法人買賣超下午先公布初版（不含鉅額、投信綜合帳戶），約 19:30 才更新成最終版
+RECHECK_DAYS = 3
+META_PATH = os.path.join(DOCS_DIR, "meta.json")
 FETCH_SLEEP_TWSE = float(os.environ.get("TW_INST_SLEEP_TWSE", "3.0"))
 FETCH_SLEEP_TPEX = float(os.environ.get("TW_INST_SLEEP_TPEX", "1.5"))
 
@@ -121,8 +124,8 @@ def iter_trading_days(start: date, end: date):
 def numeric_series(series: pd.Series, to_float: bool = False) -> pd.Series:
     s = series.astype(str)
 
-    # 1. 去掉千分位
-    s = s.str.replace(",", "", regex=False)
+    # 1. 去掉千分位；上櫃的比率會寫成 "87.79%"，百分號也要去掉，不然會整欄變成 0
+    s = s.str.replace(",", "", regex=False).str.replace("%", "", regex=False)
 
     # 2. 統一各種 minus / plus 符號
     s = (
@@ -293,11 +296,23 @@ def calc_fetch_dates(
     min_existing = min(existing)
     repair_start = max(min_existing, target_date - timedelta(days=lookback_days))
     missing_dates = {d for d in iter_trading_days(repair_start, target_date) if d not in existing}
+    recheck_dates = set(sorted(existing)[-RECHECK_DAYS:])
 
-    return sorted(forward_dates | missing_dates)
+    return sorted(forward_dates | missing_dates | recheck_dates)
 
 
 # ---------- TWSE: T86 (daily flows) ----------
+
+# 抓到的 T86 是不是最終版：日期 → True / False
+T86_IS_FINAL: dict[date, bool] = {}
+
+
+def is_final_t86(csv_text: str) -> bool:
+    """報表最後的說明會寫「含…鉅額」或「不含鉅額」；沒有「含鉅額」就當作初版。"""
+    note = next((ln for ln in csv_text.splitlines() if "本統計資訊含" in ln), "")
+    included = note.split("不含")[0]
+    return "鉅額" in included
+
 
 def fetch_twse_t86(trade_date: date, max_attempts: int = 3) -> pd.DataFrame:
     """三大法人買賣超統計資訊 (T86) for TWSE，含「回應損壞自動重試」。
@@ -405,6 +420,7 @@ def _fetch_twse_t86_once(trade_date: date):
         print(f"[WARN] TWSE T86 {trade_date}: only {len(out)} rows (<1000), "
               f"discarding partial snapshot")
         return empty_flows_df(), 0
+    T86_IS_FINAL[trade_date] = is_final_t86(csv_text)
 
     # 逐列驗證：外資 + 投信 + 自營商 == 官方「三大法人買賣超股數」。
     # 雙重目的：(1) 防欄位飄移（2026-07 前 dealer 曾因子字串比對抓成
@@ -626,7 +642,8 @@ def fetch_tpex_qfii(trade_date: date) -> pd.DataFrame:
     mask = out["code"].str.match(r"^\d{4,5}[A-Z]*$")
     out = out[mask]
 
-    if out.empty:
+    # 還沒公布的日子會回傳一兩列空殼，存起來會被當成已經有資料（正常約 900 列）
+    if len(out) < 600:
         return empty_foreign_df()
 
     out["total_shares"] = numeric_series(df.loc[mask, shares_col])
@@ -643,7 +660,7 @@ def fetch_tpex_qfii(trade_date: date) -> pd.DataFrame:
 def append_history(df_new: pd.DataFrame, path: str, key_cols: list[str]) -> pd.DataFrame:
     if df_new.empty:
         if os.path.exists(path):
-            return pd.read_csv(path)
+            return pd.read_csv(path, dtype={"code": str})
         return df_new.copy()
 
     df_new = ensure_columns(df_new, key_cols)
@@ -652,7 +669,7 @@ def append_history(df_new: pd.DataFrame, path: str, key_cols: list[str]) -> pd.D
     df_new = df_new.dropna(subset=["date"])
 
     if os.path.exists(path):
-        df_old = pd.read_csv(path)
+        df_old = pd.read_csv(path, dtype={"code": str})  # 代號一律當文字，才比對得到同一檔
         df_old = ensure_columns(df_old, key_cols)
         df_old["date"] = pd.to_datetime(df_old["date"], errors="coerce").dt.date
         df_old = df_old.dropna(subset=["date"])
@@ -660,7 +677,8 @@ def append_history(df_new: pd.DataFrame, path: str, key_cols: list[str]) -> pd.D
     else:
         df_all = df_new
 
-    df_all = df_all.drop_duplicates(subset=key_cols).sort_values(["date", "code"])
+    # 同一天同一檔重抓到時，用新的蓋掉舊的
+    df_all = df_all.drop_duplicates(subset=key_cols, keep="last").sort_values(["date", "code"])
     df_all.to_csv(path, index=False, date_format="%Y-%m-%d")
     return df_all
 
@@ -681,6 +699,11 @@ def build_foreign_master(twse: pd.DataFrame, tpex: pd.DataFrame) -> pd.DataFrame
     all_df = all_df.dropna(subset=["date"])
     if all_df.empty:
         return all_df
+    # 舊資料裡上櫃的比率都存成 0（百分號沒去掉），用股數算回來
+    shares = pd.to_numeric(all_df["foreign_shares"], errors="coerce")
+    total = pd.to_numeric(all_df["total_shares"], errors="coerce")
+    broken = (pd.to_numeric(all_df["foreign_ratio"], errors="coerce").fillna(0) == 0) & (shares > 0) & (total > 0)
+    all_df.loc[broken, "foreign_ratio"] = (shares / total * 100)[broken].round(2)
     all_df = (
         all_df.set_index(["code", "date"])
         .sort_index()
@@ -689,6 +712,24 @@ def build_foreign_master(twse: pd.DataFrame, tpex: pd.DataFrame) -> pd.DataFrame
         .reset_index()
     )
     return all_df
+
+
+def fill_unpublished_foreign(merged: pd.DataFrame) -> pd.DataFrame:
+    """外資持股晚上 8 點才公布。還沒有的日子，用上一次公布的比率加上之後的買賣超估。
+
+    以前直接當成 0，傍晚跑的時候每檔都憑空少掉外資那一塊；2026-12-23 有 70% 的大買大賣標籤判錯，改用估的只剩 0.3%。
+    merged 要先依代號、日期排好；一直沒有外資資料的股票維持沒有。
+    """
+    codes = merged["code"]
+    ratio = pd.to_numeric(merged["foreign_ratio"], errors="coerce")
+    known = ratio.notna()
+    bought = pd.to_numeric(merged["foreign_net"], errors="coerce").fillna(0.0).groupby(codes).cumsum()
+    since = bought - bought.where(known).groupby(codes).ffill()
+
+    merged["total_shares"] = merged["total_shares"].groupby(codes).ffill()
+    estimate = ratio.groupby(codes).ffill() + since / merged["total_shares"].where(merged["total_shares"] > 0) * 100
+    merged["foreign_ratio"] = ratio.fillna(estimate.clip(0, 100))
+    return merged
 
 
 def build_estimated_holdings(
@@ -700,7 +741,7 @@ def build_estimated_holdings(
     flows = restore_column_from_index(flows.copy(), "code")
     foreign_master = restore_column_from_index(foreign_master.copy(), "code")
 
-    flows = ensure_columns(flows, ["date", "code", "market", "trust_net", "dealer_net"])
+    flows = ensure_columns(flows, ["date", "code", "market", "foreign_net", "trust_net", "dealer_net"])
     foreign_master = ensure_columns(
         foreign_master, ["date", "code", "market", "total_shares", "foreign_ratio"]
     )
@@ -769,9 +810,9 @@ def build_estimated_holdings(
     merged = merged.sort_values(["code", "date"]).reset_index(drop=True)
 
     # total_shares 先轉 float，避免後面 replace/where 中 extension array 爆炸
-    merged["total_shares"] = pd.to_numeric(
-        merged["total_shares"], errors="coerce"
-    ).fillna(0.0)
+    merged["total_shares"] = pd.to_numeric(merged["total_shares"], errors="coerce")
+    merged = fill_unpublished_foreign(merged)
+    merged["total_shares"] = merged["total_shares"].fillna(0.0)
     merged["trust_net"] = pd.to_numeric(merged["trust_net"], errors="coerce").fillna(0.0)
     merged["dealer_net"] = pd.to_numeric(merged["dealer_net"], errors="coerce").fillna(0.0)
 
@@ -1133,6 +1174,37 @@ def export_timeseries_by_code(
             json.dump(records, f, ensure_ascii=False, indent=2)
 
 
+def export_meta(flows_all: pd.DataFrame, foreign_all: pd.DataFrame, path: str = META_PATH) -> dict:
+    """這次的資料是初版還是最終版，給網頁顯示、也給排程判斷要不要再抓一次。
+
+    只看上市：買賣超含鉅額交易、外資持股也公布了，才算最終版。
+    上櫃的外資持股半夜 1 點都不一定有（2026-12-23 實測），等它會整晚都是初版；沒公布前用估的，之後重抓會補正。
+    """
+    latest = str(pd.to_datetime(flows_all["date"]).dt.date.max())
+    real = foreign_all[foreign_all["code"].astype(str) != "0000"]  # 0000 是還沒公布時留下的空殼
+    published = real.groupby("market")["date"].max().astype(str).str[:10]
+    foreign_date = published.get("TWSE", "")
+    flows_final = T86_IS_FINAL.get(date.fromisoformat(latest))
+    if flows_final is None:  # 這次沒抓到這天的，沿用上次的判斷
+        old = {}
+        if os.path.exists(path):
+            with open(path, encoding="utf-8") as f:
+                old = json.load(f)
+        flows_final = old.get("date") == latest and bool(old.get("flows_final"))
+    meta = {
+        "date": latest,
+        "final": bool(flows_final and foreign_date >= latest),
+        "flows_final": flows_final,
+        "foreign_date": foreign_date,
+        "otc_foreign_date": published.get("TPEX", ""),
+        "updated_at": datetime.now(ZoneInfo("Asia/Taipei")).isoformat(timespec="seconds"),
+    }
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(meta, f, ensure_ascii=False, indent=2)
+    print(f"[INFO] {latest} 的資料是{'最終版' if meta['final'] else '初版'}：{meta}")
+    return meta
+
+
 # ---------- main orchestration ----------
 
 def main():
@@ -1315,6 +1387,7 @@ def main():
     export_change_rankings(merged, windows=LEGACY_WINDOWS, out_dir=DOCS_DIR)
     export_category_rankings(merged, windows=CATEGORY_WINDOWS, out_dir=DOCS_DIR)
     export_timeseries_by_code(merged, out_root=TIMESERIES_DIR, primary_window=20)
+    export_meta(flows_all, pd.concat([twse_foreign_all, tpex_foreign_all], ignore_index=True))
 
     print("[INFO] update_all.py completed successfully.")
 

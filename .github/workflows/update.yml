@@ -2,12 +2,23 @@ name: Update TW Institutional Data
 
 on:
   schedule:
-    # 每個交易日（週一～週五）台北時間 18:00 執行。
-    # 台北 = UTC+8，故 18:00 Taipei = 10:00 UTC。收盤後法人/外資資料約 16:30 已公布。
+    # 每個交易日（週一～週五）台北時間 18:00 執行，抓到的是初版：
+    #   法人買賣超 16:00 前先公布初版（不含鉅額、投信綜合帳戶），約 19:30 更新成最終版；外資持股 20:00 才公布。
+    #   時間表：https://www.twse.com.tw/zh/report-index.html
     - cron: "0 10 * * 1-5"  # 10:00 UTC = 18:00 Taipei, Mon-Fri
-    # 22:00 Taipei 補跑：主跑失敗或資料晚公布時自動補抓（增量設計，重跑無害）。
+    # 22:00 Taipei 補跑，這時都是最終版。準時的那次由 TWSE 的 twse-scheduler 在 20:10 觸發（final=true）
     - cron: "0 14 * * 1-5"  # 14:00 UTC = 22:00 Taipei, Mon-Fri
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      final:
+        description: "晚上補抓最終版用：true＝只更新法人資料、不重抓券商分點；抓到的還是初版就失敗，讓排程再試"
+        required: false
+        default: "false"
+
+# 同時只跑一個，避免 18:00 那次還沒跑完就互相覆蓋
+concurrency:
+  group: update-data
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -31,6 +42,7 @@ jobs:
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
       - name: Install Playwright browsers
+        if: inputs.final != 'true'
         run: |
           playwright install chromium
           playwright install-deps chromium
@@ -44,10 +56,12 @@ jobs:
           python build_stock_three_inst_latest.py
 
       - name: Run update_broker.py
+        if: inputs.final != 'true'
         run: |
           python update_broker.py --active --delay 1.2
 
       - name: Rebuild broker stats
+        if: inputs.final != 'true'
         run: |
           python analyze_broker_stats.py
 
@@ -65,3 +79,14 @@ jobs:
             echo "No changes to commit."
           fi
 
+      # 已經抓到的先存好，再檢查；失敗的話排程會再試一次
+      - name: Check final version
+        if: inputs.final == 'true'
+        run: |
+          python - <<'PY'
+          import json, sys
+          meta = json.load(open("docs/data/meta.json", encoding="utf-8"))
+          print(meta)
+          if not meta["final"]:
+              sys.exit(f"{meta['date']} 還不是最終版（買賣超最終版：{meta['flows_final']}，外資持股到 {meta['foreign_date']}）")
+          PY

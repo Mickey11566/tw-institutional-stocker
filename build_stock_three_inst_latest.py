@@ -9,7 +9,8 @@ build_stock_three_inst_latest.py
 - docs/data/stock_three_inst_latest.json
   格式為 list[{
       code, name, market, date,
-      foreign_ratio, trust_ratio, dealer_ratio, three_inst_ratio
+      foreign_ratio, trust_ratio, dealer_ratio, three_inst_ratio,
+      change_20（近 20 日三大法人持股比率的增減，百分點；算不準的是 null）
   }]
 """
 
@@ -33,6 +34,14 @@ def ensure_dirs():
 def parse_date(dstr: str) -> datetime:
     """將 'YYYY-MM-DD' 字串轉成 datetime，用來排序."""
     return datetime.strptime(dstr, "%Y-%m-%d")
+
+
+def reliable_change(last: dict):
+    """近 20 日的增減。冷門股的估計值會發散，超出合理範圍就不給，條件和 update_all 的排名相同。"""
+    change, ratio = last.get("three_inst_ratio_change_20"), clean_float(last.get("three_inst_ratio"))
+    if change is None or not 0 <= ratio <= 100 or abs(change) > 40:
+        return None
+    return round(change, 4)
 
 
 def main():
@@ -79,6 +88,7 @@ def main():
             "trust_ratio": clean_float(last.get("trust_ratio", 0.0)),
             "dealer_ratio": clean_float(last.get("dealer_ratio", 0.0)),
             "three_inst_ratio": clean_float(last.get("three_inst_ratio", 0.0)),
+            "change_20": reliable_change(last),
         }
 
         records.append(rec)

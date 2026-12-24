@@ -31,11 +31,13 @@
 - `update_all.py`
   - 抓取：三大法人每日買賣超（上市 T86 CSV + 上櫃 3itrade_hedge **JSON API**）、外資持股統計（MI_QFIIS + QFII）。
   - 資料品質防線：每列驗證「外資+投信+自營商 == 官方三大法人合計」，不一致即丟棄告警；欄位比對採「完全相等優先」。
+  - 初版與最終版：證交所的買賣超 16:00 前先公布初版（不含鉅額交易、投信綜合帳戶），約 19:30 更新；外資持股 20:00 才公布（[時間表](https://www.twse.com.tw/zh/report-index.html)）。每次都重抓最近 3 個交易日，外資持股還沒公布時先用前一天加買賣超估。是哪一版寫在 `docs/data/meta.json` 的 `final`。
+  - 測試：`python -m unittest test_update_all`。
   - 環境變數：`TW_INST_INIT_DAYS`（首抓回溯天數，預設 60）、`TW_INST_SLEEP_TWSE` / `TW_INST_SLEEP_TPEX`（逐日抓取節流秒數）。
   - 投信/自營商持股估計支援 `data/inst_baseline.csv` 基準點校正（格式見檔內註解；無 baseline 時退化為純 cumsum）。
 - `update_broker.py` / `fetch_broker_data.py` — 券商分點主力進出（Playwright 抓富邦 e-Broker）。
 - `docs/` — 靜態前端：外資/投信/自營商/合計 排名切換（買超/賣超）、個股持股% + 每日買賣超雙圖、券商分點主力頁。
-- `.github/workflows/update.yml` — 每交易日台北 18:00 主跑 + 22:00 補跑，自動 commit + push。
+- `.github/workflows/update.yml` — 每交易日台北 18:00 主跑（初版）、20:10 換成最終版（`final=true`，由 TWSE 的 twse-scheduler 觸發）、22:00 補跑，自動 commit + push。
 
 ## 本地開發
 
