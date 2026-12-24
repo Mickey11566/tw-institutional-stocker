@@ -114,7 +114,7 @@
   {
     "date": "2025-09-18",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
@@ -184,7 +184,7 @@
   {
     "date": "2025-09-25",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
@@ -198,7 +198,7 @@
   {
     "date": "2025-09-26",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
@@ -212,7 +212,7 @@
   {
     "date": "2025-09-30",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
@@ -226,7 +226,7 @@
   {
     "date": "2025-10-01",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 0.0,
     "trust_ratio": 0.0,
@@ -394,16 +394,16 @@
   {
     "date": "2025-10-21",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 4.4,
-    "trust_ratio": 0.000912203272020229,
-    "dealer_ratio": -0.02534556791308206,
-    "three_inst_ratio": 4.375566635358939,
-    "foreign_net": -211000,
-    "trust_net": 1000,
-    "dealer_net": -9943,
-    "three_inst_ratio_change_20": 4.375566635358939
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.05126491168426485,
+    "three_inst_ratio": 4.451264911684265,
+    "foreign_net": -221000,
+    "trust_net": 0,
+    "dealer_net": 74041,
+    "three_inst_ratio_change_20": 4.451264911684265
   },
   {
     "date": "2025-10-22",
@@ -411,13 +411,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.26,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.060547825403871935,
-    "three_inst_ratio": 4.32148000444724,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.1388359501820774,
+    "three_inst_ratio": 4.398835950182077,
     "foreign_net": -170000,
     "trust_net": 0,
     "dealer_net": 92738,
-    "three_inst_ratio_change_20": 4.32148000444724
+    "three_inst_ratio_change_20": 4.398835950182077
   },
   {
     "date": "2025-10-23",
@@ -425,27 +425,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.26,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.04612328688679783,
-    "three_inst_ratio": 4.307055465930166,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.12441141166500332,
+    "three_inst_ratio": 4.3844114116650035,
     "foreign_net": -28000,
     "trust_net": 0,
     "dealer_net": -15474,
-    "three_inst_ratio_change_20": 4.307055465930166
+    "three_inst_ratio_change_20": 4.3844114116650035
   },
   {
     "date": "2025-10-27",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 4.96,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.2418380057580513,
-    "three_inst_ratio": 5.20277018480142,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.32012613053625677,
+    "three_inst_ratio": 5.280126130536257,
     "foreign_net": 731010,
     "trust_net": 0,
     "dealer_net": 209954,
-    "three_inst_ratio_change_20": 5.20277018480142
+    "three_inst_ratio_change_20": 5.280126130536257
   },
   {
     "date": "2025-10-28",
@@ -453,13 +453,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.74,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.23413634250174614,
-    "three_inst_ratio": 4.975068521545115,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.3124244672799516,
+    "three_inst_ratio": 5.052424467279952,
     "foreign_net": -227000,
     "trust_net": 0,
     "dealer_net": -8262,
-    "three_inst_ratio_change_20": 4.975068521545115
+    "three_inst_ratio_change_20": 5.052424467279952
   },
   {
     "date": "2025-10-29",
@@ -467,13 +467,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.97,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.27006718372835986,
-    "three_inst_ratio": 5.240999362771728,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.3483553085065654,
+    "three_inst_ratio": 5.318355308506565,
     "foreign_net": 166000,
     "trust_net": 0,
     "dealer_net": 38545,
-    "three_inst_ratio_change_20": 5.240999362771728
+    "three_inst_ratio_change_20": 5.318355308506565
   },
   {
     "date": "2025-10-30",
@@ -481,41 +481,41 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.03,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.26902780409500476,
-    "three_inst_ratio": 5.299959983138374,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.3473159288732102,
+    "three_inst_ratio": 5.377315928873211,
     "foreign_net": 142000,
     "trust_net": 0,
     "dealer_net": -1115,
-    "three_inst_ratio_change_20": 5.299959983138374
+    "three_inst_ratio_change_20": 5.377315928873211
   },
   {
     "date": "2025-10-31",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.35,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.3479367601160932,
-    "three_inst_ratio": 5.698868939159461,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.42622488489429866,
+    "three_inst_ratio": 5.776224884894298,
     "foreign_net": 431000,
     "trust_net": 0,
     "dealer_net": 84650,
-    "three_inst_ratio_change_20": 5.698868939159461
+    "three_inst_ratio_change_20": 5.776224884894298
   },
   {
     "date": "2025-11-03",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.26,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.3003946967252895,
-    "three_inst_ratio": 5.561326875768658,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.37868282150349497,
+    "three_inst_ratio": 5.638682821503495,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": -51001,
-    "three_inst_ratio_change_20": 5.561326875768658
+    "three_inst_ratio_change_20": 5.638682821503495
   },
   {
     "date": "2025-11-04",
@@ -523,13 +523,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.75,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.39093911156569544,
-    "three_inst_ratio": 6.141871290609064,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.46922723634390096,
+    "three_inst_ratio": 6.219227236343901,
     "foreign_net": 530000,
     "trust_net": 0,
     "dealer_net": 97132,
-    "three_inst_ratio_change_20": 6.141871290609064
+    "three_inst_ratio_change_20": 6.219227236343901
   },
   {
     "date": "2025-11-05",
@@ -537,13 +537,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.89,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.33737144283856196,
-    "three_inst_ratio": 6.22830362188193,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.4156595676167675,
+    "three_inst_ratio": 6.305659567616767,
     "foreign_net": 68000,
     "trust_net": 0,
     "dealer_net": -57465,
-    "three_inst_ratio_change_20": 6.22830362188193
+    "three_inst_ratio_change_20": 6.305659567616767
   },
   {
     "date": "2025-11-06",
@@ -551,13 +551,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.88,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.45252072352866235,
-    "three_inst_ratio": 6.333452902572031,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.5308088483068678,
+    "three_inst_ratio": 6.410808848306868,
     "foreign_net": -29000,
     "trust_net": 0,
     "dealer_net": 123527,
-    "three_inst_ratio_change_20": 1.6500322275998078
+    "three_inst_ratio_change_20": 1.7273881733346448
   },
   {
     "date": "2025-11-07",
@@ -565,13 +565,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.8,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.20980460511175852,
-    "three_inst_ratio": 5.010736784155126,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.288092729889964,
+    "three_inst_ratio": 5.088092729889964,
     "foreign_net": -1481000,
     "trust_net": 0,
     "dealer_net": -260375,
-    "three_inst_ratio_change_20": 0.04477439661302807
+    "three_inst_ratio_change_20": 0.1221303423478659
   },
   {
     "date": "2025-11-10",
@@ -579,13 +579,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.03,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.17124967987806428,
-    "three_inst_ratio": 5.202181858921433,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.24953780465626976,
+    "three_inst_ratio": 5.27953780465627,
     "foreign_net": 249970,
     "trust_net": 0,
     "dealer_net": -41360,
-    "three_inst_ratio_change_20": 0.45311567137676345
+    "three_inst_ratio_change_20": 0.5304716171116004
   },
   {
     "date": "2025-11-11",
@@ -593,13 +593,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.91,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.17524033836272204,
-    "three_inst_ratio": 5.086172517406091,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.25352846314092753,
+    "three_inst_ratio": 5.163528463140928,
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 4281,
-    "three_inst_ratio_change_20": -0.7047142009133562
+    "three_inst_ratio_change_20": -0.6273582551785193
   },
   {
     "date": "2025-11-12",
@@ -607,13 +607,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.35,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.3620853736363304,
-    "three_inst_ratio": 7.713017552679698,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.44037349841453594,
+    "three_inst_ratio": 7.790373498414535,
     "foreign_net": 2579020,
     "trust_net": 0,
     "dealer_net": 200439,
-    "three_inst_ratio_change_20": 1.3234712319599193
+    "three_inst_ratio_change_20": 1.4008271776947563
   },
   {
     "date": "2025-11-13",
@@ -621,13 +621,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.7,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.29873728238618147,
-    "three_inst_ratio": 7.99966946142955,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.3770254071643869,
+    "three_inst_ratio": 8.077025407164387,
     "foreign_net": 387000,
     "trust_net": 0,
     "dealer_net": -67957,
-    "three_inst_ratio_change_20": 2.697949958261792
+    "three_inst_ratio_change_20": 2.775305903996629
   },
   {
     "date": "2025-11-14",
@@ -635,13 +635,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.79,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.23488861098974398,
-    "three_inst_ratio": 7.025820790033112,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.31317673576794947,
+    "three_inst_ratio": 7.103176735767949,
     "foreign_net": -674000,
     "trust_net": 0,
     "dealer_net": -68494,
-    "three_inst_ratio_change_20": 2.011199140524944
+    "three_inst_ratio_change_20": 2.088555086259781
   },
   {
     "date": "2025-11-17",
@@ -649,55 +649,55 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.68,
-    "trust_ratio": 0.0009321790433678496,
-    "dealer_ratio": 0.18867490273573947,
-    "three_inst_ratio": 6.869607081779107,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.26696302751394496,
+    "three_inst_ratio": 6.946963027513945,
     "foreign_net": -77924,
     "trust_net": 0,
     "dealer_net": -49576,
-    "three_inst_ratio_change_20": 2.2720531832225506
+    "three_inst_ratio_change_20": 2.3494091289573884
   },
   {
     "date": "2025-11-18",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 6.39,
-    "trust_ratio": 0.017711401823989142,
-    "dealer_ratio": 0.009554835194520458,
-    "three_inst_ratio": 6.417266237018509,
+    "trust_ratio": 0.01677922278062129,
+    "dealer_ratio": 0.08784295997272593,
+    "three_inst_ratio": 6.494622182753346,
     "foreign_net": -319000,
     "trust_net": 18000,
     "dealer_net": -192152,
-    "three_inst_ratio_change_20": 1.913541767797895
+    "three_inst_ratio_change_20": 1.990897713532732
   },
   {
     "date": "2025-11-19",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 6.1,
-    "trust_ratio": 0.17338530206642003,
-    "dealer_ratio": -0.0026259483651672323,
-    "three_inst_ratio": 6.270759353701253,
+    "trust_ratio": 0.17245312302305216,
+    "dealer_ratio": 0.07566217641303824,
+    "three_inst_ratio": 6.34811529943609,
     "foreign_net": -252000,
     "trust_net": 167000,
     "dealer_net": -13067,
-    "three_inst_ratio_change_20": 1.8951927183423143
+    "three_inst_ratio_change_20": 1.896850387751825
   },
   {
     "date": "2025-11-20",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 6.13,
-    "trust_ratio": 0.1584704373725344,
-    "dealer_ratio": 0.01768623298981821,
-    "three_inst_ratio": 6.306156670362352,
+    "trust_ratio": 0.15753825832916657,
+    "dealer_ratio": 0.09597435776802368,
+    "three_inst_ratio": 6.383512616097191,
     "foreign_net": 44000,
     "trust_net": -16000,
     "dealer_net": 21790,
-    "three_inst_ratio_change_20": 1.9846766659151118
+    "three_inst_ratio_change_20": 1.9846766659151136
   },
   {
     "date": "2025-11-21",
@@ -705,13 +705,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.88,
-    "trust_ratio": 0.1584704373725344,
-    "dealer_ratio": -0.054995767021573015,
-    "three_inst_ratio": 5.983474670350961,
+    "trust_ratio": 0.15753825832916657,
+    "dealer_ratio": 0.023292357756632454,
+    "three_inst_ratio": 6.060830616085799,
     "foreign_net": -213658,
     "trust_net": 0,
     "dealer_net": -77970,
-    "three_inst_ratio_change_20": 1.676419204420795
+    "three_inst_ratio_change_20": 1.676419204420796
   },
   {
     "date": "2025-11-24",
@@ -719,13 +719,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.93,
-    "trust_ratio": 0.1584704373725344,
-    "dealer_ratio": -0.10443295040754355,
-    "three_inst_ratio": 5.98403748696499,
+    "trust_ratio": 0.15753825832916657,
+    "dealer_ratio": -0.026144825629338075,
+    "three_inst_ratio": 6.061393432699829,
     "foreign_net": 23000,
     "trust_net": 0,
     "dealer_net": -53034,
-    "three_inst_ratio_change_20": 0.7812673021635703
+    "three_inst_ratio_change_20": 0.7812673021635721
   },
   {
     "date": "2025-11-25",
@@ -733,41 +733,41 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.91,
-    "trust_ratio": 0.1584704373725344,
-    "dealer_ratio": -0.11137115902733045,
-    "three_inst_ratio": 5.957099278345204,
+    "trust_ratio": 0.15753825832916657,
+    "dealer_ratio": -0.033083034249124975,
+    "three_inst_ratio": 6.034455224080042,
     "foreign_net": 92000,
     "trust_net": 0,
     "dealer_net": -7443,
-    "three_inst_ratio_change_20": 0.9820307568000892
+    "three_inst_ratio_change_20": 0.9820307568000901
   },
   {
     "date": "2025-11-26",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.96,
-    "trust_ratio": 0.1584704373725344,
-    "dealer_ratio": -0.11258578832083876,
-    "three_inst_ratio": 6.005884649051695,
+    "trust_ratio": 0.15753825832916657,
+    "dealer_ratio": -0.034297663542633285,
+    "three_inst_ratio": 6.083240594786534,
     "foreign_net": 70000,
     "trust_net": 0,
     "dealer_net": -1303,
-    "three_inst_ratio_change_20": 0.7648852862799673
+    "three_inst_ratio_change_20": 0.7648852862799691
   },
   {
     "date": "2025-11-27",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 6.03,
-    "trust_ratio": 0.1584704373725344,
-    "dealer_ratio": -0.11545130670015152,
-    "three_inst_ratio": 6.073019130672383,
+    "trust_ratio": 0.15753825832916657,
+    "dealer_ratio": -0.03716318192194606,
+    "three_inst_ratio": 6.1503750764072205,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": -3074,
-    "three_inst_ratio_change_20": 0.773059147534009
+    "three_inst_ratio_change_20": 0.7730591475340098
   },
   {
     "date": "2025-11-28",
@@ -775,13 +775,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.0,
-    "trust_ratio": 0.1584704373725344,
-    "dealer_ratio": -0.11335856474779071,
-    "three_inst_ratio": 6.0451118726247435,
+    "trust_ratio": 0.15753825832916657,
+    "dealer_ratio": -0.03507043996958523,
+    "three_inst_ratio": 6.122467818359581,
     "foreign_net": -14000,
     "trust_net": 0,
     "dealer_net": 2245,
-    "three_inst_ratio_change_20": 0.3462429334652821
+    "three_inst_ratio_change_20": 0.346242933465283
   },
   {
     "date": "2025-12-01",
@@ -789,27 +789,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.78,
-    "trust_ratio": 0.1584704373725344,
-    "dealer_ratio": -0.1328196666361813,
-    "three_inst_ratio": 5.805650770736353,
+    "trust_ratio": 0.15753825832916657,
+    "dealer_ratio": -0.05453154185797583,
+    "three_inst_ratio": 5.883006716471191,
     "foreign_net": -223000,
     "trust_net": 0,
     "dealer_net": -20877,
-    "three_inst_ratio_change_20": 0.24432389496769513
+    "three_inst_ratio_change_20": 0.24432389496769602
   },
   {
     "date": "2025-12-02",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.81,
-    "trust_ratio": 0.1659278697194772,
-    "dealer_ratio": -0.1385171449492456,
-    "three_inst_ratio": 5.837410724770231,
+    "trust_ratio": 0.16499569067610936,
+    "dealer_ratio": -0.06022902017104012,
+    "three_inst_ratio": 5.9147666705050685,
     "foreign_net": 25000,
     "trust_net": 8000,
     "dealer_net": -6112,
-    "three_inst_ratio_change_20": -0.3044605658388333
+    "three_inst_ratio_change_20": -0.3044605658388324
   },
   {
     "date": "2025-12-03",
@@ -817,27 +817,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.8,
-    "trust_ratio": 0.17245312302305216,
-    "dealer_ratio": -0.14499299276352207,
-    "three_inst_ratio": 5.82746013025953,
+    "trust_ratio": 0.17152094397968431,
+    "dealer_ratio": -0.06670486798531658,
+    "three_inst_ratio": 5.9048160759943675,
     "foreign_net": -88000,
     "trust_net": 7000,
     "dealer_net": -6947,
-    "three_inst_ratio_change_20": -0.4008434916224006
+    "three_inst_ratio_change_20": -0.40084349162239974
   },
   {
     "date": "2025-12-04",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.39,
-    "trust_ratio": 0.17991055536999498,
-    "dealer_ratio": -0.14173502700695143,
-    "three_inst_ratio": 5.4281755283630435,
+    "trust_ratio": 0.1789783763266271,
+    "dealer_ratio": -0.06344690222874594,
+    "three_inst_ratio": 5.505531474097881,
     "foreign_net": -508000,
     "trust_net": 8000,
     "dealer_net": 3495,
-    "three_inst_ratio_change_20": -0.9052773742089872
+    "three_inst_ratio_change_20": -0.9052773742089864
   },
   {
     "date": "2025-12-05",
@@ -845,13 +845,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.49,
-    "trust_ratio": 0.18457145058683422,
-    "dealer_ratio": -0.1486909470285623,
-    "three_inst_ratio": 5.525880503558272,
+    "trust_ratio": 0.18363927154346635,
+    "dealer_ratio": -0.07040282225035684,
+    "three_inst_ratio": 5.603236449293109,
     "foreign_net": 37000,
     "trust_net": 5000,
     "dealer_net": -7462,
-    "three_inst_ratio_change_20": 0.5151437194031461
+    "three_inst_ratio_change_20": 0.5151437194031452
   },
   {
     "date": "2025-12-08",
@@ -859,13 +859,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.5,
-    "trust_ratio": 0.18550362963020206,
-    "dealer_ratio": -0.15506239078998155,
-    "three_inst_ratio": 5.53044123884022,
+    "trust_ratio": 0.18457145058683422,
+    "dealer_ratio": -0.07677426601177609,
+    "three_inst_ratio": 5.607797184575058,
     "foreign_net": 10000,
     "trust_net": 1000,
     "dealer_net": -6835,
-    "three_inst_ratio_change_20": 0.3282593799187872
+    "three_inst_ratio_change_20": 0.32825937991878806
   },
   {
     "date": "2025-12-09",
@@ -873,9 +873,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.33,
-    "trust_ratio": 0.1864358086735699,
-    "dealer_ratio": -0.14843739432876626,
-    "three_inst_ratio": 5.367998414344804,
+    "trust_ratio": 0.18550362963020206,
+    "dealer_ratio": -0.07014926955056078,
+    "three_inst_ratio": 5.445354360079641,
     "foreign_net": -26000,
     "trust_net": 1000,
     "dealer_net": 7107,
@@ -887,13 +887,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.46,
-    "trust_ratio": 0.19109670389040914,
-    "dealer_ratio": -0.15300507164126873,
-    "three_inst_ratio": 5.498091632249141,
+    "trust_ratio": 0.1901645248470413,
+    "dealer_ratio": -0.07471694686306325,
+    "three_inst_ratio": 5.5754475779839785,
     "foreign_net": 152000,
     "trust_net": 5000,
     "dealer_net": -4900,
-    "three_inst_ratio_change_20": -2.2149259204305576
+    "three_inst_ratio_change_20": -2.2149259204305567
   },
   {
     "date": "2025-12-11",
@@ -901,9 +901,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.48,
-    "trust_ratio": 0.1938932410205127,
-    "dealer_ratio": -0.1309897991740502,
-    "three_inst_ratio": 5.542903441846463,
+    "trust_ratio": 0.19296106197714485,
+    "dealer_ratio": -0.05270167439584474,
+    "three_inst_ratio": 5.6202593875813,
     "foreign_net": 72000,
     "trust_net": 3000,
     "dealer_net": 23617,
@@ -915,13 +915,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.93,
-    "trust_ratio": 0.20135067336745552,
-    "dealer_ratio": -0.13946237449922058,
-    "three_inst_ratio": 4.9918882988682345,
+    "trust_ratio": 0.20041849432408765,
+    "dealer_ratio": -0.06117424972101513,
+    "three_inst_ratio": 5.069244244603072,
     "foreign_net": -655000,
     "trust_net": 8000,
     "dealer_net": -9089,
-    "three_inst_ratio_change_20": -2.0339324911648777
+    "three_inst_ratio_change_20": -2.033932491164877
   },
   {
     "date": "2025-12-15",
@@ -929,9 +929,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.28,
-    "trust_ratio": 0.21346900093123755,
-    "dealer_ratio": -0.14446351506688912,
-    "three_inst_ratio": 5.349005485864349,
+    "trust_ratio": 0.21253682188786968,
+    "dealer_ratio": -0.06617539028868365,
+    "three_inst_ratio": 5.426361431599187,
     "foreign_net": 360000,
     "trust_net": 13000,
     "dealer_net": -5365,
@@ -943,13 +943,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.47,
-    "trust_ratio": 0.210672463801134,
-    "dealer_ratio": -0.128004029698143,
-    "three_inst_ratio": 5.552668434102991,
+    "trust_ratio": 0.20974028475776615,
+    "dealer_ratio": -0.04971590491993752,
+    "three_inst_ratio": 5.630024379837828,
     "foreign_net": 237876,
     "trust_net": -3000,
     "dealer_net": 17657,
-    "three_inst_ratio_change_20": -0.8645978029155188
+    "three_inst_ratio_change_20": -0.8645978029155179
   },
   {
     "date": "2025-12-17",
@@ -957,27 +957,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.39,
-    "trust_ratio": 0.21160464284450184,
-    "dealer_ratio": -0.12539579273479975,
-    "three_inst_ratio": 5.4762088501097015,
+    "trust_ratio": 0.210672463801134,
+    "dealer_ratio": -0.047107667956594275,
+    "three_inst_ratio": 5.553564795844539,
     "foreign_net": -28000,
     "trust_net": 1000,
     "dealer_net": 2798,
-    "three_inst_ratio_change_20": -0.7945505035915517
+    "three_inst_ratio_change_20": -0.7945505035915508
   },
   {
     "date": "2025-12-18",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.23,
-    "trust_ratio": 0.21253682188786968,
-    "dealer_ratio": -0.13466444896300628,
-    "three_inst_ratio": 5.307872372924864,
+    "trust_ratio": 0.21160464284450184,
+    "dealer_ratio": -0.0563763241848008,
+    "three_inst_ratio": 5.385228318659701,
     "foreign_net": -211000,
     "trust_net": 1000,
     "dealer_net": -9943,
-    "three_inst_ratio_change_20": -0.9982842974374879
+    "three_inst_ratio_change_20": -0.9982842974374897
   },
   {
     "date": "2025-12-19",
@@ -985,13 +985,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.74,
-    "trust_ratio": 0.21253682188786968,
-    "dealer_ratio": -0.08068941799392106,
-    "three_inst_ratio": 5.871847403893949,
+    "trust_ratio": 0.21160464284450184,
+    "dealer_ratio": -0.0024012932157155805,
+    "three_inst_ratio": 5.949203349628786,
     "foreign_net": 547000,
     "trust_net": 0,
     "dealer_net": 57902,
-    "three_inst_ratio_change_20": -0.11162726645701149
+    "three_inst_ratio_change_20": -0.11162726645701326
+  },
+  {
+    "date": "2025-12-22",
+    "code": "3708",
+    "name": "上緯控股",
+    "market": "TWSE",
+    "foreign_ratio": 5.65,
+    "trust_ratio": 0.21160464284450184,
+    "dealer_ratio": 0.17446383321959663,
+    "three_inst_ratio": 6.036068476064099,
+    "foreign_net": -31500,
+    "trust_net": 0,
+    "dealer_net": 189733,
+    "three_inst_ratio_change_20": -0.02532495663573009
   },
   {
     "date": "2025-12-23",
@@ -999,13 +1013,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.23,
-    "trust_ratio": 0.21253682188786968,
-    "dealer_ratio": -0.1155855404823965,
-    "three_inst_ratio": 5.326951281405473,
+    "trust_ratio": 0.21160464284450184,
+    "dealer_ratio": 0.13956771073112118,
+    "three_inst_ratio": 5.5811723535756235,
     "foreign_net": -463004,
     "trust_net": 0,
     "dealer_net": -37435,
-    "three_inst_ratio_change_20": -0.6570862055595166
+    "three_inst_ratio_change_20": -0.4532828705044185
   },
   {
     "date": "2025-12-24",
@@ -1013,13 +1027,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.95,
-    "trust_ratio": 0.21160464284450184,
-    "dealer_ratio": -0.1284216459095718,
-    "three_inst_ratio": 5.03318299693493,
+    "trust_ratio": 0.210672463801134,
+    "dealer_ratio": 0.12673160530394587,
+    "three_inst_ratio": 5.28740406910508,
     "foreign_net": 25000,
     "trust_net": -1000,
     "dealer_net": -13770,
-    "three_inst_ratio_change_20": -0.9239162814102739
+    "three_inst_ratio_change_20": -0.7958365256814535
   },
   {
     "date": "2025-12-26",
@@ -1027,27 +1041,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.64,
-    "trust_ratio": 0.21160464284450184,
-    "dealer_ratio": -0.13923212627550874,
-    "three_inst_ratio": 4.712372516568992,
+    "trust_ratio": 0.210672463801134,
+    "dealer_ratio": 0.11592112493800893,
+    "three_inst_ratio": 4.966593588739142,
     "foreign_net": -325978,
     "trust_net": 0,
     "dealer_net": -11597,
-    "three_inst_ratio_change_20": -1.2935121324827028
+    "three_inst_ratio_change_20": -1.1837814876680781
   },
   {
     "date": "2025-12-29",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 4.6,
-    "trust_ratio": 0.21160464284450184,
-    "dealer_ratio": -0.13572713307244563,
-    "three_inst_ratio": 4.6758775097720555,
+    "trust_ratio": 0.210672463801134,
+    "dealer_ratio": 0.11942611814107205,
+    "three_inst_ratio": 4.930098581942206,
     "foreign_net": -220000,
     "trust_net": 0,
     "dealer_net": 3760,
-    "three_inst_ratio_change_20": -1.3971416209003271
+    "three_inst_ratio_change_20": -1.1923692364173757
   },
   {
     "date": "2025-12-30",
@@ -1055,13 +1069,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.6,
-    "trust_ratio": 0.210672463801134,
-    "dealer_ratio": -0.1852277046333652,
-    "three_inst_ratio": 4.6254447591677685,
+    "trust_ratio": 0.20974028475776615,
+    "dealer_ratio": 0.06992554658015249,
+    "three_inst_ratio": 4.879665831337918,
     "foreign_net": -42000,
     "trust_net": -1000,
     "dealer_net": -53102,
-    "three_inst_ratio_change_20": -1.419667113456975
+    "three_inst_ratio_change_20": -1.003340885133273
   },
   {
     "date": "2025-12-31",
@@ -1069,13 +1083,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.62,
-    "trust_ratio": 0.210672463801134,
-    "dealer_ratio": -0.12608653740593534,
-    "three_inst_ratio": 4.704585926395199,
+    "trust_ratio": 0.20974028475776615,
+    "dealer_ratio": 0.12906671380758233,
+    "three_inst_ratio": 4.958806998565349,
     "foreign_net": 24000,
     "trust_net": 0,
     "dealer_net": 63444,
-    "three_inst_ratio_change_20": -1.1010648443411544
+    "three_inst_ratio_change_20": -0.9559596719397199
   },
   {
     "date": "2026-01-02",
@@ -1083,13 +1097,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.63,
-    "trust_ratio": 0.210672463801134,
-    "dealer_ratio": -0.1381489342271153,
-    "three_inst_ratio": 4.702523529574019,
+    "trust_ratio": 0.20974028475776615,
+    "dealer_ratio": 0.11700431698640236,
+    "three_inst_ratio": 4.956744601744168,
     "foreign_net": -17000,
     "trust_net": 0,
     "dealer_net": -12940,
-    "three_inst_ratio_change_20": -1.134887195196212
+    "three_inst_ratio_change_20": -0.9480714742501997
   },
   {
     "date": "2026-01-05",
@@ -1097,13 +1111,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.7,
-    "trust_ratio": 0.2069437476276626,
-    "dealer_ratio": -0.14441038086141714,
-    "three_inst_ratio": 4.762533366766246,
+    "trust_ratio": 0.20601156858429476,
+    "dealer_ratio": 0.11074287035210052,
+    "three_inst_ratio": 5.016754438936395,
     "foreign_net": 97000,
     "trust_net": -4000,
     "dealer_net": -6717,
-    "three_inst_ratio_change_20": -1.0649267634932835
+    "three_inst_ratio_change_20": -0.48877703516148596
   },
   {
     "date": "2026-01-06",
@@ -1111,13 +1125,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.51,
-    "trust_ratio": 0.2032150314541912,
-    "dealer_ratio": -0.12740929946847432,
-    "three_inst_ratio": 4.585805731985717,
+    "trust_ratio": 0.20228285241082333,
+    "dealer_ratio": 0.12774395174504335,
+    "three_inst_ratio": 4.840026804155866,
     "foreign_net": -124000,
     "trust_net": -4000,
     "dealer_net": 18238,
-    "three_inst_ratio_change_20": -0.8423697963773265
+    "three_inst_ratio_change_20": -0.763209645137243
   },
   {
     "date": "2026-01-07",
@@ -1125,13 +1139,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.53,
-    "trust_ratio": 0.19948631528071978,
-    "dealer_ratio": -0.14541433769112433,
-    "three_inst_ratio": 4.584071977589596,
+    "trust_ratio": 0.19855413623735196,
+    "dealer_ratio": 0.10973891352239334,
+    "three_inst_ratio": 4.838293049759745,
     "foreign_net": 96676,
     "trust_net": -4000,
     "dealer_net": -19315,
-    "three_inst_ratio_change_20": -0.9418085259686766
+    "three_inst_ratio_change_20": -0.7695041348153131
   },
   {
     "date": "2026-01-08",
@@ -1139,13 +1153,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.48,
-    "trust_ratio": 0.1976219571939841,
-    "dealer_ratio": -0.17713639053693225,
-    "three_inst_ratio": 4.500485566657052,
+    "trust_ratio": 0.19668977815061622,
+    "dealer_ratio": 0.07801686067658543,
+    "three_inst_ratio": 4.754706638827202,
     "foreign_net": -132000,
     "trust_net": -2000,
     "dealer_net": -34030,
-    "three_inst_ratio_change_20": -1.029955672183168
+    "three_inst_ratio_change_20": -0.6906477212524385
   },
   {
     "date": "2026-01-09",
@@ -1153,13 +1167,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.53,
-    "trust_ratio": 0.1976219571939841,
-    "dealer_ratio": -0.19590395121705717,
-    "three_inst_ratio": 4.531718005976927,
+    "trust_ratio": 0.19668977815061622,
+    "dealer_ratio": 0.05924929999646052,
+    "three_inst_ratio": 4.785939078147077,
     "foreign_net": 57000,
     "trust_net": 0,
     "dealer_net": -20133,
-    "three_inst_ratio_change_20": -0.8362804083678768
+    "three_inst_ratio_change_20": -0.7895084998369013
   },
   {
     "date": "2026-01-12",
@@ -1167,13 +1181,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.54,
-    "trust_ratio": 0.18736798771693775,
-    "dealer_ratio": -0.05534813069996607,
-    "three_inst_ratio": 5.672019857016972,
+    "trust_ratio": 0.1864358086735699,
+    "dealer_ratio": 0.1998051205135516,
+    "three_inst_ratio": 5.926240929187122,
     "foreign_net": 1178822,
     "trust_net": -11000,
     "dealer_net": 150782,
-    "three_inst_ratio_change_20": 0.1739282247678311
+    "three_inst_ratio_change_20": 0.3059815416058216
   },
   {
     "date": "2026-01-13",
@@ -1181,13 +1195,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.04,
-    "trust_ratio": 0.18363927154346635,
-    "dealer_ratio": -0.05071333649634112,
-    "three_inst_ratio": 5.172925935047125,
+    "trust_ratio": 0.1827070925000985,
+    "dealer_ratio": 0.20443991471717654,
+    "three_inst_ratio": 5.427147007217275,
     "foreign_net": -520000,
     "trust_net": -4000,
     "dealer_net": 4972,
-    "three_inst_ratio_change_20": -0.36997750679933805
+    "three_inst_ratio_change_20": 0.35790276261420306
   },
   {
     "date": "2026-01-14",
@@ -1195,13 +1209,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.63,
-    "trust_ratio": 0.1827070925000985,
-    "dealer_ratio": -0.025983558654835436,
-    "three_inst_ratio": 4.786723533845263,
+    "trust_ratio": 0.18177491345673066,
+    "dealer_ratio": 0.22916969255868222,
+    "three_inst_ratio": 5.040944606015413,
     "foreign_net": -342000,
     "trust_net": -1000,
     "dealer_net": 26529,
-    "three_inst_ratio_change_20": -0.2051647650229711
+    "three_inst_ratio_change_20": -0.385416825583774
   },
   {
     "date": "2026-01-15",
@@ -1209,13 +1223,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.68,
-    "trust_ratio": 0.1827070925000985,
-    "dealer_ratio": -0.016921846174256575,
-    "three_inst_ratio": 4.845785246325842,
+    "trust_ratio": 0.18177491345673066,
+    "dealer_ratio": 0.2382314050392611,
+    "three_inst_ratio": 5.100006318495991,
     "foreign_net": 85562,
     "trust_net": 0,
     "dealer_net": 9721,
-    "three_inst_ratio_change_20": -0.503220239538507
+    "three_inst_ratio_change_20": -0.5300180613418375
   },
   {
     "date": "2026-01-16",
@@ -1223,13 +1237,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 4.88,
-    "trust_ratio": 0.18177491345673066,
-    "dealer_ratio": 0.06576336715151505,
-    "three_inst_ratio": 5.1275382806082455,
+    "trust_ratio": 0.18084273441336282,
+    "dealer_ratio": 0.3209166183650327,
+    "three_inst_ratio": 5.381759352778396,
     "foreign_net": 271478,
     "trust_net": -1000,
     "dealer_net": 88701,
-    "three_inst_ratio_change_20": -0.42513015349474514
+    "three_inst_ratio_change_20": -0.17180544306614376
   },
   {
     "date": "2026-01-19",
@@ -1237,13 +1251,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.04,
-    "trust_ratio": 0.18084273441336282,
-    "dealer_ratio": 0.12775420571452042,
-    "three_inst_ratio": 5.348596940127884,
+    "trust_ratio": 0.17991055536999498,
+    "dealer_ratio": 0.38290745692803807,
+    "three_inst_ratio": 5.602818012298033,
     "foreign_net": 169369,
     "trust_net": -1000,
     "dealer_net": 66501,
-    "three_inst_ratio_change_20": -0.12761190998181782
+    "three_inst_ratio_change_20": 0.21758969363833192
+  },
+  {
+    "date": "2026-01-20",
+    "code": "3708",
+    "name": "上緯控股",
+    "market": "TWSE",
+    "foreign_ratio": 5.31,
+    "trust_ratio": 0.17991055536999498,
+    "dealer_ratio": 0.3706036257346258,
+    "three_inst_ratio": 5.86051418110462,
+    "foreign_net": 291250,
+    "trust_net": 0,
+    "dealer_net": -13199,
+    "three_inst_ratio_change_20": -0.08868916852416575
   },
   {
     "date": "2026-01-21",
@@ -1251,13 +1279,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.35,
-    "trust_ratio": 0.17991055536999498,
-    "dealer_ratio": 0.13703031937507387,
-    "three_inst_ratio": 5.666940874745069,
+    "trust_ratio": 0.1789783763266271,
+    "dealer_ratio": 0.3798797393951793,
+    "three_inst_ratio": 5.908858115721807,
     "foreign_net": 85750,
     "trust_net": -1000,
     "dealer_net": 9951,
-    "three_inst_ratio_change_20": 0.35906850182020467
+    "three_inst_ratio_change_20": -0.12721036034229183
   },
   {
     "date": "2026-01-22",
@@ -1265,13 +1293,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.31,
-    "trust_ratio": 0.17991055536999498,
-    "dealer_ratio": 0.16984954695492574,
-    "three_inst_ratio": 5.65976010232492,
+    "trust_ratio": 0.1789783763266271,
+    "dealer_ratio": 0.41269896697503117,
+    "three_inst_ratio": 5.9016773433016585,
     "foreign_net": 241000,
     "trust_net": 0,
     "dealer_net": 35207,
-    "three_inst_ratio_change_20": -0.21208730156902877
+    "three_inst_ratio_change_20": 0.32050498972603503
   },
   {
     "date": "2026-01-23",
@@ -1279,13 +1307,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.33,
-    "trust_ratio": 0.17991055536999498,
-    "dealer_ratio": 0.10156743202823079,
-    "three_inst_ratio": 5.611477987398226,
+    "trust_ratio": 0.1789783763266271,
+    "dealer_ratio": 0.3444168520483362,
+    "three_inst_ratio": 5.853395228374964,
     "foreign_net": 129000,
     "trust_net": 0,
     "dealer_net": -73250,
-    "three_inst_ratio_change_20": 0.28452670599275276
+    "three_inst_ratio_change_20": 0.5659911592698839
   },
   {
     "date": "2026-01-26",
@@ -1293,13 +1321,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.33,
-    "trust_ratio": 0.17991055536999498,
-    "dealer_ratio": 0.09872708248308895,
-    "three_inst_ratio": 5.608637637853084,
+    "trust_ratio": 0.1789783763266271,
+    "dealer_ratio": 0.3415765025031944,
+    "three_inst_ratio": 5.850554878829822,
     "foreign_net": 32000,
     "trust_net": 0,
     "dealer_net": -3047,
-    "three_inst_ratio_change_20": 0.5754546409181538
+    "three_inst_ratio_change_20": 0.8839612900906797
   },
   {
     "date": "2026-01-27",
@@ -1307,13 +1335,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.72,
-    "trust_ratio": 0.17991055536999498,
-    "dealer_ratio": 0.08437711828948427,
-    "three_inst_ratio": 5.984287673659479,
+    "trust_ratio": 0.1789783763266271,
+    "dealer_ratio": 0.3272265383095897,
+    "three_inst_ratio": 6.226204914636217,
     "foreign_net": 343000,
     "trust_net": 0,
     "dealer_net": -15394,
-    "three_inst_ratio_change_20": 1.2719151570904863
+    "three_inst_ratio_change_20": 1.296106332694011
   },
   {
     "date": "2026-01-28",
@@ -1321,13 +1349,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.69,
-    "trust_ratio": 0.17991055536999498,
-    "dealer_ratio": 0.07682367150107458,
-    "three_inst_ratio": 5.94673422687107,
+    "trust_ratio": 0.1789783763266271,
+    "dealer_ratio": 0.31967309152118,
+    "three_inst_ratio": 6.188651467847808,
     "foreign_net": 26000,
     "trust_net": 0,
     "dealer_net": -8103,
-    "three_inst_ratio_change_20": 1.2708567170990142
+    "three_inst_ratio_change_20": 1.30898563650989
   },
   {
     "date": "2026-01-29",
@@ -1335,27 +1363,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.21,
-    "trust_ratio": 0.17991055536999498,
-    "dealer_ratio": 0.010795565501243064,
-    "three_inst_ratio": 6.400706120871238,
+    "trust_ratio": 0.1789783763266271,
+    "dealer_ratio": 0.25364498552134845,
+    "three_inst_ratio": 6.642623361847976,
     "foreign_net": 558015,
     "trust_net": 0,
     "dealer_net": -70832,
-    "three_inst_ratio_change_20": 1.7752613617034694
+    "three_inst_ratio_change_20": 1.6838163632826273
   },
   {
     "date": "2026-01-30",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 6.1,
-    "trust_ratio": 0.17991055536999498,
-    "dealer_ratio": -0.005053342594097112,
-    "three_inst_ratio": 6.274857212775897,
+    "trust_ratio": 0.1789783763266271,
+    "dealer_ratio": 0.23779607742600833,
+    "three_inst_ratio": 6.516774453752635,
     "foreign_net": -154000,
     "trust_net": 0,
     "dealer_net": -17002,
-    "three_inst_ratio_change_20": 1.5702712863806987
+    "three_inst_ratio_change_20": 1.5600298520084674
   },
   {
     "date": "2026-02-02",
@@ -1363,13 +1391,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.06,
-    "trust_ratio": 0.17991055536999498,
-    "dealer_ratio": -0.07754797461777141,
-    "three_inst_ratio": 6.162362580752223,
+    "trust_ratio": 0.1789783763266271,
+    "dealer_ratio": 0.16530144540233402,
+    "three_inst_ratio": 6.404279821728961,
     "foreign_net": -75000,
     "trust_net": 0,
     "dealer_net": -77769,
-    "three_inst_ratio_change_20": 1.4598390511782044
+    "three_inst_ratio_change_20": 1.3875253827925658
   },
   {
     "date": "2026-02-03",
@@ -1377,13 +1405,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.88,
-    "trust_ratio": 0.17991055536999498,
-    "dealer_ratio": -0.11286917075002259,
-    "three_inst_ratio": 5.947041384619972,
+    "trust_ratio": 0.1789783763266271,
+    "dealer_ratio": 0.12998024927008284,
+    "three_inst_ratio": 6.18895862559671,
     "foreign_net": 12000,
     "trust_net": 0,
     "dealer_net": -37891,
-    "three_inst_ratio_change_20": 1.1845080178537257
+    "three_inst_ratio_change_20": 1.3489318214408437
   },
   {
     "date": "2026-02-04",
@@ -1391,27 +1419,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.99,
-    "trust_ratio": 0.1789783763266271,
-    "dealer_ratio": -0.060317577180160065,
-    "three_inst_ratio": 6.108660799146468,
+    "trust_ratio": 0.17804619728325927,
+    "dealer_ratio": 0.18253184283994536,
+    "three_inst_ratio": 6.350578040123205,
     "foreign_net": 106000,
     "trust_net": -1000,
     "dealer_net": 56375,
-    "three_inst_ratio_change_20": 1.5228550671607506
+    "three_inst_ratio_change_20": 1.5122849903634599
   },
   {
     "date": "2026-02-05",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.68,
-    "trust_ratio": 0.17804619728325927,
-    "dealer_ratio": -0.07398518631401947,
-    "three_inst_ratio": 5.784061010969239,
+    "trust_ratio": 0.17711401823989142,
+    "dealer_ratio": 0.16886423370608594,
+    "three_inst_ratio": 6.025978251945977,
     "foreign_net": -341000,
     "trust_net": -1000,
     "dealer_net": -14662,
-    "three_inst_ratio_change_20": 1.1999890333796435
+    "three_inst_ratio_change_20": 1.271271613118775
   },
   {
     "date": "2026-02-06",
@@ -1419,27 +1447,41 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.5,
-    "trust_ratio": 0.17804619728325927,
-    "dealer_ratio": -0.1355574764865527,
-    "three_inst_ratio": 5.542488720796706,
+    "trust_ratio": 0.17711401823989142,
+    "dealer_ratio": 0.10729194353355274,
+    "three_inst_ratio": 5.7844059617734445,
     "foreign_net": -315339,
     "trust_net": 0,
     "dealer_net": -66052,
-    "three_inst_ratio_change_20": 1.0420031541396542
+    "three_inst_ratio_change_20": 0.9984668836263673
+  },
+  {
+    "date": "2026-02-09",
+    "code": "3708",
+    "name": "上緯控股",
+    "market": "TWSE",
+    "foreign_ratio": 5.09,
+    "trust_ratio": 0.17711401823989142,
+    "dealer_ratio": 0.05361800639547534,
+    "three_inst_ratio": 5.320732024635367,
+    "foreign_net": -459940,
+    "trust_net": 0,
+    "dealer_net": -57579,
+    "three_inst_ratio_change_20": -0.6055089045517548
   },
   {
     "date": "2026-02-10",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.04,
-    "trust_ratio": 0.17804619728325927,
-    "dealer_ratio": -0.1355574764865527,
-    "three_inst_ratio": 5.082488720796706,
-    "foreign_net": 9000,
+    "trust_ratio": 0.17711401823989142,
+    "dealer_ratio": 0.014472079648285863,
+    "three_inst_ratio": 5.231586097888178,
+    "foreign_net": -22000,
     "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.5507707148197794
+    "dealer_net": -41994,
+    "three_inst_ratio_change_20": -0.19556090932909775
   },
   {
     "date": "2026-02-11",
@@ -1447,41 +1489,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.04,
-    "trust_ratio": 0.17804619728325927,
-    "dealer_ratio": -0.14951685766098624,
-    "three_inst_ratio": 5.068529339622273,
+    "trust_ratio": 0.17711401823989142,
+    "dealer_ratio": 0.0005126984738523172,
+    "three_inst_ratio": 5.2176267167137445,
     "foreign_net": -89000,
     "trust_net": 0,
     "dealer_net": -14975,
-    "three_inst_ratio_change_20": -0.6034905173946985
-  },
-  {
-    "date": "2026-02-13",
-    "code": "3708",
-    "name": "上緯投控",
-    "market": "TWSE",
-    "foreign_ratio": 5.32,
-    "trust_ratio": 0.18768327431414955,
-    "dealer_ratio": -0.15760973185140323,
-    "three_inst_ratio": 5.350073542462747,
-    "foreign_net": 9000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.17714760741562152
+    "three_inst_ratio_change_20": 0.17668211069833184
   },
   {
     "date": "2026-02-23",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.65,
-    "trust_ratio": 0.18768327431414955,
-    "dealer_ratio": -0.13707462679058072,
-    "three_inst_ratio": 5.70060864752357,
+    "trust_ratio": 0.1867006393700964,
+    "dealer_ratio": 0.021075554280051725,
+    "three_inst_ratio": 5.857776193650149,
     "foreign_net": 314000,
     "trust_net": 0,
     "dealer_net": 20898,
-    "three_inst_ratio_change_20": 0.9138851136783064
+    "three_inst_ratio_change_20": 0.7577698751541577
   },
   {
     "date": "2026-02-24",
@@ -1489,13 +1517,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.81,
-    "trust_ratio": 0.18768327431414955,
-    "dealer_ratio": -0.01381486467844308,
-    "three_inst_ratio": 5.983868409635706,
+    "trust_ratio": 0.1867006393700964,
+    "dealer_ratio": 0.14433531639218938,
+    "three_inst_ratio": 6.141035955762286,
     "foreign_net": 127101,
     "trust_net": 0,
     "dealer_net": 125438,
-    "three_inst_ratio_change_20": 1.1380831633098643
+    "three_inst_ratio_change_20": 0.7592766029838902
   },
   {
     "date": "2026-02-25",
@@ -1503,13 +1531,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.92,
-    "trust_ratio": 0.1867006393700964,
-    "dealer_ratio": 0.04768236066017857,
-    "three_inst_ratio": 6.154383000030275,
+    "trust_ratio": 0.18571800442604328,
+    "dealer_ratio": 0.205832541730811,
+    "three_inst_ratio": 6.311550546156854,
     "foreign_net": 74920,
     "trust_net": -1000,
     "dealer_net": 62584,
-    "three_inst_ratio_change_20": 1.0268447194220292
+    "three_inst_ratio_change_20": 0.7087325338588215
   },
   {
     "date": "2026-02-26",
@@ -1517,27 +1545,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.98,
-    "trust_ratio": 0.1867006393700964,
-    "dealer_ratio": 0.08192620582548642,
-    "three_inst_ratio": 6.2486268451955835,
+    "trust_ratio": 0.18571800442604328,
+    "dealer_ratio": 0.24007638689611888,
+    "three_inst_ratio": 6.405794391322162,
     "foreign_net": -47417,
     "trust_net": 0,
     "dealer_net": 34849,
-    "three_inst_ratio_change_20": 0.9000299050676999
+    "three_inst_ratio_change_20": 0.545280210217542
   },
   {
     "date": "2026-03-02",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 6.47,
-    "trust_ratio": 0.1867006393700964,
-    "dealer_ratio": 0.12715197912553214,
-    "three_inst_ratio": 6.7838526184956285,
-    "foreign_net": -100656,
+    "trust_ratio": 0.18571800442604328,
+    "dealer_ratio": 0.22184556077910095,
+    "three_inst_ratio": 6.8775635652051434,
+    "foreign_net": 564500,
     "trust_net": 0,
-    "dealer_net": 46025,
-    "three_inst_ratio_change_20": 1.1169117437505598
+    "dealer_net": -18553,
+    "three_inst_ratio_change_20": 0.9687054494833367
   },
   {
     "date": "2026-03-03",
@@ -1545,13 +1573,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.0,
-    "trust_ratio": 0.19456171892252153,
-    "dealer_ratio": 0.06101868212086777,
-    "three_inst_ratio": 8.255580401043389,
+    "trust_ratio": 0.19357908397846837,
+    "dealer_ratio": 0.15571226377443662,
+    "three_inst_ratio": 8.349291347752905,
     "foreign_net": 841000,
     "trust_net": 8000,
     "dealer_net": -67302,
-    "three_inst_ratio_change_20": 2.5958202987184684
+    "three_inst_ratio_change_20": 2.447614004451246
   },
   {
     "date": "2026-03-04",
@@ -1559,13 +1587,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.9,
-    "trust_ratio": 0.20242279847494665,
-    "dealer_ratio": -0.07043429015478496,
-    "three_inst_ratio": 7.031988508320162,
+    "trust_ratio": 0.2014401635308935,
+    "dealer_ratio": 0.024259291498783895,
+    "three_inst_ratio": 7.125699455029678,
     "foreign_net": -113000,
     "trust_net": 8000,
     "dealer_net": -133776,
-    "three_inst_ratio_change_20": 1.420510520921936
+    "three_inst_ratio_change_20": 1.2723042266547138
   },
   {
     "date": "2026-03-05",
@@ -1573,13 +1601,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.46,
-    "trust_ratio": 0.20340543341899978,
-    "dealer_ratio": -0.053528055942350695,
-    "three_inst_ratio": 7.609877377476649,
+    "trust_ratio": 0.20242279847494665,
+    "dealer_ratio": 0.04116552571121815,
+    "three_inst_ratio": 7.703588324186165,
     "foreign_net": 556000,
     "trust_net": 1000,
     "dealer_net": 17205,
-    "three_inst_ratio_change_20": 2.001239739623565
+    "three_inst_ratio_change_20": 1.8530334453563428
   },
   {
     "date": "2026-03-06",
@@ -1587,13 +1615,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.46,
-    "trust_ratio": 0.20340543341899978,
-    "dealer_ratio": -0.03129790560303653,
-    "three_inst_ratio": 7.632107527815963,
+    "trust_ratio": 0.20242279847494665,
+    "dealer_ratio": 0.06339567605053231,
+    "three_inst_ratio": 7.725818474525479,
     "foreign_net": 129056,
     "trust_net": 0,
     "dealer_net": 22623,
-    "three_inst_ratio_change_20": 1.6478198541564844
+    "three_inst_ratio_change_20": 1.4996135598892621
   },
   {
     "date": "2026-03-09",
@@ -1601,13 +1629,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.59,
-    "trust_ratio": 0.20831860813926548,
-    "dealer_ratio": -0.06627970961132829,
-    "three_inst_ratio": 7.732038898527937,
+    "trust_ratio": 0.20733597319521233,
+    "dealer_ratio": 0.02841387204224057,
+    "three_inst_ratio": 7.8257498452374525,
     "foreign_net": 253000,
     "trust_net": 5000,
     "dealer_net": -35600,
-    "three_inst_ratio_change_20": 1.785304671656867
+    "three_inst_ratio_change_20": 1.6370983773896448
   },
   {
     "date": "2026-03-10",
@@ -1615,13 +1643,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.94,
-    "trust_ratio": 0.40681086683799955,
-    "dealer_ratio": -0.06052834728378526,
-    "three_inst_ratio": 8.286282519554215,
+    "trust_ratio": 0.4058282318939464,
+    "dealer_ratio": 0.03416523436978359,
+    "three_inst_ratio": 8.37999346626373,
     "foreign_net": 416002,
     "trust_net": 202000,
     "dealer_net": 5853,
-    "three_inst_ratio_change_20": 1.8855763986829768
+    "three_inst_ratio_change_20": 1.7373701044157546
   },
   {
     "date": "2026-03-11",
@@ -1629,27 +1657,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.5,
-    "trust_ratio": 0.46183842370497535,
-    "dealer_ratio": -0.015265233855865515,
-    "three_inst_ratio": 8.94657318984911,
+    "trust_ratio": 0.46085578876092226,
+    "dealer_ratio": 0.07942834779770333,
+    "three_inst_ratio": 9.040284136558626,
     "foreign_net": 1224484,
     "trust_net": 56000,
     "dealer_net": 46063,
-    "three_inst_ratio_change_20": 2.6717159770732124
+    "three_inst_ratio_change_20": 2.52350968280599
   },
   {
     "date": "2026-03-12",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 8.21,
-    "trust_ratio": 0.46183842370497535,
-    "dealer_ratio": 0.029960539444180208,
-    "three_inst_ratio": 8.701798963149157,
+    "trust_ratio": 0.46085578876092226,
+    "dealer_ratio": 0.12465412109774905,
+    "three_inst_ratio": 8.795509909858671,
     "foreign_net": -100656,
     "trust_net": 0,
     "dealer_net": 46025,
-    "three_inst_ratio_change_20": 2.539436382396934
+    "three_inst_ratio_change_20": 2.39123008812971
   },
   {
     "date": "2026-03-13",
@@ -1657,13 +1685,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.42,
-    "trust_ratio": 0.5827025218235115,
-    "dealer_ratio": 0.006915784736245992,
-    "three_inst_ratio": 9.009618306559759,
+    "trust_ratio": 0.5817198868794583,
+    "dealer_ratio": 0.10160936638981483,
+    "three_inst_ratio": 9.103329253269273,
     "foreign_net": 490990,
     "trust_net": 123000,
     "dealer_net": -23452,
-    "three_inst_ratio_change_20": 3.0625769219397867
+    "three_inst_ratio_change_20": 2.9143706276725627
   },
   {
     "date": "2026-03-16",
@@ -1671,13 +1699,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.86,
-    "trust_ratio": 0.5856504266556708,
-    "dealer_ratio": -0.005322933491935853,
-    "three_inst_ratio": 8.440327493163736,
+    "trust_ratio": 0.5846677917116178,
+    "dealer_ratio": 0.089370648161633,
+    "three_inst_ratio": 8.534038439873251,
     "foreign_net": -427459,
     "trust_net": 3000,
     "dealer_net": -12455,
-    "three_inst_ratio_change_20": 2.331666694017268
+    "three_inst_ratio_change_20": 2.1834603997500466
   },
   {
     "date": "2026-03-17",
@@ -1685,13 +1713,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.67,
-    "trust_ratio": 0.636747443746434,
-    "dealer_ratio": 0.0025627119340905866,
-    "three_inst_ratio": 8.309310155680526,
+    "trust_ratio": 0.635764808802381,
+    "dealer_ratio": 0.09725629358765944,
+    "three_inst_ratio": 8.40302110239004,
     "foreign_net": 58919,
     "trust_net": 52000,
     "dealer_net": 8025,
-    "three_inst_ratio_change_20": 2.525249144711287
+    "three_inst_ratio_change_20": 2.377042850444063
   },
   {
     "date": "2026-03-18",
@@ -1699,13 +1727,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.36,
-    "trust_ratio": 0.6396953485785936,
-    "dealer_ratio": -0.0024870490433984947,
-    "three_inst_ratio": 7.997208299535195,
+    "trust_ratio": 0.6387127136345404,
+    "dealer_ratio": 0.09220653261017035,
+    "three_inst_ratio": 8.090919246244711,
     "foreign_net": -472000,
     "trust_net": 3000,
     "dealer_net": -5139,
-    "three_inst_ratio_change_20": 2.454719578738489
+    "three_inst_ratio_change_20": 2.306513284471267
   },
   {
     "date": "2026-03-19",
@@ -1713,13 +1741,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.22,
-    "trust_ratio": 0.6396953485785936,
-    "dealer_ratio": -0.04787299183932488,
-    "three_inst_ratio": 7.811822356739268,
+    "trust_ratio": 0.6387127136345404,
+    "dealer_ratio": 0.04682058981424397,
+    "three_inst_ratio": 7.9055333034487845,
     "foreign_net": -118336,
     "trust_net": 0,
     "dealer_net": -46188,
-    "three_inst_ratio_change_20": 2.7293336359425613
+    "three_inst_ratio_change_20": 2.5848012788134174
   },
   {
     "date": "2026-03-20",
@@ -1727,27 +1755,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.37,
-    "trust_ratio": 0.6691743969001877,
-    "dealer_ratio": -0.010085765065761419,
-    "three_inst_ratio": 8.029088631834426,
+    "trust_ratio": 0.6681917619561346,
+    "dealer_ratio": 0.08460781658780743,
+    "three_inst_ratio": 8.122799578543942,
     "foreign_net": 145001,
     "trust_net": 30000,
     "dealer_net": 38455,
-    "three_inst_ratio_change_20": 2.960559292212153
+    "three_inst_ratio_change_20": 2.8912134806557646
   },
   {
     "date": "2026-03-23",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 7.08,
-    "trust_ratio": 0.6691743969001877,
-    "dealer_ratio": -0.05636197512099995,
-    "three_inst_ratio": 7.692812421779188,
+    "trust_ratio": 0.6681917619561346,
+    "dealer_ratio": 0.0383316065325689,
+    "three_inst_ratio": 7.786523368488703,
     "foreign_net": -275998,
     "trust_net": 0,
     "dealer_net": -47094,
-    "three_inst_ratio_change_20": 2.3427388793164408
+    "three_inst_ratio_change_20": 2.568896651774959
   },
   {
     "date": "2026-03-24",
@@ -1755,13 +1783,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.8,
-    "trust_ratio": 0.6691743969001877,
-    "dealer_ratio": -0.06038389994700945,
-    "three_inst_ratio": 7.408790496953178,
+    "trust_ratio": 0.6681917619561346,
+    "dealer_ratio": 0.0343096817065594,
+    "three_inst_ratio": 7.502501443662694,
     "foreign_net": -287000,
     "trust_net": 0,
     "dealer_net": -4093,
-    "three_inst_ratio_change_20": 1.7081818494296082
+    "three_inst_ratio_change_20": 1.644725250012545
   },
   {
     "date": "2026-03-25",
@@ -1769,13 +1797,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.73,
-    "trust_ratio": 0.6691743969001877,
-    "dealer_ratio": -0.07413489335408907,
-    "three_inst_ratio": 7.3250395035460985,
+    "trust_ratio": 0.6681917619561346,
+    "dealer_ratio": 0.020558688299479776,
+    "three_inst_ratio": 7.418750450255615,
     "foreign_net": -114000,
     "trust_net": 0,
     "dealer_net": -13994,
-    "three_inst_ratio_change_20": 1.3411710939103925
+    "three_inst_ratio_change_20": 1.2777144944933294
   },
   {
     "date": "2026-03-26",
@@ -1783,13 +1811,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.39,
-    "trust_ratio": 0.6691743969001877,
-    "dealer_ratio": -0.07675951128965501,
-    "three_inst_ratio": 6.982414885610532,
+    "trust_ratio": 0.6681917619561346,
+    "dealer_ratio": 0.01793407036391384,
+    "three_inst_ratio": 7.076125832320049,
     "foreign_net": -342000,
     "trust_net": 0,
     "dealer_net": -2671,
-    "three_inst_ratio_change_20": 0.8280318855802573
+    "three_inst_ratio_change_20": 0.7645752861631943
   },
   {
     "date": "2026-03-27",
@@ -1797,13 +1825,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.39,
-    "trust_ratio": 0.6691743969001877,
-    "dealer_ratio": -0.06048609398119097,
-    "three_inst_ratio": 6.998688302918996,
+    "trust_ratio": 0.6681917619561346,
+    "dealer_ratio": 0.03420748767237788,
+    "three_inst_ratio": 7.092399249628512,
     "foreign_net": -53997,
     "trust_net": 0,
     "dealer_net": 16561,
-    "three_inst_ratio_change_20": 0.7500614577234126
+    "three_inst_ratio_change_20": 0.6866048583063495
   },
   {
     "date": "2026-03-30",
@@ -1811,13 +1839,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.89,
-    "trust_ratio": 0.6977074133533453,
-    "dealer_ratio": 0.00881713656287649,
-    "three_inst_ratio": 7.5965245499162215,
+    "trust_ratio": 0.6966828797067178,
+    "dealer_ratio": 0.10754837048743131,
+    "three_inst_ratio": 7.694231250194149,
     "foreign_net": 184000,
     "trust_net": 0,
     "dealer_net": 70161,
-    "three_inst_ratio_change_20": 0.812671931420593
+    "three_inst_ratio_change_20": 0.8166676849890058
   },
   {
     "date": "2026-03-31",
@@ -1825,13 +1853,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.89,
-    "trust_ratio": 0.6977074133533453,
-    "dealer_ratio": -0.05431052860772516,
-    "three_inst_ratio": 6.5333968847456205,
+    "trust_ratio": 0.6966828797067178,
+    "dealer_ratio": 0.04442070531682966,
+    "three_inst_ratio": 6.631103585023547,
     "foreign_net": -990000,
     "trust_net": 0,
     "dealer_net": -61616,
-    "three_inst_ratio_change_20": -1.7221835162977683
+    "three_inst_ratio_change_20": -1.7181877627293574
   },
   {
     "date": "2026-04-01",
@@ -1839,13 +1867,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.13,
-    "trust_ratio": 0.6977074133533453,
-    "dealer_ratio": 0.014374207062184194,
-    "three_inst_ratio": 6.84208162041553,
+    "trust_ratio": 0.6966828797067178,
+    "dealer_ratio": 0.11310544098673901,
+    "three_inst_ratio": 6.939788320693457,
     "foreign_net": 218000,
     "trust_net": 0,
     "dealer_net": 67040,
-    "three_inst_ratio_change_20": -0.18990688790463217
+    "three_inst_ratio_change_20": -0.1859111343362212
   },
   {
     "date": "2026-04-02",
@@ -1853,27 +1881,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.63,
-    "trust_ratio": 0.6977074133533453,
-    "dealer_ratio": -0.04214214248673004,
-    "three_inst_ratio": 6.285565270866615,
+    "trust_ratio": 0.6966828797067178,
+    "dealer_ratio": 0.05658909143782478,
+    "three_inst_ratio": 6.383271971144543,
     "foreign_net": -533000,
     "trust_net": 0,
     "dealer_net": -55163,
-    "three_inst_ratio_change_20": -1.3243121066100336
-  },
-  {
-    "date": "2026-04-03",
-    "code": "3708",
-    "name": "上緯投控",
-    "market": "TWSE",
-    "foreign_ratio": 5.639220802819648,
-    "trust_ratio": 0.6977074133533453,
-    "dealer_ratio": -0.04214214248673004,
-    "three_inst_ratio": 6.2947860736862635,
-    "foreign_net": 9000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": -1.3373214541296994
+    "three_inst_ratio_change_20": -1.3203163530416218
   },
   {
     "date": "2026-04-07",
@@ -1881,13 +1895,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.45,
-    "trust_ratio": 0.6977074133533453,
-    "dealer_ratio": -0.07933476292660249,
-    "three_inst_ratio": 6.068372650426744,
+    "trust_ratio": 0.6966828797067178,
+    "dealer_ratio": 0.019396470997952324,
+    "three_inst_ratio": 6.1660793507046705,
     "foreign_net": -367000,
     "trust_net": 0,
     "dealer_net": -36302,
-    "three_inst_ratio_change_20": -1.663666248101193
+    "three_inst_ratio_change_20": -1.5597391238208083
   },
   {
     "date": "2026-04-08",
@@ -1895,13 +1909,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.2,
-    "trust_ratio": 0.6977074133533453,
-    "dealer_ratio": -0.10085406764036706,
-    "three_inst_ratio": 5.796853345712979,
+    "trust_ratio": 0.6966828797067178,
+    "dealer_ratio": -0.0021228337158122343,
+    "three_inst_ratio": 5.894560045990906,
     "foreign_net": -270001,
     "trust_net": 0,
     "dealer_net": -21004,
-    "three_inst_ratio_change_20": -2.489429173841236
+    "three_inst_ratio_change_20": -1.931189799246546
   },
   {
     "date": "2026-04-09",
@@ -1909,13 +1923,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.14,
-    "trust_ratio": 0.6946338124134628,
-    "dealer_ratio": -0.10577285367782581,
-    "three_inst_ratio": 5.728860958735637,
+    "trust_ratio": 0.6936092787668352,
+    "dealer_ratio": -0.007041619753270987,
+    "three_inst_ratio": 5.8265676590135635,
     "foreign_net": -145051,
     "trust_net": -3000,
     "dealer_net": -4801,
-    "three_inst_ratio_change_20": -3.217712231113473
+    "three_inst_ratio_change_20": -2.553425807250167
   },
   {
     "date": "2026-04-10",
@@ -1923,13 +1937,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.34,
-    "trust_ratio": 0.6905356778269527,
-    "dealer_ratio": -0.09611559952471474,
-    "three_inst_ratio": 5.934420078302238,
+    "trust_ratio": 0.6895111441803252,
+    "dealer_ratio": 0.002615634399840074,
+    "three_inst_ratio": 6.032126778580165,
     "foreign_net": 171240,
     "trust_net": -4000,
     "dealer_net": 9426,
-    "three_inst_ratio_change_20": -2.767378884846919
+    "three_inst_ratio_change_20": -3.008157357978461
   },
   {
     "date": "2026-04-13",
@@ -1937,13 +1951,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.38,
-    "trust_ratio": 0.6884866105336976,
-    "dealer_ratio": -0.11025211478088136,
-    "three_inst_ratio": 5.958234495752816,
+    "trust_ratio": 0.6874620768870701,
+    "dealer_ratio": -0.011520880856326531,
+    "three_inst_ratio": 6.055941196030743,
     "foreign_net": 146035,
     "trust_net": -2000,
     "dealer_net": -13798,
-    "three_inst_ratio_change_20": -3.051383810806943
+    "three_inst_ratio_change_20": -2.7395687138279277
   },
   {
     "date": "2026-04-14",
@@ -1951,13 +1965,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.32,
-    "trust_ratio": 0.6884866105336976,
-    "dealer_ratio": -0.11332571572076391,
-    "three_inst_ratio": 5.895160894812934,
+    "trust_ratio": 0.6874620768870701,
+    "dealer_ratio": -0.01459448179620911,
+    "three_inst_ratio": 5.992867595090861,
     "foreign_net": -13000,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": -2.545166598350802
+    "three_inst_ratio_change_20": -3.1104616581784112
   },
   {
     "date": "2026-04-15",
@@ -1965,13 +1979,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.04,
-    "trust_ratio": 0.6864375432404426,
-    "dealer_ratio": -0.1364873478700724,
-    "three_inst_ratio": 5.5899501953703705,
+    "trust_ratio": 0.685413009593815,
+    "dealer_ratio": -0.037756113945517596,
+    "three_inst_ratio": 5.687656895648297,
     "foreign_net": -334000,
     "trust_net": -2000,
     "dealer_net": -22607,
-    "three_inst_ratio_change_20": -2.7193599603101557
+    "three_inst_ratio_change_20": -2.846381544224954
   },
   {
     "date": "2026-04-16",
@@ -1979,13 +1993,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.31,
-    "trust_ratio": 0.685413009593815,
-    "dealer_ratio": -0.10700946578930523,
-    "three_inst_ratio": 5.888403543804509,
+    "trust_ratio": 0.6843884759471874,
+    "dealer_ratio": -0.008278231864750412,
+    "three_inst_ratio": 5.986110244082437,
     "foreign_net": 170757,
     "trust_net": -1000,
     "dealer_net": 28772,
-    "three_inst_ratio_change_20": -2.108804755730686
+    "three_inst_ratio_change_20": -2.4169108583076033
   },
   {
     "date": "2026-04-17",
@@ -1993,13 +2007,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.99,
-    "trust_ratio": 0.6813148750073049,
-    "dealer_ratio": -0.07926202103769193,
-    "three_inst_ratio": 6.592052853969614,
+    "trust_ratio": 0.6802903413606773,
+    "dealer_ratio": 0.019469212886862878,
+    "three_inst_ratio": 6.689759554247541,
     "foreign_net": 641488,
     "trust_net": -4000,
     "dealer_net": 27083,
-    "three_inst_ratio_change_20": -1.2197695027696538
+    "three_inst_ratio_change_20": -1.4011596919971705
   },
   {
     "date": "2026-04-20",
@@ -2007,13 +2021,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.7,
-    "trust_ratio": 0.7110263507595032,
-    "dealer_ratio": -0.05454822041374275,
-    "three_inst_ratio": 7.35647813034576,
+    "trust_ratio": 0.7100018171128757,
+    "dealer_ratio": 0.044183013510812066,
+    "three_inst_ratio": 7.454184830623689,
     "foreign_net": 711100,
     "trust_net": 29000,
     "dealer_net": 24122,
-    "three_inst_ratio_change_20": -0.6726105014886663
+    "three_inst_ratio_change_20": -0.4513484728250958
   },
   {
     "date": "2026-04-21",
@@ -2021,13 +2035,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.58,
-    "trust_ratio": 0.7110263507595032,
-    "dealer_ratio": -0.03106898283397973,
-    "three_inst_ratio": 7.259957367925524,
+    "trust_ratio": 0.7100018171128757,
+    "dealer_ratio": 0.06766225109057508,
+    "three_inst_ratio": 7.357664068203451,
     "foreign_net": 153000,
     "trust_net": 0,
     "dealer_net": 22917,
-    "three_inst_ratio_change_20": -0.43285505385366374
+    "three_inst_ratio_change_20": -0.7651355103404915
   },
   {
     "date": "2026-04-22",
@@ -2035,13 +2049,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.27,
-    "trust_ratio": 0.7110263507595032,
-    "dealer_ratio": -0.08891517705621649,
-    "three_inst_ratio": 6.892111173703286,
+    "trust_ratio": 0.7100018171128757,
+    "dealer_ratio": 0.009816056868338328,
+    "three_inst_ratio": 6.989817873981213,
     "foreign_net": 78020,
     "trust_net": 0,
     "dealer_net": -56461,
-    "three_inst_ratio_change_20": -0.5166793232498916
+    "three_inst_ratio_change_20": -0.7967054945074903
   },
   {
     "date": "2026-04-23",
@@ -2049,13 +2063,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.65,
-    "trust_ratio": 0.7110263507595032,
-    "dealer_ratio": -0.03662605333328743,
-    "three_inst_ratio": 7.324400297426217,
+    "trust_ratio": 0.7100018171128757,
+    "dealer_ratio": 0.06210518059126738,
+    "three_inst_ratio": 7.422106997704143,
     "foreign_net": 365000,
     "trust_net": 0,
     "dealer_net": 51037,
-    "three_inst_ratio_change_20": -0.0006392061198816634
+    "three_inst_ratio_change_20": -0.08039444595855105
   },
   {
     "date": "2026-04-24",
@@ -2063,13 +2077,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.07,
-    "trust_ratio": 0.7100018171128757,
-    "dealer_ratio": -0.11323965489444723,
-    "three_inst_ratio": 6.666762162218428,
+    "trust_ratio": 0.7089772834662482,
+    "dealer_ratio": -0.0145084209698924,
+    "three_inst_ratio": 6.764468862496357,
     "foreign_net": -346014,
     "trust_net": -1000,
     "dealer_net": -74779,
-    "three_inst_ratio_change_20": -0.3156527233921036
+    "three_inst_ratio_change_20": -0.6542815877592583
   },
   {
     "date": "2026-04-27",
@@ -2077,13 +2091,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.63,
-    "trust_ratio": 0.7069282161729931,
-    "dealer_ratio": -0.15382962890653656,
-    "three_inst_ratio": 6.183098587266456,
+    "trust_ratio": 0.7059036825263656,
+    "dealer_ratio": -0.055098394981981734,
+    "three_inst_ratio": 6.280805287544384,
     "foreign_net": -290000,
     "trust_net": -3000,
     "dealer_net": -39618,
-    "three_inst_ratio_change_20": -0.81558971565254
+    "three_inst_ratio_change_20": -0.7953205447756648
   },
   {
     "date": "2026-04-28",
@@ -2091,13 +2105,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.55,
-    "trust_ratio": 0.7069282161729931,
-    "dealer_ratio": -0.15764601674022408,
-    "three_inst_ratio": 6.099282199432769,
+    "trust_ratio": 0.7059036825263656,
+    "dealer_ratio": -0.05891478281566927,
+    "three_inst_ratio": 6.196988899710696,
     "foreign_net": -90990,
     "trust_net": 0,
     "dealer_net": -3725,
-    "three_inst_ratio_change_20": -1.4972423504834529
+    "three_inst_ratio_change_20": -0.8954103499178157
   },
   {
     "date": "2026-04-29",
@@ -2105,13 +2119,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.31,
-    "trust_ratio": 0.7059036825263656,
-    "dealer_ratio": -0.17912434010812353,
-    "three_inst_ratio": 5.836779342418241,
+    "trust_ratio": 0.704879148879738,
+    "dealer_ratio": -0.08039310618356874,
+    "three_inst_ratio": 5.934486042696169,
     "foreign_net": -286230,
     "trust_net": -1000,
     "dealer_net": -20964,
-    "three_inst_ratio_change_20": -0.6966175423273793
+    "three_inst_ratio_change_20": -1.7597452074979802
   },
   {
     "date": "2026-04-30",
@@ -2119,27 +2133,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.28,
-    "trust_ratio": 0.7059036825263656,
-    "dealer_ratio": -0.18729704500727132,
-    "three_inst_ratio": 5.798606637519094,
+    "trust_ratio": 0.704879148879738,
+    "dealer_ratio": -0.08856581108271651,
+    "three_inst_ratio": 5.896313337797022,
     "foreign_net": -73864,
     "trust_net": 0,
     "dealer_net": -7977,
-    "three_inst_ratio_change_20": -1.043474982896436
-  },
-  {
-    "date": "2026-05-01",
-    "code": "3708",
-    "name": "上緯投控",
-    "market": "TWSE",
-    "foreign_ratio": 5.361962691730202,
-    "trust_ratio": 0.7059036825263656,
-    "dealer_ratio": -0.1931030771827095,
-    "three_inst_ratio": 5.874763297073858,
-    "foreign_net": 80000,
-    "trust_net": 0,
-    "dealer_net": -5667,
-    "three_inst_ratio_change_20": -0.41080197379275774
+    "three_inst_ratio_change_20": -0.7347902472265258
   },
   {
     "date": "2026-05-04",
@@ -2147,13 +2147,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.28,
-    "trust_ratio": 0.704879148879738,
-    "dealer_ratio": -0.18202069672713955,
-    "three_inst_ratio": 5.8028584521525985,
+    "trust_ratio": 0.7038546152331104,
+    "dealer_ratio": -0.07748343062714655,
+    "three_inst_ratio": 5.906371184605964,
     "foreign_net": 84000,
     "trust_net": -1000,
     "dealer_net": 10817,
-    "three_inst_ratio_change_20": -0.491927621533665
+    "three_inst_ratio_change_20": -1.0334171360874924
   },
   {
     "date": "2026-05-05",
@@ -2161,13 +2161,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.64,
-    "trust_ratio": 0.704879148879738,
-    "dealer_ratio": -0.07705620009650288,
-    "three_inst_ratio": 6.267822948783235,
+    "trust_ratio": 0.7038546152331104,
+    "dealer_ratio": 0.027481066003490137,
+    "three_inst_ratio": 6.371335681236601,
     "foreign_net": 357000,
     "trust_net": 0,
     "dealer_net": 102451,
-    "three_inst_ratio_change_20": 0.1994502983564912
+    "three_inst_ratio_change_20": -0.011936289907942488
   },
   {
     "date": "2026-05-06",
@@ -2175,13 +2175,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.75,
-    "trust_ratio": 0.704879148879738,
-    "dealer_ratio": -0.17172925624676605,
-    "three_inst_ratio": 6.283149892632972,
+    "trust_ratio": 0.7038546152331104,
+    "dealer_ratio": -0.06719199014677306,
+    "three_inst_ratio": 6.386662625086338,
     "foreign_net": 54500,
     "trust_net": 0,
     "dealer_net": -92406,
-    "three_inst_ratio_change_20": 0.48629654691999313
+    "three_inst_ratio_change_20": 0.22058327438166714
   },
   {
     "date": "2026-05-07",
@@ -2189,13 +2189,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.52,
-    "trust_ratio": 0.704879148879738,
-    "dealer_ratio": -0.15689195997630623,
-    "three_inst_ratio": 6.067987188903431,
+    "trust_ratio": 0.7038546152331104,
+    "dealer_ratio": -0.05235469387631322,
+    "three_inst_ratio": 6.171499921356797,
     "foreign_net": -391851,
     "trust_net": 0,
     "dealer_net": 14482,
-    "three_inst_ratio_change_20": 0.3391262301677944
+    "three_inst_ratio_change_20": 0.2769398753658905
   },
   {
     "date": "2026-05-08",
@@ -2203,13 +2203,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.16,
-    "trust_ratio": 0.704879148879738,
-    "dealer_ratio": -0.17929338815981707,
-    "three_inst_ratio": 5.685585760719921,
+    "trust_ratio": 0.7038546152331104,
+    "dealer_ratio": -0.07475612205982407,
+    "three_inst_ratio": 5.789098493173286,
     "foreign_net": -180000,
     "trust_net": 0,
     "dealer_net": -21865,
-    "three_inst_ratio_change_20": -0.24883431758231644
+    "three_inst_ratio_change_20": -0.03746916584027726
   },
   {
     "date": "2026-05-11",
@@ -2217,13 +2217,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.83,
-    "trust_ratio": 0.704879148879738,
-    "dealer_ratio": -0.14284970181562934,
-    "three_inst_ratio": 6.392029447064108,
+    "trust_ratio": 0.7038546152331104,
+    "dealer_ratio": -0.03831243571563635,
+    "three_inst_ratio": 6.495542179517474,
     "foreign_net": 641000,
     "trust_net": 0,
     "dealer_net": 35571,
-    "three_inst_ratio_change_20": 0.43379495131129264
+    "three_inst_ratio_change_20": 0.4634154009373095
   },
   {
     "date": "2026-05-12",
@@ -2231,13 +2231,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.0,
-    "trust_ratio": 0.704879148879738,
-    "dealer_ratio": -0.07840960904369784,
-    "three_inst_ratio": 6.62646953983604,
+    "trust_ratio": 0.7038546152331104,
+    "dealer_ratio": 0.026127657056295172,
+    "three_inst_ratio": 6.729982272289406,
     "foreign_net": 349020,
     "trust_net": 0,
     "dealer_net": 62897,
-    "three_inst_ratio_change_20": 0.7313086450231063
+    "three_inst_ratio_change_20": 0.6740410762586624
   },
   {
     "date": "2026-05-13",
@@ -2245,27 +2245,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.52,
-    "trust_ratio": 0.704879148879738,
-    "dealer_ratio": -0.2003086223194409,
-    "three_inst_ratio": 6.0245705265602965,
+    "trust_ratio": 0.7038546152331104,
+    "dealer_ratio": -0.09577135621944789,
+    "three_inst_ratio": 6.128083259013662,
     "foreign_net": -468000,
     "trust_net": 0,
     "dealer_net": -118980,
-    "three_inst_ratio_change_20": 0.43462033118992593
+    "three_inst_ratio_change_20": 0.13521566392280082
   },
   {
     "date": "2026-05-14",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.42,
-    "trust_ratio": 0.704879148879738,
-    "dealer_ratio": -0.2061146544948791,
-    "three_inst_ratio": 5.918764494384859,
-    "foreign_net": 80000,
+    "trust_ratio": 0.7038546152331104,
+    "dealer_ratio": -0.09949246242399908,
+    "three_inst_ratio": 6.024362152809111,
+    "foreign_net": -169000,
     "trust_net": 0,
-    "dealer_net": -5667,
-    "three_inst_ratio_change_20": 0.03036095058034949
+    "dealer_net": -3632,
+    "three_inst_ratio_change_20": 0.3367052571608138
   },
   {
     "date": "2026-05-15",
@@ -2273,27 +2273,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.19,
-    "trust_ratio": 0.704879148879738,
-    "dealer_ratio": -0.22544248173850737,
-    "three_inst_ratio": 5.669436667141231,
+    "trust_ratio": 0.7038546152331104,
+    "dealer_ratio": -0.11882028966762735,
+    "three_inst_ratio": 5.775034325565484,
     "foreign_net": -315000,
     "trust_net": 0,
     "dealer_net": -18865,
-    "three_inst_ratio_change_20": -0.9226161868283826
+    "three_inst_ratio_change_20": -0.2110759185169533
   },
   {
     "date": "2026-05-18",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.33,
-    "trust_ratio": 0.704879148879738,
-    "dealer_ratio": -0.23124851391394555,
-    "three_inst_ratio": 5.803630634965792,
+    "trust_ratio": 0.7038546152331104,
+    "dealer_ratio": -0.12462632184306553,
+    "three_inst_ratio": 5.909228293390045,
     "foreign_net": 80000,
     "trust_net": 0,
     "dealer_net": -5667,
-    "three_inst_ratio_change_20": -1.552847495379968
+    "three_inst_ratio_change_20": -0.7805312608574955
   },
   {
     "date": "2026-05-19",
@@ -2301,41 +2301,41 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 5.68,
-    "trust_ratio": 0.7675989929101212,
-    "dealer_ratio": -0.24822761718250913,
-    "three_inst_ratio": 6.199371375727612,
+    "trust_ratio": 0.7665132800488623,
+    "dealer_ratio": -0.13523856542414503,
+    "three_inst_ratio": 6.311274714624717,
     "foreign_net": -24000,
     "trust_net": 19000,
     "dealer_net": -2920,
-    "three_inst_ratio_change_20": -1.060585992197912
+    "three_inst_ratio_change_20": -1.1429101159989719
   },
   {
     "date": "2026-05-20",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 5.93,
-    "trust_ratio": 0.7675989929101212,
-    "dealer_ratio": -0.25438035196726394,
-    "three_inst_ratio": 6.443218640942858,
-    "foreign_net": 80000,
-    "trust_net": 0,
-    "dealer_net": -5667,
-    "three_inst_ratio_change_20": -0.4488925327604285
+    "trust_ratio": 0.8349131903081799,
+    "dealer_ratio": -0.045368683333430325,
+    "three_inst_ratio": 6.719544506974749,
+    "foreign_net": 302150,
+    "trust_net": 63000,
+    "dealer_net": 82775,
+    "three_inst_ratio_change_20": -0.6381195612287014
   },
   {
     "date": "2026-05-21",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 7.78,
-    "trust_ratio": 0.7675989929101212,
-    "dealer_ratio": -0.25438035196726394,
-    "three_inst_ratio": 8.293218640942857,
-    "foreign_net": 9000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.9688183435166406
+    "trust_ratio": 0.8381703288919571,
+    "dealer_ratio": 0.1470663213347007,
+    "three_inst_ratio": 8.765236650226656,
+    "foreign_net": 1688510,
+    "trust_net": 3000,
+    "dealer_net": 177243,
+    "three_inst_ratio_change_20": 1.7754187762454432
   },
   {
     "date": "2026-05-22",
@@ -2343,13 +2343,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.92,
-    "trust_ratio": 0.7665132800488623,
-    "dealer_ratio": -0.23353792216967467,
-    "three_inst_ratio": 8.452975357879188,
+    "trust_ratio": 0.8370846160306981,
+    "dealer_ratio": 0.16790875113228995,
+    "three_inst_ratio": 8.924993367162987,
     "foreign_net": 122600,
     "trust_net": -1000,
     "dealer_net": 19197,
-    "three_inst_ratio_change_20": 1.7862131956607596
+    "three_inst_ratio_change_20": 1.5028863694588441
   },
   {
     "date": "2026-05-25",
@@ -2357,13 +2357,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.5,
-    "trust_ratio": 0.7665132800488623,
-    "dealer_ratio": -0.20239207731873743,
-    "three_inst_ratio": 8.064121202730124,
+    "trust_ratio": 0.8370846160306981,
+    "dealer_ratio": 0.1990545959832272,
+    "three_inst_ratio": 8.536139212013925,
     "foreign_net": -215000,
     "trust_net": 0,
     "dealer_net": 28687,
-    "three_inst_ratio_change_20": 1.8810226154636682
+    "three_inst_ratio_change_20": 1.771670349517568
   },
   {
     "date": "2026-05-26",
@@ -2371,13 +2371,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.33,
-    "trust_ratio": 0.7654275671876033,
-    "dealer_ratio": 0.14760809205246894,
-    "three_inst_ratio": 9.243035659240071,
+    "trust_ratio": 0.835998903169439,
+    "dealer_ratio": 0.5490547653544336,
+    "three_inst_ratio": 9.715053668523874,
     "foreign_net": 885687,
     "trust_net": -1000,
     "dealer_net": 322369,
-    "three_inst_ratio_change_20": 3.1437534598073027
+    "three_inst_ratio_change_20": 3.43424838097949
   },
   {
     "date": "2026-05-27",
@@ -2385,13 +2385,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.26,
-    "trust_ratio": 0.7654275671876033,
-    "dealer_ratio": 0.1792761647896718,
-    "three_inst_ratio": 9.204703731977274,
+    "trust_ratio": 0.835998903169439,
+    "dealer_ratio": 0.5807228380916365,
+    "three_inst_ratio": 9.676721741261076,
     "foreign_net": -496212,
     "trust_net": 0,
     "dealer_net": 29168,
-    "three_inst_ratio_change_20": 3.3679243895590325
+    "three_inst_ratio_change_20": 3.47973284155038
   },
   {
     "date": "2026-05-28",
@@ -2399,13 +2399,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.78,
-    "trust_ratio": 0.7654275671876033,
-    "dealer_ratio": -0.06614597035934404,
-    "three_inst_ratio": 9.479281596828258,
+    "trust_ratio": 0.835998903169439,
+    "dealer_ratio": 0.3353007029426206,
+    "three_inst_ratio": 9.951299606112059,
     "foreign_net": 643000,
     "trust_net": 0,
     "dealer_net": -226047,
-    "three_inst_ratio_change_20": 3.6806749593091643
+    "three_inst_ratio_change_20": 4.01681356341589
   },
   {
     "date": "2026-05-29",
@@ -2413,13 +2413,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.72,
-    "trust_ratio": 0.7675989929101212,
-    "dealer_ratio": -0.05033256253510653,
-    "three_inst_ratio": 9.437266430375017,
+    "trust_ratio": 0.8381703288919571,
+    "dealer_ratio": 0.35111411076685806,
+    "three_inst_ratio": 9.909284439658816,
     "foreign_net": -135000,
     "trust_net": 2000,
     "dealer_net": 14565,
-    "three_inst_ratio_change_20": 3.562503133301159
+    "three_inst_ratio_change_20": 4.012971101861794
   },
   {
     "date": "2026-06-01",
@@ -2427,13 +2427,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.37,
-    "trust_ratio": 0.7675989929101212,
-    "dealer_ratio": -0.11991807123891911,
-    "three_inst_ratio": 9.017680921671202,
+    "trust_ratio": 0.8381703288919571,
+    "dealer_ratio": 0.28152860206304553,
+    "three_inst_ratio": 9.489698930955003,
     "foreign_net": -233000,
     "trust_net": 0,
     "dealer_net": -64092,
-    "three_inst_ratio_change_20": 3.2148224695186034
+    "three_inst_ratio_change_20": 3.5833277463490383
   },
   {
     "date": "2026-06-02",
@@ -2441,41 +2441,41 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.22,
-    "trust_ratio": 0.8077703687767047,
-    "dealer_ratio": -0.1503820884129857,
-    "three_inst_ratio": 8.87738828036372,
+    "trust_ratio": 0.8783417047585405,
+    "dealer_ratio": 0.25106458488897887,
+    "three_inst_ratio": 9.34940628964752,
     "foreign_net": -244750,
     "trust_net": 37000,
     "dealer_net": -28059,
-    "three_inst_ratio_change_20": 2.6095653315804848
+    "three_inst_ratio_change_20": 2.9780706084109196
   },
   {
     "date": "2026-06-03",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 8.38,
-    "trust_ratio": 0.8099417944992228,
-    "dealer_ratio": -0.12315132413974846,
-    "three_inst_ratio": 9.066790470359475,
+    "trust_ratio": 0.8805131304810585,
+    "dealer_ratio": 0.27829534916221615,
+    "three_inst_ratio": 9.538808479643274,
     "foreign_net": 145068,
     "trust_net": 2000,
     "dealer_net": 25081,
-    "three_inst_ratio_change_20": 2.783640577726503
+    "three_inst_ratio_change_20": 3.1521458545569363
   },
   {
     "date": "2026-06-04",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 8.39,
-    "trust_ratio": 0.830570338863144,
-    "dealer_ratio": -0.13370119601260227,
-    "three_inst_ratio": 9.086869142850542,
+    "trust_ratio": 0.9011416748449799,
+    "dealer_ratio": 0.2677454772893624,
+    "three_inst_ratio": 9.558887152134343,
     "foreign_net": 63110,
     "trust_net": 19000,
     "dealer_net": -9717,
-    "three_inst_ratio_change_20": 3.018881953947111
+    "three_inst_ratio_change_20": 3.387387230777546
   },
   {
     "date": "2026-06-05",
@@ -2483,13 +2483,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.13,
-    "trust_ratio": 0.8435988931982521,
-    "dealer_ratio": -0.2026819626526936,
-    "three_inst_ratio": 8.770916930545559,
+    "trust_ratio": 0.9141702291800878,
+    "dealer_ratio": 0.19876471064927104,
+    "three_inst_ratio": 9.242934939829361,
     "foreign_net": -287500,
     "trust_net": 12000,
     "dealer_net": -63535,
-    "three_inst_ratio_change_20": 3.085331169825637
+    "three_inst_ratio_change_20": 3.4538364466560747
   },
   {
     "date": "2026-06-08",
@@ -2497,13 +2497,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.19,
-    "trust_ratio": 0.8555417346721013,
-    "dealer_ratio": -0.30611239838053333,
-    "three_inst_ratio": 8.739429336291568,
+    "trust_ratio": 0.926113070653937,
+    "dealer_ratio": 0.0953342749214313,
+    "three_inst_ratio": 9.211447345575367,
     "foreign_net": 59801,
     "trust_net": 11000,
     "dealer_net": -95265,
-    "three_inst_ratio_change_20": 2.34739988922746
+    "three_inst_ratio_change_20": 2.715905166057893
   },
   {
     "date": "2026-06-09",
@@ -2511,13 +2511,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.16,
-    "trust_ratio": 0.8587988732558782,
-    "dealer_ratio": -0.2865315669277271,
-    "three_inst_ratio": 8.73226730632815,
+    "trust_ratio": 0.929370209237714,
+    "dealer_ratio": 0.11491510637423757,
+    "three_inst_ratio": 9.204285315611951,
     "foreign_net": 49864,
     "trust_net": 3000,
     "dealer_net": 18035,
-    "three_inst_ratio_change_20": 2.1057977664921106
+    "three_inst_ratio_change_20": 2.4743030433225455
   },
   {
     "date": "2026-06-10",
@@ -2525,13 +2525,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.31,
-    "trust_ratio": 0.8739988533135044,
-    "dealer_ratio": -0.2678269057539568,
-    "three_inst_ratio": 8.916171947559548,
+    "trust_ratio": 0.9445701892953403,
+    "dealer_ratio": 0.13361976754800783,
+    "three_inst_ratio": 9.38818995684335,
     "foreign_net": 97430,
     "trust_net": 14000,
     "dealer_net": 17228,
-    "three_inst_ratio_change_20": 2.891601420999251
+    "three_inst_ratio_change_20": 3.2601066978296878
   },
   {
     "date": "2026-06-11",
@@ -2539,13 +2539,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.29,
-    "trust_ratio": 0.8902845462323896,
-    "dealer_ratio": -0.2833319711255967,
-    "three_inst_ratio": 8.896952575106793,
+    "trust_ratio": 0.9608558822142254,
+    "dealer_ratio": 0.1181147021763679,
+    "three_inst_ratio": 9.368970584390592,
     "foreign_net": -25480,
     "trust_net": 15000,
     "dealer_net": -14281,
-    "three_inst_ratio_change_20": 2.9781880807219343
+    "three_inst_ratio_change_20": 3.344608431581481
   },
   {
     "date": "2026-06-12",
@@ -2553,13 +2553,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.27,
-    "trust_ratio": 0.8978845362612027,
-    "dealer_ratio": -0.31347027444128567,
-    "three_inst_ratio": 8.854414261819915,
+    "trust_ratio": 0.9684558722430384,
+    "dealer_ratio": 0.08797639886067898,
+    "three_inst_ratio": 9.326432271103718,
     "foreign_net": 10300,
     "trust_net": 7000,
     "dealer_net": -27759,
-    "three_inst_ratio_change_20": 3.184977594678684
+    "three_inst_ratio_change_20": 3.551397945538234
   },
   {
     "date": "2026-06-15",
@@ -2567,13 +2567,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.3,
-    "trust_ratio": 0.916341654902606,
-    "dealer_ratio": -0.3102131358575086,
-    "three_inst_ratio": 8.906128519045097,
+    "trust_ratio": 0.9869129908844417,
+    "dealer_ratio": 0.09123353744445602,
+    "three_inst_ratio": 9.378146528328898,
     "foreign_net": 99949,
     "trust_net": 17000,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": 3.1024978840793054
+    "three_inst_ratio_change_20": 3.4689182349388528
   },
   {
     "date": "2026-06-16",
@@ -2581,13 +2581,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.12,
-    "trust_ratio": 0.9000559619837207,
-    "dealer_ratio": -0.3231982616781664,
-    "three_inst_ratio": 8.696857700305554,
+    "trust_ratio": 0.9706272979655565,
+    "dealer_ratio": 0.07824841162379823,
+    "three_inst_ratio": 9.168875709589354,
     "foreign_net": -119696,
     "trust_net": -15000,
     "dealer_net": -11960,
-    "three_inst_ratio_change_20": 2.4974863245779417
+    "three_inst_ratio_change_20": 2.8576009949646375
   },
   {
     "date": "2026-06-17",
@@ -2595,41 +2595,27 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.8,
-    "trust_ratio": 0.9043988134287568,
-    "dealer_ratio": -0.5559740134192372,
-    "three_inst_ratio": 8.148424800009519,
+    "trust_ratio": 0.9749701494105926,
+    "dealer_ratio": -0.15452734011727262,
+    "three_inst_ratio": 8.62044280929332,
     "foreign_net": -333000,
     "trust_net": 4000,
     "dealer_net": -214399,
-    "three_inst_ratio_change_20": 1.7052061590666607
+    "three_inst_ratio_change_20": 1.90089830231857
   },
   {
     "date": "2026-06-18",
     "code": "3708",
-    "name": "上緯投控",
+    "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 7.87,
-    "trust_ratio": 0.9022273877062387,
-    "dealer_ratio": -0.5549664718839888,
-    "three_inst_ratio": 8.217260915822251,
+    "trust_ratio": 0.9727987236880744,
+    "dealer_ratio": -0.15351979858202425,
+    "three_inst_ratio": 8.68927892510605,
     "foreign_net": 27049,
     "trust_net": -2000,
     "dealer_net": 928,
     "three_inst_ratio_change_20": -0.07595772512060606
-  },
-  {
-    "date": "2026-06-19",
-    "code": "3708",
-    "name": "上緯投控",
-    "market": "TWSE",
-    "foreign_ratio": 7.899367447184195,
-    "trust_ratio": 0.9000559619837207,
-    "dealer_ratio": -0.5539589303487406,
-    "three_inst_ratio": 8.245464478819176,
-    "foreign_net": 27049,
-    "trust_net": -2000,
-    "dealer_net": 928,
-    "three_inst_ratio_change_20": -0.20751087906001153
   },
   {
     "date": "2026-06-22",
@@ -2637,13 +2623,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.79,
-    "trust_ratio": 0.8967988233999438,
-    "dealer_ratio": -0.5627434331091872,
-    "three_inst_ratio": 8.124055390290756,
+    "trust_ratio": 0.9695415851042974,
+    "dealer_ratio": -0.16230430134247092,
+    "three_inst_ratio": 8.597237283761826,
     "foreign_net": -124000,
     "trust_net": -3000,
     "dealer_net": -8091,
-    "three_inst_ratio_change_20": 0.05993418756063207
+    "three_inst_ratio_change_20": -0.3277560834011606
   },
   {
     "date": "2026-06-23",
@@ -2651,13 +2637,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.6,
-    "trust_ratio": 0.8957131105386847,
-    "dealer_ratio": -0.6452890962378486,
-    "three_inst_ratio": 7.8504240143008355,
+    "trust_ratio": 0.9684558722430384,
+    "dealer_ratio": -0.24484996447113233,
+    "three_inst_ratio": 8.323605907771906,
     "foreign_net": -133000,
     "trust_net": -1000,
     "dealer_net": -76029,
-    "three_inst_ratio_change_20": -1.3926116449392358
+    "three_inst_ratio_change_20": -0.21253330424201877
   },
   {
     "date": "2026-06-24",
@@ -2665,13 +2651,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.61,
-    "trust_ratio": 0.8957131105386847,
-    "dealer_ratio": -0.6544829127469899,
-    "three_inst_ratio": 7.851230197791696,
+    "trust_ratio": 0.9684558722430384,
+    "dealer_ratio": -0.25404378098027364,
+    "three_inst_ratio": 8.324412091262765,
     "foreign_net": -124000,
     "trust_net": 0,
     "dealer_net": -8468,
-    "three_inst_ratio_change_20": -1.3534735341855777
+    "three_inst_ratio_change_20": -1.3906415772611087
   },
   {
     "date": "2026-06-25",
@@ -2679,13 +2665,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.54,
-    "trust_ratio": 0.8946273976774256,
-    "dealer_ratio": -0.6429363564675004,
-    "three_inst_ratio": 7.791691041209925,
+    "trust_ratio": 0.9673701593817795,
+    "dealer_ratio": -0.24249722470078405,
+    "three_inst_ratio": 8.264872934680994,
     "foreign_net": -167000,
     "trust_net": -1000,
     "dealer_net": 10635,
-    "three_inst_ratio_change_20": -1.6875905556183328
+    "three_inst_ratio_change_20": -1.4118488065800818
   },
   {
     "date": "2026-06-26",
@@ -2693,13 +2679,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.24,
-    "trust_ratio": 0.8957131105386847,
-    "dealer_ratio": -0.5787392406941162,
-    "three_inst_ratio": 7.556973869844569,
+    "trust_ratio": 0.9684558722430384,
+    "dealer_ratio": -0.17830010892739995,
+    "three_inst_ratio": 8.030155763315639,
     "foreign_net": -191000,
     "trust_net": 1000,
     "dealer_net": 59129,
-    "three_inst_ratio_change_20": -1.8802925605304477
+    "three_inst_ratio_change_20": -1.92114384279642
   },
   {
     "date": "2026-06-29",
@@ -2707,13 +2693,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.0,
-    "trust_ratio": 0.8957131105386847,
-    "dealer_ratio": -0.582686892657654,
-    "three_inst_ratio": 7.31302621788103,
+    "trust_ratio": 0.9684558722430384,
+    "dealer_ratio": -0.18224776089093772,
+    "three_inst_ratio": 7.7862081113521,
     "foreign_net": 24396,
     "trust_net": 0,
     "dealer_net": -3636,
-    "three_inst_ratio_change_20": -1.7046547037901716
+    "three_inst_ratio_change_20": -2.1230763283067153
   },
   {
     "date": "2026-06-30",
@@ -2721,13 +2707,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.02,
-    "trust_ratio": 0.8957131105386847,
-    "dealer_ratio": -0.583772605518913,
-    "three_inst_ratio": 7.331940505019771,
+    "trust_ratio": 0.9684558722430384,
+    "dealer_ratio": -0.18333347375219672,
+    "three_inst_ratio": 7.805122398490841,
     "foreign_net": -73000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -1.5454477753439484
+    "three_inst_ratio_change_20": -1.6845765324641615
   },
   {
     "date": "2026-07-01",
@@ -2735,13 +2721,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.87,
-    "trust_ratio": 0.7545704385750132,
-    "dealer_ratio": -0.603868064867956,
-    "three_inst_ratio": 7.020702373707057,
+    "trust_ratio": 0.8273132002793668,
+    "dealer_ratio": -0.20342893310123975,
+    "three_inst_ratio": 7.493884267178127,
     "foreign_net": -283000,
     "trust_net": -130000,
     "dealer_net": -18509,
-    "three_inst_ratio_change_20": -2.0460880966524178
+    "three_inst_ratio_change_20": -1.8555220224693931
   },
   {
     "date": "2026-07-02",
@@ -2749,13 +2735,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.11,
-    "trust_ratio": 0.6079992023050466,
-    "dealer_ratio": -0.5867680873031267,
-    "three_inst_ratio": 7.1312311150019205,
+    "trust_ratio": 0.6807419640094003,
+    "dealer_ratio": -0.18632895553641035,
+    "three_inst_ratio": 7.60441300847299,
     "foreign_net": 115324,
     "trust_net": -135000,
     "dealer_net": 15750,
-    "three_inst_ratio_change_20": -1.9556380278486216
+    "three_inst_ratio_change_20": -1.9343954711702835
   },
   {
     "date": "2026-07-03",
@@ -2763,13 +2749,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.41,
-    "trust_ratio": 0.6622848453679971,
-    "dealer_ratio": -0.5402550626139293,
-    "three_inst_ratio": 7.532029782754068,
+    "trust_ratio": 0.7350276070723509,
+    "dealer_ratio": -0.13981593084721303,
+    "three_inst_ratio": 8.005211676225137,
     "foreign_net": 285433,
     "trust_net": 50000,
     "dealer_net": 42841,
-    "three_inst_ratio_change_20": -1.2388871477914902
+    "three_inst_ratio_change_20": -1.5536754759092055
   },
   {
     "date": "2026-07-06",
@@ -2777,13 +2763,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.97,
-    "trust_ratio": 0.7154847755696888,
-    "dealer_ratio": -0.4352308004057613,
-    "three_inst_ratio": 8.250253975163927,
+    "trust_ratio": 0.7882275372740425,
+    "dealer_ratio": -0.03479166863904503,
+    "three_inst_ratio": 8.723435868634997,
     "foreign_net": 498149,
     "trust_net": 49000,
     "dealer_net": 96733,
-    "three_inst_ratio_change_20": -0.48917536112764104
+    "three_inst_ratio_change_20": -0.5194990711943639
   },
   {
     "date": "2026-07-07",
@@ -2791,13 +2777,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.51,
-    "trust_ratio": 0.7665132800488623,
-    "dealer_ratio": -0.4555390594756111,
-    "three_inst_ratio": 7.820974220573251,
+    "trust_ratio": 0.839256041753216,
+    "dealer_ratio": -0.05509992770889485,
+    "three_inst_ratio": 8.294156114044322,
     "foreign_net": -518909,
     "trust_net": 47000,
     "dealer_net": -18705,
-    "three_inst_ratio_change_20": -0.9112930857548998
+    "three_inst_ratio_change_20": -0.9172912315310455
   },
   {
     "date": "2026-07-08",
@@ -2805,13 +2791,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.72,
-    "trust_ratio": 0.7665132800488623,
-    "dealer_ratio": -0.4870073610463423,
-    "three_inst_ratio": 7.99950591900252,
+    "trust_ratio": 0.839256041753216,
+    "dealer_ratio": -0.08656822927962604,
+    "three_inst_ratio": 8.47268781247359,
     "foreign_net": 31010,
     "trust_net": 0,
     "dealer_net": -28984,
-    "three_inst_ratio_change_20": -0.9166660285570272
+    "three_inst_ratio_change_20": -0.7315975031383619
   },
   {
     "date": "2026-07-09",
@@ -2819,13 +2805,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.77,
-    "trust_ratio": 0.8207989231118129,
-    "dealer_ratio": -0.4930178674462722,
-    "three_inst_ratio": 8.09778105566554,
+    "trust_ratio": 0.8935416848161668,
+    "dealer_ratio": -0.09257873567955593,
+    "three_inst_ratio": 8.57096294913661,
     "foreign_net": -75000,
     "trust_net": 50000,
     "dealer_net": -5536,
-    "three_inst_ratio_change_20": -0.7991715194412539
+    "three_inst_ratio_change_20": -0.8172270077067392
   },
   {
     "date": "2026-07-13",
@@ -2833,13 +2819,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.64,
-    "trust_ratio": 0.8750845661747634,
-    "dealer_ratio": -0.5007362001769625,
-    "three_inst_ratio": 8.014348365997801,
+    "trust_ratio": 0.9478273278791173,
+    "dealer_ratio": -0.10029706841024626,
+    "three_inst_ratio": 8.48753025946887,
     "foreign_net": -202368,
     "trust_net": 50000,
     "dealer_net": -7109,
-    "three_inst_ratio_change_20": -0.8400658958221143
+    "three_inst_ratio_change_20": -0.8814403249217211
   },
   {
     "date": "2026-07-14",
@@ -2847,13 +2833,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.6,
-    "trust_ratio": 0.8761702790360225,
-    "dealer_ratio": -0.5340534707504178,
-    "three_inst_ratio": 7.942116808285605,
+    "trust_ratio": 0.9489130407403762,
+    "dealer_ratio": -0.13361433898370154,
+    "three_inst_ratio": 8.415298701756674,
     "foreign_net": -113990,
     "trust_net": 1000,
     "dealer_net": -30687,
-    "three_inst_ratio_change_20": -0.9640117107594923
+    "three_inst_ratio_change_20": -0.9111335693470437
   },
   {
     "date": "2026-07-15",
@@ -2861,13 +2847,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.62,
-    "trust_ratio": 0.8739988533135044,
-    "dealer_ratio": -0.5454002558634357,
-    "three_inst_ratio": 7.948598597450069,
+    "trust_ratio": 0.9467416150178583,
+    "dealer_ratio": -0.14496112409671946,
+    "three_inst_ratio": 8.421780490921138,
     "foreign_net": 4000,
     "trust_net": -2000,
     "dealer_net": -10451,
-    "three_inst_ratio_change_20": -0.748259102855485
+    "three_inst_ratio_change_20": -0.9563660374077596
   },
   {
     "date": "2026-07-16",
@@ -2875,13 +2861,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.52,
-    "trust_ratio": 0.8750845661747634,
-    "dealer_ratio": -0.540065062863209,
-    "three_inst_ratio": 7.855019503311554,
+    "trust_ratio": 0.9478273278791173,
+    "dealer_ratio": -0.13962593109649268,
+    "three_inst_ratio": 8.328201396782624,
     "foreign_net": -28000,
     "trust_net": 1000,
     "dealer_net": 4914,
-    "three_inst_ratio_change_20": -0.2934052966979648
+    "three_inst_ratio_change_20": -0.8406743128067298
   },
   {
     "date": "2026-07-17",
@@ -2889,13 +2875,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.34,
-    "trust_ratio": 0.8435988931982521,
-    "dealer_ratio": -0.5622798337174296,
-    "three_inst_ratio": 7.621319059480822,
+    "trust_ratio": 0.916341654902606,
+    "dealer_ratio": -0.16184070195071332,
+    "three_inst_ratio": 8.094500952951893,
     "foreign_net": -212876,
     "trust_net": -29000,
     "dealer_net": -20461,
-    "three_inst_ratio_change_20": -0.5959418563414296
+    "three_inst_ratio_change_20": -0.5259418563414258
   },
   {
     "date": "2026-07-20",
@@ -2903,13 +2889,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.48,
-    "trust_ratio": 0.8457703189207701,
-    "dealer_ratio": -0.5545593295610168,
-    "three_inst_ratio": 7.771210989359754,
+    "trust_ratio": 0.9185130806251239,
+    "dealer_ratio": -0.15412019779430047,
+    "three_inst_ratio": 8.244392882830823,
     "foreign_net": 123000,
     "trust_net": 2000,
     "dealer_net": 7111,
-    "three_inst_ratio_change_20": -0.47425348945942236
+    "three_inst_ratio_change_20": -0.4448860422752272
   },
   {
     "date": "2026-07-21",
@@ -2917,13 +2903,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.57,
-    "trust_ratio": 0.8435988931982521,
-    "dealer_ratio": -0.5557199566097026,
-    "three_inst_ratio": 7.857878936588549,
+    "trust_ratio": 0.916341654902606,
+    "dealer_ratio": -0.1552808248429864,
+    "three_inst_ratio": 8.33106083005962,
     "foreign_net": 75000,
     "trust_net": -2000,
     "dealer_net": -1069,
-    "three_inst_ratio_change_20": -0.2661764537022071
+    "three_inst_ratio_change_20": -0.2661764537022062
   },
   {
     "date": "2026-07-22",
@@ -2931,13 +2917,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.66,
-    "trust_ratio": 0.8435988931982521,
-    "dealer_ratio": -0.5636749747441474,
-    "three_inst_ratio": 7.939923918454104,
+    "trust_ratio": 0.916341654902606,
+    "dealer_ratio": -0.16323584297743116,
+    "three_inst_ratio": 8.413105811925176,
     "foreign_net": 95000,
     "trust_net": 0,
     "dealer_net": -7327,
-    "three_inst_ratio_change_20": 0.0894999041532687
+    "three_inst_ratio_change_20": 0.08949990415326958
   },
   {
     "date": "2026-07-23",
@@ -2945,13 +2931,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.64,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.5604232647246766,
-    "three_inst_ratio": 7.9220899156123155,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.1599841329579604,
+    "three_inst_ratio": 8.395271809083386,
     "foreign_net": -26000,
     "trust_net": -1000,
     "dealer_net": 2995,
-    "three_inst_ratio_change_20": 0.0708597178206194
+    "three_inst_ratio_change_20": 0.07085971782062117
   },
   {
     "date": "2026-07-24",
@@ -2959,9 +2945,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.51,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.5495726503892541,
-    "three_inst_ratio": 7.8029405299477395,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.14913351862253785,
+    "three_inst_ratio": 8.276122423418808,
     "foreign_net": -58990,
     "trust_net": 0,
     "dealer_net": 9994,
@@ -2973,13 +2959,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.38,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.5420562602507579,
-    "three_inst_ratio": 7.680456920086234,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.14161712848404173,
+    "three_inst_ratio": 8.153638813557306,
     "foreign_net": -145990,
     "trust_net": 0,
     "dealer_net": 6923,
-    "three_inst_ratio_change_20": 0.12348305024166528
+    "three_inst_ratio_change_20": 0.12348305024166706
   },
   {
     "date": "2026-07-28",
@@ -2987,13 +2973,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.25,
-    "trust_ratio": 0.8435988931982521,
-    "dealer_ratio": -0.6753220854059954,
-    "three_inst_ratio": 7.418276807792256,
+    "trust_ratio": 0.916341654902606,
+    "dealer_ratio": -0.2748829536392791,
+    "three_inst_ratio": 7.891458701263327,
     "foreign_net": -240500,
     "trust_net": 1000,
     "dealer_net": -122745,
-    "three_inst_ratio_change_20": 0.10525058991122549
+    "three_inst_ratio_change_20": 0.10525058991122638
   },
   {
     "date": "2026-07-29",
@@ -3001,13 +2987,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.34,
-    "trust_ratio": 0.8435988931982521,
-    "dealer_ratio": -0.7943857006231037,
-    "three_inst_ratio": 7.389213192575148,
+    "trust_ratio": 0.916341654902606,
+    "dealer_ratio": -0.3939465688563874,
+    "three_inst_ratio": 7.862395086046218,
     "foreign_net": 52600,
     "trust_net": 0,
     "dealer_net": -109664,
-    "three_inst_ratio_change_20": 0.0572726875553764
+    "three_inst_ratio_change_20": 0.05727268755537729
   },
   {
     "date": "2026-07-30",
@@ -3015,13 +3001,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.35,
-    "trust_ratio": 0.8435988931982521,
-    "dealer_ratio": -0.8005232354278009,
-    "three_inst_ratio": 7.39307565777045,
+    "trust_ratio": 0.916341654902606,
+    "dealer_ratio": -0.4000841036610846,
+    "three_inst_ratio": 7.866257551241521,
     "foreign_net": -37000,
     "trust_net": 0,
     "dealer_net": -5653,
-    "three_inst_ratio_change_20": 0.3723732840633929
+    "three_inst_ratio_change_20": 0.37237328406339376
   },
   {
     "date": "2026-07-31",
@@ -3029,13 +3015,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.35,
-    "trust_ratio": 0.8468560317820291,
-    "dealer_ratio": -0.8098614517474897,
-    "three_inst_ratio": 7.386994580034538,
+    "trust_ratio": 0.919598793486383,
+    "dealer_ratio": -0.4094223199807733,
+    "three_inst_ratio": 7.860176473505609,
     "foreign_net": 4000,
     "trust_net": 3000,
     "dealer_net": -8601,
-    "three_inst_ratio_change_20": 0.2557634650326177
+    "three_inst_ratio_change_20": 0.2557634650326186
   },
   {
     "date": "2026-08-03",
@@ -3043,13 +3029,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.24,
-    "trust_ratio": 0.8468560317820291,
-    "dealer_ratio": -0.8144301314676675,
-    "three_inst_ratio": 7.272425900314361,
+    "trust_ratio": 0.919598793486383,
+    "dealer_ratio": -0.41399099970095127,
+    "three_inst_ratio": 7.745607793785432,
     "foreign_net": -19000,
     "trust_net": 0,
     "dealer_net": -4208,
-    "three_inst_ratio_change_20": -0.25960388243970733
+    "three_inst_ratio_change_20": -0.25960388243970556
   },
   {
     "date": "2026-08-04",
@@ -3057,13 +3043,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.36,
-    "trust_ratio": 0.8468560317820291,
-    "dealer_ratio": -0.8227010920447386,
-    "three_inst_ratio": 7.384154939737291,
+    "trust_ratio": 0.919598793486383,
+    "dealer_ratio": -0.4222619602780224,
+    "three_inst_ratio": 7.85733683320836,
     "foreign_net": 123100,
     "trust_net": 0,
     "dealer_net": -7618,
-    "three_inst_ratio_change_20": -0.866099035426636
+    "three_inst_ratio_change_20": -0.8660990354266369
   },
   {
     "date": "2026-08-05",
@@ -3071,13 +3057,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.45,
-    "trust_ratio": 0.8468560317820291,
-    "dealer_ratio": -0.8123803055856105,
-    "three_inst_ratio": 7.484475726196419,
+    "trust_ratio": 0.919598793486383,
+    "dealer_ratio": -0.4119411738188942,
+    "three_inst_ratio": 7.957657619667488,
     "foreign_net": 89570,
     "trust_net": 0,
     "dealer_net": 9506,
-    "three_inst_ratio_change_20": -0.33649849437683166
+    "three_inst_ratio_change_20": -0.33649849437683343
   },
   {
     "date": "2026-08-06",
@@ -3085,13 +3071,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.46,
-    "trust_ratio": 0.8468560317820291,
-    "dealer_ratio": -0.8049366582088188,
-    "three_inst_ratio": 7.501919373573211,
+    "trust_ratio": 0.919598793486383,
+    "dealer_ratio": -0.4044975264421024,
+    "three_inst_ratio": 7.975101267044281,
     "foreign_net": 18741,
     "trust_net": 0,
     "dealer_net": 6856,
-    "three_inst_ratio_change_20": -0.4975865454293098
+    "three_inst_ratio_change_20": -0.497586545429308
   },
   {
     "date": "2026-08-07",
@@ -3099,13 +3085,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.46,
-    "trust_ratio": 0.8468560317820291,
-    "dealer_ratio": -0.7953422136538728,
-    "three_inst_ratio": 7.511513818128156,
+    "trust_ratio": 0.919598793486383,
+    "dealer_ratio": -0.3949030818871565,
+    "three_inst_ratio": 7.984695711599227,
     "foreign_net": 12000,
     "trust_net": 0,
     "dealer_net": 8837,
-    "three_inst_ratio_change_20": -0.586267237537383
+    "three_inst_ratio_change_20": -0.5862672375373839
   },
   {
     "date": "2026-08-10",
@@ -3113,9 +3099,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.82,
-    "trust_ratio": 0.8468560317820291,
-    "dealer_ratio": -0.7790782349922128,
-    "three_inst_ratio": 7.887777796789816,
+    "trust_ratio": 0.919598793486383,
+    "dealer_ratio": -0.37863910322549654,
+    "three_inst_ratio": 8.360959690260886,
     "foreign_net": 250000,
     "trust_net": 0,
     "dealer_net": 14980,
@@ -3127,13 +3113,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.89,
-    "trust_ratio": 0.8468560317820291,
-    "dealer_ratio": -0.7998696362853229,
-    "three_inst_ratio": 7.936986395496706,
+    "trust_ratio": 0.919598793486383,
+    "dealer_ratio": -0.3994305045186067,
+    "three_inst_ratio": 8.410168288967776,
     "foreign_net": 45000,
     "trust_net": 0,
     "dealer_net": -19150,
-    "three_inst_ratio_change_20": -0.005130412788899363
+    "three_inst_ratio_change_20": -0.005130412788897587
   },
   {
     "date": "2026-08-12",
@@ -3141,9 +3127,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.19,
-    "trust_ratio": 0.8457703189207701,
-    "dealer_ratio": -0.8107278506107743,
-    "three_inst_ratio": 8.225042468309995,
+    "trust_ratio": 0.9185130806251239,
+    "dealer_ratio": -0.41028871884405804,
+    "three_inst_ratio": 8.698224361781065,
     "foreign_net": 352714,
     "trust_net": -1000,
     "dealer_net": -10001,
@@ -3155,13 +3141,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.71,
-    "trust_ratio": 0.8446846060595111,
-    "dealer_ratio": -0.8191974966414559,
-    "three_inst_ratio": 8.735487109418056,
+    "trust_ratio": 0.9174273677638648,
+    "dealer_ratio": -0.4187583648747396,
+    "three_inst_ratio": 9.208669002889128,
     "foreign_net": 488227,
     "trust_net": -1000,
     "dealer_net": -7801,
-    "three_inst_ratio_change_20": 0.8804676061065022
+    "three_inst_ratio_change_20": 0.8804676061065031
   },
   {
     "date": "2026-08-14",
@@ -3169,13 +3155,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.59,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.832338965114135,
-    "three_inst_ratio": 8.600174215222859,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.43189983334741866,
+    "three_inst_ratio": 9.073356108693927,
     "foreign_net": -105160,
     "trust_net": -2000,
     "dealer_net": -12104,
-    "three_inst_ratio_change_20": 0.9788551557420373
+    "three_inst_ratio_change_20": 0.9788551557420337
   },
   {
     "date": "2026-08-17",
@@ -3183,13 +3169,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.6,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8270993148456989,
-    "three_inst_ratio": 8.615413865491295,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.4266601830789827,
+    "three_inst_ratio": 9.088595758962363,
     "foreign_net": 158018,
     "trust_net": 0,
     "dealer_net": 4826,
-    "three_inst_ratio_change_20": 0.8442028761315408
+    "three_inst_ratio_change_20": 0.8442028761315399
   },
   {
     "date": "2026-08-18",
@@ -3197,13 +3183,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.7,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8368707305970301,
-    "three_inst_ratio": 8.705642449739964,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.4364315988303138,
+    "three_inst_ratio": 9.178824343211032,
     "foreign_net": 247230,
     "trust_net": 0,
     "dealer_net": -9000,
-    "three_inst_ratio_change_20": 0.8477635131514143
+    "three_inst_ratio_change_20": 0.8477635131514116
   },
   {
     "date": "2026-08-19",
@@ -3211,13 +3197,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.26,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8293934261215392,
-    "three_inst_ratio": 8.273119754215454,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.42895429435482296,
+    "three_inst_ratio": 8.746301647686524,
     "foreign_net": -352608,
     "trust_net": 0,
     "dealer_net": 6887,
-    "three_inst_ratio_change_20": 0.3331958357613498
+    "three_inst_ratio_change_20": 0.33319583576134804
   },
   {
     "date": "2026-08-20",
@@ -3225,13 +3211,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.16,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8283077132602802,
-    "three_inst_ratio": 8.174205467076714,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.427868581493564,
+    "three_inst_ratio": 8.647387360547782,
     "foreign_net": -71000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.25211555146439846
+    "three_inst_ratio_change_20": 0.2521155514643958
   },
   {
     "date": "2026-08-21",
@@ -3239,13 +3225,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.21,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8261362875377622,
-    "three_inst_ratio": 8.226376892799232,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.42569715577104594,
+    "three_inst_ratio": 8.699558786270302,
     "foreign_net": -13768,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.42343636285149255
+    "three_inst_ratio_change_20": 0.42343636285149344
   },
   {
     "date": "2026-08-24",
@@ -3253,13 +3239,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.15,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8166656142489999,
-    "three_inst_ratio": 8.175847566087993,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.41622648248228356,
+    "three_inst_ratio": 8.649029459559063,
     "foreign_net": -41800,
     "trust_net": 0,
     "dealer_net": 8723,
-    "three_inst_ratio_change_20": 0.4953906460017592
+    "three_inst_ratio_change_20": 0.4953906460017574
   },
   {
     "date": "2026-08-25",
@@ -3267,13 +3253,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.92,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8233004055441537,
-    "three_inst_ratio": 7.93921277479284,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.4228612737774373,
+    "three_inst_ratio": 8.412394668263909,
     "foreign_net": -139000,
     "trust_net": 0,
     "dealer_net": -6111,
-    "three_inst_ratio_change_20": 0.5209359670005842
+    "three_inst_ratio_change_20": 0.5209359670005824
   },
   {
     "date": "2026-08-26",
@@ -3281,13 +3267,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.96,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8305877102689241,
-    "three_inst_ratio": 7.971925470068069,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.43014857850220783,
+    "three_inst_ratio": 8.44510736353914,
     "foreign_net": 74316,
     "trust_net": 0,
     "dealer_net": -6712,
-    "three_inst_ratio_change_20": 0.582712277492921
+    "three_inst_ratio_change_20": 0.5827122774929219
   },
   {
     "date": "2026-08-27",
@@ -3295,13 +3281,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.13,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8480318588107726,
-    "three_inst_ratio": 8.124481321526222,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.44759272704405645,
+    "three_inst_ratio": 8.59766321499729,
     "foreign_net": 172543,
     "trust_net": 0,
     "dealer_net": -16067,
-    "three_inst_ratio_change_20": 0.7314056637557718
+    "three_inst_ratio_change_20": 0.7314056637557691
   },
   {
     "date": "2026-08-28",
@@ -3309,13 +3295,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.01,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8509969406348711,
-    "three_inst_ratio": 8.001516239702122,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.4505578088681548,
+    "three_inst_ratio": 8.474698133173192,
     "foreign_net": -180000,
     "trust_net": 0,
     "dealer_net": -2731,
-    "three_inst_ratio_change_20": 0.6145216596675835
+    "three_inst_ratio_change_20": 0.6145216596675827
   },
   {
     "date": "2026-08-31",
@@ -3323,13 +3309,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 8.05,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8544940217609863,
-    "three_inst_ratio": 8.038019158576008,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.45405488999427,
+    "three_inst_ratio": 8.511201052047078,
     "foreign_net": 131039,
     "trust_net": 0,
     "dealer_net": -3221,
-    "three_inst_ratio_change_20": 0.7655932582616467
+    "three_inst_ratio_change_20": 0.7655932582616458
   },
   {
     "date": "2026-09-01",
@@ -3337,13 +3323,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.97,
-    "trust_ratio": 0.8425131803369932,
-    "dealer_ratio": -0.8805511304312026,
-    "three_inst_ratio": 7.93196204990579,
+    "trust_ratio": 0.9152559420413469,
+    "dealer_ratio": -0.48011199866448634,
+    "three_inst_ratio": 8.40514394337686,
     "foreign_net": -134000,
     "trust_net": 0,
     "dealer_net": -24000,
-    "three_inst_ratio_change_20": 0.5478071101684989
+    "three_inst_ratio_change_20": 0.5478071101684998
   },
   {
     "date": "2026-09-02",
@@ -3351,13 +3337,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.86,
-    "trust_ratio": 0.8674845761459503,
-    "dealer_ratio": -0.8891510620052352,
-    "three_inst_ratio": 7.838333514140716,
+    "trust_ratio": 0.9402273378503042,
+    "dealer_ratio": -0.48871193023851894,
+    "three_inst_ratio": 8.311515407611784,
     "foreign_net": -8824,
     "trust_net": 23000,
     "dealer_net": -7921,
-    "three_inst_ratio_change_20": 0.353857787944297
+    "three_inst_ratio_change_20": 0.3538577879442961
   },
   {
     "date": "2026-09-03",
@@ -3365,13 +3351,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.95,
-    "trust_ratio": 0.8837702690648356,
-    "dealer_ratio": -0.8891510620052352,
-    "three_inst_ratio": 7.944619207059601,
+    "trust_ratio": 0.9565130307691893,
+    "dealer_ratio": -0.48871193023851894,
+    "three_inst_ratio": 8.41780110053067,
     "foreign_net": 61364,
     "trust_net": 15000,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.4426998334863903
+    "three_inst_ratio_change_20": 0.4426998334863894
   },
   {
     "date": "2026-09-04",
@@ -3379,13 +3365,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.92,
-    "trust_ratio": 0.8989702491224617,
-    "dealer_ratio": -0.9143797717623109,
-    "three_inst_ratio": 7.90459047736015,
+    "trust_ratio": 0.9717130108268156,
+    "dealer_ratio": -0.5139406399955946,
+    "three_inst_ratio": 8.377772370831222,
     "foreign_net": -59570,
     "trust_net": 14000,
     "dealer_net": -23237,
-    "three_inst_ratio_change_20": 0.3930766592319941
+    "three_inst_ratio_change_20": 0.393076659231995
   },
   {
     "date": "2026-09-07",
@@ -3393,13 +3379,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.82,
-    "trust_ratio": 0.9011416748449799,
-    "dealer_ratio": -0.9383751117089963,
-    "three_inst_ratio": 7.782766563135983,
+    "trust_ratio": 0.9738844365493335,
+    "dealer_ratio": -0.53793597994228,
+    "three_inst_ratio": 8.255948456607054,
     "foreign_net": -71000,
     "trust_net": 2000,
     "dealer_net": -22101,
-    "three_inst_ratio_change_20": -0.10501123365383336
+    "three_inst_ratio_change_20": -0.10501123365383158
   },
   {
     "date": "2026-09-08",
@@ -3407,13 +3393,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.7,
-    "trust_ratio": 0.9043988134287568,
-    "dealer_ratio": -0.9448883031636891,
-    "three_inst_ratio": 7.659510510265068,
+    "trust_ratio": 0.9771415751331105,
+    "dealer_ratio": -0.5444491713969728,
+    "three_inst_ratio": 8.132692403736137,
     "foreign_net": -892,
     "trust_net": 3000,
     "dealer_net": -5999,
-    "three_inst_ratio_change_20": -0.27747588523163813
+    "three_inst_ratio_change_20": -0.2774758852316399
   },
   {
     "date": "2026-09-09",
@@ -3421,13 +3407,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.87,
-    "trust_ratio": 0.9327395500001381,
-    "dealer_ratio": -0.969399108256468,
-    "three_inst_ratio": 7.833340441743671,
+    "trust_ratio": 1.0073141918259247,
+    "dealer_ratio": -0.5588757224947127,
+    "three_inst_ratio": 8.31843846933121,
     "foreign_net": -11771,
     "trust_net": 5000,
     "dealer_net": -643,
-    "three_inst_ratio_change_20": -0.3917020265663247
+    "three_inst_ratio_change_20": -0.3797858924498545
   },
   {
     "date": "2026-09-10",
@@ -3435,13 +3421,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.79,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9823795481515774,
-    "three_inst_ratio": 7.753716654115866,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5718561623898221,
+    "three_inst_ratio": 8.238814681703406,
     "foreign_net": -91000,
     "trust_net": 12000,
     "dealer_net": -11662,
-    "three_inst_ratio_change_20": -0.9817704553021898
+    "three_inst_ratio_change_20": -0.9698543211857213
   },
   {
     "date": "2026-09-11",
@@ -3449,13 +3435,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.71,
-    "trust_ratio": 0.969470343735227,
-    "dealer_ratio": -1.0026126502278334,
-    "three_inst_ratio": 7.676857693507394,
+    "trust_ratio": 1.0440449855610137,
+    "dealer_ratio": -0.5920892644660781,
+    "three_inst_ratio": 8.161955721094934,
     "foreign_net": -59000,
     "trust_net": 21000,
     "dealer_net": -18178,
-    "three_inst_ratio_change_20": -0.9233165217154653
+    "three_inst_ratio_change_20": -0.9114003875989933
   },
   {
     "date": "2026-09-14",
@@ -3463,13 +3449,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.97,
-    "trust_ratio": 0.9839400503581407,
-    "dealer_ratio": -1.004155343564707,
-    "three_inst_ratio": 7.949784706793433,
+    "trust_ratio": 1.0585146921839275,
+    "dealer_ratio": -0.5936319578029519,
+    "three_inst_ratio": 8.434882734380976,
     "foreign_net": 156422,
     "trust_net": 13000,
     "dealer_net": -1386,
-    "three_inst_ratio_change_20": -0.665629158697862
+    "three_inst_ratio_change_20": -0.6537130245813874
   },
   {
     "date": "2026-09-15",
@@ -3477,13 +3463,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.8,
-    "trust_ratio": 0.9839400503581407,
-    "dealer_ratio": -1.0030500805895874,
-    "three_inst_ratio": 7.780889969768553,
+    "trust_ratio": 1.0585146921839275,
+    "dealer_ratio": -0.5925266948278324,
+    "three_inst_ratio": 8.265987997356095,
     "foreign_net": -159000,
     "trust_net": 0,
     "dealer_net": 993,
-    "three_inst_ratio_change_20": -0.9247524799714109
+    "three_inst_ratio_change_20": -0.9128363458549362
   },
   {
     "date": "2026-09-16",
@@ -3491,13 +3477,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.49,
-    "trust_ratio": 0.9683572893796183,
-    "dealer_ratio": -1.0030500805895874,
-    "three_inst_ratio": 7.455307208790031,
+    "trust_ratio": 1.0429319312054048,
+    "dealer_ratio": -0.5925266948278324,
+    "three_inst_ratio": 7.940405236377574,
     "foreign_net": -282000,
     "trust_net": -14000,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.817812545425423
+    "three_inst_ratio_change_20": -0.8058964113089502
   },
   {
     "date": "2026-09-17",
@@ -3505,13 +3491,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.77,
-    "trust_ratio": 0.9705833980908357,
-    "dealer_ratio": -1.0014895783830242,
-    "three_inst_ratio": 7.739093819707811,
+    "trust_ratio": 1.0451580399166225,
+    "dealer_ratio": -0.5909661926212688,
+    "three_inst_ratio": 8.224191847295353,
     "foreign_net": 224000,
     "trust_net": 2000,
     "dealer_net": 1402,
-    "three_inst_ratio_change_20": -0.4351116473689025
+    "three_inst_ratio_change_20": -0.42319551325242877
   },
   {
     "date": "2026-09-18",
@@ -3519,13 +3505,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.85,
-    "trust_ratio": 0.9705833980908357,
-    "dealer_ratio": -0.9948112522493715,
-    "three_inst_ratio": 7.825772145841464,
+    "trust_ratio": 1.0451580399166225,
+    "dealer_ratio": -0.5842878664876163,
+    "three_inst_ratio": 8.310870173429006,
     "foreign_net": 52000,
     "trust_net": 0,
     "dealer_net": 6000,
-    "three_inst_ratio_change_20": -0.40060474695776804
+    "three_inst_ratio_change_20": -0.3886886128412961
   },
   {
     "date": "2026-09-21",
@@ -3533,13 +3519,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.91,
-    "trust_ratio": 0.9705833980908357,
-    "dealer_ratio": -0.9906105851113042,
-    "three_inst_ratio": 7.889972812979532,
+    "trust_ratio": 1.0451580399166225,
+    "dealer_ratio": -0.5800871993495488,
+    "three_inst_ratio": 8.375070840567073,
     "foreign_net": 59000,
     "trust_net": 0,
     "dealer_net": 3774,
-    "three_inst_ratio_change_20": -0.28587475310846155
+    "three_inst_ratio_change_20": -0.2739586189919905
   },
   {
     "date": "2026-09-22",
@@ -3547,13 +3533,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.73,
-    "trust_ratio": 0.9705833980908357,
-    "dealer_ratio": -0.9906105851113042,
-    "three_inst_ratio": 7.709972812979532,
+    "trust_ratio": 1.0451580399166225,
+    "dealer_ratio": -0.5800871993495488,
+    "three_inst_ratio": 8.195070840567073,
     "foreign_net": -7988,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.22923996181330786
+    "three_inst_ratio_change_20": -0.2173238276968359
   },
   {
     "date": "2026-09-23",
@@ -3561,13 +3547,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.51,
-    "trust_ratio": 0.9705833980908357,
-    "dealer_ratio": -0.9912839829964474,
-    "three_inst_ratio": 7.489299415094389,
+    "trust_ratio": 1.0451580399166225,
+    "dealer_ratio": -0.5807605972346921,
+    "three_inst_ratio": 7.97439744268193,
     "foreign_net": -149986,
     "trust_net": 0,
     "dealer_net": -605,
-    "three_inst_ratio_change_20": -0.4826260549736796
+    "three_inst_ratio_change_20": -0.4707099208572103
   },
   {
     "date": "2026-09-24",
@@ -3575,13 +3561,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.53,
-    "trust_ratio": 0.9705833980908357,
-    "dealer_ratio": -0.9945374408778919,
-    "three_inst_ratio": 7.506045957212944,
+    "trust_ratio": 1.0451580399166225,
+    "dealer_ratio": -0.5840140551161366,
+    "three_inst_ratio": 7.991143984800487,
     "foreign_net": 11100,
     "trust_net": 0,
     "dealer_net": -2923,
-    "three_inst_ratio_change_20": -0.6184353643132781
+    "three_inst_ratio_change_20": -0.6065192301968034
   },
   {
     "date": "2026-09-29",
@@ -3589,13 +3575,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.31,
-    "trust_ratio": 0.9705833980908357,
-    "dealer_ratio": -0.9945585889106484,
-    "three_inst_ratio": 7.286024809180186,
+    "trust_ratio": 1.0451580399166225,
+    "dealer_ratio": -0.5840352031488931,
+    "three_inst_ratio": 7.771122836767729,
     "foreign_net": -169410,
     "trust_net": 0,
     "dealer_net": -19,
-    "three_inst_ratio_change_20": -0.7154914305219355
+    "three_inst_ratio_change_20": -0.7035752964054627
   },
   {
     "date": "2026-09-30",
@@ -3603,13 +3589,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.13,
-    "trust_ratio": 0.9672442350240096,
-    "dealer_ratio": -0.9935557269362448,
-    "three_inst_ratio": 7.103688508087764,
+    "trust_ratio": 1.0418188768497962,
+    "dealer_ratio": -0.5830323411744897,
+    "three_inst_ratio": 7.588786535675307,
     "foreign_net": -43918,
     "trust_net": -3000,
     "dealer_net": 901,
-    "three_inst_ratio_change_20": -0.9343306504882438
+    "three_inst_ratio_change_20": -0.922414516371771
   },
   {
     "date": "2026-10-01",
@@ -3617,13 +3603,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.95,
-    "trust_ratio": 0.9672442350240096,
-    "dealer_ratio": -0.9934822653487748,
-    "three_inst_ratio": 6.923761969675234,
+    "trust_ratio": 1.0418188768497962,
+    "dealer_ratio": -0.5829588795870194,
+    "three_inst_ratio": 7.408859997262777,
     "foreign_net": -86886,
     "trust_net": 0,
     "dealer_net": 66,
-    "three_inst_ratio_change_20": -1.008200080230556
+    "three_inst_ratio_change_20": -0.9962839461140831
   },
   {
     "date": "2026-10-02",
@@ -3631,13 +3617,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.73,
-    "trust_ratio": 0.9661311806684006,
-    "dealer_ratio": -0.9916668736947768,
-    "three_inst_ratio": 6.704464306973625,
+    "trust_ratio": 1.0407058224941874,
+    "dealer_ratio": -0.5811434879330215,
+    "three_inst_ratio": 7.189562334561167,
     "foreign_net": 64000,
     "trust_net": -1000,
     "dealer_net": 1631,
-    "three_inst_ratio_change_20": -1.1338692071670913
+    "three_inst_ratio_change_20": -1.1219530730506175
   },
   {
     "date": "2026-10-05",
@@ -3645,13 +3631,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.52,
-    "trust_ratio": 0.960565908890357,
-    "dealer_ratio": -0.9934822653487748,
-    "three_inst_ratio": 6.487083643541581,
+    "trust_ratio": 1.0351405507161435,
+    "dealer_ratio": -0.5829588795870194,
+    "three_inst_ratio": 6.972181671129123,
     "foreign_net": -242000,
     "trust_net": -5000,
     "dealer_net": -1631,
-    "three_inst_ratio_change_20": -1.4575355635180198
+    "three_inst_ratio_change_20": -1.4456194294015479
   },
   {
     "date": "2026-10-06",
@@ -3659,13 +3645,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.36,
-    "trust_ratio": 0.9594528545347483,
-    "dealer_ratio": -0.994886939945553,
-    "three_inst_ratio": 6.324565914589196,
+    "trust_ratio": 1.034027496360535,
+    "dealer_ratio": -0.5843635541837977,
+    "three_inst_ratio": 6.809663942176737,
     "foreign_net": -47999,
     "trust_net": -1000,
     "dealer_net": -1262,
-    "three_inst_ratio_change_20": -1.5800245627709542
+    "three_inst_ratio_change_20": -1.5681084286544849
   },
   {
     "date": "2026-10-07",
@@ -3673,13 +3659,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.32,
-    "trust_ratio": 0.9472092566230519,
-    "dealer_ratio": -0.9926608312343355,
-    "three_inst_ratio": 6.2745484253887165,
+    "trust_ratio": 1.0217838984488385,
+    "dealer_ratio": -0.5821374454725802,
+    "three_inst_ratio": 6.759646452976258,
     "foreign_net": 43283,
     "trust_net": -11000,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -1.5082181377472663
+    "three_inst_ratio_change_20": -1.4963020036307961
   },
   {
     "date": "2026-10-08",
@@ -3687,13 +3673,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.21,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9882086138119004,
-    "three_inst_ratio": 6.167887588455543,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5776852280501452,
+    "three_inst_ratio": 6.652985616043084,
     "foreign_net": -204980,
     "trust_net": -1000,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": -1.4916229218095243
+    "three_inst_ratio_change_20": -1.4797067876930523
   },
   {
     "date": "2026-10-12",
@@ -3701,13 +3687,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.38,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9824107136735344,
-    "three_inst_ratio": 6.343685488593909,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5718873279117792,
+    "three_inst_ratio": 6.828783516181451,
     "foreign_net": 158891,
     "trust_net": 0,
     "dealer_net": 5209,
-    "three_inst_ratio_change_20": -1.4896549531497616
+    "three_inst_ratio_change_20": -1.4896549531497598
   },
   {
     "date": "2026-10-13",
@@ -3715,13 +3701,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.24,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9867683214757428,
-    "three_inst_ratio": 6.199327880791701,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5762449357139874,
+    "three_inst_ratio": 6.684425908379243,
     "foreign_net": -179882,
     "trust_net": 0,
     "dealer_net": -3915,
-    "three_inst_ratio_change_20": -1.554388773324165
+    "three_inst_ratio_change_20": -1.5543887733241633
   },
   {
     "date": "2026-10-14",
@@ -3729,13 +3715,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.31,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9577654641316453,
-    "three_inst_ratio": 6.298330738135798,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.54724207836989,
+    "three_inst_ratio": 6.78342876572334,
     "foreign_net": 59000,
     "trust_net": 0,
     "dealer_net": 26057,
-    "three_inst_ratio_change_20": -1.378526955371596
+    "three_inst_ratio_change_20": -1.3785269553715942
   },
   {
     "date": "2026-10-15",
@@ -3743,13 +3729,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.28,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9677807272234129,
-    "three_inst_ratio": 6.25831547504403,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5572573414616576,
+    "three_inst_ratio": 6.743413502631572,
     "foreign_net": -60000,
     "trust_net": 0,
     "dealer_net": -8998,
-    "three_inst_ratio_change_20": -1.6914692317494024
+    "three_inst_ratio_change_20": -1.6914692317494033
   },
   {
     "date": "2026-10-16",
@@ -3757,13 +3743,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.28,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9682504361614799,
-    "three_inst_ratio": 6.257845766105964,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5577270503997246,
+    "three_inst_ratio": 6.742943793693506,
     "foreign_net": -7953,
     "trust_net": 0,
     "dealer_net": -422,
-    "three_inst_ratio_change_20": -1.5230442036625886
+    "three_inst_ratio_change_20": -1.5230442036625895
   },
   {
     "date": "2026-10-19",
@@ -3771,13 +3757,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.3,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9759750333894045,
-    "three_inst_ratio": 6.270121168878039,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5654516476276493,
+    "three_inst_ratio": 6.75521919646558,
     "foreign_net": -22000,
     "trust_net": 0,
     "dealer_net": -6940,
-    "three_inst_ratio_change_20": -1.1851860399119918
+    "three_inst_ratio_change_20": -1.1851860399119936
   },
   {
     "date": "2026-10-20",
@@ -3785,9 +3771,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.34,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9815391921130928,
-    "three_inst_ratio": 6.30455701015435,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5710158063513375,
+    "three_inst_ratio": 6.789655037741892,
     "foreign_net": 81134,
     "trust_net": 0,
     "dealer_net": -4999,
@@ -3799,9 +3785,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.39,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9764948297734739,
-    "three_inst_ratio": 6.3596013724939695,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5659714440117186,
+    "three_inst_ratio": 6.844699400081511,
     "foreign_net": 37100,
     "trust_net": 0,
     "dealer_net": 4532,
@@ -3813,13 +3799,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.67,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9764948297734739,
-    "three_inst_ratio": 6.63960137249397,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5659714440117186,
+    "three_inst_ratio": 7.124699400081512,
     "foreign_net": 142928,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -1.2503714404855621
+    "three_inst_ratio_change_20": -1.2503714404855613
   },
   {
     "date": "2026-10-27",
@@ -3827,13 +3813,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.88,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9252598247304471,
-    "three_inst_ratio": 6.900836377536996,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5147364389686919,
+    "three_inst_ratio": 7.385934405124538,
     "foreign_net": 179894,
     "trust_net": 0,
     "dealer_net": 46031,
-    "three_inst_ratio_change_20": -0.8091364354425359
+    "three_inst_ratio_change_20": -0.809136435442535
   },
   {
     "date": "2026-10-28",
@@ -3841,13 +3827,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.27,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9259621620288363,
-    "three_inst_ratio": 7.2901340402386055,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.515438776267081,
+    "three_inst_ratio": 7.775232067826148,
     "foreign_net": 342152,
     "trust_net": 0,
     "dealer_net": -631,
-    "three_inst_ratio_change_20": -0.19916537485578356
+    "three_inst_ratio_change_20": -0.19916537485578178
   },
   {
     "date": "2026-10-29",
@@ -3855,9 +3841,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.41,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9389292452716783,
-    "three_inst_ratio": 7.417166956995764,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.528405859509923,
+    "three_inst_ratio": 7.902264984583307,
     "foreign_net": 67863,
     "trust_net": 0,
     "dealer_net": -11650,
@@ -3869,9 +3855,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.34,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9483835289682191,
-    "three_inst_ratio": 7.337712673299223,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5378601432064639,
+    "three_inst_ratio": 7.822810700886766,
     "foreign_net": -105419,
     "trust_net": 0,
     "dealer_net": -8494,
@@ -3883,13 +3869,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.92,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9494965833238278,
-    "three_inst_ratio": 6.916599618943616,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5389731975620726,
+    "three_inst_ratio": 7.401697646531157,
     "foreign_net": -24734,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.18708888914414779
+    "three_inst_ratio_change_20": -0.18708888914414956
   },
   {
     "date": "2026-11-03",
@@ -3897,13 +3883,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.89,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9670149458267542,
-    "three_inst_ratio": 6.869081256440689,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5564915600649988,
+    "three_inst_ratio": 7.3541792840282305,
     "foreign_net": -38429,
     "trust_net": 0,
     "dealer_net": -15739,
-    "three_inst_ratio_change_20": -0.054680713234545486
+    "three_inst_ratio_change_20": -0.054680713234546374
   },
   {
     "date": "2026-11-04",
@@ -3911,9 +3897,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.81,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9697864511722198,
-    "three_inst_ratio": 6.7863097510952235,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5592630654104646,
+    "three_inst_ratio": 7.271407778682765,
     "foreign_net": -32950,
     "trust_net": 0,
     "dealer_net": -2490,
@@ -3925,9 +3911,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.91,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9801857180166724,
-    "three_inst_ratio": 6.875910484250771,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5696623322549171,
+    "three_inst_ratio": 7.361008511838313,
     "foreign_net": 26095,
     "trust_net": 0,
     "dealer_net": -9343,
@@ -3939,13 +3925,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.8,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9871256119238931,
-    "three_inst_ratio": 6.75897059034355,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5766022261621379,
+    "three_inst_ratio": 7.244068617931092,
     "foreign_net": -83755,
     "trust_net": 0,
     "dealer_net": -6235,
-    "three_inst_ratio_change_20": 0.4344046757543536
+    "three_inst_ratio_change_20": 0.4344046757543545
   },
   {
     "date": "2026-11-09",
@@ -3953,13 +3939,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.87,
-    "trust_ratio": 0.9460962022674432,
-    "dealer_ratio": -0.9823083126728184,
-    "three_inst_ratio": 6.833787889594626,
+    "trust_ratio": 1.0206708440932297,
+    "dealer_ratio": -0.5717849269110631,
+    "three_inst_ratio": 7.3188859171821665,
     "foreign_net": 56401,
     "trust_net": 0,
     "dealer_net": 4328,
-    "three_inst_ratio_change_20": 0.5592394642059091
+    "three_inst_ratio_change_20": 0.5592394642059082
   },
   {
     "date": "2026-11-10",
@@ -3967,13 +3953,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.87,
-    "trust_ratio": 0.9438700935562255,
-    "dealer_ratio": -0.9774609609541423,
-    "three_inst_ratio": 6.836409132602084,
+    "trust_ratio": 1.0184447353820123,
+    "dealer_ratio": -0.5669375751923871,
+    "three_inst_ratio": 7.3215071601896256,
     "foreign_net": -14000,
     "trust_net": -2000,
     "dealer_net": 4355,
-    "three_inst_ratio_change_20": 0.6685215441465404
+    "three_inst_ratio_change_20": 0.6685215441465413
   },
   {
     "date": "2026-11-11",
@@ -3981,13 +3967,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.86,
-    "trust_ratio": 0.9438700935562255,
-    "dealer_ratio": -0.9778961652071853,
-    "three_inst_ratio": 6.825973928349041,
+    "trust_ratio": 1.0184447353820123,
+    "dealer_ratio": -0.56737277944543,
+    "three_inst_ratio": 7.311071955936583,
     "foreign_net": -8861,
     "trust_net": 0,
     "dealer_net": -391,
-    "three_inst_ratio_change_20": 0.48228843975513147
+    "three_inst_ratio_change_20": 0.48228843975513236
   },
   {
     "date": "2026-11-12",
@@ -3995,13 +3981,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.8,
-    "trust_ratio": 0.9438700935562255,
-    "dealer_ratio": -0.9812386674370784,
-    "three_inst_ratio": 6.762631426119147,
+    "trust_ratio": 1.0184447353820123,
+    "dealer_ratio": -0.5707152816753231,
+    "three_inst_ratio": 7.24772945370669,
     "foreign_net": -57000,
     "trust_net": 0,
     "dealer_net": -3003,
-    "three_inst_ratio_change_20": 0.5633035453274458
+    "three_inst_ratio_change_20": 0.5633035453274466
   },
   {
     "date": "2026-11-13",
@@ -4009,9 +3995,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.82,
-    "trust_ratio": 0.9438700935562255,
-    "dealer_ratio": -0.9739949096907766,
-    "three_inst_ratio": 6.789875183865449,
+    "trust_ratio": 1.0184447353820123,
+    "dealer_ratio": -0.5634715239290213,
+    "three_inst_ratio": 7.274973211452991,
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": 6508,
@@ -4023,9 +4009,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.82,
-    "trust_ratio": 0.9683572893796183,
-    "dealer_ratio": -0.9751079640463853,
-    "three_inst_ratio": 6.813249325333233,
+    "trust_ratio": 1.0429319312054048,
+    "dealer_ratio": -0.56458457828463,
+    "three_inst_ratio": 7.298347352920775,
     "foreign_net": -18339,
     "trust_net": 22000,
     "dealer_net": -1000,
@@ -4037,13 +4023,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.81,
-    "trust_ratio": 1.0128794636039684,
-    "dealer_ratio": -0.9739949096907766,
-    "three_inst_ratio": 6.848884553913192,
+    "trust_ratio": 1.0874541054297553,
+    "dealer_ratio": -0.5634715239290213,
+    "three_inst_ratio": 7.3339825815007345,
     "foreign_net": -21000,
     "trust_net": 40000,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.5910387878072276
+    "three_inst_ratio_change_20": 0.5910387878072285
   },
   {
     "date": "2026-11-18",
@@ -4051,13 +4037,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.75,
-    "trust_ratio": 1.1575765298331069,
-    "dealer_ratio": -0.9711655255188192,
-    "three_inst_ratio": 6.936411004314287,
+    "trust_ratio": 1.2321511716588935,
+    "dealer_ratio": -0.5606421397570639,
+    "three_inst_ratio": 7.421509031901829,
     "foreign_net": -64217,
     "trust_net": 130000,
     "dealer_net": 2542,
-    "three_inst_ratio_change_20": 0.6662898354362481
+    "three_inst_ratio_change_20": 0.666289835436249
   },
   {
     "date": "2026-11-19",
@@ -4065,9 +4051,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.66,
-    "trust_ratio": 1.1586895841887155,
-    "dealer_ratio": -0.9892637893410174,
-    "three_inst_ratio": 6.829425794847698,
+    "trust_ratio": 1.2332642260145024,
+    "dealer_ratio": -0.5787404035792623,
+    "three_inst_ratio": 7.31452382243524,
     "foreign_net": -94950,
     "trust_net": 1000,
     "dealer_net": -16260,
@@ -4079,13 +4065,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.82,
-    "trust_ratio": 1.1586895841887155,
-    "dealer_ratio": -0.9948680180215075,
-    "three_inst_ratio": 6.983821566167209,
+    "trust_ratio": 1.2332642260145024,
+    "dealer_ratio": -0.5843446322597524,
+    "three_inst_ratio": 7.468919593754749,
     "foreign_net": 174100,
     "trust_net": 0,
     "dealer_net": -5035,
-    "three_inst_ratio_change_20": 0.6242201936732394
+    "three_inst_ratio_change_20": 0.6242201936732377
   },
   {
     "date": "2026-11-23",
@@ -4093,13 +4079,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.94,
-    "trust_ratio": 1.156463475477498,
-    "dealer_ratio": -0.9978699256185843,
-    "three_inst_ratio": 7.098593549858915,
+    "trust_ratio": 1.2310381173032847,
+    "dealer_ratio": -0.5873465398568292,
+    "three_inst_ratio": 7.583691577446455,
     "foreign_net": 97002,
     "trust_net": -2000,
     "dealer_net": -2697,
-    "three_inst_ratio_change_20": 0.45899217736494524
+    "three_inst_ratio_change_20": 0.45899217736494347
   },
   {
     "date": "2026-11-24",
@@ -4107,13 +4093,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.95,
-    "trust_ratio": 1.1698201277448033,
-    "dealer_ratio": -0.9900841104011012,
-    "three_inst_ratio": 7.129736017343703,
+    "trust_ratio": 1.24439476957059,
+    "dealer_ratio": -0.5795607246393459,
+    "three_inst_ratio": 7.614834044931244,
     "foreign_net": 3982,
     "trust_net": 12000,
     "dealer_net": 6995,
-    "three_inst_ratio_change_20": 0.22889963980670647
+    "three_inst_ratio_change_20": 0.22889963980670558
   },
   {
     "date": "2026-11-25",
@@ -4121,9 +4107,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.94,
-    "trust_ratio": 1.1687070733891944,
-    "dealer_ratio": -0.9889231947082012,
-    "three_inst_ratio": 7.119783878680993,
+    "trust_ratio": 1.243281715214981,
+    "dealer_ratio": -0.5783998089464459,
+    "three_inst_ratio": 7.6048819062685356,
     "foreign_net": -5037,
     "trust_net": -1000,
     "dealer_net": 1043,
@@ -4135,9 +4121,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.13,
-    "trust_ratio": 1.1687070733891944,
-    "dealer_ratio": -0.9810227348920902,
-    "three_inst_ratio": 7.317684338497103,
+    "trust_ratio": 1.243281715214981,
+    "dealer_ratio": -0.570499349130335,
+    "three_inst_ratio": 7.802782366084646,
     "foreign_net": 167613,
     "trust_net": 0,
     "dealer_net": 7098,
@@ -4149,9 +4135,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.04,
-    "trust_ratio": 1.1687070733891944,
-    "dealer_ratio": -0.9814790871778899,
-    "three_inst_ratio": 7.227227986211304,
+    "trust_ratio": 1.243281715214981,
+    "dealer_ratio": -0.5709557014161346,
+    "three_inst_ratio": 7.7123260137988465,
     "foreign_net": -88309,
     "trust_net": 0,
     "dealer_net": -410,
@@ -4163,13 +4149,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 7.04,
-    "trust_ratio": 1.1687070733891944,
-    "dealer_ratio": -0.9798818541775913,
-    "three_inst_ratio": 7.228825219211602,
+    "trust_ratio": 1.243281715214981,
+    "dealer_ratio": -0.569358468415836,
+    "three_inst_ratio": 7.713923246799145,
     "foreign_net": 69193,
     "trust_net": 0,
     "dealer_net": 1435,
-    "three_inst_ratio_change_20": 0.3122256002679862
+    "three_inst_ratio_change_20": 0.31222560026798796
   },
   {
     "date": "2026-12-01",
@@ -4177,13 +4163,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.89,
-    "trust_ratio": 1.1687070733891944,
-    "dealer_ratio": -0.9788801052575433,
-    "three_inst_ratio": 7.07982696813165,
+    "trust_ratio": 1.243281715214981,
+    "dealer_ratio": -0.5683567194957881,
+    "three_inst_ratio": 7.564924995719193,
     "foreign_net": -119490,
     "trust_net": 0,
     "dealer_net": 900,
-    "three_inst_ratio_change_20": 0.21074571169096146
+    "three_inst_ratio_change_20": 0.21074571169096235
   },
   {
     "date": "2026-12-02",
@@ -4191,9 +4177,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.78,
-    "trust_ratio": 1.1631418016111505,
-    "dealer_ratio": -0.9780764800127939,
-    "three_inst_ratio": 6.965065321598357,
+    "trust_ratio": 1.2377164434369374,
+    "dealer_ratio": -0.5675530942510386,
+    "three_inst_ratio": 7.450163349185899,
     "foreign_net": -96117,
     "trust_net": -5000,
     "dealer_net": 722,
@@ -4205,13 +4191,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.7,
-    "trust_ratio": 1.1586895841887155,
-    "dealer_ratio": -0.9825810109899425,
-    "three_inst_ratio": 6.876108573198772,
+    "trust_ratio": 1.2332642260145024,
+    "dealer_ratio": -0.5720576252281873,
+    "three_inst_ratio": 7.361206600786315,
     "foreign_net": -75000,
     "trust_net": -4000,
     "dealer_net": -4047,
-    "three_inst_ratio_change_20": 0.0001980889480011072
+    "three_inst_ratio_change_20": 0.0001980889480019954
   },
   {
     "date": "2026-12-04",
@@ -4219,13 +4205,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.61,
-    "trust_ratio": 1.1486720949882367,
-    "dealer_ratio": -0.982912701187914,
-    "three_inst_ratio": 6.775759393800323,
+    "trust_ratio": 1.2232467368140236,
+    "dealer_ratio": -0.5723893154261587,
+    "three_inst_ratio": 7.260857421387866,
     "foreign_net": -82000,
     "trust_net": -9000,
     "dealer_net": -298,
-    "three_inst_ratio_change_20": 0.016788803456773138
+    "three_inst_ratio_change_20": 0.016788803456774026
   },
   {
     "date": "2026-12-07",
@@ -4233,13 +4219,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.55,
-    "trust_ratio": 1.1364284970765404,
-    "dealer_ratio": -0.9907051947315307,
-    "three_inst_ratio": 6.69572330234501,
+    "trust_ratio": 1.2110031389023272,
+    "dealer_ratio": -0.5801818089697756,
+    "three_inst_ratio": 7.180821329932551,
     "foreign_net": -54982,
     "trust_net": -11000,
     "dealer_net": -7001,
-    "three_inst_ratio_change_20": -0.138064587249616
+    "three_inst_ratio_change_20": -0.13806458724961512
   },
   {
     "date": "2026-12-08",
@@ -4247,13 +4233,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.24,
-    "trust_ratio": 1.1353154427209318,
-    "dealer_ratio": -0.9907519430144665,
-    "three_inst_ratio": 6.384563499706466,
+    "trust_ratio": 1.2098900845467184,
+    "dealer_ratio": -0.5802285572527112,
+    "three_inst_ratio": 6.869661527294007,
     "foreign_net": 5119,
     "trust_net": -1000,
     "dealer_net": -42,
-    "three_inst_ratio_change_20": -0.4518456328956173
+    "three_inst_ratio_change_20": -0.4518456328956182
   },
   {
     "date": "2026-12-09",
@@ -4261,13 +4247,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.21,
-    "trust_ratio": 1.1330893340097141,
-    "dealer_ratio": -0.9919173109247889,
-    "three_inst_ratio": 6.351172023084925,
+    "trust_ratio": 1.207663975835501,
+    "dealer_ratio": -0.5813939251630336,
+    "three_inst_ratio": 6.836270050672467,
     "foreign_net": -26000,
     "trust_net": -2000,
     "dealer_net": -1047,
-    "three_inst_ratio_change_20": -0.4748019052641155
+    "three_inst_ratio_change_20": -0.47480190526411636
   },
   {
     "date": "2026-12-10",
@@ -4275,13 +4261,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.23,
-    "trust_ratio": 1.1308632252984967,
-    "dealer_ratio": -0.9739715355493087,
-    "three_inst_ratio": 6.386891689749189,
+    "trust_ratio": 1.2054378671242834,
+    "dealer_ratio": -0.5634481497875535,
+    "three_inst_ratio": 6.871989717336731,
     "foreign_net": 20239,
     "trust_net": -2000,
     "dealer_net": 16123,
-    "three_inst_ratio_change_20": -0.37573973636995817
+    "three_inst_ratio_change_20": -0.37573973636995905
   },
   {
     "date": "2026-12-11",
@@ -4289,9 +4275,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.22,
-    "trust_ratio": 1.1275240622316705,
-    "dealer_ratio": -0.9969026813835604,
-    "three_inst_ratio": 6.35062138084811,
+    "trust_ratio": 1.2020987040574571,
+    "dealer_ratio": -0.5863792956218051,
+    "three_inst_ratio": 6.835719408435652,
     "foreign_net": -10961,
     "trust_net": -3000,
     "dealer_net": -20602,
@@ -4303,9 +4289,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.15,
-    "trust_ratio": 1.1275240622316705,
-    "dealer_ratio": -0.9924504639611254,
-    "three_inst_ratio": 6.285073598270546,
+    "trust_ratio": 1.2020987040574571,
+    "dealer_ratio": -0.5819270781993702,
+    "three_inst_ratio": 6.7701716258580875,
     "foreign_net": -66937,
     "trust_net": 0,
     "dealer_net": 4000,
@@ -4317,13 +4303,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.16,
-    "trust_ratio": 1.101923812052669,
-    "dealer_ratio": -1.0002073397653628,
-    "three_inst_ratio": 6.261716472287306,
+    "trust_ratio": 1.1764984538784558,
+    "dealer_ratio": -0.5896839540036076,
+    "three_inst_ratio": 6.746814499874848,
     "foreign_net": 9000,
     "trust_net": -23000,
     "dealer_net": -6969,
-    "three_inst_ratio_change_20": -0.5871680816258857
+    "three_inst_ratio_change_20": -0.5871680816258866
   },
   {
     "date": "2026-12-16",
@@ -4331,9 +4317,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.26,
-    "trust_ratio": 1.101923812052669,
-    "dealer_ratio": -1.0099231912354716,
-    "three_inst_ratio": 6.352000620817197,
+    "trust_ratio": 1.1764984538784558,
+    "dealer_ratio": -0.5993998054737164,
+    "three_inst_ratio": 6.837098648404739,
     "foreign_net": 79345,
     "trust_net": 0,
     "dealer_net": -8729,
@@ -4345,9 +4331,9 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.32,
-    "trust_ratio": 1.101923812052669,
-    "dealer_ratio": -0.996238187933262,
-    "three_inst_ratio": 6.425685624119407,
+    "trust_ratio": 1.1764984538784558,
+    "dealer_ratio": -0.5857148021715066,
+    "three_inst_ratio": 6.910783651706949,
     "foreign_net": 55249,
     "trust_net": 0,
     "dealer_net": 12295,
@@ -4359,13 +4345,13 @@
     "name": "上緯投控",
     "market": "TWSE",
     "foreign_ratio": 6.58,
-    "trust_ratio": 1.0952454859190166,
-    "dealer_ratio": -0.9803293020285461,
-    "three_inst_ratio": 6.69491618389047,
+    "trust_ratio": 1.1698201277448033,
+    "dealer_ratio": -0.5698059162667908,
+    "three_inst_ratio": 7.180014211478012,
     "foreign_net": 68198,
     "trust_net": -6000,
     "dealer_net": 14293,
-    "three_inst_ratio_change_20": -0.2889053822767389
+    "three_inst_ratio_change_20": -0.2889053822767371
   },
   {
     "date": "2026-12-21",
@@ -4373,13 +4359,13 @@
     "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 6.69,
-    "trust_ratio": 1.0952454859190166,
-    "dealer_ratio": -0.9821135281605868,
-    "three_inst_ratio": 6.8031319577584295,
+    "trust_ratio": 1.1698201277448033,
+    "dealer_ratio": -0.5715901423988315,
+    "three_inst_ratio": 7.288229985345972,
     "foreign_net": 102126,
     "trust_net": 0,
     "dealer_net": -1603,
-    "three_inst_ratio_change_20": -0.2954615921004855
+    "three_inst_ratio_change_20": -0.29546159210048284
   },
   {
     "date": "2026-12-22",
@@ -4387,13 +4373,13 @@
     "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 6.51,
-    "trust_ratio": 1.0952454859190166,
-    "dealer_ratio": -0.9990564415616634,
-    "three_inst_ratio": 6.606189044357353,
+    "trust_ratio": 1.1698201277448033,
+    "dealer_ratio": -0.5885330557999081,
+    "three_inst_ratio": 7.091287071944895,
     "foreign_net": -158575,
     "trust_net": 0,
     "dealer_net": -15222,
-    "three_inst_ratio_change_20": -0.5235469729863498
+    "three_inst_ratio_change_20": -0.5235469729863489
   },
   {
     "date": "2026-12-23",
@@ -4401,12 +4387,26 @@
     "name": "上緯控股",
     "market": "TWSE",
     "foreign_ratio": 6.45,
-    "trust_ratio": 1.0952454859190166,
-    "dealer_ratio": -1.00596183078386,
-    "three_inst_ratio": 6.539283655135156,
+    "trust_ratio": 1.1698201277448033,
+    "dealer_ratio": -0.5954384450221049,
+    "three_inst_ratio": 7.024381682722699,
     "foreign_net": -57984,
     "trust_net": 0,
     "dealer_net": -6204,
     "three_inst_ratio_change_20": -0.5805002235458367
+  },
+  {
+    "date": "2026-12-24",
+    "code": "3708",
+    "name": "上緯控股",
+    "market": "TWSE",
+    "foreign_ratio": 6.37,
+    "trust_ratio": 1.1585009015969885,
+    "dealer_ratio": -0.5873015360366145,
+    "three_inst_ratio": 6.941199365560374,
+    "foreign_net": -18950,
+    "trust_net": 0,
+    "dealer_net": 2155,
+    "three_inst_ratio_change_20": -0.8615830005242717
   }
 ]

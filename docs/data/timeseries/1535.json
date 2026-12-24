@@ -400,7 +400,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.013738200582771237,
     "three_inst_ratio": 0.9462617994172288,
-    "foreign_net": -1000,
+    "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": 0.9462617994172288
@@ -994,6 +994,20 @@
     "three_inst_ratio_change_20": 0.0021219416906804733
   },
   {
+    "date": "2025-12-22",
+    "code": "1535",
+    "name": "中宇",
+    "market": "TWSE",
+    "foreign_ratio": 0.88,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.009658763139134224,
+    "three_inst_ratio": 0.8703412368608657,
+    "foreign_net": -3000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.0005056827985897572
+  },
+  {
     "date": "2025-12-23",
     "code": "1535",
     "name": "中宇",
@@ -1019,7 +1033,7 @@
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0013138122446352263
+    "three_inst_ratio_change_20": -0.00949431720141014
   },
   {
     "date": "2025-12-26",
@@ -1061,7 +1075,7 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.00949431720141014
+    "three_inst_ratio_change_20": -0.02030244664745562
   },
   {
     "date": "2025-12-31",
@@ -1075,7 +1089,7 @@
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": -4000,
-    "three_inst_ratio_change_20": -0.013534964431637153
+    "three_inst_ratio_change_20": -0.014343093877682511
   },
   {
     "date": "2026-01-02",
@@ -1089,7 +1103,7 @@
     "foreign_net": 26000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0056569061223175066
+    "three_inst_ratio_change_20": 0.0024243883381360742
   },
   {
     "date": "2026-01-05",
@@ -1117,7 +1131,7 @@
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0024243883381360742
+    "three_inst_ratio_change_20": 0.0016162588920907162
   },
   {
     "date": "2026-01-07",
@@ -1131,7 +1145,7 @@
     "foreign_net": -16000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.008383741107909293
+    "three_inst_ratio_change_20": -0.01919187055395466
   },
   {
     "date": "2026-01-08",
@@ -1145,7 +1159,7 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.01919187055395466
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-01-09",
@@ -1201,7 +1215,7 @@
     "foreign_net": 19000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03434309387768253
+    "three_inst_ratio_change_20": 0.03353496443163717
   },
   {
     "date": "2026-01-15",
@@ -1215,7 +1229,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03353496443163717
+    "three_inst_ratio_change_20": 0.03272683498559181
   },
   {
     "date": "2026-01-16",
@@ -1229,7 +1243,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03272683498559181
+    "three_inst_ratio_change_20": 0.04272683498559182
   },
   {
     "date": "2026-01-19",
@@ -1246,18 +1260,32 @@
     "three_inst_ratio_change_20": 0.03177728288648851
   },
   {
+    "date": "2026-01-20",
+    "code": "1535",
+    "name": "中宇",
+    "market": "TWSE",
+    "foreign_ratio": 0.9,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.019196306861361645,
+    "three_inst_ratio": 0.8808036931386384,
+    "foreign_net": -19000,
+    "trust_net": 0,
+    "dealer_net": -627,
+    "three_inst_ratio_change_20": 0.0004624562777726382
+  },
+  {
     "date": "2026-01-21",
     "code": "1535",
     "name": "中宇",
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.017881480252645833,
-    "three_inst_ratio": 0.8821185197473542,
+    "dealer_ratio": -0.018388177415316277,
+    "three_inst_ratio": 0.8816118225846837,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.012585412332533852
+    "three_inst_ratio_change_20": 0.011270585723818005
   },
   {
     "date": "2026-01-22",
@@ -1266,12 +1294,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.89,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.019497739144736567,
-    "three_inst_ratio": 0.8705022608552635,
+    "dealer_ratio": -0.02000443630740701,
+    "three_inst_ratio": 0.869995563692593,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.00983897600560224
+    "three_inst_ratio_change_20": -0.001153802614318189
   },
   {
     "date": "2026-01-23",
@@ -1280,12 +1308,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.019497739144736567,
-    "three_inst_ratio": 0.8905022608552635,
+    "dealer_ratio": -0.02000443630740701,
+    "three_inst_ratio": 0.889995563692593,
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.019352894548352317
+    "three_inst_ratio_change_20": 0.01884619738568183
   },
   {
     "date": "2026-01-26",
@@ -1294,12 +1322,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.019497739144736567,
-    "three_inst_ratio": 0.8805022608552635,
+    "dealer_ratio": -0.02000443630740701,
+    "three_inst_ratio": 0.879995563692593,
     "foreign_net": -12000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.009352894548352308
+    "three_inst_ratio_change_20": 0.00884619738568182
   },
   {
     "date": "2026-01-27",
@@ -1308,12 +1336,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.020636393534214488,
-    "three_inst_ratio": 0.8893636064657855,
+    "dealer_ratio": -0.021143090696884935,
+    "three_inst_ratio": 0.8888569093031151,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": -1409,
-    "three_inst_ratio_change_20": 0.018214240158874295
+    "three_inst_ratio_change_20": 0.017707542996203918
   },
   {
     "date": "2026-01-28",
@@ -1322,12 +1350,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.92,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.020636393534214488,
-    "three_inst_ratio": 0.8993636064657855,
+    "dealer_ratio": -0.021143090696884935,
+    "three_inst_ratio": 0.8988569093031151,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.028214240158874304
+    "three_inst_ratio_change_20": 0.027707542996203927
   },
   {
     "date": "2026-01-29",
@@ -1336,12 +1364,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.020636393534214488,
-    "three_inst_ratio": 0.8893636064657855,
+    "dealer_ratio": -0.021143090696884935,
+    "three_inst_ratio": 0.8888569093031151,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.018214240158874295
+    "three_inst_ratio_change_20": 0.010940060780385452
   },
   {
     "date": "2026-01-30",
@@ -1350,12 +1378,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.020636393534214488,
-    "three_inst_ratio": 0.8893636064657855,
+    "dealer_ratio": -0.021143090696884935,
+    "three_inst_ratio": 0.8888569093031151,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01144675794305583
+    "three_inst_ratio_change_20": -0.009059939219614566
   },
   {
     "date": "2026-02-02",
@@ -1364,12 +1392,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.92,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.021444522980259853,
-    "three_inst_ratio": 0.8985554770197401,
+    "dealer_ratio": -0.0219512201429303,
+    "three_inst_ratio": 0.8980487798570698,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.0006386284970104628
+    "three_inst_ratio_change_20": 0.0001319313343400852
   },
   {
     "date": "2026-02-03",
@@ -1378,12 +1406,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.88,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.018212005196078386,
-    "three_inst_ratio": 0.8617879948039217,
+    "dealer_ratio": -0.01871870235874883,
+    "three_inst_ratio": 0.8612812976412512,
     "foreign_net": -47000,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": -0.03612885371880803
+    "three_inst_ratio_change_20": -0.03663555088147852
   },
   {
     "date": "2026-02-04",
@@ -1392,12 +1420,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.94,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.015787616857942288,
-    "three_inst_ratio": 0.9242123831420577,
+    "dealer_ratio": -0.01629431402061273,
+    "three_inst_ratio": 0.9237056859793872,
     "foreign_net": 70000,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": 0.026295534619327987
+    "three_inst_ratio_change_20": 0.03578883745665751
   },
   {
     "date": "2026-02-05",
@@ -1406,12 +1434,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.95,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.015787616857942288,
-    "three_inst_ratio": 0.9342123831420577,
+    "dealer_ratio": -0.01629431402061273,
+    "three_inst_ratio": 0.9337056859793872,
     "foreign_net": 12000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.046295534619328005
+    "three_inst_ratio_change_20": 0.045788837456657516
   },
   {
     "date": "2026-02-06",
@@ -1420,12 +1448,40 @@
     "market": "TWSE",
     "foreign_ratio": 0.95,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.01497948741189692,
-    "three_inst_ratio": 0.935020512588103,
+    "dealer_ratio": -0.015486184574567364,
+    "three_inst_ratio": 0.9345138154254325,
     "foreign_net": -15838,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.04710366406537336
+    "three_inst_ratio_change_20": 0.04306200247106573
+  },
+  {
+    "date": "2026-02-09",
+    "code": "1535",
+    "name": "中宇",
+    "market": "TWSE",
+    "foreign_ratio": 0.92,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.014678055128521997,
+    "three_inst_ratio": 0.905321944871478,
+    "foreign_net": -40000,
+    "trust_net": 0,
+    "dealer_net": 1000,
+    "three_inst_ratio_change_20": 0.013870131917111173
+  },
+  {
+    "date": "2026-02-10",
+    "code": "1535",
+    "name": "中宇",
+    "market": "TWSE",
+    "foreign_ratio": 0.94,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.01144553734434053,
+    "three_inst_ratio": 0.9285544626556594,
+    "foreign_net": 25000,
+    "trust_net": 0,
+    "dealer_net": 4000,
+    "three_inst_ratio_change_20": 0.026294520255247256
   },
   {
     "date": "2026-02-11",
@@ -1434,12 +1490,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.99,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.014171357965851554,
-    "three_inst_ratio": 0.9758286420341484,
+    "dealer_ratio": -0.010637407898295164,
+    "three_inst_ratio": 0.9793625921017048,
     "foreign_net": 64000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.08437682907978161
+    "three_inst_ratio_change_20": 0.06710264970129265
   },
   {
     "date": "2026-02-23",
@@ -1448,12 +1504,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.03,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011746969627715452,
-    "three_inst_ratio": 1.0182530303722845,
+    "dealer_ratio": -0.008213019560159063,
+    "three_inst_ratio": 1.021786980439841,
     "foreign_net": 40000,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": 0.12680121741791772
+    "three_inst_ratio_change_20": 0.10952703803942876
   },
   {
     "date": "2026-02-24",
@@ -1462,12 +1518,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.03,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011746969627715452,
-    "three_inst_ratio": 1.0182530303722845,
+    "dealer_ratio": -0.008213019560159063,
+    "three_inst_ratio": 1.021786980439841,
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.11599308797187236
+    "three_inst_ratio_change_20": 0.10952703803942876
   },
   {
     "date": "2026-02-25",
@@ -1476,12 +1532,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.08,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010938840181670085,
-    "three_inst_ratio": 1.06906115981833,
+    "dealer_ratio": -0.007404890114113697,
+    "three_inst_ratio": 1.0725951098858864,
     "foreign_net": 62000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.15680121741791775
+    "three_inst_ratio_change_20": 0.17128471958457747
   },
   {
     "date": "2026-02-26",
@@ -1490,12 +1546,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.08,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.014171357965851554,
-    "three_inst_ratio": 1.0658286420341485,
+    "dealer_ratio": -0.010637407898295164,
+    "three_inst_ratio": 1.069362592101705,
     "foreign_net": -9331,
     "trust_net": 0,
     "dealer_net": -4000,
-    "three_inst_ratio_change_20": 0.15356869963373632
+    "three_inst_ratio_change_20": 0.18855889896306655
   },
   {
     "date": "2026-03-02",
@@ -1504,12 +1560,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.01497948741189692,
-    "three_inst_ratio": 1.0450205125881031,
-    "foreign_net": 55000,
+    "dealer_ratio": -0.01144553734434053,
+    "three_inst_ratio": 1.0485544626556595,
+    "foreign_net": -23000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.13276057018769094
+    "three_inst_ratio_change_20": 0.1669426400709758
   },
   {
     "date": "2026-03-03",
@@ -1518,12 +1574,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.016595746303987653,
-    "three_inst_ratio": 1.0534042536960124,
+    "dealer_ratio": -0.013061796236431264,
+    "three_inst_ratio": 1.0569382037635688,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 0.15209386339470354
+    "three_inst_ratio_change_20": 0.18694264007097583
   },
   {
     "date": "2026-03-04",
@@ -1532,12 +1588,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.019020134642123755,
-    "three_inst_ratio": 1.0409798653578763,
+    "dealer_ratio": -0.015486184574567364,
+    "three_inst_ratio": 1.0445138154254328,
     "foreign_net": -11000,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": 0.15886134561052212
+    "three_inst_ratio_change_20": 0.15451825173283973
   },
   {
     "date": "2026-03-05",
@@ -1546,12 +1602,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.016595746303987653,
-    "three_inst_ratio": 1.0534042536960124,
+    "dealer_ratio": -0.013061796236431264,
+    "three_inst_ratio": 1.0569382037635688,
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": 0.18290199284074893
+    "three_inst_ratio_change_20": 0.17694264007097582
   },
   {
     "date": "2026-03-06",
@@ -1560,12 +1616,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.016595746303987653,
-    "three_inst_ratio": 1.0534042536960124,
+    "dealer_ratio": -0.013061796236431264,
+    "three_inst_ratio": 1.0569382037635688,
     "foreign_net": 11000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.1629019928407489
+    "three_inst_ratio_change_20": 0.16808129446045372
   },
   {
     "date": "2026-03-09",
@@ -1574,12 +1630,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.05,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.019020134642123755,
-    "three_inst_ratio": 1.0309798653578763,
+    "dealer_ratio": -0.015486184574567364,
+    "three_inst_ratio": 1.0345138154254327,
     "foreign_net": -31914,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": 0.15047760450261283
+    "three_inst_ratio_change_20": 0.13565690612231762
   },
   {
     "date": "2026-03-10",
@@ -1588,12 +1644,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.05,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.018335649001323326,
-    "three_inst_ratio": 1.0316643509986767,
+    "dealer_ratio": -0.014801698933766937,
+    "three_inst_ratio": 1.0351983010662331,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 847,
-    "three_inst_ratio_change_20": 0.1423007445328912
+    "three_inst_ratio_change_20": 0.146341391763118
   },
   {
     "date": "2026-03-11",
@@ -1602,12 +1658,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.018335649001323326,
-    "three_inst_ratio": 1.0416643509986767,
+    "dealer_ratio": -0.014801698933766937,
+    "three_inst_ratio": 1.0451983010662331,
     "foreign_net": 22000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.1423007445328912
+    "three_inst_ratio_change_20": 0.156341391763118
   },
   {
     "date": "2026-03-12",
@@ -1616,12 +1672,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.11,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.019143778447368694,
-    "three_inst_ratio": 1.0908562215526314,
+    "dealer_ratio": -0.015609828379812304,
+    "three_inst_ratio": 1.0943901716201878,
     "foreign_net": 55000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.2014926150868459
+    "three_inst_ratio_change_20": 0.19634139176311804
   },
   {
     "date": "2026-03-13",
@@ -1630,12 +1686,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.020760037339459428,
-    "three_inst_ratio": 0.9792399626605406,
+    "dealer_ratio": -0.01722608727190304,
+    "three_inst_ratio": 0.982773912728097,
     "foreign_net": -141000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 0.08987635619475509
+    "three_inst_ratio_change_20": 0.12149261508684583
   },
   {
     "date": "2026-03-16",
@@ -1644,12 +1700,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.98,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.024589762784268422,
-    "three_inst_ratio": 0.9554102372157316,
+    "dealer_ratio": -0.021055812716712034,
+    "three_inst_ratio": 0.9589441872832879,
     "foreign_net": -32473,
     "trust_net": 0,
     "dealer_net": -4739,
-    "three_inst_ratio_change_20": 0.05685476019599145
+    "three_inst_ratio_change_20": 0.035238501303900716
   },
   {
     "date": "2026-03-17",
@@ -1658,12 +1714,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.99,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.02297350389217769,
-    "three_inst_ratio": 0.9670264961078223,
+    "dealer_ratio": -0.0194395538246213,
+    "three_inst_ratio": 0.9705604461753787,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.10523850130390067
+    "three_inst_ratio_change_20": 0.03685476019599154
   },
   {
     "date": "2026-03-18",
@@ -1672,12 +1728,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.99,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.021357245000086955,
-    "three_inst_ratio": 0.968642754999913,
+    "dealer_ratio": -0.017823294932530567,
+    "three_inst_ratio": 0.9721767050674694,
     "foreign_net": -11000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.044430371857855366
+    "three_inst_ratio_change_20": 0.0376628896420369
   },
   {
     "date": "2026-03-19",
@@ -1686,12 +1742,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.99,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.018932856661950853,
-    "three_inst_ratio": 0.9710671433380491,
+    "dealer_ratio": -0.015398906594394466,
+    "three_inst_ratio": 0.9746010934056055,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": 0.03685476019599143
+    "three_inst_ratio_change_20": 0.06927914853412753
   },
   {
     "date": "2026-03-20",
@@ -1700,12 +1756,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.02,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.018932856661950853,
-    "three_inst_ratio": 1.0010671433380491,
+    "dealer_ratio": -0.015398906594394466,
+    "three_inst_ratio": 1.0046010934056055,
     "foreign_net": 23000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0660466307499461
+    "three_inst_ratio_change_20": 0.07604663074994611
   },
   {
     "date": "2026-03-23",
@@ -1714,8 +1770,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.03,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.022165374446132324,
-    "three_inst_ratio": 1.0078346255538677,
+    "dealer_ratio": -0.01863142437857593,
+    "three_inst_ratio": 1.0113685756214241,
     "foreign_net": 15000,
     "trust_net": 0,
     "dealer_net": -4000,
@@ -1728,8 +1784,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.01,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.022165374446132324,
-    "three_inst_ratio": 0.9878346255538677,
+    "dealer_ratio": -0.01863142437857593,
+    "three_inst_ratio": 0.9913685756214241,
     "foreign_net": -22000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1742,8 +1798,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.018124727215905485,
-    "three_inst_ratio": 1.0418752727840945,
+    "dealer_ratio": -0.0145907771483491,
+    "three_inst_ratio": 1.045409222851651,
     "foreign_net": 61000,
     "trust_net": 0,
     "dealer_net": 5000,
@@ -1756,8 +1812,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.018124727215905485,
-    "three_inst_ratio": 1.0418752727840945,
+    "dealer_ratio": -0.0145907771483491,
+    "three_inst_ratio": 1.045409222851651,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1770,8 +1826,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.018124727215905485,
-    "three_inst_ratio": 1.0518752727840945,
+    "dealer_ratio": -0.0145907771483491,
+    "three_inst_ratio": 1.055409222851651,
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1784,8 +1840,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.09,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.018932856661950853,
-    "three_inst_ratio": 1.0710671433380492,
+    "dealer_ratio": -0.015398906594394466,
+    "three_inst_ratio": 1.0746010934056056,
     "foreign_net": 34000,
     "trust_net": 0,
     "dealer_net": -1000,
@@ -1798,8 +1854,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.08,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.01731659776986012,
-    "three_inst_ratio": 1.06268340223014,
+    "dealer_ratio": -0.013782647702303733,
+    "three_inst_ratio": 1.0662173522976963,
     "foreign_net": -25000,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -1812,8 +1868,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.08,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.003578397187088885,
-    "three_inst_ratio": 1.0764216028129112,
+    "dealer_ratio": -4.444711953249517e-05,
+    "three_inst_ratio": 1.0799555528804676,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 17000,
@@ -1826,8 +1882,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.08,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.003578397187088885,
-    "three_inst_ratio": 1.0764216028129112,
+    "dealer_ratio": -4.444711953249517e-05,
+    "three_inst_ratio": 1.0799555528804676,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1840,8 +1896,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0027702677410435177,
-    "three_inst_ratio": 1.0672297322589566,
+    "dealer_ratio": 0.0007636823265128717,
+    "three_inst_ratio": 1.070763682326513,
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -1854,8 +1910,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.08,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0009843016652832568,
-    "three_inst_ratio": 1.0790156983347168,
+    "dealer_ratio": 0.002549648402273132,
+    "three_inst_ratio": 1.0825496484022732,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": 2210,
@@ -1868,8 +1924,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.09,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00017617221923788996,
-    "three_inst_ratio": 1.0898238277807621,
+    "dealer_ratio": 0.0033577778483184994,
+    "three_inst_ratio": 1.0933577778483186,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -1882,8 +1938,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.12,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00017617221923788996,
-    "three_inst_ratio": 1.1198238277807622,
+    "dealer_ratio": 0.0033577778483184994,
+    "three_inst_ratio": 1.1233577778483186,
     "foreign_net": 34000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1896,8 +1952,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.1,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00017617221923788996,
-    "three_inst_ratio": 1.0998238277807622,
+    "dealer_ratio": 0.0033577778483184994,
+    "three_inst_ratio": 1.1033577778483186,
     "foreign_net": -23000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1910,8 +1966,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.12,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0014400866728528437,
-    "three_inst_ratio": 1.1214400866728529,
+    "dealer_ratio": 0.0049740367404092324,
+    "three_inst_ratio": 1.1249740367404093,
     "foreign_net": 27000,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -1924,12 +1980,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.14,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0022482161188982107,
-    "three_inst_ratio": 1.142248216118898,
+    "dealer_ratio": 0.0057821661864546,
+    "three_inst_ratio": 1.1457821661864545,
     "foreign_net": 15000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.18683797890316645
+    "three_inst_ratio_change_20": 0.18683797890316656
   },
   {
     "date": "2026-04-16",
@@ -1938,8 +1994,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.15,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.003056345564943578,
-    "three_inst_ratio": 1.1530563455649434,
+    "dealer_ratio": 0.006590295632499967,
+    "three_inst_ratio": 1.1565902956324998,
     "foreign_net": 11000,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -1952,8 +2008,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.15,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.003056345564943578,
-    "three_inst_ratio": 1.1530563455649434,
+    "dealer_ratio": 0.006590295632499967,
+    "three_inst_ratio": 1.1565902956324998,
     "foreign_net": 7614,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1966,12 +2022,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.16,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.007905122241215779,
-    "three_inst_ratio": 1.1679051222412158,
+    "dealer_ratio": 0.011439072308772167,
+    "three_inst_ratio": 1.171439072308772,
     "foreign_net": 15000,
     "trust_net": 0,
     "dealer_net": 6000,
-    "three_inst_ratio_change_20": 0.19683797890316668
+    "three_inst_ratio_change_20": 0.19683797890316646
   },
   {
     "date": "2026-04-21",
@@ -1980,12 +2036,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.18,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.006288863349125045,
-    "three_inst_ratio": 1.186288863349125,
+    "dealer_ratio": 0.009822813416681434,
+    "three_inst_ratio": 1.1898228134166813,
     "foreign_net": 19000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 0.18522172001107595
+    "three_inst_ratio_change_20": 0.18522172001107573
   },
   {
     "date": "2026-04-22",
@@ -1994,12 +2050,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.2,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.006288863349125045,
-    "three_inst_ratio": 1.206288863349125,
+    "dealer_ratio": 0.009822813416681434,
+    "three_inst_ratio": 1.2098228134166813,
     "foreign_net": 22000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.1984542377952574
+    "three_inst_ratio_change_20": 0.19845423779525717
   },
   {
     "date": "2026-04-23",
@@ -2008,8 +2064,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.19,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0017924311113286235,
-    "three_inst_ratio": 1.1882075688886713,
+    "dealer_ratio": 0.0017415189562277654,
+    "three_inst_ratio": 1.1917415189562277,
     "foreign_net": -24000,
     "trust_net": 0,
     "dealer_net": -10000,
@@ -2022,8 +2078,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.2,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0017924311113286235,
-    "three_inst_ratio": 1.1982075688886713,
+    "dealer_ratio": 0.0017415189562277654,
+    "three_inst_ratio": 1.2017415189562277,
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2036,8 +2092,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.18,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0017924311113286235,
-    "three_inst_ratio": 1.1782075688886713,
+    "dealer_ratio": 0.0017415189562277654,
+    "three_inst_ratio": 1.1817415189562277,
     "foreign_net": -17000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2050,8 +2106,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.18,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.005024948895510091,
-    "three_inst_ratio": 1.1749750511044899,
+    "dealer_ratio": -0.0014909988279537018,
+    "three_inst_ratio": 1.1785090011720463,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": -4000,
@@ -2064,8 +2120,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.19,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0026005605573739907,
-    "three_inst_ratio": 1.187399439442626,
+    "dealer_ratio": 0.0009333895101823987,
+    "three_inst_ratio": 1.1909333895101823,
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 3000,
@@ -2078,26 +2134,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.18,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.005833078341555458,
-    "three_inst_ratio": 1.1741669216584445,
+    "dealer_ratio": -0.0022991282739990683,
+    "three_inst_ratio": 1.177700871726001,
     "foreign_net": -11000,
     "trust_net": 0,
     "dealer_net": -4000,
     "three_inst_ratio_change_20": 0.11148351942830459
-  },
-  {
-    "date": "2026-05-01",
-    "code": "1535",
-    "name": "中宇",
-    "market": "TWSE",
-    "foreign_ratio": 1.1775756116618639,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.005833078341555458,
-    "three_inst_ratio": 1.1717425333203084,
-    "foreign_net": -3000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0953209305073972
   },
   {
     "date": "2026-05-04",
@@ -2106,8 +2148,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.17,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.005833078341555458,
-    "three_inst_ratio": 1.1641669216584445,
+    "dealer_ratio": -0.0022991282739990683,
+    "three_inst_ratio": 1.167700871726001,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2120,12 +2162,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.18,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.005833078341555458,
-    "three_inst_ratio": 1.1741669216584445,
+    "dealer_ratio": -0.0022991282739990683,
+    "three_inst_ratio": 1.177700871726001,
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.10693718939948793
+    "three_inst_ratio_change_20": 0.09774531884553328
   },
   {
     "date": "2026-05-06",
@@ -2134,12 +2176,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.2,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.004216819449464724,
-    "three_inst_ratio": 1.1957831805505352,
+    "dealer_ratio": -0.0006828693819083349,
+    "three_inst_ratio": 1.1993171306180916,
     "foreign_net": 20000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.11676748221581845
+    "three_inst_ratio_change_20": 0.12855344829157866
   },
   {
     "date": "2026-05-07",
@@ -2148,12 +2190,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.2,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.005024948895510091,
-    "three_inst_ratio": 1.1949750511044899,
+    "dealer_ratio": -0.0014909988279537018,
+    "three_inst_ratio": 1.1985090011720463,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.10515122332372773
+    "three_inst_ratio_change_20": 0.1159593527697731
   },
   {
     "date": "2026-05-08",
@@ -2162,12 +2204,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.19,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.005024948895510091,
-    "three_inst_ratio": 1.1849750511044899,
+    "dealer_ratio": -0.0014909988279537018,
+    "three_inst_ratio": 1.1885090011720463,
     "foreign_net": -1100,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06515122332372769
+    "three_inst_ratio_change_20": 0.09515122332372772
   },
   {
     "date": "2026-05-11",
@@ -2176,12 +2218,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.17,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006855362090802846,
-    "three_inst_ratio": 1.163144637909197,
+    "dealer_ratio": -0.003321412023246458,
+    "three_inst_ratio": 1.1666785879767534,
     "foreign_net": -33000,
     "trust_net": 0,
     "dealer_net": -2265,
-    "three_inst_ratio_change_20": 0.06332081012843482
+    "three_inst_ratio_change_20": 0.043320810128434806
   },
   {
     "date": "2026-05-12",
@@ -2190,12 +2232,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.12,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0028147148605760126,
-    "three_inst_ratio": 1.1171852851394242,
+    "dealer_ratio": 0.0007192352069803764,
+    "three_inst_ratio": 1.1207192352069806,
     "foreign_net": -71000,
     "trust_net": 0,
     "dealer_net": 5000,
-    "three_inst_ratio_change_20": -0.00425480153342872
+    "three_inst_ratio_change_20": 0.017361457358662014
   },
   {
     "date": "2026-05-13",
@@ -2204,12 +2246,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.12,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0012259323696508216,
-    "three_inst_ratio": 1.121225932369651,
+    "dealer_ratio": 0.0047598824372072105,
+    "three_inst_ratio": 1.1247598824372074,
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": 5000,
-    "three_inst_ratio_change_20": -0.021022283749247084
+    "three_inst_ratio_change_20": -0.00021415430320192996
   },
   {
     "date": "2026-05-14",
@@ -2218,12 +2260,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.12,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0012259323696508216,
-    "three_inst_ratio": 1.121225932369651,
+    "dealer_ratio": 0.0047598824372072105,
+    "three_inst_ratio": 1.1247598824372074,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.03183041319529245
+    "three_inst_ratio_change_20": -0.021022283749247084
   },
   {
     "date": "2026-05-15",
@@ -2232,8 +2274,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.09,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.002006585414530646,
-    "three_inst_ratio": 1.0879934145854695,
+    "dealer_ratio": 0.0015273646530257433,
+    "three_inst_ratio": 1.091527364653026,
     "foreign_net": -31000,
     "trust_net": 0,
     "dealer_net": -4000,
@@ -2246,12 +2288,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.09,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.002006585414530646,
-    "three_inst_ratio": 1.0879934145854695,
+    "dealer_ratio": 0.0015273646530257433,
+    "three_inst_ratio": 1.091527364653026,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.07991170765574629
+    "three_inst_ratio_change_20": -0.06506293097947391
   },
   {
     "date": "2026-05-19",
@@ -2260,12 +2302,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.1,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0011984559684852791,
-    "three_inst_ratio": 1.0988015440315149,
+    "dealer_ratio": 0.0023354940990711103,
+    "three_inst_ratio": 1.1023354940990713,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.08748731931761022
+    "three_inst_ratio_change_20": -0.0691035782097007
   },
   {
     "date": "2026-05-20",
@@ -2274,12 +2316,26 @@
     "market": "TWSE",
     "foreign_ratio": 1.08,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0011984559684852791,
-    "three_inst_ratio": 1.0788015440315148,
-    "foreign_net": -3000,
+    "dealer_ratio": -0.004937670915337191,
+    "three_inst_ratio": 1.0750623290846628,
+    "foreign_net": -19000,
+    "trust_net": 0,
+    "dealer_net": -9000,
+    "three_inst_ratio_change_20": -0.11476048433201846
+  },
+  {
+    "date": "2026-05-21",
+    "code": "1535",
+    "name": "中宇",
+    "market": "TWSE",
+    "foreign_ratio": 1.09,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.004937670915337191,
+    "three_inst_ratio": 1.0850623290846628,
+    "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.12748731931761026
+    "three_inst_ratio_change_20": -0.12476048433201847
   },
   {
     "date": "2026-05-22",
@@ -2288,12 +2344,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.09,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0011984559684852791,
-    "three_inst_ratio": 1.0888015440315149,
+    "dealer_ratio": -0.004937670915337191,
+    "three_inst_ratio": 1.0850623290846628,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.09940602485715644
+    "three_inst_ratio_change_20": -0.10667918987156488
   },
   {
     "date": "2026-05-25",
@@ -2302,12 +2358,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.01,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0028147148605760126,
-    "three_inst_ratio": 1.007185285139424,
+    "dealer_ratio": -0.006553929807427925,
+    "three_inst_ratio": 1.003446070192572,
     "foreign_net": -101000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.19102228374924723
+    "three_inst_ratio_change_20": -0.19829544876365568
   },
   {
     "date": "2026-05-26",
@@ -2316,12 +2372,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0028147148605760126,
-    "three_inst_ratio": 1.0571852851394241,
+    "dealer_ratio": -0.006553929807427925,
+    "three_inst_ratio": 1.053446070192572,
     "foreign_net": 60000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.12102228374924717
+    "three_inst_ratio_change_20": -0.12829544876365562
   },
   {
     "date": "2026-05-27",
@@ -2330,12 +2386,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.08,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.004687958916509173,
-    "three_inst_ratio": 1.0753120410834909,
+    "dealer_ratio": -0.008427173863361085,
+    "three_inst_ratio": 1.071572826136639,
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": -2318,
-    "three_inst_ratio_change_20": -0.09966301002099898
+    "three_inst_ratio_change_20": -0.1069361750354072
   },
   {
     "date": "2026-05-28",
@@ -2344,12 +2400,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.1,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.004687958916509173,
-    "three_inst_ratio": 1.095312041083491,
+    "dealer_ratio": -0.008427173863361085,
+    "three_inst_ratio": 1.091572826136639,
     "foreign_net": 18007,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.09208739835913504
+    "three_inst_ratio_change_20": -0.09936056337354326
   },
   {
     "date": "2026-05-29",
@@ -2358,12 +2414,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.12,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.004687958916509173,
-    "three_inst_ratio": 1.115312041083491,
+    "dealer_ratio": -0.008427173863361085,
+    "three_inst_ratio": 1.111572826136639,
     "foreign_net": 13000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.05885488057495358
+    "three_inst_ratio_change_20": -0.0661280455893618
   },
   {
     "date": "2026-06-01",
@@ -2372,12 +2428,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.16,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00549608836255454,
-    "three_inst_ratio": 1.1545039116374454,
+    "dealer_ratio": -0.009235303309406452,
+    "three_inst_ratio": 1.1507646966905936,
     "foreign_net": 48700,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.017238621682863053
+    "three_inst_ratio_change_20": -0.01693617503540734
   },
   {
     "date": "2026-06-02",
@@ -2386,12 +2442,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.16,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.007112347254645273,
-    "three_inst_ratio": 1.1528876527453547,
+    "dealer_ratio": -0.010851562201497186,
+    "three_inst_ratio": 1.1491484377985028,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.011279268913089835
+    "three_inst_ratio_change_20": -0.028552433927498067
   },
   {
     "date": "2026-06-03",
@@ -2400,12 +2456,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.21,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.007112347254645273,
-    "three_inst_ratio": 1.2028876527453547,
+    "dealer_ratio": -0.010851562201497186,
+    "three_inst_ratio": 1.1991484377985029,
     "foreign_net": 54004,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0287207310869102
+    "three_inst_ratio_change_20": -0.00016869281958875604
   },
   {
     "date": "2026-06-04",
@@ -2414,12 +2470,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.18,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.008728606146736007,
-    "three_inst_ratio": 1.171271393853264,
+    "dealer_ratio": -0.012467821093587919,
+    "three_inst_ratio": 1.167532178906412,
     "foreign_net": -36000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.024511786697271276
+    "three_inst_ratio_change_20": -0.030976822265634363
   },
   {
     "date": "2026-06-05",
@@ -2428,12 +2484,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.14,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010344865038826742,
-    "three_inst_ratio": 1.1296551349611732,
+    "dealer_ratio": -0.014084079985678653,
+    "three_inst_ratio": 1.1259159200143212,
     "foreign_net": -51000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.06531991614331667
+    "three_inst_ratio_change_20": -0.0625930811577251
   },
   {
     "date": "2026-06-08",
@@ -2442,12 +2498,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.16,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010344865038826742,
-    "three_inst_ratio": 1.1496551349611732,
+    "dealer_ratio": -0.014084079985678653,
+    "three_inst_ratio": 1.1459159200143212,
     "foreign_net": 15375,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.03531991614331664
+    "three_inst_ratio_change_20": -0.020762667962432202
   },
   {
     "date": "2026-06-09",
@@ -2456,12 +2512,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.13,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010344865038826742,
-    "three_inst_ratio": 1.1196551349611732,
+    "dealer_ratio": -0.014084079985678653,
+    "three_inst_ratio": 1.1159159200143212,
     "foreign_net": -46000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.043489502948023784
+    "three_inst_ratio_change_20": -0.004803315192659419
   },
   {
     "date": "2026-06-10",
@@ -2470,12 +2526,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.13,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011961123930917476,
-    "three_inst_ratio": 1.1180388760690825,
+    "dealer_ratio": -0.015700338877769386,
+    "three_inst_ratio": 1.1142996611222304,
     "foreign_net": -10000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 0.00085359092965831
+    "three_inst_ratio_change_20": -0.010460221314976925
   },
   {
     "date": "2026-06-11",
@@ -2484,12 +2540,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.11,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011961123930917476,
-    "three_inst_ratio": 1.0980388760690827,
+    "dealer_ratio": -0.015700338877769386,
+    "three_inst_ratio": 1.0942996611222306,
     "foreign_net": -22000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.023187056300568276
+    "three_inst_ratio_change_20": -0.03046022131497672
   },
   {
     "date": "2026-06-12",
@@ -2498,12 +2554,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.01,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011961123930917476,
-    "three_inst_ratio": 0.9980388760690825,
+    "dealer_ratio": -0.015700338877769386,
+    "three_inst_ratio": 0.9942996611222307,
     "foreign_net": -130000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.12318705630056848
+    "three_inst_ratio_change_20": -0.09722770353079524
   },
   {
     "date": "2026-06-15",
@@ -2512,12 +2568,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.02,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011961123930917476,
-    "three_inst_ratio": 1.0080388760690826,
+    "dealer_ratio": -0.015700338877769386,
+    "three_inst_ratio": 1.0042996611222306,
     "foreign_net": 13301,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.0799545385163869
+    "three_inst_ratio_change_20": -0.08722770353079534
   },
   {
     "date": "2026-06-16",
@@ -2526,12 +2582,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.04,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011961123930917476,
-    "three_inst_ratio": 1.0280388760690826,
+    "dealer_ratio": -0.015700338877769386,
+    "three_inst_ratio": 1.0242996611222306,
     "foreign_net": 16946,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.05995453851638688
+    "three_inst_ratio_change_20": -0.07803583297684069
   },
   {
     "date": "2026-06-17",
@@ -2540,12 +2596,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.04,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 1.0279911964317658,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 1.024251981484914,
     "foreign_net": -5935,
     "trust_net": 0,
     "dealer_net": -59,
-    "three_inst_ratio_change_20": -0.07081034759974902
+    "three_inst_ratio_change_20": -0.050810347599748784
   },
   {
     "date": "2026-06-18",
@@ -2554,26 +2610,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 1.0579911964317659,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 1.054251981484914,
     "foreign_net": 42000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.02081034759974898
-  },
-  {
-    "date": "2026-06-19",
-    "code": "1535",
-    "name": "中宇",
-    "market": "TWSE",
-    "foreign_ratio": 1.1039414367339055,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 1.0919326331656714,
-    "foreign_net": 42000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.003131089134156495
+    "three_inst_ratio_change_20": -0.030810347599748766
   },
   {
     "date": "2026-06-22",
@@ -2582,12 +2624,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.13,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 1.1179911964317657,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 1.114251981484914,
     "foreign_net": 77880,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.11080591129234163
+    "three_inst_ratio_change_20": 0.029189652400251065
   },
   {
     "date": "2026-06-23",
@@ -2596,12 +2638,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.14,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 1.1279911964317657,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 1.124251981484914,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0708059112923416
+    "three_inst_ratio_change_20": 0.12080591129234186
   },
   {
     "date": "2026-06-24",
@@ -2610,12 +2652,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.14,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 1.1279911964317657,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 1.124251981484914,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05267915534827483
+    "three_inst_ratio_change_20": 0.07080591129234182
   },
   {
     "date": "2026-06-25",
@@ -2624,12 +2666,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.17,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 1.1579911964317657,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 1.154251981484914,
     "foreign_net": 36000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06267915534827484
+    "three_inst_ratio_change_20": 0.08267915534827486
   },
   {
     "date": "2026-06-26",
@@ -2638,12 +2680,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.18,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 1.166374937539675,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 1.1626357225928232,
     "foreign_net": 16000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 0.051062896456184115
+    "three_inst_ratio_change_20": 0.07106289645618413
   },
   {
     "date": "2026-06-29",
@@ -2652,12 +2694,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.05,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 1.0363749375396751,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 1.0326357225928233,
     "foreign_net": -29000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.11812897409777023
+    "three_inst_ratio_change_20": -0.07893710354381578
   },
   {
     "date": "2026-06-30",
@@ -2666,12 +2708,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.05,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.014433191906370251,
-    "three_inst_ratio": 1.0355668080936298,
+    "dealer_ratio": -0.018172406853222165,
+    "three_inst_ratio": 1.031827593146778,
     "foreign_net": 4010,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.11732084465172488
+    "three_inst_ratio_change_20": -0.11893710354381559
   },
   {
     "date": "2026-07-01",
@@ -2680,12 +2722,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.014433191906370251,
-    "three_inst_ratio": 1.0555668080936298,
+    "dealer_ratio": -0.018172406853222165,
+    "three_inst_ratio": 1.051827593146778,
     "foreign_net": 15000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.1473208446517249
+    "three_inst_ratio_change_20": -0.09732084465172486
   },
   {
     "date": "2026-07-02",
@@ -2694,12 +2736,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.014433191906370251,
-    "three_inst_ratio": 1.0455668080936298,
+    "dealer_ratio": -0.018172406853222165,
+    "three_inst_ratio": 1.041827593146778,
     "foreign_net": -5750,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.12570458575963417
+    "three_inst_ratio_change_20": -0.1573208446517249
   },
   {
     "date": "2026-07-03",
@@ -2708,12 +2750,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.08,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.014433191906370251,
-    "three_inst_ratio": 1.0655668080936298,
+    "dealer_ratio": -0.018172406853222165,
+    "three_inst_ratio": 1.061827593146778,
     "foreign_net": 25000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.0640883268675434
+    "three_inst_ratio_change_20": -0.10570458575963393
   },
   {
     "date": "2026-07-06",
@@ -2722,12 +2764,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.09,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.014433191906370251,
-    "three_inst_ratio": 1.0755668080936298,
+    "dealer_ratio": -0.018172406853222165,
+    "three_inst_ratio": 1.071827593146778,
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.07408832686754341
+    "three_inst_ratio_change_20": -0.05408832686754317
   },
   {
     "date": "2026-07-07",
@@ -2736,12 +2778,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 1.0463749375396751,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 1.0426357225928233,
     "foreign_net": -51250,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.07328019742149805
+    "three_inst_ratio_change_20": -0.10328019742149785
   },
   {
     "date": "2026-07-08",
@@ -2750,12 +2792,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.98,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 0.9663749375396751,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 0.9626357225928232,
     "foreign_net": -27000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.1516639385294074
+    "three_inst_ratio_change_20": -0.153280197421498
   },
   {
     "date": "2026-07-09",
@@ -2764,12 +2806,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.99,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 0.9763749375396751,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 0.9726357225928232,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.1216639385294076
+    "three_inst_ratio_change_20": -0.14166393852940729
   },
   {
     "date": "2026-07-13",
@@ -2778,12 +2820,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.99,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 0.9763749375396751,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 0.9726357225928232,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.0216639385294074
+    "three_inst_ratio_change_20": -0.12166393852940749
   },
   {
     "date": "2026-07-14",
@@ -2792,12 +2834,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012816933014279518,
-    "three_inst_ratio": 0.9871830669857204,
+    "dealer_ratio": -0.01655614796113143,
+    "three_inst_ratio": 0.9834438520388685,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.020855809083362153
+    "three_inst_ratio_change_20": -0.010855809083362145
   },
   {
     "date": "2026-07-15",
@@ -2806,12 +2848,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012816933014279518,
-    "three_inst_ratio": 0.9871830669857204,
+    "dealer_ratio": -0.01655614796113143,
+    "three_inst_ratio": 0.9834438520388685,
     "foreign_net": 24000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.04085580908336217
+    "three_inst_ratio_change_20": -0.020855809083362042
   },
   {
     "date": "2026-07-16",
@@ -2820,12 +2862,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.05,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 1.0379911964317659,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 1.034251981484914,
     "foreign_net": 54000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.010000000000000009
+    "three_inst_ratio_change_20": 0.009952320362683453
   },
   {
     "date": "2026-07-17",
@@ -2834,12 +2876,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.05,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 1.0379911964317659,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 1.034251981484914,
     "foreign_net": -8000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.020000000000000018
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-07-20",
@@ -2848,12 +2890,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.04,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010392544676143417,
-    "three_inst_ratio": 1.0296074553238566,
+    "dealer_ratio": -0.014131759622995331,
+    "three_inst_ratio": 1.0258682403770047,
     "foreign_net": 10100,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.062325177841814794
+    "three_inst_ratio_change_20": -0.02838374110790931
   },
   {
     "date": "2026-07-21",
@@ -2862,12 +2904,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.9036481025540835,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.8999088876072315,
     "foreign_net": -150000,
     "trust_net": 0,
     "dealer_net": 5000,
-    "three_inst_ratio_change_20": -0.21434309387768224
+    "three_inst_ratio_change_20": -0.21434309387768236
   },
   {
     "date": "2026-07-22",
@@ -2876,12 +2918,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.83,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00716002689196195,
-    "three_inst_ratio": 0.822839973108038,
+    "dealer_ratio": -0.010899241838813863,
+    "three_inst_ratio": 0.8191007581611861,
     "foreign_net": -105000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.3051512233237277
+    "three_inst_ratio_change_20": -0.3051512233237278
   },
   {
     "date": "2026-07-23",
@@ -2890,12 +2932,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.8,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.7936481025540835,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.7899088876072315,
     "foreign_net": -59000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.33434309387768224
+    "three_inst_ratio_change_20": -0.33434309387768235
   },
   {
     "date": "2026-07-24",
@@ -2904,12 +2946,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.8,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00716002689196195,
-    "three_inst_ratio": 0.7928399731080381,
+    "dealer_ratio": -0.010899241838813863,
+    "three_inst_ratio": 0.7891007581611862,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.3651512233237276
+    "three_inst_ratio_change_20": -0.36515122332372774
   },
   {
     "date": "2026-07-27",
@@ -2918,12 +2960,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.79,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.7836481025540835,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.7799088876072315,
     "foreign_net": -22000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.38272683498559157
+    "three_inst_ratio_change_20": -0.3827268349855917
   },
   {
     "date": "2026-07-28",
@@ -2932,8 +2974,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.86,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0006949913235990155,
-    "three_inst_ratio": 0.8593050086764009,
+    "dealer_ratio": -0.004434206270450928,
+    "three_inst_ratio": 0.8555657937295491,
     "foreign_net": 59000,
     "trust_net": 0,
     "dealer_net": 7000,
@@ -2946,12 +2988,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.00011313812244635136,
-    "three_inst_ratio": 0.9101131381224464,
+    "dealer_ratio": -0.0036260768244055614,
+    "three_inst_ratio": 0.9063739231755945,
     "foreign_net": 49200,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.12545366997118335
+    "three_inst_ratio_change_20": -0.12545366997118346
   },
   {
     "date": "2026-07-30",
@@ -2960,12 +3002,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.92,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.9136481025540835,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.9099088876072315,
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": -8000,
-    "three_inst_ratio_change_20": -0.14191870553954633
+    "three_inst_ratio_change_20": -0.14191870553954644
   },
   {
     "date": "2026-07-31",
@@ -2974,12 +3016,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.96,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.004735638553825849,
-    "three_inst_ratio": 0.9552643614461741,
+    "dealer_ratio": -0.008474853500677762,
+    "three_inst_ratio": 0.9515251464993222,
     "foreign_net": 37000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.09030244664745568
+    "three_inst_ratio_change_20": -0.09030244664745579
   },
   {
     "date": "2026-08-03",
@@ -2988,12 +3030,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.97,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.9636481025540834,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.9599088876072315,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.1019187055395464
+    "three_inst_ratio_change_20": -0.10191870553954652
   },
   {
     "date": "2026-08-04",
@@ -3002,8 +3044,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.97,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011200674122188784,
-    "three_inst_ratio": 0.9587993258778111,
+    "dealer_ratio": -0.014939889069040698,
+    "three_inst_ratio": 0.9550601109309593,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": -6000,
@@ -3016,8 +3058,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.97,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011200674122188784,
-    "three_inst_ratio": 0.9587993258778111,
+    "dealer_ratio": -0.014939889069040698,
+    "three_inst_ratio": 0.9550601109309593,
     "foreign_net": 5321,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3030,12 +3072,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.97,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011200674122188784,
-    "three_inst_ratio": 0.9587993258778111,
+    "dealer_ratio": -0.014939889069040698,
+    "three_inst_ratio": 0.9550601109309593,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.007575611661863935
+    "three_inst_ratio_change_20": -0.007575611661863824
   },
   {
     "date": "2026-08-07",
@@ -3044,8 +3086,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.97,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010392544676143417,
-    "three_inst_ratio": 0.9596074553238566,
+    "dealer_ratio": -0.014131759622995331,
+    "three_inst_ratio": 0.9558682403770047,
     "foreign_net": -8000,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -3058,8 +3100,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.97,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010392544676143417,
-    "three_inst_ratio": 0.9596074553238566,
+    "dealer_ratio": -0.014131759622995331,
+    "three_inst_ratio": 0.9558682403770047,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3072,8 +3114,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.97,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010392544676143417,
-    "three_inst_ratio": 0.9596074553238566,
+    "dealer_ratio": -0.014131759622995331,
+    "three_inst_ratio": 0.9558682403770047,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3086,8 +3128,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.94,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00958441523009805,
-    "three_inst_ratio": 0.9304155847699019,
+    "dealer_ratio": -0.013323630176949961,
+    "three_inst_ratio": 0.92667636982305,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -3100,12 +3142,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.92,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00958441523009805,
-    "three_inst_ratio": 0.910415584769902,
+    "dealer_ratio": -0.013323630176949961,
+    "three_inst_ratio": 0.9066763698230501,
     "foreign_net": -17000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.12757561166186382
+    "three_inst_ratio_change_20": -0.12757561166186393
   },
   {
     "date": "2026-08-14",
@@ -3114,12 +3156,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.92,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.008776285784052684,
-    "three_inst_ratio": 0.9112237142159474,
+    "dealer_ratio": -0.012515500730904594,
+    "three_inst_ratio": 0.9074844992690955,
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.12676748221581846
+    "three_inst_ratio_change_20": -0.12676748221581857
   },
   {
     "date": "2026-08-17",
@@ -3128,12 +3170,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.8936481025540834,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.8899088876072315,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.1359593527697731
+    "three_inst_ratio_change_20": -0.13595935276977322
   },
   {
     "date": "2026-08-18",
@@ -3142,8 +3184,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.8936481025540834,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.8899088876072315,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3156,8 +3198,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012816933014279518,
-    "three_inst_ratio": 0.8871830669857205,
+    "dealer_ratio": -0.01655614796113143,
+    "three_inst_ratio": 0.8834438520388685,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": -8000,
@@ -3170,8 +3212,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012816933014279518,
-    "three_inst_ratio": 0.8871830669857205,
+    "dealer_ratio": -0.01655614796113143,
+    "three_inst_ratio": 0.8834438520388685,
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3184,8 +3226,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012816933014279518,
-    "three_inst_ratio": 0.8871830669857205,
+    "dealer_ratio": -0.01655614796113143,
+    "three_inst_ratio": 0.8834438520388685,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3198,8 +3240,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.89,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 0.8763749375396751,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 0.8726357225928232,
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": -1000,
@@ -3212,12 +3254,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.89,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 0.8763749375396751,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 0.8726357225928232,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.017069928863274186
+    "three_inst_ratio_change_20": 0.017069928863274075
   },
   {
     "date": "2026-08-26",
@@ -3226,8 +3268,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 0.8863749375396751,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 0.8826357225928232,
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3240,8 +3282,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.89,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 0.8763749375396751,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 0.8726357225928232,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3254,8 +3296,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.89,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 0.8763749375396751,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 0.8726357225928232,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3268,8 +3310,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.88,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 0.8679911964317658,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 0.8642519814849139,
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -3282,8 +3324,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.87,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011200674122188784,
-    "three_inst_ratio": 0.8587993258778112,
+    "dealer_ratio": -0.014939889069040698,
+    "three_inst_ratio": 0.8550601109309593,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -3296,8 +3338,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.87,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011200674122188784,
-    "three_inst_ratio": 0.8587993258778112,
+    "dealer_ratio": -0.014939889069040698,
+    "three_inst_ratio": 0.8550601109309593,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3310,8 +3352,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.86,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011200674122188784,
-    "three_inst_ratio": 0.8487993258778112,
+    "dealer_ratio": -0.014939889069040698,
+    "three_inst_ratio": 0.8450601109309593,
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3324,12 +3366,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.86,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011200674122188784,
-    "three_inst_ratio": 0.8487993258778112,
+    "dealer_ratio": -0.014939889069040698,
+    "three_inst_ratio": 0.8450601109309593,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.11080812944604546
+    "three_inst_ratio_change_20": -0.11080812944604534
   },
   {
     "date": "2026-09-07",
@@ -3338,12 +3380,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011200674122188784,
-    "three_inst_ratio": 0.8887993258778112,
+    "dealer_ratio": -0.014939889069040698,
+    "three_inst_ratio": 0.8850601109309594,
     "foreign_net": 44000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.07080812944604542
+    "three_inst_ratio_change_20": -0.07080812944604531
   },
   {
     "date": "2026-09-08",
@@ -3352,12 +3394,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011200674122188784,
-    "three_inst_ratio": 0.8887993258778112,
+    "dealer_ratio": -0.014939889069040698,
+    "three_inst_ratio": 0.8850601109309594,
     "foreign_net": 4103,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.07080812944604542
+    "three_inst_ratio_change_20": -0.07080812944604531
   },
   {
     "date": "2026-09-09",
@@ -3366,12 +3408,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011200674122188784,
-    "three_inst_ratio": 0.8987993258778112,
+    "dealer_ratio": -0.014939889069040698,
+    "three_inst_ratio": 0.8950601109309594,
     "foreign_net": 13000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.03161625889209074
+    "three_inst_ratio_change_20": -0.03161625889209063
   },
   {
     "date": "2026-09-10",
@@ -3380,12 +3422,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011200674122188784,
-    "three_inst_ratio": 0.8887993258778112,
+    "dealer_ratio": -0.014939889069040698,
+    "three_inst_ratio": 0.8850601109309594,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.021616258892090845
+    "three_inst_ratio_change_20": -0.021616258892090734
   },
   {
     "date": "2026-09-11",
@@ -3394,8 +3436,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013625062460324884,
-    "three_inst_ratio": 0.8863749375396751,
+    "dealer_ratio": -0.017364277407176797,
+    "three_inst_ratio": 0.8826357225928232,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": -3000,
@@ -3408,8 +3450,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.89,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.017665709690551718,
-    "three_inst_ratio": 0.8723342903094483,
+    "dealer_ratio": -0.021404924637403632,
+    "three_inst_ratio": 0.8685950753625964,
     "foreign_net": -20000,
     "trust_net": 0,
     "dealer_net": -5000,
@@ -3422,8 +3464,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.87,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012816933014279518,
-    "three_inst_ratio": 0.8571830669857204,
+    "dealer_ratio": -0.01655614796113143,
+    "three_inst_ratio": 0.8534438520388685,
     "foreign_net": -21000,
     "trust_net": 0,
     "dealer_net": 6000,
@@ -3436,8 +3478,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.87,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012816933014279518,
-    "three_inst_ratio": 0.8571830669857204,
+    "dealer_ratio": -0.01655614796113143,
+    "three_inst_ratio": 0.8534438520388685,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3450,8 +3492,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.88,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010392544676143417,
-    "three_inst_ratio": 0.8696074553238566,
+    "dealer_ratio": -0.014131759622995331,
+    "three_inst_ratio": 0.8658682403770047,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 3000,
@@ -3464,8 +3506,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.008776285784052684,
-    "three_inst_ratio": 0.8912237142159474,
+    "dealer_ratio": -0.012515500730904594,
+    "three_inst_ratio": 0.8874844992690955,
     "foreign_net": 28000,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -3478,8 +3520,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00716002689196195,
-    "three_inst_ratio": 0.8928399731080381,
+    "dealer_ratio": -0.010899241838813863,
+    "three_inst_ratio": 0.8891007581611862,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -3492,8 +3534,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00716002689196195,
-    "three_inst_ratio": 0.8928399731080381,
+    "dealer_ratio": -0.010899241838813863,
+    "three_inst_ratio": 0.8891007581611862,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3506,8 +3548,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00716002689196195,
-    "three_inst_ratio": 0.8928399731080381,
+    "dealer_ratio": -0.010899241838813863,
+    "three_inst_ratio": 0.8891007581611862,
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3520,8 +3562,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00716002689196195,
-    "three_inst_ratio": 0.8928399731080381,
+    "dealer_ratio": -0.010899241838813863,
+    "three_inst_ratio": 0.8891007581611862,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3534,8 +3576,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00716002689196195,
-    "three_inst_ratio": 0.8928399731080381,
+    "dealer_ratio": -0.010899241838813863,
+    "three_inst_ratio": 0.8891007581611862,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3548,8 +3590,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00716002689196195,
-    "three_inst_ratio": 0.9028399731080381,
+    "dealer_ratio": -0.010899241838813863,
+    "three_inst_ratio": 0.8991007581611862,
     "foreign_net": 12000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3562,12 +3604,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.008776285784052684,
-    "three_inst_ratio": 0.9012237142159474,
+    "dealer_ratio": -0.012515500730904594,
+    "three_inst_ratio": 0.8974844992690955,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 0.04242438833813622
+    "three_inst_ratio_change_20": 0.04242438833813611
   },
   {
     "date": "2026-10-02",
@@ -3576,12 +3618,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.9,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.008776285784052684,
-    "three_inst_ratio": 0.8912237142159474,
+    "dealer_ratio": -0.012515500730904594,
+    "three_inst_ratio": 0.8874844992690955,
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03242438833813621
+    "three_inst_ratio_change_20": 0.0324243883381361
   },
   {
     "date": "2026-10-05",
@@ -3590,12 +3632,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.008776285784052684,
-    "three_inst_ratio": 0.9012237142159474,
+    "dealer_ratio": -0.012515500730904594,
+    "three_inst_ratio": 0.8974844992690955,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05242438833813623
+    "three_inst_ratio_change_20": 0.05242438833813612
   },
   {
     "date": "2026-10-06",
@@ -3604,12 +3646,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00958441523009805,
-    "three_inst_ratio": 0.900415584769902,
+    "dealer_ratio": -0.013323630176949961,
+    "three_inst_ratio": 0.8966763698230501,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.05161625889209087
+    "three_inst_ratio_change_20": 0.05161625889209076
   },
   {
     "date": "2026-10-07",
@@ -3618,12 +3660,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.9036481025540835,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.8999088876072315,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": 0.014848776676272268
+    "three_inst_ratio_change_20": 0.014848776676272157
   },
   {
     "date": "2026-10-08",
@@ -3632,12 +3674,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.91,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.9036481025540835,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.8999088876072315,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.014848776676272268
+    "three_inst_ratio_change_20": 0.014848776676272157
   },
   {
     "date": "2026-10-12",
@@ -3646,12 +3688,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.92,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.9136481025540835,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.9099088876072315,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.014848776676272268
+    "three_inst_ratio_change_20": 0.014848776676272157
   },
   {
     "date": "2026-10-13",
@@ -3660,12 +3702,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.92,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.9136481025540835,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.9099088876072315,
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.024848776676272277
+    "three_inst_ratio_change_20": 0.024848776676272166
   },
   {
     "date": "2026-10-14",
@@ -3674,8 +3716,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.92,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.9136481025540835,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.9099088876072315,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3688,8 +3730,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.94,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.006351897445916584,
-    "three_inst_ratio": 0.9336481025540834,
+    "dealer_ratio": -0.010091112392768496,
+    "three_inst_ratio": 0.9299088876072314,
     "foreign_net": 21000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3702,8 +3744,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.93,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.007968156338007317,
-    "three_inst_ratio": 0.9220318436619928,
+    "dealer_ratio": -0.01170737128485923,
+    "three_inst_ratio": 0.9182926287151408,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": -2000,
@@ -3716,8 +3758,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.94,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.007968156338007317,
-    "three_inst_ratio": 0.9320318436619927,
+    "dealer_ratio": -0.01170737128485923,
+    "three_inst_ratio": 0.9282926287151407,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3730,8 +3772,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.92,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 0.9079911964317658,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 0.9042519814849139,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": -5000,
@@ -3744,8 +3786,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.92,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 0.9079911964317658,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 0.9042519814849139,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3758,8 +3800,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.94,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 0.9279911964317658,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 0.9242519814849138,
     "foreign_net": 15000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3772,8 +3814,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.96,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 0.9479911964317658,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 0.9442519814849138,
     "foreign_net": 20661,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3786,8 +3828,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.96,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 0.9479911964317658,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 0.9442519814849138,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3800,8 +3842,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.97,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 0.9579911964317658,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 0.9542519814849139,
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3814,8 +3856,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.97,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 0.9579911964317658,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 0.9542519814849139,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3828,8 +3870,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.97,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012008803568234151,
-    "three_inst_ratio": 0.9579911964317658,
+    "dealer_ratio": -0.015748018515086063,
+    "three_inst_ratio": 0.9542519814849139,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3842,8 +3884,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.99,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00958441523009805,
-    "three_inst_ratio": 0.980415584769902,
+    "dealer_ratio": -0.013323630176949961,
+    "three_inst_ratio": 0.9766763698230501,
     "foreign_net": 20000,
     "trust_net": 0,
     "dealer_net": 3000,
@@ -3856,8 +3898,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.0,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00958441523009805,
-    "three_inst_ratio": 0.990415584769902,
+    "dealer_ratio": -0.013323630176949961,
+    "three_inst_ratio": 0.9866763698230501,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3870,12 +3912,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.01,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.00958441523009805,
-    "three_inst_ratio": 1.0004155847699019,
+    "dealer_ratio": -0.013323630176949961,
+    "three_inst_ratio": 0.9966763698230501,
     "foreign_net": 16000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.09919187055395451
+    "three_inst_ratio_change_20": 0.09919187055395462
   },
   {
     "date": "2026-11-06",
@@ -3884,12 +3926,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.02,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.0033456559066278187,
-    "three_inst_ratio": 1.0233456559066278,
+    "dealer_ratio": -0.00039355904022409367,
+    "three_inst_ratio": 1.0196064409597758,
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 16000,
-    "three_inst_ratio_change_20": 0.12293007113672583
+    "three_inst_ratio_change_20": 0.12293007113672572
   },
   {
     "date": "2026-11-09",
@@ -3898,12 +3940,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.02,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.01449137722648552,
-    "three_inst_ratio": 1.0055086227735146,
+    "dealer_ratio": -0.01823059217333743,
+    "three_inst_ratio": 1.0017694078266626,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": -22072,
-    "three_inst_ratio_change_20": 0.10186052021943115
+    "three_inst_ratio_change_20": 0.10186052021943104
   },
   {
     "date": "2026-11-10",
@@ -3912,8 +3954,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.01,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.01610763611857625,
-    "three_inst_ratio": 0.9938923638814238,
+    "dealer_ratio": -0.019846851065428165,
+    "three_inst_ratio": 0.9901531489345718,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": -2000,
@@ -3926,8 +3968,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.01,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.01610763611857625,
-    "three_inst_ratio": 0.9938923638814238,
+    "dealer_ratio": -0.019846851065428165,
+    "three_inst_ratio": 0.9901531489345718,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3940,12 +3982,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.02,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.01691576556462162,
-    "three_inst_ratio": 1.0030842344353783,
+    "dealer_ratio": -0.02065498051147353,
+    "three_inst_ratio": 0.9993450194885265,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.08943613188129484
+    "three_inst_ratio_change_20": 0.08943613188129496
   },
   {
     "date": "2026-11-13",
@@ -3954,12 +3996,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.03,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.01691576556462162,
-    "three_inst_ratio": 1.0130842344353783,
+    "dealer_ratio": -0.02065498051147353,
+    "three_inst_ratio": 1.0093450194885265,
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.09943613188129485
+    "three_inst_ratio_change_20": 0.09943613188129496
   },
   {
     "date": "2026-11-16",
@@ -3968,12 +4010,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.04,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013683247780440153,
-    "three_inst_ratio": 1.02631675221956,
+    "dealer_ratio": -0.017422462727292067,
+    "three_inst_ratio": 1.022577537272708,
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": 0.09266864966547661
+    "three_inst_ratio_change_20": 0.0926686496654765
   },
   {
     "date": "2026-11-17",
@@ -3982,12 +4024,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.04,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012066988888349417,
-    "three_inst_ratio": 1.0279330111116507,
+    "dealer_ratio": -0.01580620383520133,
+    "three_inst_ratio": 1.0241937961647987,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.10590116744965794
+    "three_inst_ratio_change_20": 0.10590116744965783
   },
   {
     "date": "2026-11-18",
@@ -3996,12 +4038,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.05,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010450729996258684,
-    "three_inst_ratio": 1.0395492700037414,
+    "dealer_ratio": -0.014189944943110596,
+    "three_inst_ratio": 1.0358100550568894,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.10751742634174877
+    "three_inst_ratio_change_20": 0.10751742634174866
   },
   {
     "date": "2026-11-19",
@@ -4010,12 +4052,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.05,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.007218212212077216,
-    "three_inst_ratio": 1.0427817877879229,
+    "dealer_ratio": -0.010957427158929129,
+    "three_inst_ratio": 1.0390425728410708,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": 0.134790591356157
+    "three_inst_ratio_change_20": 0.1347905913561569
   },
   {
     "date": "2026-11-20",
@@ -4024,12 +4066,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.05,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012066988888349417,
-    "three_inst_ratio": 1.0379330111116507,
+    "dealer_ratio": -0.01580620383520133,
+    "three_inst_ratio": 1.0341937961647987,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": -6000,
-    "three_inst_ratio_change_20": 0.12994181467988486
+    "three_inst_ratio_change_20": 0.12994181467988475
   },
   {
     "date": "2026-11-23",
@@ -4038,12 +4080,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012875118334394786,
-    "three_inst_ratio": 1.0471248816656054,
+    "dealer_ratio": -0.016614333281246695,
+    "three_inst_ratio": 1.0433856667187533,
     "foreign_net": 17000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.1191336852338396
+    "three_inst_ratio_change_20": 0.11913368523383949
   },
   {
     "date": "2026-11-24",
@@ -4052,12 +4094,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012875118334394786,
-    "three_inst_ratio": 1.0571248816656054,
+    "dealer_ratio": -0.016614333281246695,
+    "three_inst_ratio": 1.0533856667187533,
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.1091336852338396
+    "three_inst_ratio_change_20": 0.10913368523383948
   },
   {
     "date": "2026-11-25",
@@ -4066,12 +4108,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.01125885944230405,
-    "three_inst_ratio": 1.058741140557696,
+    "dealer_ratio": -0.014998074389155963,
+    "three_inst_ratio": 1.055001925610844,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.11074994412593031
+    "three_inst_ratio_change_20": 0.1107499441259302
   },
   {
     "date": "2026-11-26",
@@ -4080,12 +4122,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.015299506672530886,
-    "three_inst_ratio": 1.054700493327469,
+    "dealer_ratio": -0.019038721619382797,
+    "three_inst_ratio": 1.0509612783806173,
     "foreign_net": 3847,
     "trust_net": 0,
     "dealer_net": -5000,
-    "three_inst_ratio_change_20": 0.09670929689570329
+    "three_inst_ratio_change_20": 0.0967092968957034
   },
   {
     "date": "2026-11-27",
@@ -4094,12 +4136,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.013683247780440153,
-    "three_inst_ratio": 1.05631675221956,
+    "dealer_ratio": -0.017422462727292067,
+    "three_inst_ratio": 1.052577537272708,
     "foreign_net": 382,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.09832555578779423
+    "three_inst_ratio_change_20": 0.09832555578779412
   },
   {
     "date": "2026-11-30",
@@ -4108,12 +4150,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010450729996258684,
-    "three_inst_ratio": 1.0595492700037414,
+    "dealer_ratio": -0.014189944943110596,
+    "three_inst_ratio": 1.0558100550568894,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": 0.10155807357197566
+    "three_inst_ratio_change_20": 0.10155807357197555
   },
   {
     "date": "2026-12-01",
@@ -4122,12 +4164,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012066988888349417,
-    "three_inst_ratio": 1.0579330111116507,
+    "dealer_ratio": -0.01580620383520133,
+    "three_inst_ratio": 1.0541937961647987,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 0.07751742634174874
+    "three_inst_ratio_change_20": 0.07751742634174863
   },
   {
     "date": "2026-12-02",
@@ -4136,12 +4178,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012066988888349417,
-    "three_inst_ratio": 1.0479330111116507,
+    "dealer_ratio": -0.01580620383520133,
+    "three_inst_ratio": 1.0441937961647987,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05751742634174872
+    "three_inst_ratio_change_20": 0.05751742634174861
   },
   {
     "date": "2026-12-03",
@@ -4150,12 +4192,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.008026341658122584,
-    "three_inst_ratio": 1.0519736583418775,
+    "dealer_ratio": -0.011765556604974496,
+    "three_inst_ratio": 1.0482344433950255,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 5000,
-    "three_inst_ratio_change_20": 0.051558073571975616
+    "three_inst_ratio_change_20": 0.051558073571975394
   },
   {
     "date": "2026-12-04",
@@ -4164,8 +4206,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.008026341658122584,
-    "three_inst_ratio": 1.0519736583418775,
+    "dealer_ratio": -0.011765556604974496,
+    "three_inst_ratio": 1.0482344433950255,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -4178,12 +4220,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0007531766437142819,
-    "three_inst_ratio": 1.0692468233562857,
+    "dealer_ratio": -0.004492391590566194,
+    "three_inst_ratio": 1.065507608409434,
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 9000,
-    "three_inst_ratio_change_20": 0.06373820058277113
+    "three_inst_ratio_change_20": 0.06373820058277135
   },
   {
     "date": "2026-12-08",
@@ -4192,12 +4234,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0015613060897596487,
-    "three_inst_ratio": 1.0684386939102404,
+    "dealer_ratio": -0.005300521036611561,
+    "three_inst_ratio": 1.0646994789633886,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.07454633002881661
+    "three_inst_ratio_change_20": 0.07454633002881672
   },
   {
     "date": "2026-12-09",
@@ -4206,12 +4248,12 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0023694355358050154,
-    "three_inst_ratio": 1.067630564464195,
+    "dealer_ratio": -0.006108650482656928,
+    "three_inst_ratio": 1.0638913495173432,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.07373820058277125
+    "three_inst_ratio_change_20": 0.07373820058277136
   },
   {
     "date": "2026-12-10",
@@ -4220,8 +4262,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.08,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.003177564981850382,
-    "three_inst_ratio": 1.0768224350181497,
+    "dealer_ratio": -0.006916779928702294,
+    "three_inst_ratio": 1.0730832200712979,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": -1000,
@@ -4234,8 +4276,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.0047938238739411165,
-    "three_inst_ratio": 1.065206176126059,
+    "dealer_ratio": -0.008533038820793029,
+    "three_inst_ratio": 1.0614669611792071,
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": -2000,
@@ -4248,8 +4290,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.06,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.01125885944230405,
-    "three_inst_ratio": 1.048741140557696,
+    "dealer_ratio": -0.014998074389155963,
+    "three_inst_ratio": 1.045001925610844,
     "foreign_net": -15000,
     "trust_net": 0,
     "dealer_net": -8000,
@@ -4262,8 +4304,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.04,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.009642600550213317,
-    "three_inst_ratio": 1.0303573994497868,
+    "dealer_ratio": -0.01338181549706523,
+    "three_inst_ratio": 1.0266181845029347,
     "foreign_net": -23000,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -4276,8 +4318,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.04,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012875118334394786,
-    "three_inst_ratio": 1.0271248816656053,
+    "dealer_ratio": -0.016614333281246695,
+    "three_inst_ratio": 1.0233856667187533,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": -4000,
@@ -4290,8 +4332,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.04,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.012875118334394786,
-    "three_inst_ratio": 1.0271248816656053,
+    "dealer_ratio": -0.016614333281246695,
+    "three_inst_ratio": 1.0233856667187533,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -4304,8 +4346,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.03,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.011258051312858005,
-    "three_inst_ratio": 1.018741948687142,
+    "dealer_ratio": -0.014997266259709919,
+    "three_inst_ratio": 1.01500273374029,
     "foreign_net": -18000,
     "trust_net": 0,
     "dealer_net": 2001,
@@ -4318,8 +4360,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.03,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010450729996258684,
-    "three_inst_ratio": 1.0195492700037414,
+    "dealer_ratio": -0.014189944943110596,
+    "three_inst_ratio": 1.0158100550568894,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 999,
@@ -4332,8 +4374,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.02,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010450729996258684,
-    "three_inst_ratio": 1.0095492700037414,
+    "dealer_ratio": -0.014189944943110596,
+    "three_inst_ratio": 1.0058100550568894,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -4346,11 +4388,25 @@
     "market": "TWSE",
     "foreign_ratio": 1.02,
     "trust_ratio": 0.0,
-    "dealer_ratio": -0.010450729996258684,
-    "three_inst_ratio": 1.0095492700037414,
+    "dealer_ratio": -0.014189944943110596,
+    "three_inst_ratio": 1.0058100550568894,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": -0.049191870553954686
+  },
+  {
+    "date": "2026-12-24",
+    "code": "1535",
+    "name": "中宇",
+    "market": "TWSE",
+    "foreign_ratio": 1.02,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.014189944943110596,
+    "three_inst_ratio": 1.0058100550568894,
+    "foreign_net": 1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.045151223323727896
   }
 ]

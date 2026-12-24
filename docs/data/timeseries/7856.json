@@ -775,13 +775,13 @@
     "name": "漢測",
     "market": "TPEX",
     "foreign_ratio": 19.13,
-    "trust_ratio": 2.6652727272727272,
+    "trust_ratio": 2.3016363636363635,
     "dealer_ratio": -0.09683636363636364,
-    "three_inst_ratio": 21.69843636363636,
+    "three_inst_ratio": 21.334799999999998,
     "foreign_net": 129017,
-    "trust_net": 0,
+    "trust_net": -120000,
     "dealer_net": 3405,
-    "three_inst_ratio_change_20": 0.16642121212121097
+    "three_inst_ratio_change_20": -0.19721515151515234
   },
   {
     "date": "2026-12-16",
@@ -789,13 +789,13 @@
     "name": "漢測",
     "market": "TPEX",
     "foreign_ratio": 19.55,
-    "trust_ratio": 2.3955757575757577,
+    "trust_ratio": 2.031939393939394,
     "dealer_ratio": -0.09462727272727273,
-    "three_inst_ratio": 21.850948484848487,
+    "three_inst_ratio": 21.48731212121212,
     "foreign_net": 131033,
     "trust_net": -89000,
     "dealer_net": 729,
-    "three_inst_ratio_change_20": 0.17649393939393931
+    "three_inst_ratio_change_20": -0.18714242424242755
   },
   {
     "date": "2026-12-17",
@@ -803,13 +803,13 @@
     "name": "漢測",
     "market": "TPEX",
     "foreign_ratio": 19.69,
-    "trust_ratio": 2.1251515151515155,
+    "trust_ratio": 1.7615151515151515,
     "dealer_ratio": -0.09878484848484849,
-    "three_inst_ratio": 21.71636666666667,
+    "three_inst_ratio": 21.352730303030306,
     "foreign_net": 47137,
     "trust_net": -89240,
     "dealer_net": -1372,
-    "three_inst_ratio_change_20": -0.4334363636363605
+    "three_inst_ratio_change_20": -0.7970727272727238
   },
   {
     "date": "2026-12-18",
@@ -817,13 +817,13 @@
     "name": "漢測",
     "market": "TPEX",
     "foreign_ratio": 19.61,
-    "trust_ratio": 2.106969696969697,
+    "trust_ratio": 1.7433333333333332,
     "dealer_ratio": -0.10378181818181818,
-    "three_inst_ratio": 21.613187878787876,
+    "three_inst_ratio": 21.249551515151513,
     "foreign_net": -29086,
     "trust_net": -6000,
     "dealer_net": -1649,
-    "three_inst_ratio_change_20": -0.5724393939393977
+    "three_inst_ratio_change_20": -0.936075757575761
   },
   {
     "date": "2026-12-21",
@@ -831,13 +831,13 @@
     "name": "漢測",
     "market": "TPEX",
     "foreign_ratio": 19.61,
-    "trust_ratio": 2.106969696969697,
+    "trust_ratio": 1.7433333333333332,
     "dealer_ratio": -0.08871515151515151,
-    "three_inst_ratio": 21.628254545454542,
+    "three_inst_ratio": 21.26461818181818,
     "foreign_net": 4198,
     "trust_net": 0,
     "dealer_net": 4972,
-    "three_inst_ratio_change_20": -1.4513545454545458
+    "three_inst_ratio_change_20": -1.814990909090909
   },
   {
     "date": "2026-12-22",
@@ -845,13 +845,13 @@
     "name": "漢測",
     "market": "TPEX",
     "foreign_ratio": 19.09,
-    "trust_ratio": 2.106969696969697,
+    "trust_ratio": 1.7433333333333332,
     "dealer_ratio": -0.09811515151515152,
-    "three_inst_ratio": 21.098854545454543,
+    "three_inst_ratio": 20.73521818181818,
     "foreign_net": -171736,
     "trust_net": 0,
     "dealer_net": -3102,
-    "three_inst_ratio_change_20": -1.5628757575757568
+    "three_inst_ratio_change_20": -1.9265121212121201
   },
   {
     "date": "2026-12-23",
@@ -859,12 +859,26 @@
     "name": "漢測",
     "market": "TPEX",
     "foreign_ratio": 18.99,
-    "trust_ratio": 2.106969696969697,
+    "trust_ratio": 1.7433333333333332,
     "dealer_ratio": -0.10413939393939395,
-    "three_inst_ratio": 20.9928303030303,
+    "three_inst_ratio": 20.629193939393936,
     "foreign_net": -35366,
     "trust_net": 0,
     "dealer_net": -1988,
-    "three_inst_ratio_change_20": -1.5416060606060675
+    "three_inst_ratio_change_20": -1.9052424242424308
+  },
+  {
+    "date": "2026-12-24",
+    "code": "7856",
+    "name": "漢測",
+    "market": "TPEX",
+    "foreign_ratio": 18.96,
+    "trust_ratio": 1.7433333333333332,
+    "dealer_ratio": -0.09991515151515151,
+    "three_inst_ratio": 20.60341818181818,
+    "foreign_net": -8024,
+    "trust_net": 0,
+    "dealer_net": 1394,
+    "three_inst_ratio_change_20": -1.4510181818181849
   }
 ]

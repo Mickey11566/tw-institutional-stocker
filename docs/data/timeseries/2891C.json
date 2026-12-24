@@ -336,7 +336,21 @@
     "three_inst_ratio_change_20": -0.005000600024000958
   },
   {
-    "date": "2025-10-21",
+    "date": "2025-10-28",
+    "code": "2891C",
+    "name": "中信金丙特",
+    "market": "TWSE",
+    "foreign_ratio": 0.01,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.014400576023040922,
+    "three_inst_ratio": -0.004400576023040921,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 1000,
+    "three_inst_ratio_change_20": -0.004400576023040921
+  },
+  {
+    "date": "2025-10-29",
     "code": "2891C",
     "name": "中信金丙特",
     "market": "TWSE",
@@ -346,11 +360,11 @@
     "three_inst_ratio": -0.0038005520220808827,
     "foreign_net": 0,
     "trust_net": 0,
-    "dealer_net": 2000,
+    "dealer_net": 1000,
     "three_inst_ratio_change_20": -0.0038005520220808827
   },
   {
-    "date": "2025-10-28",
+    "date": "2025-10-30",
     "code": "2891C",
     "name": "中信金丙特",
     "market": "TWSE",
@@ -364,7 +378,7 @@
     "three_inst_ratio_change_20": -0.003200528021120844
   },
   {
-    "date": "2025-10-29",
+    "date": "2025-10-31",
     "code": "2891C",
     "name": "中信金丙特",
     "market": "TWSE",
@@ -378,35 +392,21 @@
     "three_inst_ratio_change_20": -0.002600504020160807
   },
   {
-    "date": "2025-10-30",
-    "code": "2891C",
-    "name": "中信金丙特",
-    "market": "TWSE",
-    "foreign_ratio": 0.01,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.012000480019200769,
-    "three_inst_ratio": -0.0020004800192007684,
-    "foreign_net": 0,
-    "trust_net": 0,
-    "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.0020004800192007684
-  },
-  {
-    "date": "2025-10-31",
-    "code": "2891C",
-    "name": "中信金丙特",
-    "market": "TWSE",
-    "foreign_ratio": 0.01,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.01140045601824073,
-    "three_inst_ratio": -0.0014004560182407297,
-    "foreign_net": 0,
-    "trust_net": 0,
-    "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.0014004560182407297
-  },
-  {
     "date": "2025-11-03",
+    "code": "2891C",
+    "name": "中信金丙特",
+    "market": "TWSE",
+    "foreign_ratio": 0.01,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.014400576023040922,
+    "three_inst_ratio": -0.004400576023040921,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": -3000,
+    "three_inst_ratio_change_20": -0.004400576023040921
+  },
+  {
+    "date": "2025-11-04",
     "code": "2891C",
     "name": "中信金丙特",
     "market": "TWSE",
@@ -416,22 +416,8 @@
     "three_inst_ratio": -0.003200528021120844,
     "foreign_net": 0,
     "trust_net": 0,
-    "dealer_net": -3000,
-    "three_inst_ratio_change_20": -0.003200528021120844
-  },
-  {
-    "date": "2025-11-04",
-    "code": "2891C",
-    "name": "中信金丙特",
-    "market": "TWSE",
-    "foreign_ratio": 0.01,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.012000480019200769,
-    "three_inst_ratio": -0.0020004800192007684,
-    "foreign_net": 0,
-    "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.0020004800192007684
+    "three_inst_ratio_change_20": -0.003200528021120844
   },
   {
     "date": "2025-11-05",
@@ -440,12 +426,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.010800432017280691,
-    "dealer_ratio": -0.018000720028801154,
-    "three_inst_ratio": -0.018801152046081845,
+    "dealer_ratio": -0.019200768030721228,
+    "three_inst_ratio": -0.02000120004800192,
     "foreign_net": 0,
     "trust_net": -18000,
     "dealer_net": -10000,
-    "three_inst_ratio_change_20": -0.018801152046081845
+    "three_inst_ratio_change_20": -0.02000120004800192
   },
   {
     "date": "2025-11-06",
@@ -454,12 +440,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.025801032041281653,
-    "dealer_ratio": -0.019200768030721228,
-    "three_inst_ratio": -0.035001800072002875,
+    "dealer_ratio": -0.020400816032641305,
+    "three_inst_ratio": -0.03620184807392296,
     "foreign_net": 0,
     "trust_net": -25000,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.035001800072002875
+    "three_inst_ratio_change_20": -0.03620184807392296
   },
   {
     "date": "2025-11-07",
@@ -468,12 +454,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.05580223208928357,
-    "dealer_ratio": -0.0078003120124804995,
-    "three_inst_ratio": -0.053602544101764064,
+    "dealer_ratio": -0.009000360014400577,
+    "three_inst_ratio": -0.05480259210368414,
     "foreign_net": 5000,
     "trust_net": -50000,
     "dealer_net": 19000,
-    "three_inst_ratio_change_20": -0.053602544101764064
+    "three_inst_ratio_change_20": -0.05480259210368414
   },
   {
     "date": "2025-11-10",
@@ -482,12 +468,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.07380295211808473,
-    "dealer_ratio": -0.007200288011520461,
-    "three_inst_ratio": -0.0710032401296052,
+    "dealer_ratio": -0.008400336013440536,
+    "three_inst_ratio": -0.07220328813152527,
     "foreign_net": 0,
     "trust_net": -30000,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.0710032401296052
+    "three_inst_ratio_change_20": -0.07220328813152527
   },
   {
     "date": "2025-11-11",
@@ -496,12 +482,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.08100324012960519,
-    "dealer_ratio": -0.007200288011520461,
-    "three_inst_ratio": -0.07820352814112566,
+    "dealer_ratio": -0.008400336013440536,
+    "three_inst_ratio": -0.07940357614304573,
     "foreign_net": 0,
     "trust_net": -12000,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.07820352814112566
+    "three_inst_ratio_change_20": -0.07940357614304573
   },
   {
     "date": "2025-11-12",
@@ -510,12 +496,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.09900396015840635,
-    "dealer_ratio": -0.006000240009600384,
-    "three_inst_ratio": -0.09500420016800673,
+    "dealer_ratio": -0.007200288011520461,
+    "three_inst_ratio": -0.09620424816992681,
     "foreign_net": 1000,
     "trust_net": -30000,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.09500420016800673
+    "three_inst_ratio_change_20": -0.09620424816992681
   },
   {
     "date": "2025-11-13",
@@ -524,12 +510,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.1110044401776071,
-    "dealer_ratio": 0.004200168006720268,
-    "three_inst_ratio": -0.09680427217088684,
+    "dealer_ratio": 0.003000120004800192,
+    "three_inst_ratio": -0.09800432017280691,
     "foreign_net": -13000,
     "trust_net": -20000,
     "dealer_net": 17000,
-    "three_inst_ratio_change_20": -0.08940357614304573
+    "three_inst_ratio_change_20": -0.09800432017280691
   },
   {
     "date": "2025-11-14",
@@ -538,12 +524,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.1110044401776071,
-    "dealer_ratio": 0.016200648025921038,
-    "three_inst_ratio": -0.08480379215168607,
+    "dealer_ratio": 0.015000600024000959,
+    "three_inst_ratio": -0.08600384015360615,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 20000,
-    "three_inst_ratio_change_20": -0.078003120124805
+    "three_inst_ratio_change_20": -0.07860314412576504
   },
   {
     "date": "2025-11-17",
@@ -552,12 +538,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.024600984039361576,
-    "three_inst_ratio": -0.09140405616224648,
+    "dealer_ratio": 0.0234009360374415,
+    "three_inst_ratio": -0.09260410416416656,
     "foreign_net": 0,
     "trust_net": -25000,
     "dealer_net": 14000,
-    "three_inst_ratio_change_20": -0.08220328813152525
+    "three_inst_ratio_change_20": -0.08580343213728549
   },
   {
     "date": "2025-11-18",
@@ -566,15 +552,29 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.027001080043201727,
-    "three_inst_ratio": -0.08900396015840632,
+    "dealer_ratio": 0.025801032041281653,
+    "three_inst_ratio": -0.0902040081603264,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": -0.07920316812672505
+    "three_inst_ratio_change_20": -0.08100324012960516
   },
   {
     "date": "2025-11-19",
+    "code": "2891C",
+    "name": "中信金丙特",
+    "market": "TWSE",
+    "foreign_ratio": 0.01,
+    "trust_ratio": -0.12600504020160805,
+    "dealer_ratio": 0.02220088803552142,
+    "three_inst_ratio": -0.09380415216608663,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": -6000,
+    "three_inst_ratio_change_20": -0.08400336013440536
+  },
+  {
+    "date": "2025-11-20",
     "code": "2891C",
     "name": "中信金丙特",
     "market": "TWSE",
@@ -584,22 +584,8 @@
     "three_inst_ratio": -0.09260410416416656,
     "foreign_net": 0,
     "trust_net": 0,
-    "dealer_net": -6000,
-    "three_inst_ratio_change_20": -0.08340333613344533
-  },
-  {
-    "date": "2025-11-20",
-    "code": "2891C",
-    "name": "中信金丙特",
-    "market": "TWSE",
-    "foreign_ratio": 0.01,
-    "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.024600984039361576,
-    "three_inst_ratio": -0.09140405616224648,
-    "foreign_net": 0,
-    "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.08580343213728547
+    "three_inst_ratio_change_20": -0.08340333613344533
   },
   {
     "date": "2025-11-21",
@@ -608,12 +594,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.030001200048001917,
-    "three_inst_ratio": -0.08600384015360614,
+    "dealer_ratio": 0.028801152046081843,
+    "three_inst_ratio": -0.08720388815552621,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 9000,
-    "three_inst_ratio_change_20": -0.08100324012960518
+    "three_inst_ratio_change_20": -0.0816032641305652
   },
   {
     "date": "2025-11-24",
@@ -622,8 +608,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.031201248049921998,
-    "three_inst_ratio": -0.08480379215168606,
+    "dealer_ratio": 0.030001200048001917,
+    "three_inst_ratio": -0.08600384015360614,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -636,12 +622,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.033601344053762146,
-    "three_inst_ratio": -0.0824036961478459,
+    "dealer_ratio": 0.032401296051842075,
+    "three_inst_ratio": -0.08360374414976599,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": -0.07920316812672505
+    "three_inst_ratio_change_20": -0.07920316812672507
   },
   {
     "date": "2025-11-26",
@@ -650,8 +636,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.03660146405856234,
-    "three_inst_ratio": -0.07940357614304572,
+    "dealer_ratio": 0.035401416056642265,
+    "three_inst_ratio": -0.08060362414496579,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 5000,
@@ -664,12 +650,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.03720148805952238,
-    "three_inst_ratio": -0.07880355214208568,
+    "dealer_ratio": 0.03600144005760231,
+    "three_inst_ratio": -0.08000360014400575,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.07680307212288491
+    "three_inst_ratio_change_20": -0.0768030721228849
   },
   {
     "date": "2025-12-01",
@@ -678,12 +664,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.0438017520700828,
-    "three_inst_ratio": -0.07220328813152525,
+    "dealer_ratio": 0.04260170406816273,
+    "three_inst_ratio": -0.07340333613344532,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 11000,
-    "three_inst_ratio_change_20": -0.07080283211328453
+    "three_inst_ratio_change_20": -0.07080283211328452
   },
   {
     "date": "2025-12-02",
@@ -692,8 +678,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.04500180007200288,
-    "three_inst_ratio": -0.07100324012960518,
+    "dealer_ratio": 0.0438017520700828,
+    "three_inst_ratio": -0.07220328813152525,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -706,8 +692,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.04620184807392296,
-    "three_inst_ratio": -0.0698031921276851,
+    "dealer_ratio": 0.04500180007200288,
+    "three_inst_ratio": -0.07100324012960518,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -720,8 +706,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.04920196807872315,
-    "three_inst_ratio": -0.0668030721228849,
+    "dealer_ratio": 0.048001920076803074,
+    "three_inst_ratio": -0.06800312012480497,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 5000,
@@ -734,12 +720,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.04500180007200288,
-    "three_inst_ratio": -0.07100324012960518,
+    "dealer_ratio": 0.0438017520700828,
+    "three_inst_ratio": -0.07220328813152525,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -7000,
-    "three_inst_ratio_change_20": -0.03600144005760231
+    "three_inst_ratio_change_20": -0.036001440057602294
   },
   {
     "date": "2025-12-09",
@@ -748,12 +734,12 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.04740189607584303,
-    "three_inst_ratio": -0.06860314412576501,
+    "dealer_ratio": 0.04620184807392296,
+    "three_inst_ratio": -0.0698031921276851,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": -0.01500060002400095
+    "three_inst_ratio_change_20": -0.015000600024000957
   },
   {
     "date": "2025-12-10",
@@ -762,8 +748,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.04860194407776311,
-    "three_inst_ratio": -0.06740309612384494,
+    "dealer_ratio": 0.04740189607584303,
+    "three_inst_ratio": -0.06860314412576501,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -776,8 +762,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
-    "dealer_ratio": 0.04980199207968319,
-    "three_inst_ratio": -0.06620304812192487,
+    "dealer_ratio": 0.04860194407776311,
+    "three_inst_ratio": -0.06740309612384494,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -790,15 +776,29 @@
     "market": "TWSE",
     "foreign_ratio": 0.01,
     "trust_ratio": -0.12600504020160805,
+    "dealer_ratio": 0.04920196807872315,
+    "three_inst_ratio": -0.0668030721228849,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 1000,
+    "three_inst_ratio_change_20": 0.029401176047041913
+  },
+  {
+    "date": "2025-12-18",
+    "code": "2891C",
+    "name": "中信金丙特",
+    "market": "TWSE",
+    "foreign_ratio": 0.01,
+    "trust_ratio": -0.12600504020160805,
     "dealer_ratio": 0.05040201608064323,
     "three_inst_ratio": -0.06560302412096483,
     "foreign_net": 0,
     "trust_net": 0,
-    "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.0294011760470419
+    "dealer_net": 2000,
+    "three_inst_ratio_change_20": 0.03240129605184208
   },
   {
-    "date": "2025-12-18",
+    "date": "2025-12-19",
     "code": "2891C",
     "name": "中信金丙特",
     "market": "TWSE",
@@ -809,10 +809,10 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.032401296051842096
+    "three_inst_ratio_change_20": 0.021600864034561407
   },
   {
-    "date": "2025-12-19",
+    "date": "2025-12-22",
     "code": "2891C",
     "name": "中信金丙特",
     "market": "TWSE",
@@ -823,7 +823,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.021600864034561393
+    "three_inst_ratio_change_20": 0.029401176047041885
   },
   {
     "date": "2025-12-23",
@@ -837,7 +837,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.02940117604704188
+    "three_inst_ratio_change_20": 0.028201128045121794
   },
   {
     "date": "2025-12-24",
@@ -851,7 +851,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": 0.028801152046081836
+    "three_inst_ratio_change_20": 0.033601344053762146
   },
   {
     "date": "2025-12-29",
@@ -879,7 +879,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.034201368054722195
+    "three_inst_ratio_change_20": 0.030001200048001928
   },
   {
     "date": "2025-12-31",
@@ -907,7 +907,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.030601224048961963
+    "three_inst_ratio_change_20": 0.029401176047041892
   },
   {
     "date": "2026-01-07",
@@ -921,7 +921,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.02940117604704187
+    "three_inst_ratio_change_20": 0.02760110404416176
   },
   {
     "date": "2026-01-12",
@@ -935,7 +935,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 5000,
-    "three_inst_ratio_change_20": 0.029401176047041885
+    "three_inst_ratio_change_20": 0.030001200048001914
   },
   {
     "date": "2026-01-13",
@@ -949,7 +949,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.030001200048001914
+    "three_inst_ratio_change_20": 0.024600984039361562
   },
   {
     "date": "2026-01-14",
@@ -991,7 +991,7 @@
     "foreign_net": 0,
     "trust_net": -2000,
     "dealer_net": 17000,
-    "three_inst_ratio_change_20": 0.03240129605184207
+    "three_inst_ratio_change_20": 0.030601224048961942
   },
   {
     "date": "2026-01-19",
@@ -1005,7 +1005,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -33000,
-    "three_inst_ratio_change_20": 0.009600384015360598
+    "three_inst_ratio_change_20": 0.01500060002400095
   },
   {
     "date": "2026-01-21",
@@ -1019,7 +1019,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": 0.015600624024961006
+    "three_inst_ratio_change_20": 0.014400576023040922
   },
   {
     "date": "2026-01-22",
@@ -1061,7 +1061,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -7000,
-    "three_inst_ratio_change_20": 0.003000120004800183
+    "three_inst_ratio_change_20": 0.0036001440057602113
   },
   {
     "date": "2026-01-27",
@@ -1190,18 +1190,46 @@
     "three_inst_ratio_change_20": -0.040801632065282624
   },
   {
+    "date": "2026-02-09",
+    "code": "2891C",
+    "name": "中信金丙特",
+    "market": "TWSE",
+    "foreign_ratio": 0.01,
+    "trust_ratio": -0.1296051842073683,
+    "dealer_ratio": 0.024000960038401537,
+    "three_inst_ratio": -0.09560422416896677,
+    "foreign_net": 0,
+    "trust_net": -4000,
+    "dealer_net": 3000,
+    "three_inst_ratio_change_20": -0.04260170406816274
+  },
+  {
+    "date": "2026-02-10",
+    "code": "2891C",
+    "name": "中信金丙特",
+    "market": "TWSE",
+    "foreign_ratio": 0.01,
+    "trust_ratio": -0.1296051842073683,
+    "dealer_ratio": 0.027601104044161766,
+    "three_inst_ratio": -0.09200408016320655,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 6000,
+    "three_inst_ratio_change_20": -0.042001680067202715
+  },
+  {
     "date": "2026-02-11",
     "code": "2891C",
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.12720508820352813,
-    "dealer_ratio": 0.024000960038401537,
-    "three_inst_ratio": -0.0932041281651266,
+    "trust_ratio": -0.1296051842073683,
+    "dealer_ratio": 0.029401176047041885,
+    "three_inst_ratio": -0.09020400816032642,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.040201608064322575
+    "three_inst_ratio_change_20": -0.04140165606624266
   },
   {
     "date": "2026-02-23",
@@ -1209,27 +1237,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.12720508820352813,
-    "dealer_ratio": 0.024600984039361576,
-    "three_inst_ratio": -0.09260410416416656,
+    "trust_ratio": -0.1296051842073683,
+    "dealer_ratio": 0.030001200048001917,
+    "three_inst_ratio": -0.08960398415936639,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.04260170406816273
-  },
-  {
-    "date": "2026-03-02",
-    "code": "2891C",
-    "name": "中信金丙特",
-    "market": "TWSE",
-    "foreign_ratio": 0.01,
-    "trust_ratio": -0.12720508820352813,
-    "dealer_ratio": 0.02640105604224169,
-    "three_inst_ratio": -0.09080403216128645,
-    "foreign_net": 0,
-    "trust_net": 0,
-    "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.04200168006720269
+    "three_inst_ratio_change_20": -0.04260170406816276
   },
   {
     "date": "2026-03-03",
@@ -1237,13 +1251,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.12720508820352813,
-    "dealer_ratio": 0.027001080043201727,
-    "three_inst_ratio": -0.09020400816032641,
+    "trust_ratio": -0.1296051842073683,
+    "dealer_ratio": 0.030601224048961956,
+    "three_inst_ratio": -0.08900396015840635,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.04320172806912277
+    "three_inst_ratio_change_20": -0.04260170406816276
   },
   {
     "date": "2026-03-04",
@@ -1251,13 +1265,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.12720508820352813,
-    "dealer_ratio": 0.028801152046081843,
-    "three_inst_ratio": -0.0884039361574463,
+    "trust_ratio": -0.1296051842073683,
+    "dealer_ratio": 0.032401296051842075,
+    "three_inst_ratio": -0.08720388815552624,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.0420016800672027
+    "three_inst_ratio_change_20": -0.04980199207968321
   },
   {
     "date": "2026-03-05",
@@ -1265,13 +1279,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.12720508820352813,
-    "dealer_ratio": 0.030001200048001917,
-    "three_inst_ratio": -0.08720388815552622,
+    "trust_ratio": -0.1296051842073683,
+    "dealer_ratio": 0.033601344053762146,
+    "three_inst_ratio": -0.08600384015360615,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.049801992079683194
+    "three_inst_ratio_change_20": -0.02880115204608185
   },
   {
     "date": "2026-03-06",
@@ -1279,13 +1293,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.12720508820352813,
-    "dealer_ratio": 0.030601224048961956,
-    "three_inst_ratio": -0.08660386415456618,
+    "trust_ratio": -0.1296051842073683,
+    "dealer_ratio": 0.03420136805472219,
+    "three_inst_ratio": -0.08540381615264611,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.02940117604704188
+    "three_inst_ratio_change_20": -0.030001200048001934
   },
   {
     "date": "2026-03-09",
@@ -1293,13 +1307,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.12720508820352813,
-    "dealer_ratio": 0.032401296051842075,
-    "three_inst_ratio": -0.08480379215168607,
+    "trust_ratio": -0.1296051842073683,
+    "dealer_ratio": 0.03600144005760231,
+    "three_inst_ratio": -0.083603744149766,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.029401176047041892
+    "three_inst_ratio_change_20": -0.028801152046081857
   },
   {
     "date": "2026-03-10",
@@ -1307,13 +1321,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.12720508820352813,
-    "dealer_ratio": 0.033601344053762146,
-    "three_inst_ratio": -0.08360374414976599,
+    "trust_ratio": -0.1296051842073683,
+    "dealer_ratio": 0.03720148805952238,
+    "three_inst_ratio": -0.08240369614784593,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.028801152046081843
+    "three_inst_ratio_change_20": -0.023400936037441512
   },
   {
     "date": "2026-03-11",
@@ -1321,13 +1335,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.028801152046081843,
-    "three_inst_ratio": -0.15800672026881074,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.025201008040321615,
+    "three_inst_ratio": -0.15680667226689066,
     "foreign_net": 0,
     "trust_net": -20000,
     "dealer_net": -104000,
-    "three_inst_ratio_change_20": -0.09900396015840632
+    "three_inst_ratio_change_20": -0.09360374414976597
   },
   {
     "date": "2026-03-12",
@@ -1335,13 +1349,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.027001080043201727,
-    "three_inst_ratio": -0.15620664826593064,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.0234009360374415,
+    "three_inst_ratio": -0.15500660026401056,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.09300372014880595
+    "three_inst_ratio_change_20": -0.08460338413536542
   },
   {
     "date": "2026-03-16",
@@ -1349,13 +1363,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.02640105604224169,
-    "three_inst_ratio": -0.1556066242649706,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.02280091203648146,
+    "three_inst_ratio": -0.15440657626305052,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.08520340813632546
+    "three_inst_ratio_change_20": -0.07920316812672507
   },
   {
     "date": "2026-03-17",
@@ -1363,13 +1377,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.027601104044161766,
-    "three_inst_ratio": -0.15680667226689068,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.024000960038401537,
+    "three_inst_ratio": -0.1556066242649706,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.08160326413056523
+    "three_inst_ratio_change_20": -0.07680307212288492
   },
   {
     "date": "2026-03-19",
@@ -1377,13 +1391,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.027001080043201727,
-    "three_inst_ratio": -0.15620664826593064,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.0234009360374415,
+    "three_inst_ratio": -0.15500660026401056,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.07740309612384497
+    "three_inst_ratio_change_20": -0.07680307212288492
   },
   {
     "date": "2026-03-20",
@@ -1391,13 +1405,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.08460338413536542,
-    "three_inst_ratio": -0.21380895235809433,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.08100324012960519,
+    "three_inst_ratio": -0.21260890435617424,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -96000,
-    "three_inst_ratio_change_20": -0.1356054242169687
+    "three_inst_ratio_change_20": -0.1374054962198488
   },
   {
     "date": "2026-03-23",
@@ -1405,13 +1419,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.08400336013440537,
-    "three_inst_ratio": -0.2132089283571343,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.08040321612864514,
+    "three_inst_ratio": -0.2120088803552142,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.13800552022080884
+    "three_inst_ratio_change_20": -0.12600504020160808
   },
   {
     "date": "2026-03-24",
@@ -1419,13 +1433,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.14280571222848915,
-    "three_inst_ratio": -0.27201128045121803,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.13920556822272892,
+    "three_inst_ratio": -0.27081123244929795,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -98000,
-    "three_inst_ratio_change_20": -0.1860074402976119
+    "three_inst_ratio_change_20": -0.18540741629665183
   },
   {
     "date": "2026-03-25",
@@ -1433,13 +1447,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.15060602424096964,
-    "three_inst_ratio": -0.2798115924636986,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.1470058802352094,
+    "three_inst_ratio": -0.2786115444617785,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -13000,
-    "three_inst_ratio_change_20": -0.19440777631105247
+    "three_inst_ratio_change_20": -0.1824072962918517
   },
   {
     "date": "2026-03-27",
@@ -1447,9 +1461,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.14940597623904955,
-    "three_inst_ratio": -0.2786115444617785,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.14580583223328933,
+    "three_inst_ratio": -0.2774114964598584,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -1461,13 +1475,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.1488059522380895,
-    "three_inst_ratio": -0.27801152046081845,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.1452058082323293,
+    "three_inst_ratio": -0.27681147245889837,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.18300732029281175
+    "three_inst_ratio_change_20": -0.1812072482899316
   },
   {
     "date": "2026-03-31",
@@ -1475,13 +1489,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.14760590423616946,
-    "three_inst_ratio": -0.27681147245889837,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.14400576023040923,
+    "three_inst_ratio": -0.2756114244569783,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.18360734429377176
+    "three_inst_ratio_change_20": -0.18360734429377173
   },
   {
     "date": "2026-04-01",
@@ -1489,13 +1503,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.14580583223328933,
-    "three_inst_ratio": -0.27501140045601824,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.1422056882275291,
+    "three_inst_ratio": -0.27381135245409816,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.18240729629185168
+    "three_inst_ratio_change_20": -0.18360734429377173
   },
   {
     "date": "2026-04-02",
@@ -1503,9 +1517,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.3012120484819393,
-    "three_inst_ratio": -0.43041761670466816,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.297611904476179,
+    "three_inst_ratio": -0.4292175687027481,
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": -259000,
@@ -1517,13 +1531,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.30661226449057966,
-    "three_inst_ratio": -0.43581783271330854,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.30301212048481935,
+    "three_inst_ratio": -0.4346177847113884,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -9000,
-    "three_inst_ratio_change_20": -0.3456138245529821
+    "three_inst_ratio_change_20": -0.34561382455298206
   },
   {
     "date": "2026-04-10",
@@ -1531,13 +1545,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.3378135125405016,
-    "three_inst_ratio": -0.4670190807632305,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.3342133685347414,
+    "three_inst_ratio": -0.4658190327613104,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -52000,
-    "three_inst_ratio_change_20": -0.3786151446057842
+    "three_inst_ratio_change_20": -0.37861514460578416
   },
   {
     "date": "2026-04-14",
@@ -1545,13 +1559,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.13920556822272892,
-    "dealer_ratio": -0.33661346453858154,
-    "three_inst_ratio": -0.4658190327613104,
+    "trust_ratio": -0.14160566422656906,
+    "dealer_ratio": -0.3330133205328213,
+    "three_inst_ratio": -0.46461898475939034,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.3786151446057842
+    "three_inst_ratio_change_20": -0.37861514460578416
   },
   {
     "date": "2026-04-15",
@@ -1559,9 +1573,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.10920436817472699,
-    "dealer_ratio": -0.360014400576023,
-    "three_inst_ratio": -0.45921876875075,
+    "trust_ratio": -0.11160446417856713,
+    "dealer_ratio": -0.3564142565702628,
+    "three_inst_ratio": -0.45801872074883,
     "foreign_net": 0,
     "trust_net": 50000,
     "dealer_net": -39000,
@@ -1573,9 +1587,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.07920316812672508,
-    "dealer_ratio": -0.3840153606144246,
-    "three_inst_ratio": -0.45321852874114965,
+    "trust_ratio": -0.08160326413056522,
+    "dealer_ratio": -0.38041521660866434,
+    "three_inst_ratio": -0.45201848073922957,
     "foreign_net": 0,
     "trust_net": 50000,
     "dealer_net": -40000,
@@ -1587,13 +1601,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.07920316812672508,
-    "dealer_ratio": -0.39541581663266534,
-    "three_inst_ratio": -0.46461898475939045,
+    "trust_ratio": -0.08160326413056522,
+    "dealer_ratio": -0.3918156726269051,
+    "three_inst_ratio": -0.4634189367574703,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -19000,
-    "three_inst_ratio_change_20": -0.38101524060962444
+    "three_inst_ratio_change_20": -0.3810152406096244
   },
   {
     "date": "2026-04-20",
@@ -1601,9 +1615,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.07920316812672508,
-    "dealer_ratio": -0.4608184327373095,
-    "three_inst_ratio": -0.5300216008640346,
+    "trust_ratio": -0.08160326413056522,
+    "dealer_ratio": -0.4572182887315493,
+    "three_inst_ratio": -0.5288215528621145,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -109000,
@@ -1615,9 +1629,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.07920316812672508,
-    "dealer_ratio": -0.4596183847353894,
-    "three_inst_ratio": -0.5288215528621145,
+    "trust_ratio": -0.08160326413056522,
+    "dealer_ratio": -0.45601824072962915,
+    "three_inst_ratio": -0.5276215048601944,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -1629,9 +1643,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.019200768030721228,
-    "dealer_ratio": -0.49261970478819156,
-    "three_inst_ratio": -0.5018204728189127,
+    "trust_ratio": -0.021600864034561382,
+    "dealer_ratio": -0.48901956078243125,
+    "three_inst_ratio": -0.5006204248169926,
     "foreign_net": 0,
     "trust_net": 100000,
     "dealer_net": -55000,
@@ -1643,9 +1657,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.019200768030721228,
-    "dealer_ratio": -0.4902196087843514,
-    "three_inst_ratio": -0.4994203768150726,
+    "trust_ratio": -0.021600864034561382,
+    "dealer_ratio": -0.48661946477859114,
+    "three_inst_ratio": -0.49822032881315254,
     "foreign_net": -19,
     "trust_net": 0,
     "dealer_net": 4000,
@@ -1657,9 +1671,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.019200768030721228,
-    "dealer_ratio": -0.48661946477859114,
-    "three_inst_ratio": -0.49582023280931237,
+    "trust_ratio": -0.021600864034561382,
+    "dealer_ratio": -0.48301932077283094,
+    "three_inst_ratio": -0.49462018480739234,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 6000,
@@ -1671,13 +1685,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.019200768030721228,
-    "dealer_ratio": -0.48841953678147126,
-    "three_inst_ratio": -0.4976203048121925,
+    "trust_ratio": -0.021600864034561382,
+    "dealer_ratio": -0.48481939277571107,
+    "three_inst_ratio": -0.49642025681027246,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": -0.28381135245409816
+    "three_inst_ratio_change_20": -0.2838113524540982
   },
   {
     "date": "2026-04-28",
@@ -1685,9 +1699,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.019200768030721228,
-    "dealer_ratio": -0.4920196807872315,
-    "three_inst_ratio": -0.5012204488179527,
+    "trust_ratio": -0.021600864034561382,
+    "dealer_ratio": -0.48841953678147126,
+    "three_inst_ratio": -0.5000204008160326,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -6000,
@@ -1699,9 +1713,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.019200768030721228,
-    "dealer_ratio": -0.49081963278531143,
-    "three_inst_ratio": -0.5000204008160326,
+    "trust_ratio": -0.021600864034561382,
+    "dealer_ratio": -0.4872194887795511,
+    "three_inst_ratio": -0.4988203528141125,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -1713,27 +1727,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.019200768030721228,
-    "dealer_ratio": -0.48301932077283094,
-    "three_inst_ratio": -0.49222008880355217,
+    "trust_ratio": -0.021600864034561382,
+    "dealer_ratio": -0.4794191767670707,
+    "three_inst_ratio": -0.4910200408016321,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 13000,
     "three_inst_ratio_change_20": -0.2124084963398536
-  },
-  {
-    "date": "2026-05-01",
-    "code": "2891C",
-    "name": "中信金丙特",
-    "market": "TWSE",
-    "foreign_ratio": 0.01,
-    "trust_ratio": -0.0012000480019200767,
-    "dealer_ratio": -0.5298211928477139,
-    "three_inst_ratio": -0.521021240849634,
-    "foreign_net": 0,
-    "trust_net": 30000,
-    "dealer_net": -78000,
-    "three_inst_ratio_change_20": -0.24240969638785548
   },
   {
     "date": "2026-05-04",
@@ -1741,13 +1741,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": -0.0012000480019200767,
-    "dealer_ratio": -0.5292211688467539,
-    "three_inst_ratio": -0.5204212168486739,
+    "trust_ratio": -0.021600864034561382,
+    "dealer_ratio": -0.47881915276611065,
+    "three_inst_ratio": -0.49042001680067204,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.24240969638785548
+    "three_inst_ratio_change_20": -0.21300852034081363
   },
   {
     "date": "2026-05-06",
@@ -1755,13 +1755,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.02640105604224169,
-    "dealer_ratio": -0.5376215048601943,
-    "three_inst_ratio": -0.5012204488179527,
+    "trust_ratio": 0.006000240009600384,
+    "dealer_ratio": -0.4872194887795511,
+    "three_inst_ratio": -0.47121924876995075,
     "foreign_net": 0,
     "trust_net": 46000,
     "dealer_net": -14000,
-    "three_inst_ratio_change_20": -0.22440897635905432
+    "three_inst_ratio_change_20": -0.19440777631105238
   },
   {
     "date": "2026-05-07",
@@ -1769,13 +1769,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.02640105604224169,
-    "dealer_ratio": -0.5370214808592344,
-    "three_inst_ratio": -0.5006204248169928,
+    "trust_ratio": 0.006000240009600384,
+    "dealer_ratio": -0.48661946477859114,
+    "three_inst_ratio": -0.47061922476899076,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.22560902436097452
+    "three_inst_ratio_change_20": -0.19500780031201248
   },
   {
     "date": "2026-05-11",
@@ -1783,13 +1783,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.02640105604224169,
-    "dealer_ratio": -0.5364214568582744,
-    "three_inst_ratio": -0.5000204008160327,
+    "trust_ratio": 0.006000240009600384,
+    "dealer_ratio": -0.4860194407776311,
+    "three_inst_ratio": -0.4700192007680307,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.06960278411136456
+    "three_inst_ratio_change_20": -0.19620784831393256
   },
   {
     "date": "2026-05-12",
@@ -1797,13 +1797,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.07440297611904476,
-    "dealer_ratio": -0.5538221528861155,
-    "three_inst_ratio": -0.46941917676707073,
+    "trust_ratio": 0.054002160086403454,
+    "dealer_ratio": -0.5034201368054723,
+    "three_inst_ratio": -0.4394179767190688,
     "foreign_net": 0,
     "trust_net": 80000,
     "dealer_net": -29000,
-    "three_inst_ratio_change_20": -0.033601344053762194
+    "three_inst_ratio_change_20": -0.010200408016320717
   },
   {
     "date": "2026-05-13",
@@ -1811,13 +1811,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.07440297611904476,
-    "dealer_ratio": -0.5826233049321973,
-    "three_inst_ratio": -0.49822032881315254,
+    "trust_ratio": 0.054002160086403454,
+    "dealer_ratio": -0.5322212888515541,
+    "three_inst_ratio": -0.4682191287651506,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -48000,
-    "three_inst_ratio_change_20": -0.031201248049922026
+    "three_inst_ratio_change_20": -0.033601344053762194
   },
   {
     "date": "2026-05-14",
@@ -1825,13 +1825,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.09240369614784592,
-    "dealer_ratio": -0.6294251770070803,
-    "three_inst_ratio": -0.5270214808592344,
+    "trust_ratio": 0.054002160086403454,
+    "dealer_ratio": -0.5460218408736349,
+    "three_inst_ratio": -0.48201968078723145,
     "foreign_net": 0,
-    "trust_net": 30000,
-    "dealer_net": -78000,
-    "three_inst_ratio_change_20": -0.06120244809792397
+    "trust_net": 0,
+    "dealer_net": -23000,
+    "three_inst_ratio_change_20": -0.016200648025921027
   },
   {
     "date": "2026-05-15",
@@ -1839,13 +1839,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.09240369614784592,
-    "dealer_ratio": -0.6288251530061202,
-    "three_inst_ratio": -0.5264214568582742,
+    "trust_ratio": 0.054002160086403454,
+    "dealer_ratio": -0.5454218168726749,
+    "three_inst_ratio": -0.4814196567862714,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.06720268810752422
+    "three_inst_ratio_change_20": -0.01680067202688107
   },
   {
     "date": "2026-05-18",
@@ -1853,13 +1853,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.11040441617664706,
-    "dealer_ratio": -0.6756270250810033,
-    "three_inst_ratio": -0.5552226089043562,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.592223688947558,
+    "three_inst_ratio": -0.5102208088323533,
     "foreign_net": 0,
     "trust_net": 30000,
     "dealer_net": -78000,
-    "three_inst_ratio_change_20": -0.1020040801632065
+    "three_inst_ratio_change_20": -0.052202088083523335
   },
   {
     "date": "2026-05-19",
@@ -1867,13 +1867,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.11040441617664706,
-    "dealer_ratio": -0.6912276491059642,
-    "three_inst_ratio": -0.5708232329293171,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6078243129725188,
+    "three_inst_ratio": -0.5258214328573142,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -26000,
-    "three_inst_ratio_change_20": -0.10620424816992668
+    "three_inst_ratio_change_20": -0.07380295211808463
   },
   {
     "date": "2026-05-20",
@@ -1881,13 +1881,27 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7380295211808472,
-    "three_inst_ratio": -0.5996243849753989,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6072242889715589,
+    "three_inst_ratio": -0.5252214088563543,
     "foreign_net": 0,
-    "trust_net": 30000,
-    "dealer_net": -78000,
-    "three_inst_ratio_change_20": -0.06960278411136434
+    "trust_net": 0,
+    "dealer_net": 1000,
+    "three_inst_ratio_change_20": -0.061802472098883954
+  },
+  {
+    "date": "2026-05-21",
+    "code": "2891C",
+    "name": "中信金丙特",
+    "market": "TWSE",
+    "foreign_ratio": 0.01,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6180247209888395,
+    "three_inst_ratio": -0.5360218408736349,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": -18000,
+    "three_inst_ratio_change_20": -0.007200288011520395
   },
   {
     "date": "2026-05-22",
@@ -1895,13 +1909,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7368294731789271,
-    "three_inst_ratio": -0.5984243369734789,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6168246729869196,
+    "three_inst_ratio": -0.5348217928717149,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.06960278411136434
+    "three_inst_ratio_change_20": -0.007200288011520506
   },
   {
     "date": "2026-05-25",
@@ -1909,13 +1923,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7530301212048481,
-    "three_inst_ratio": -0.6146249849993999,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6330253210128405,
+    "three_inst_ratio": -0.5510224408976359,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -27000,
-    "three_inst_ratio_change_20": -0.11280451218048715
+    "three_inst_ratio_change_20": -0.05040201608064321
   },
   {
     "date": "2026-05-26",
@@ -1923,13 +1937,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7524300972038882,
-    "three_inst_ratio": -0.61402496099844,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6324252970118804,
+    "three_inst_ratio": -0.5504224168966758,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.11460458418336733
+    "three_inst_ratio_change_20": -0.05220208808352328
   },
   {
     "date": "2026-05-27",
@@ -1937,13 +1951,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7680307212288492,
-    "three_inst_ratio": -0.6296255850234009,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6480259210368415,
+    "three_inst_ratio": -0.5660230409216369,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -26000,
-    "three_inst_ratio_change_20": -0.13380535221408857
+    "three_inst_ratio_change_20": -0.07140285611424457
   },
   {
     "date": "2026-05-28",
@@ -1951,13 +1965,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.767430697227889,
-    "three_inst_ratio": -0.6290255610224408,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6474258970358814,
+    "three_inst_ratio": -0.5654230169206768,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.1314052562102483
+    "three_inst_ratio_change_20": -0.0690027601104043
   },
   {
     "date": "2026-05-29",
@@ -1965,13 +1979,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7662306492259691,
-    "three_inst_ratio": -0.6278255130205208,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6462258490339614,
+    "three_inst_ratio": -0.5642229689187568,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.12660506420256812
+    "three_inst_ratio_change_20": -0.06420256810272418
   },
   {
     "date": "2026-06-01",
@@ -1979,13 +1993,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7656306252250089,
-    "three_inst_ratio": -0.6272254890195607,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6456258250330014,
+    "three_inst_ratio": -0.5636229449177967,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.12720508820352805
+    "three_inst_ratio_change_20": -0.06480259210368422
   },
   {
     "date": "2026-06-02",
@@ -1993,13 +2007,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7662306492259691,
-    "three_inst_ratio": -0.6278255130205208,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6462258490339614,
+    "three_inst_ratio": -0.5642229689187568,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.13560542421696864
+    "three_inst_ratio_change_20": -0.0732029281171247
   },
   {
     "date": "2026-06-03",
@@ -2007,13 +2021,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7908316332653307,
-    "three_inst_ratio": -0.6524264970598824,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.670826833073323,
+    "three_inst_ratio": -0.5888239529581184,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -41000,
-    "three_inst_ratio_change_20": -0.13140525621024846
+    "three_inst_ratio_change_20": -0.09840393615744636
   },
   {
     "date": "2026-06-04",
@@ -2021,13 +2035,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7896315852634105,
-    "three_inst_ratio": -0.6512264490579622,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6696267850714028,
+    "three_inst_ratio": -0.5876239049561982,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.1308052322092883
+    "three_inst_ratio_change_20": -0.11640465618624746
   },
   {
     "date": "2026-06-05",
@@ -2035,13 +2049,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.8022320892835713,
-    "three_inst_ratio": -0.663826953078123,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6822272890915636,
+    "three_inst_ratio": -0.600224408976359,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -21000,
-    "three_inst_ratio_change_20": -0.16260650426017031
+    "three_inst_ratio_change_20": -0.12960518420736822
   },
   {
     "date": "2026-06-08",
@@ -2049,13 +2063,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7980319212768511,
-    "three_inst_ratio": -0.6596267850714028,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6780271210848434,
+    "three_inst_ratio": -0.5960242409696388,
     "foreign_net": -598,
     "trust_net": 0,
     "dealer_net": 7000,
-    "three_inst_ratio_change_20": -0.15900636025441006
+    "three_inst_ratio_change_20": -0.12600504020160808
   },
   {
     "date": "2026-06-10",
@@ -2063,13 +2077,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.7979869194767791,
-    "three_inst_ratio": -0.6595817832713309,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6779821192847714,
+    "three_inst_ratio": -0.5959792391695667,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 75,
-    "three_inst_ratio_change_20": -0.15956138245529816
+    "three_inst_ratio_change_20": -0.15656126245049795
   },
   {
     "date": "2026-06-11",
@@ -2077,13 +2091,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.796186847473899,
-    "three_inst_ratio": -0.6577817112684508,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6761820472818912,
+    "three_inst_ratio": -0.5941791671666866,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.18836253450138002
+    "three_inst_ratio_change_20": -0.12596003840153602
   },
   {
     "date": "2026-06-15",
@@ -2091,13 +2105,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.8159876395055802,
-    "three_inst_ratio": -0.6775825033001319,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.6959828393135725,
+    "three_inst_ratio": -0.6139799591983679,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -33000,
-    "three_inst_ratio_change_20": -0.1793621744869794
+    "three_inst_ratio_change_20": -0.13196027841113644
   },
   {
     "date": "2026-06-17",
@@ -2105,13 +2119,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.8471888875555023,
-    "three_inst_ratio": -0.708783751350054,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.7271840873634946,
+    "three_inst_ratio": -0.64518120724829,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -52000,
-    "three_inst_ratio_change_20": -0.1817622704908196
+    "three_inst_ratio_change_20": -0.16376155046201857
   },
   {
     "date": "2026-06-18",
@@ -2119,27 +2133,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.8465888635545421,
-    "three_inst_ratio": -0.7081837273490939,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.7265840633625344,
+    "three_inst_ratio": -0.6445811832473298,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.1817622704908196
-  },
-  {
-    "date": "2026-06-19",
-    "code": "2891C",
-    "name": "中信金丙特",
-    "market": "TWSE",
-    "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.8459888395535822,
-    "three_inst_ratio": -0.7075837033481339,
-    "foreign_net": 0,
-    "trust_net": 0,
-    "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.15236109444377777
+    "three_inst_ratio_change_20": -0.1343603744149765
   },
   {
     "date": "2026-06-22",
@@ -2147,13 +2147,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.874789991599664,
-    "three_inst_ratio": -0.7363848553942157,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.7553852154086164,
+    "three_inst_ratio": -0.6733823352934117,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -48000,
-    "three_inst_ratio_change_20": -0.16556162246489858
+    "three_inst_ratio_change_20": -0.14756090243609754
   },
   {
     "date": "2026-06-23",
@@ -2161,13 +2161,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.8723898955958239,
-    "three_inst_ratio": -0.7339847593903757,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.7529851194047762,
+    "three_inst_ratio": -0.6709822392895716,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": -0.13436037441497672
+    "three_inst_ratio_change_20": -0.1457608304332173
   },
   {
     "date": "2026-06-24",
@@ -2175,13 +2175,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.8873904956198247,
-    "three_inst_ratio": -0.7489853594143765,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.7679857194287771,
+    "three_inst_ratio": -0.6859828393135725,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -25000,
-    "three_inst_ratio_change_20": -0.15056102244089764
+    "three_inst_ratio_change_20": -0.1499609984399376
   },
   {
     "date": "2026-06-29",
@@ -2189,13 +2189,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12840513620544822,
-    "dealer_ratio": -0.8885905436217448,
-    "three_inst_ratio": -0.7501854074162966,
+    "trust_ratio": 0.07200288011520461,
+    "dealer_ratio": -0.7691857674306972,
+    "three_inst_ratio": -0.6871828873154926,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.1355604224168967
+    "three_inst_ratio_change_20": -0.15236109444377766
   },
   {
     "date": "2026-07-01",
@@ -2203,13 +2203,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8885905436217448,
-    "three_inst_ratio": -0.7531855274210968,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7691857674306972,
+    "three_inst_ratio": -0.6901830073202928,
     "foreign_net": 0,
     "trust_net": -5000,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.13916056642265684
+    "three_inst_ratio_change_20": -0.13916056642265695
   },
   {
     "date": "2026-07-07",
@@ -2217,13 +2217,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8879905196207849,
-    "three_inst_ratio": -0.7525855034201369,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7685857434297372,
+    "three_inst_ratio": -0.6895829833193328,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.12295991839673592
+    "three_inst_ratio_change_20": -0.13916056642265695
   },
   {
     "date": "2026-07-08",
@@ -2231,13 +2231,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8873904956198247,
-    "three_inst_ratio": -0.7519854794191767,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7679857194287771,
+    "three_inst_ratio": -0.6889829593183727,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.12295991839673592
+    "three_inst_ratio_change_20": -0.12295991839673581
   },
   {
     "date": "2026-07-09",
@@ -2245,13 +2245,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8849903996159847,
-    "three_inst_ratio": -0.7495853834153366,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.765585623424937,
+    "three_inst_ratio": -0.6865828633145326,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": -0.12175987039481584
+    "three_inst_ratio_change_20": -0.1211598463938558
   },
   {
     "date": "2026-07-13",
@@ -2259,9 +2259,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8819902796111844,
-    "three_inst_ratio": -0.7465852634105363,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7625855034201369,
+    "three_inst_ratio": -0.6835827433097325,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 5000,
@@ -2273,13 +2273,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8801902076083044,
-    "three_inst_ratio": -0.7447851914076563,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7607854314172567,
+    "three_inst_ratio": -0.6817826713068523,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.1169596783871355
+    "three_inst_ratio_change_20": -0.11815972638905559
   },
   {
     "date": "2026-07-15",
@@ -2287,13 +2287,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8843903756150246,
-    "three_inst_ratio": -0.7489853594143766,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7649855994239769,
+    "three_inst_ratio": -0.6859828393135725,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -7000,
-    "three_inst_ratio_change_20": -0.09655886235449418
+    "three_inst_ratio_change_20": -0.12175987039481573
   },
   {
     "date": "2026-07-16",
@@ -2301,13 +2301,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8843903756150246,
-    "three_inst_ratio": -0.7489853594143766,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7649855994239769,
+    "three_inst_ratio": -0.6859828393135725,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.09775891035641437
+    "three_inst_ratio_change_20": -0.09715888635545411
   },
   {
     "date": "2026-07-17",
@@ -2315,13 +2315,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8831903276131046,
-    "three_inst_ratio": -0.7477853114124565,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7637855514220568,
+    "three_inst_ratio": -0.6847827913116524,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.08395835833433352
+    "three_inst_ratio_change_20": -0.09715888635545422
   },
   {
     "date": "2026-07-20",
@@ -2329,13 +2329,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8819902796111844,
-    "three_inst_ratio": -0.7465852634105363,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7625855034201369,
+    "three_inst_ratio": -0.6835827433097325,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.0869584783391335
+    "three_inst_ratio_change_20": -0.08335833433337347
   },
   {
     "date": "2026-07-21",
@@ -2343,13 +2343,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8831903276131046,
-    "three_inst_ratio": -0.7477853114124565,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7637855514220568,
+    "three_inst_ratio": -0.6847827913116524,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.08820352814112564
+    "three_inst_ratio_change_20": -0.08875855034201363
   },
   {
     "date": "2026-07-22",
@@ -2357,13 +2357,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8831903276131046,
-    "three_inst_ratio": -0.7477853114124565,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7637855514220568,
+    "three_inst_ratio": -0.6847827913116524,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.09000360014400577
+    "three_inst_ratio_change_20": -0.08880355214208568
   },
   {
     "date": "2026-07-23",
@@ -2371,13 +2371,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8849903996159847,
-    "three_inst_ratio": -0.7495853834153366,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.765585623424937,
+    "three_inst_ratio": -0.6865828633145326,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": -0.07200288011520473
+    "three_inst_ratio_change_20": -0.09240369614784594
   },
   {
     "date": "2026-07-29",
@@ -2385,13 +2385,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8801902076083044,
-    "three_inst_ratio": -0.7447851914076563,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7607854314172567,
+    "three_inst_ratio": -0.6817826713068523,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 8000,
-    "three_inst_ratio_change_20": -0.03600144005760231
+    "three_inst_ratio_change_20": -0.06780271210848443
   },
   {
     "date": "2026-07-30",
@@ -2399,13 +2399,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8789901596063844,
-    "three_inst_ratio": -0.7435851434057363,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7595853834153365,
+    "three_inst_ratio": -0.6805826233049321,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.03540141605664249
+    "three_inst_ratio_change_20": -0.035401416056642154
   },
   {
     "date": "2026-07-31",
@@ -2413,13 +2413,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8777901116044642,
-    "three_inst_ratio": -0.7423850954038161,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7583853354134166,
+    "three_inst_ratio": -0.6793825753030122,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.03480139205568222
+    "three_inst_ratio_change_20": -0.034801392055682334
   },
   {
     "date": "2026-08-03",
@@ -2427,13 +2427,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8771900876035043,
-    "three_inst_ratio": -0.7417850714028562,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7577853114124564,
+    "three_inst_ratio": -0.678782551302052,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.0054002160086404905
+    "three_inst_ratio_change_20": -0.005400216008640268
   },
   {
     "date": "2026-08-07",
@@ -2441,13 +2441,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8753900156006239,
-    "three_inst_ratio": -0.7399849993999759,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7559852394095764,
+    "three_inst_ratio": -0.676982479299172,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.0060002400096001995
+    "three_inst_ratio_change_20": -0.006000240009600422
   },
   {
     "date": "2026-08-10",
@@ -2455,9 +2455,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.874789991599664,
-    "three_inst_ratio": -0.7393849753990159,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7553852154086164,
+    "three_inst_ratio": -0.676382455298212,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -2469,13 +2469,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8735899435977438,
-    "three_inst_ratio": -0.7381849273970957,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7541851674066963,
+    "three_inst_ratio": -0.6751824072962919,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.012000480019200843
+    "three_inst_ratio_change_20": 0.012000480019200732
   },
   {
     "date": "2026-08-19",
@@ -2483,13 +2483,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8723898955958239,
-    "three_inst_ratio": -0.7369848793951759,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7529851194047762,
+    "three_inst_ratio": -0.6739823592943718,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.016200648025920916
+    "three_inst_ratio_change_20": 0.016200648025921027
   },
   {
     "date": "2026-08-20",
@@ -2497,13 +2497,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8717898715948638,
-    "three_inst_ratio": -0.7363848553942157,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7523850954038162,
+    "three_inst_ratio": -0.6733823352934117,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.01620064802592114
+    "three_inst_ratio_change_20": 0.016200648025921027
   },
   {
     "date": "2026-08-21",
@@ -2511,9 +2511,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8711898475939037,
-    "three_inst_ratio": -0.7357848313932557,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7517850714028561,
+    "three_inst_ratio": -0.6727823112924517,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -2525,9 +2525,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8705898235929438,
-    "three_inst_ratio": -0.7351848073922957,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7511850474018961,
+    "three_inst_ratio": -0.6721822872914917,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -2539,13 +2539,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8699897995919836,
-    "three_inst_ratio": -0.7345847833913356,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.750585023400936,
+    "three_inst_ratio": -0.6715822632905316,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.012000480019200732
+    "three_inst_ratio_change_20": 0.012000480019200843
   },
   {
     "date": "2026-08-27",
@@ -2553,13 +2553,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8933907356294253,
-    "three_inst_ratio": -0.7579857194287772,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7739859594383776,
+    "three_inst_ratio": -0.6949831993279731,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -39000,
-    "three_inst_ratio_change_20": -0.013200528021120927
+    "three_inst_ratio_change_20": -0.013200528021120816
   },
   {
     "date": "2026-08-28",
@@ -2567,13 +2567,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.8927907116284651,
-    "three_inst_ratio": -0.7573856954278171,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7733859354374175,
+    "three_inst_ratio": -0.6943831753270131,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.00840033601344048
+    "three_inst_ratio_change_20": -0.00840033601344059
   },
   {
     "date": "2026-08-31",
@@ -2581,13 +2581,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.890390615624625,
-    "three_inst_ratio": -0.7549855994239769,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7709858394335773,
+    "three_inst_ratio": -0.6919830793231729,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": -0.0060002400096003106
+    "three_inst_ratio_change_20": -0.006000240009600422
   },
   {
     "date": "2026-09-01",
@@ -2595,13 +2595,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9191917676707068,
-    "three_inst_ratio": -0.7837867514700587,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7997869914796593,
+    "three_inst_ratio": -0.7207842313692548,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -48000,
-    "three_inst_ratio_change_20": -0.036001440057602196
+    "three_inst_ratio_change_20": -0.03600144005760242
   },
   {
     "date": "2026-09-02",
@@ -2609,13 +2609,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9371924876995079,
-    "three_inst_ratio": -0.8017874714988599,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8177877115084603,
+    "three_inst_ratio": -0.7387849513980559,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -30000,
-    "three_inst_ratio_change_20": -0.055202208088323546
+    "three_inst_ratio_change_20": -0.055202208088323435
   },
   {
     "date": "2026-09-04",
@@ -2623,13 +2623,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9371924876995079,
-    "three_inst_ratio": -0.8017874714988599,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8177877115084603,
+    "three_inst_ratio": -0.7387849513980559,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.05400216008640335
+    "three_inst_ratio_change_20": -0.05400216008640346
   },
   {
     "date": "2026-09-07",
@@ -2637,13 +2637,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9347923916956679,
-    "three_inst_ratio": -0.7993873754950198,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8153876155046202,
+    "three_inst_ratio": -0.7363848553942158,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": -0.05160206408256329
+    "three_inst_ratio_change_20": -0.051602064082563404
   },
   {
     "date": "2026-09-08",
@@ -2651,13 +2651,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9335923436937477,
-    "three_inst_ratio": -0.7981873274930996,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8141875675027002,
+    "three_inst_ratio": -0.7351848073922957,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.04860194407776297
+    "three_inst_ratio_change_20": -0.04860194407776319
   },
   {
     "date": "2026-09-09",
@@ -2665,13 +2665,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9317922716908675,
-    "three_inst_ratio": -0.7963872554902195,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.81238749549982,
+    "three_inst_ratio": -0.7333847353894156,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.05160206408256318
+    "three_inst_ratio_change_20": -0.05160206408256329
   },
   {
     "date": "2026-09-10",
@@ -2679,13 +2679,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9311922476899076,
-    "three_inst_ratio": -0.7957872314892596,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.81178747149886,
+    "three_inst_ratio": -0.7327847113884556,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.052202088083523224
+    "three_inst_ratio_change_20": -0.052202088083523446
   },
   {
     "date": "2026-09-11",
@@ -2693,9 +2693,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9293921756870275,
-    "three_inst_ratio": -0.7939871594863794,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8099873994959799,
+    "three_inst_ratio": -0.7309846393855755,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
@@ -2707,13 +2707,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9281921276851074,
-    "three_inst_ratio": -0.7927871114844594,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8087873514940598,
+    "three_inst_ratio": -0.7297845913836554,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.05100204008160314
+    "three_inst_ratio_change_20": -0.05100204008160336
   },
   {
     "date": "2026-09-24",
@@ -2721,13 +2721,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9275921036841474,
-    "three_inst_ratio": -0.7921870874834993,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8081873274930997,
+    "three_inst_ratio": -0.7291845673826953,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.052202088083523446
+    "three_inst_ratio_change_20": -0.052202088083523335
   },
   {
     "date": "2026-09-30",
@@ -2735,9 +2735,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9275921036841474,
-    "three_inst_ratio": -0.7921870874834993,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8081873274930997,
+    "three_inst_ratio": -0.7291845673826953,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2749,13 +2749,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9263920556822273,
-    "three_inst_ratio": -0.7909870394815792,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8069872794911797,
+    "three_inst_ratio": -0.7279845193807752,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.05280211208448349
+    "three_inst_ratio_change_20": -0.05280211208448338
   },
   {
     "date": "2026-10-02",
@@ -2763,13 +2763,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9245919836793471,
-    "three_inst_ratio": -0.7891869674786991,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8051872074882995,
+    "three_inst_ratio": -0.7261844473778951,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": -0.052202088083523224
+    "three_inst_ratio_change_20": -0.052202088083523335
   },
   {
     "date": "2026-10-05",
@@ -2777,13 +2777,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9233919356774272,
-    "three_inst_ratio": -0.7879869194767791,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8039871594863794,
+    "three_inst_ratio": -0.724984399375975,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.051602064082563404
+    "three_inst_ratio_change_20": -0.05160206408256329
   },
   {
     "date": "2026-10-06",
@@ -2791,9 +2791,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9221918876755071,
-    "three_inst_ratio": -0.786786871474859,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8027871114844595,
+    "three_inst_ratio": -0.7237843513740551,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -2805,13 +2805,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.922791911676467,
-    "three_inst_ratio": -0.787386895475819,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8033871354854194,
+    "three_inst_ratio": -0.724384375375015,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.052202088083523224
+    "three_inst_ratio_change_20": -0.052202088083523335
   },
   {
     "date": "2026-10-12",
@@ -2819,9 +2819,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9221918876755071,
-    "three_inst_ratio": -0.786786871474859,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8027871114844595,
+    "three_inst_ratio": -0.7237843513740551,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -2833,13 +2833,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.922791911676467,
-    "three_inst_ratio": -0.787386895475819,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8033871354854194,
+    "three_inst_ratio": -0.724384375375015,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.029401176047041733
+    "three_inst_ratio_change_20": -0.029401176047041844
   },
   {
     "date": "2026-10-15",
@@ -2847,13 +2847,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.921591863674547,
-    "three_inst_ratio": -0.786186847473899,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8021870874834993,
+    "three_inst_ratio": -0.7231843273730949,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.028801152046081913
+    "three_inst_ratio_change_20": -0.0288011520460818
   },
   {
     "date": "2026-10-19",
@@ -2861,13 +2861,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9191917676707068,
-    "three_inst_ratio": -0.7837867514700587,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7997869914796593,
+    "three_inst_ratio": -0.7207842313692548,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": -0.0288011520460818
+    "three_inst_ratio_change_20": -0.028801152046081913
   },
   {
     "date": "2026-10-21",
@@ -2875,9 +2875,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9173916956678266,
-    "three_inst_ratio": -0.7819866794671786,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7979869194767791,
+    "three_inst_ratio": -0.7189841593663747,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
@@ -2889,13 +2889,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9179917196687868,
-    "three_inst_ratio": -0.7825867034681387,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7985869434777391,
+    "three_inst_ratio": -0.7195841833673347,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.019200768030721127
+    "three_inst_ratio_change_20": 0.019200768030721238
   },
   {
     "date": "2026-10-28",
@@ -2903,9 +2903,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9167916716668667,
-    "three_inst_ratio": -0.7813866554662187,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7973868954758191,
+    "three_inst_ratio": -0.7183841353654147,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -2917,13 +2917,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9173916956678266,
-    "three_inst_ratio": -0.7819866794671786,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7979869194767791,
+    "three_inst_ratio": -0.7189841593663747,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.017400696027841223
+    "three_inst_ratio_change_20": 0.01740069602784111
   },
   {
     "date": "2026-11-04",
@@ -2931,13 +2931,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9167916716668667,
-    "three_inst_ratio": -0.7813866554662187,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7973868954758191,
+    "three_inst_ratio": -0.7183841353654147,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.01680067202688096
+    "three_inst_ratio_change_20": 0.01680067202688107
   },
   {
     "date": "2026-11-05",
@@ -2945,13 +2945,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9161916476659066,
-    "three_inst_ratio": -0.7807866314652585,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7967868714748589,
+    "three_inst_ratio": -0.7177841113644545,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.015600624024960985
+    "three_inst_ratio_change_20": 0.015600624024961096
   },
   {
     "date": "2026-11-09",
@@ -2959,9 +2959,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9143915756630264,
-    "three_inst_ratio": -0.7789865594623784,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7949867994719788,
+    "three_inst_ratio": -0.7159840393615744,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
@@ -2973,9 +2973,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9137915516620665,
-    "three_inst_ratio": -0.7783865354614184,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7943867754710189,
+    "three_inst_ratio": -0.7153840153606145,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -2987,9 +2987,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9185917436697468,
-    "three_inst_ratio": -0.7831867274690988,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7991869674786992,
+    "three_inst_ratio": -0.7201842073682948,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -8000,
@@ -3001,13 +3001,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9179917196687868,
-    "three_inst_ratio": -0.7825867034681387,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.7985869434777391,
+    "three_inst_ratio": -0.7195841833673347,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.009600384015360564
+    "three_inst_ratio_change_20": 0.009600384015360675
   },
   {
     "date": "2026-11-18",
@@ -3015,9 +3015,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9281921276851074,
-    "three_inst_ratio": -0.7927871114844594,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8087873514940598,
+    "three_inst_ratio": -0.7297845913836554,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -17000,
@@ -3029,13 +3029,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9269920796831874,
-    "three_inst_ratio": -0.7915870634825394,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8075873034921397,
+    "three_inst_ratio": -0.7285845433817353,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.0006000240009601532
+    "three_inst_ratio_change_20": -0.0006000240009600422
   },
   {
     "date": "2026-11-20",
@@ -3043,13 +3043,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9269920796831874,
-    "three_inst_ratio": -0.7915870634825394,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8075873034921397,
+    "three_inst_ratio": -0.7285845433817353,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.0024000960038402797
+    "three_inst_ratio_change_20": -0.0024000960038401686
   },
   {
     "date": "2026-11-23",
@@ -3057,13 +3057,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9263920556822273,
-    "three_inst_ratio": -0.7909870394815792,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8069872794911797,
+    "three_inst_ratio": -0.7279845193807752,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.0030001200048000998
+    "three_inst_ratio_change_20": -0.003000120004800211
   },
   {
     "date": "2026-11-24",
@@ -3071,9 +3071,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9239919596783872,
-    "three_inst_ratio": -0.7885869434777392,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8045871834873396,
+    "three_inst_ratio": -0.7255844233769352,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 4000,
@@ -3085,9 +3085,9 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.9221918876755071,
-    "three_inst_ratio": -0.786786871474859,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8027871114844595,
+    "three_inst_ratio": -0.7237843513740551,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
@@ -3099,13 +3099,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.12540501620064803,
-    "dealer_ratio": -0.921591863674547,
-    "three_inst_ratio": -0.786186847473899,
+    "trust_ratio": 0.06900276011040442,
+    "dealer_ratio": -0.8021870874834993,
+    "three_inst_ratio": -0.7231843273730949,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.0006000240009600422
+    "three_inst_ratio_change_20": 0.0006000240009601532
   },
   {
     "date": "2026-11-30",
@@ -3113,13 +3113,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.11340453618144727,
-    "dealer_ratio": -0.921591863674547,
-    "three_inst_ratio": -0.7981873274930997,
+    "trust_ratio": 0.057002280091203644,
+    "dealer_ratio": -0.8021870874834993,
+    "three_inst_ratio": -0.7351848073922956,
     "foreign_net": 0,
     "trust_net": -20000,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.010800432017280759
+    "three_inst_ratio_change_20": -0.010800432017280648
   },
   {
     "date": "2026-12-02",
@@ -3127,13 +3127,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.11340453618144727,
-    "dealer_ratio": -0.920391815672627,
-    "three_inst_ratio": -0.7969872794911796,
+    "trust_ratio": 0.057002280091203644,
+    "dealer_ratio": -0.8009870394815793,
+    "three_inst_ratio": -0.7339847593903757,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.010800432017280648
+    "three_inst_ratio_change_20": -0.010800432017280759
   },
   {
     "date": "2026-12-04",
@@ -3141,13 +3141,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.10680427217088684,
-    "dealer_ratio": -0.9179917196687868,
-    "three_inst_ratio": -0.8011874474978999,
+    "trust_ratio": 0.05040201608064323,
+    "dealer_ratio": -0.7985869434777391,
+    "three_inst_ratio": -0.7381849273970958,
     "foreign_net": 0,
     "trust_net": -11000,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": -0.017400696027841223
+    "three_inst_ratio_change_20": -0.017400696027841
   },
   {
     "date": "2026-12-07",
@@ -3155,13 +3155,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.10380415216608664,
-    "dealer_ratio": -0.9167916716668667,
-    "three_inst_ratio": -0.8029875195007801,
+    "trust_ratio": 0.04740189607584303,
+    "dealer_ratio": -0.7973868954758191,
+    "three_inst_ratio": -0.7399849993999761,
     "foreign_net": 0,
     "trust_net": -5000,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.021000840033601476
+    "three_inst_ratio_change_20": -0.021000840033601365
   },
   {
     "date": "2026-12-08",
@@ -3169,13 +3169,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.08820352814112564,
-    "dealer_ratio": -0.9221918876755071,
-    "three_inst_ratio": -0.8239883595343814,
+    "trust_ratio": 0.03180127205088203,
+    "dealer_ratio": -0.8027871114844595,
+    "three_inst_ratio": -0.7609858394335774,
     "foreign_net": 0,
     "trust_net": -26000,
     "dealer_net": -9000,
-    "three_inst_ratio_change_20": -0.04140165606624269
+    "three_inst_ratio_change_20": -0.0414016560662428
   },
   {
     "date": "2026-12-09",
@@ -3183,13 +3183,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.08460338413536542,
-    "dealer_ratio": -0.921591863674547,
-    "three_inst_ratio": -0.8269884795391816,
+    "trust_ratio": 0.028201128045121805,
+    "dealer_ratio": -0.8021870874834993,
+    "three_inst_ratio": -0.7639859594383775,
     "foreign_net": 0,
     "trust_net": -6000,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.04560182407296298
+    "three_inst_ratio_change_20": -0.04560182407296287
   },
   {
     "date": "2026-12-10",
@@ -3197,13 +3197,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.078003120124805,
-    "dealer_ratio": -0.9209918396735869,
-    "three_inst_ratio": -0.832988719548782,
+    "trust_ratio": 0.021600864034561382,
+    "dealer_ratio": -0.8015870634825393,
+    "three_inst_ratio": -0.7699861994479779,
     "foreign_net": 0,
     "trust_net": -11000,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.05100204008160336
+    "three_inst_ratio_change_20": -0.05100204008160314
   },
   {
     "date": "2026-12-11",
@@ -3211,13 +3211,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.07440297611904476,
-    "dealer_ratio": -0.9197917916716669,
-    "three_inst_ratio": -0.8353888155526221,
+    "trust_ratio": 0.018000720028801154,
+    "dealer_ratio": -0.8003870154806192,
+    "three_inst_ratio": -0.772386295451818,
     "foreign_net": 0,
     "trust_net": -6000,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.05400216008640346
+    "three_inst_ratio_change_20": -0.05400216008640335
   },
   {
     "date": "2026-12-14",
@@ -3225,13 +3225,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.07440297611904476,
-    "dealer_ratio": -0.9191917676707068,
-    "three_inst_ratio": -0.834788791551662,
+    "trust_ratio": 0.018000720028801154,
+    "dealer_ratio": -0.7997869914796593,
+    "three_inst_ratio": -0.7717862714508581,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.05400216008640346
+    "three_inst_ratio_change_20": -0.05400216008640357
   },
   {
     "date": "2026-12-15",
@@ -3239,13 +3239,13 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.07440297611904476,
-    "dealer_ratio": -0.9179917196687868,
-    "three_inst_ratio": -0.833588743549742,
+    "trust_ratio": 0.018000720028801154,
+    "dealer_ratio": -0.7985869434777391,
+    "three_inst_ratio": -0.7705862234489379,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.054602184087363614
+    "three_inst_ratio_change_20": -0.0546021840873635
   },
   {
     "date": "2026-12-23",
@@ -3253,12 +3253,26 @@
     "name": "中信金丙特",
     "market": "TWSE",
     "foreign_ratio": 0.01,
-    "trust_ratio": 0.07440297611904476,
-    "dealer_ratio": -0.9167916716668667,
-    "three_inst_ratio": -0.8323886955478219,
+    "trust_ratio": 0.018000720028801154,
+    "dealer_ratio": -0.7973868954758191,
+    "three_inst_ratio": -0.7693861754470179,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 2000,
     "three_inst_ratio_change_20": -0.05400216008640346
+  },
+  {
+    "date": "2026-12-24",
+    "code": "2891C",
+    "name": "中信金丙特",
+    "market": "TWSE",
+    "foreign_ratio": 0.01,
+    "trust_ratio": 0.018000720028801154,
+    "dealer_ratio": -0.796186847473899,
+    "three_inst_ratio": -0.7681861274450978,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 2000,
+    "three_inst_ratio_change_20": -0.04800192007680304
   }
 ]

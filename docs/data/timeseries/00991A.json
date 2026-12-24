@@ -1,27 +1,13 @@
 [
   {
-    "date": "2025-10-21",
-    "code": "00991A",
-    "name": "主動復華未來50",
-    "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "foreign_net": -4784800,
-    "trust_net": 0,
-    "dealer_net": -183880979,
-    "three_inst_ratio_change_20": 0.0
-  },
-  {
     "date": "2025-12-18",
     "code": "00991A",
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.79,
     "trust_ratio": 0.0,
-    "dealer_ratio": -27.062891157363662,
-    "three_inst_ratio": -26.272891157363663,
+    "dealer_ratio": -13.531445578681831,
+    "three_inst_ratio": -12.74144557868183,
     "foreign_net": -4784800,
     "trust_net": 0,
     "dealer_net": -183880979,
@@ -34,11 +20,25 @@
     "market": "TWSE",
     "foreign_ratio": 0.71,
     "trust_ratio": 0.0,
-    "dealer_ratio": -32.93447468332677,
-    "three_inst_ratio": -32.22447468332677,
+    "dealer_ratio": -20.78039745762488,
+    "three_inst_ratio": -20.07039745762488,
     "foreign_net": 121415,
     "trust_net": 0,
     "dealer_net": -130508979,
+    "three_inst_ratio_change_20": 0.0
+  },
+  {
+    "date": "2025-12-22",
+    "code": "00991A",
+    "name": "主動復華未來50",
+    "market": "TWSE",
+    "foreign_ratio": 0.59,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -22.502508283085234,
+    "three_inst_ratio": -21.912508283085234,
+    "foreign_net": -1825480,
+    "trust_net": 0,
+    "dealer_net": -29541979,
     "three_inst_ratio_change_20": 0.0
   },
   {
@@ -48,8 +48,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.47,
     "trust_ratio": 0.0,
-    "dealer_ratio": -33.52838244914324,
-    "three_inst_ratio": -32.05838244914324,
+    "dealer_ratio": -23.350502500633073,
+    "three_inst_ratio": -21.880502500633074,
     "foreign_net": 13323000,
     "trust_net": 0,
     "dealer_net": -10158819,
@@ -62,8 +62,8 @@
     "market": "TWSE",
     "foreign_ratio": 2.23,
     "trust_ratio": 0.0,
-    "dealer_ratio": -34.17442187804794,
-    "three_inst_ratio": -31.944421878047937,
+    "dealer_ratio": -23.863956895376894,
+    "three_inst_ratio": -21.633956895376894,
     "foreign_net": 11143097,
     "trust_net": 0,
     "dealer_net": -3132633,
@@ -76,8 +76,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.14,
     "trust_ratio": 0.0,
-    "dealer_ratio": -36.53834312706121,
-    "three_inst_ratio": -36.39834312706121,
+    "dealer_ratio": -26.96346453537281,
+    "three_inst_ratio": -26.82346453537281,
     "foreign_net": -31129800,
     "trust_net": 0,
     "dealer_net": -77405010,
@@ -90,8 +90,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.1,
     "trust_ratio": 0.0,
-    "dealer_ratio": -36.96489004157667,
-    "three_inst_ratio": -36.86489004157667,
+    "dealer_ratio": -27.896346118139792,
+    "three_inst_ratio": -27.79634611813979,
     "foreign_net": -1636613,
     "trust_net": 0,
     "dealer_net": -40143979,
@@ -104,8 +104,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.18,
     "trust_ratio": 0.0,
-    "dealer_ratio": -37.50262651035656,
-    "three_inst_ratio": -36.322626510356564,
+    "dealer_ratio": -28.434082586919686,
+    "three_inst_ratio": -27.254082586919687,
     "foreign_net": 18317500,
     "trust_net": 0,
     "dealer_net": -9151823,
@@ -118,8 +118,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.25,
     "trust_ratio": 0.0,
-    "dealer_ratio": -38.95644556126845,
-    "three_inst_ratio": -37.70644556126845,
+    "dealer_ratio": -29.92240467193002,
+    "three_inst_ratio": -28.67240467193002,
     "foreign_net": 1174000,
     "trust_net": 0,
     "dealer_net": -27274948,
@@ -132,8 +132,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.88,
     "trust_ratio": 0.0,
-    "dealer_ratio": -39.64676059244367,
-    "three_inst_ratio": -38.76676059244367,
+    "dealer_ratio": -30.750710293754857,
+    "three_inst_ratio": -29.870710293754858,
     "foreign_net": -5403000,
     "trust_net": 0,
     "dealer_net": -22299844,
@@ -146,8 +146,8 @@
     "market": "TWSE",
     "foreign_ratio": 2.2,
     "trust_ratio": 0.0,
-    "dealer_ratio": -39.24953732630283,
-    "three_inst_ratio": -37.049537326302826,
+    "dealer_ratio": -30.35348702761402,
+    "three_inst_ratio": -28.15348702761402,
     "foreign_net": 22881094,
     "trust_net": 0,
     "dealer_net": 6891490,
@@ -160,8 +160,8 @@
     "market": "TWSE",
     "foreign_ratio": 2.78,
     "trust_ratio": 0.0,
-    "dealer_ratio": -39.80847739277096,
-    "three_inst_ratio": -37.02847739277096,
+    "dealer_ratio": -30.881554395933637,
+    "three_inst_ratio": -28.101554395933636,
     "foreign_net": 9852900,
     "trust_net": 0,
     "dealer_net": -7308632,
@@ -174,8 +174,8 @@
     "market": "TWSE",
     "foreign_ratio": 2.49,
     "trust_ratio": 0.0,
-    "dealer_ratio": -40.1689105774948,
-    "three_inst_ratio": -37.6789105774948,
+    "dealer_ratio": -31.241987580657476,
+    "three_inst_ratio": -28.751987580657477,
     "foreign_net": -4923300,
     "trust_net": 0,
     "dealer_net": -6231587,
@@ -188,8 +188,8 @@
     "market": "TWSE",
     "foreign_ratio": 2.49,
     "trust_ratio": 0.0,
-    "dealer_ratio": -40.0934858605045,
-    "three_inst_ratio": -37.6034858605045,
+    "dealer_ratio": -31.166562863667174,
+    "three_inst_ratio": -28.676562863667172,
     "foreign_net": -95801,
     "trust_net": 0,
     "dealer_net": 1304030,
@@ -202,8 +202,8 @@
     "market": "TWSE",
     "foreign_ratio": 2.07,
     "trust_ratio": 0.0,
-    "dealer_ratio": -39.70822587031728,
-    "three_inst_ratio": -37.63822587031728,
+    "dealer_ratio": -30.773551188596144,
+    "three_inst_ratio": -28.703551188596144,
     "foreign_net": -7204800,
     "trust_net": 0,
     "dealer_net": 7256445,
@@ -216,8 +216,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.44,
     "trust_ratio": 0.0,
-    "dealer_ratio": -39.71933120655448,
-    "three_inst_ratio": -39.27933120655448,
+    "dealer_ratio": -30.540222645674834,
+    "three_inst_ratio": -30.100222645674833,
     "foreign_net": 1191000,
     "trust_net": 0,
     "dealer_net": 18079057,
@@ -230,8 +230,8 @@
     "market": "TWSE",
     "foreign_ratio": 0.44,
     "trust_ratio": 0.05357627652085751,
-    "dealer_ratio": -39.564987002347266,
-    "three_inst_ratio": -39.07141072582641,
+    "dealer_ratio": -30.294909713162703,
+    "three_inst_ratio": -29.801333436641844,
     "foreign_net": -199000,
     "trust_net": 892000,
     "dealer_net": 9123391,
@@ -244,8 +244,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.69,
     "trust_ratio": 0.05409614558898088,
-    "dealer_ratio": -39.32587530231983,
-    "three_inst_ratio": -37.581779156730846,
+    "dealer_ratio": -29.965847259654222,
+    "three_inst_ratio": -28.221751114065242,
     "foreign_net": 20566204,
     "trust_net": 0,
     "dealer_net": 10273149,
@@ -258,8 +258,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.66,
     "trust_ratio": 0.05409614558898088,
-    "dealer_ratio": -39.507769164711846,
-    "three_inst_ratio": -37.79367301912286,
+    "dealer_ratio": -30.14774112204624,
+    "three_inst_ratio": -28.43364497645726,
     "foreign_net": -506800,
     "trust_net": 0,
     "dealer_net": -2999277,
@@ -272,8 +272,8 @@
     "market": "TWSE",
     "foreign_ratio": 1.47,
     "trust_ratio": 0.1362451332256465,
-    "dealer_ratio": -39.332896755647425,
-    "three_inst_ratio": -37.72665162242178,
+    "dealer_ratio": -29.860852784064967,
+    "three_inst_ratio": -28.254607650839322,
     "foreign_net": -3313999,
     "trust_net": 1328000,
     "dealer_net": 10553414,
@@ -286,12 +286,26 @@
     "market": "TWSE",
     "foreign_ratio": 0.74,
     "trust_ratio": 0.1350844825655829,
-    "dealer_ratio": -40.26714045622046,
-    "three_inst_ratio": -39.39205597365488,
+    "dealer_ratio": -30.87578732347744,
+    "three_inst_ratio": -30.000702840911856,
     "foreign_net": -11842912,
     "trust_net": 0,
     "dealer_net": -20860116,
-    "three_inst_ratio_change_20": -39.39205597365488
+    "three_inst_ratio_change_20": -17.259257262230026
+  },
+  {
+    "date": "2026-01-20",
+    "code": "00991A",
+    "name": "主動復華未來50",
+    "market": "TWSE",
+    "foreign_ratio": 0.65,
+    "trust_ratio": 0.2203317253492164,
+    "dealer_ratio": -31.00469700305307,
+    "three_inst_ratio": -30.134365277703854,
+    "foreign_net": -1369240,
+    "trust_net": 1423000,
+    "dealer_net": -5218992,
+    "three_inst_ratio_change_20": -10.063967820078975
   },
   {
     "date": "2026-01-21",
@@ -299,13 +313,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.07,
-    "trust_ratio": 0.2153215773116146,
-    "dealer_ratio": -41.12940664674772,
-    "three_inst_ratio": -40.844085069436105,
+    "trust_ratio": 0.30076569457721075,
+    "dealer_ratio": -32.17548714555402,
+    "three_inst_ratio": -31.80472145097681,
     "foreign_net": -10063500,
     "trust_net": 1366000,
     "dealer_net": -23219090,
-    "three_inst_ratio_change_20": -14.571193912072442
+    "three_inst_ratio_change_20": -9.892213167891576
   },
   {
     "date": "2026-01-22",
@@ -313,13 +327,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.11,
-    "trust_ratio": 0.3887317042708849,
-    "dealer_ratio": -41.14156204816094,
-    "three_inst_ratio": -39.642830343890054,
+    "trust_ratio": 0.47417582153648097,
+    "dealer_ratio": -32.18764254696724,
+    "three_inst_ratio": -30.60346672543076,
     "foreign_net": 17139100,
     "trust_net": 2888000,
     "dealer_net": -202438,
-    "three_inst_ratio_change_20": -7.418355660563286
+    "three_inst_ratio_change_20": -8.722964224797686
   },
   {
     "date": "2026-01-23",
@@ -327,13 +341,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.01,
-    "trust_ratio": 0.47793835590164563,
-    "dealer_ratio": -40.994123468007984,
-    "three_inst_ratio": -39.50618511210634,
+    "trust_ratio": 0.5632288350147685,
+    "dealer_ratio": -32.0563041231923,
+    "three_inst_ratio": -30.48307528817753,
     "foreign_net": -1591000,
     "trust_net": 1500000,
     "dealer_net": 1225642,
-    "three_inst_ratio_change_20": -7.447802662963099
+    "three_inst_ratio_change_20": -8.849118392800637
   },
   {
     "date": "2026-01-26",
@@ -341,13 +355,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.62,
-    "trust_ratio": 0.4711607548026017,
-    "dealer_ratio": -41.43359877240584,
-    "three_inst_ratio": -40.342438017603236,
+    "trust_ratio": 0.5552417372560884,
+    "dealer_ratio": -32.62252584470958,
+    "three_inst_ratio": -31.44728410745349,
     "foreign_net": -6481115,
     "trust_net": 0,
     "dealer_net": -17276340,
-    "three_inst_ratio_change_20": -8.398016139555299
+    "three_inst_ratio_change_20": -4.623819572080681
   },
   {
     "date": "2026-01-27",
@@ -355,13 +369,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.58,
-    "trust_ratio": 0.5551987323138086,
-    "dealer_ratio": -41.71563335083591,
-    "three_inst_ratio": -40.5804346185221,
+    "trust_ratio": 0.6385898866396001,
+    "dealer_ratio": -32.97684937318919,
+    "three_inst_ratio": -31.75825948654959,
     "foreign_net": -621850,
     "trust_net": 1500000,
     "dealer_net": -10613387,
-    "three_inst_ratio_change_20": -4.182091491460888
+    "three_inst_ratio_change_20": -3.9619133684097996
   },
   {
     "date": "2026-01-28",
@@ -369,13 +383,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.65,
-    "trust_ratio": 0.6324801892425915,
-    "dealer_ratio": -42.601076017513236,
-    "three_inst_ratio": -41.318595828270645,
+    "trust_ratio": 0.7145014513670979,
+    "dealer_ratio": -34.00584673840117,
+    "three_inst_ratio": -32.64134528703407,
     "foreign_net": 1454100,
     "trust_net": 1499000,
     "dealer_net": -27250642,
-    "three_inst_ratio_change_20": -4.453705786693973
+    "three_inst_ratio_change_20": -5.387262700114384
   },
   {
     "date": "2026-01-29",
@@ -383,13 +397,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.53,
-    "trust_ratio": 0.6014527388490345,
-    "dealer_ratio": -43.77237685922509,
-    "three_inst_ratio": -42.640924120376056,
+    "trust_ratio": 0.6794503008085875,
+    "dealer_ratio": -35.59880197279568,
+    "three_inst_ratio": -34.389351671987086,
     "foreign_net": -9255153,
     "trust_net": 0,
     "dealer_net": -59497363,
-    "three_inst_ratio_change_20": -6.318297610019492
+    "three_inst_ratio_change_20": -5.716947000057065
   },
   {
     "date": "2026-01-30",
@@ -397,13 +411,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.99,
-    "trust_ratio": 0.5971973684783414,
-    "dealer_ratio": -44.213044296990994,
-    "three_inst_ratio": -42.62584692851265,
+    "trust_ratio": 0.6746430857247352,
+    "dealer_ratio": -36.09729870644427,
+    "three_inst_ratio": -34.43265562071954,
     "foreign_net": 8491935,
     "trust_net": 0,
     "dealer_net": -13787303,
-    "three_inst_ratio_change_20": -4.919401367244198
+    "three_inst_ratio_change_20": -4.561945326964679
   },
   {
     "date": "2026-02-02",
@@ -411,13 +425,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.76,
-    "trust_ratio": 0.5893391538608617,
-    "dealer_ratio": -44.927408594157846,
-    "three_inst_ratio": -43.578069440296986,
+    "trust_ratio": 0.6657658025388901,
+    "dealer_ratio": -36.91845394743909,
+    "three_inst_ratio": -35.4926881449002,
     "foreign_net": -8107000,
     "trust_net": 0,
     "dealer_net": -24133059,
-    "three_inst_ratio_change_20": -4.811308847853319
+    "three_inst_ratio_change_20": -7.33920111728618
   },
   {
     "date": "2026-02-03",
@@ -425,13 +439,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.3,
-    "trust_ratio": 0.5833859672627592,
-    "dealer_ratio": -45.517862413845165,
-    "three_inst_ratio": -43.634476446582404,
+    "trust_ratio": 0.6590405951142954,
+    "dealer_ratio": -37.589809911766395,
+    "three_inst_ratio": -35.6307693166521,
     "foreign_net": 4084825,
     "trust_net": 0,
     "dealer_net": -19642148,
-    "three_inst_ratio_change_20": -6.584939120279579
+    "three_inst_ratio_change_20": -7.529214920718463
   },
   {
     "date": "2026-02-04",
@@ -439,13 +453,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.29,
-    "trust_ratio": 0.5824569672957818,
-    "dealer_ratio": -46.54749426195223,
-    "three_inst_ratio": -44.67503729465645,
+    "trust_ratio": 0.6579911206232125,
+    "dealer_ratio": -38.632066610188566,
+    "three_inst_ratio": -36.68407548956535,
     "foreign_net": -74900,
     "trust_net": 0,
     "dealer_net": -20762935,
-    "three_inst_ratio_change_20": -7.646559901885489
+    "three_inst_ratio_change_20": -7.932087908907874
   },
   {
     "date": "2026-02-05",
@@ -453,13 +467,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.64,
-    "trust_ratio": 0.5638989555561494,
-    "dealer_ratio": -47.72695506897523,
-    "three_inst_ratio": -46.52305611341908,
+    "trust_ratio": 0.6370264697962296,
+    "dealer_ratio": -40.06372561816646,
+    "three_inst_ratio": -38.78669914837023,
     "foreign_net": -11620700,
     "trust_net": 0,
     "dealer_net": -51810763,
-    "three_inst_ratio_change_20": -8.844145535924284
+    "three_inst_ratio_change_20": -10.11013628470306
   },
   {
     "date": "2026-02-06",
@@ -467,13 +481,41 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.83,
-    "trust_ratio": 0.5515689026327324,
-    "dealer_ratio": -47.986881778371135,
-    "three_inst_ratio": -46.605312875738406,
+    "trust_ratio": 0.62309743160807,
+    "dealer_ratio": -40.49121430610793,
+    "three_inst_ratio": -39.038116874499856,
     "foreign_net": -4102500,
     "trust_net": 0,
     "dealer_net": -25932249,
-    "three_inst_ratio_change_20": -9.001827015233907
+    "three_inst_ratio_change_20": -10.334565685903712
+  },
+  {
+    "date": "2026-02-09",
+    "code": "00991A",
+    "name": "主動復華未來50",
+    "market": "TWSE",
+    "foreign_ratio": 1.48,
+    "trust_ratio": 0.62309743160807,
+    "dealer_ratio": -40.4396650072182,
+    "three_inst_ratio": -38.33656757561013,
+    "foreign_net": 12779100,
+    "trust_net": 0,
+    "dealer_net": 1025530,
+    "three_inst_ratio_change_20": -8.2363449299353
+  },
+  {
+    "date": "2026-02-10",
+    "code": "00991A",
+    "name": "主動復華未來50",
+    "market": "TWSE",
+    "foreign_ratio": 2.48,
+    "trust_ratio": 0.62309743160807,
+    "dealer_ratio": -40.69034249247015,
+    "three_inst_ratio": -37.58724506086208,
+    "foreign_net": 20010250,
+    "trust_net": 0,
+    "dealer_net": -4987018,
+    "three_inst_ratio_change_20": -7.785911624220237
   },
   {
     "date": "2026-02-11",
@@ -481,13 +523,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.34,
-    "trust_ratio": 0.5522629039174278,
-    "dealer_ratio": -48.15689732228237,
-    "three_inst_ratio": -44.26463441836494,
+    "trust_ratio": 0.6238814323303049,
+    "dealer_ratio": -40.85117730190909,
+    "three_inst_ratio": -36.887295869578786,
     "foreign_net": 17428000,
     "trust_net": 0,
     "dealer_net": -2178394,
-    "three_inst_ratio_change_20": -6.626408548047664
+    "three_inst_ratio_change_20": -8.665544755513544
   },
   {
     "date": "2026-02-23",
@@ -495,13 +537,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.14,
-    "trust_ratio": 0.5458074348791494,
-    "dealer_ratio": -48.39437584062204,
-    "three_inst_ratio": -44.70856840574289,
+    "trust_ratio": 0.6165888055009511,
+    "dealer_ratio": -41.174053280515075,
+    "three_inst_ratio": -37.41746447501412,
     "foreign_net": -3294419,
     "trust_net": 0,
     "dealer_net": -16091177,
-    "three_inst_ratio_change_20": -5.429237199188407
+    "three_inst_ratio_change_20": -8.983819498556862
   },
   {
     "date": "2026-02-24",
@@ -509,13 +551,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.8,
-    "trust_ratio": 0.5955483840160445,
-    "dealer_ratio": -48.95653680631272,
-    "three_inst_ratio": -45.560988422296674,
+    "trust_ratio": 0.666329754637846,
+    "dealer_ratio": -41.73621424620576,
+    "three_inst_ratio": -38.269884491567915,
     "foreign_net": 1072080,
     "trust_net": 1000000,
     "dealer_net": -11301774,
-    "three_inst_ratio_change_20": -6.489577696470263
+    "three_inst_ratio_change_20": -10.015276840728593
   },
   {
     "date": "2026-02-25",
@@ -523,13 +565,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.68,
-    "trust_ratio": 0.5753716151925402,
-    "dealer_ratio": -48.89365029631182,
-    "three_inst_ratio": -45.63827868111928,
+    "trust_ratio": 0.6437549617572261,
+    "dealer_ratio": -41.91794728859791,
+    "three_inst_ratio": -38.594192326840684,
     "foreign_net": -11039650,
     "trust_net": 0,
     "dealer_net": -33205743,
-    "three_inst_ratio_change_20": -8.056499524388435
+    "three_inst_ratio_change_20": -8.593489485928828
   },
   {
     "date": "2026-02-26",
@@ -537,13 +579,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.85,
-    "trust_ratio": 0.5739924330605835,
-    "dealer_ratio": -49.47928919477103,
-    "three_inst_ratio": -46.055296761710444,
+    "trust_ratio": 0.6422118627979266,
+    "dealer_ratio": -42.520307145637695,
+    "three_inst_ratio": -39.02809528283977,
     "foreign_net": 3740040,
     "trust_net": 0,
     "dealer_net": -14660618,
-    "three_inst_ratio_change_20": -8.261623742587581
+    "three_inst_ratio_change_20": -8.893730005135918
   },
   {
     "date": "2026-03-02",
@@ -551,13 +593,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.61,
-    "trust_ratio": 0.5398590856830212,
-    "dealer_ratio": -49.134734680876704,
-    "three_inst_ratio": -45.984875595193685,
-    "foreign_net": -6043350,
-    "trust_net": -685000,
-    "dealer_net": 4730381,
-    "three_inst_ratio_change_20": -8.258223972771908
+    "trust_ratio": 0.6406761438527421,
+    "dealer_ratio": -42.95007503888248,
+    "three_inst_ratio": -39.69939889502974,
+    "foreign_net": -4908750,
+    "trust_net": 0,
+    "dealer_net": -11112101,
+    "three_inst_ratio_change_20": -7.8946774440529275
   },
   {
     "date": "2026-03-03",
@@ -565,13 +607,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.32,
-    "trust_ratio": 0.5338589946349251,
-    "dealer_ratio": -49.61804006401768,
-    "three_inst_ratio": -47.76418106938275,
+    "trust_ratio": 0.6335555538739774,
+    "dealer_ratio": -43.50211784246809,
+    "three_inst_ratio": -41.54856228859411,
     "foreign_net": -26577228,
     "trust_net": 0,
     "dealer_net": -21765749,
-    "three_inst_ratio_change_20": -8.372125095727874
+    "three_inst_ratio_change_20": -10.945095563163353
   },
   {
     "date": "2026-03-04",
@@ -579,13 +621,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.55,
-    "trust_ratio": 0.5228549883367394,
-    "dealer_ratio": -51.042910933079376,
-    "three_inst_ratio": -48.97005594474264,
+    "trust_ratio": 0.6204965825442027,
+    "dealer_ratio": -45.05305129981899,
+    "three_inst_ratio": -42.882554717274786,
     "foreign_net": -4475200,
     "trust_net": 0,
     "dealer_net": -52841793,
-    "three_inst_ratio_change_20": -8.125970875306535
+    "three_inst_ratio_change_20": -12.399479429097255
   },
   {
     "date": "2026-03-05",
@@ -593,13 +635,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.59,
-    "trust_ratio": 0.4023964291666896,
-    "dealer_ratio": -50.20191490881517,
-    "three_inst_ratio": -48.20951847964848,
+    "trust_ratio": 0.4989202881429506,
+    "dealer_ratio": -44.28062315583566,
+    "three_inst_ratio": -42.19170286769271,
     "foreign_net": 1136900,
     "trust_net": -2500000,
     "dealer_net": 5605919,
-    "three_inst_ratio_change_20": -8.566688135758426
+    "three_inst_ratio_change_20": -10.74441876023922
   },
   {
     "date": "2026-03-06",
@@ -607,13 +649,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.94,
-    "trust_ratio": 0.4023964291666896,
-    "dealer_ratio": -50.59221925202252,
-    "three_inst_ratio": -48.249822822855826,
+    "trust_ratio": 0.4989202881429506,
+    "dealer_ratio": -44.670927499043,
+    "three_inst_ratio": -42.23200721090005,
     "foreign_net": 1373000,
     "trust_net": 0,
     "dealer_net": -8523919,
-    "three_inst_ratio_change_20": -8.74363771074949
+    "three_inst_ratio_change_20": -10.47374772435046
   },
   {
     "date": "2026-03-09",
@@ -621,13 +663,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.54,
-    "trust_ratio": 0.39685406897349007,
-    "dealer_ratio": -51.69647378812292,
-    "three_inst_ratio": -49.759619719149434,
+    "trust_ratio": 0.4920484678578912,
+    "dealer_ratio": -45.856738255142666,
+    "three_inst_ratio": -43.824689787284775,
     "foreign_net": -17877200,
     "trust_net": 0,
     "dealer_net": -39883416,
-    "three_inst_ratio_change_20": -9.417181701546198
+    "three_inst_ratio_change_20": -11.183344500250705
   },
   {
     "date": "2026-03-10",
@@ -635,13 +677,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.38,
-    "trust_ratio": 0.622647235207838,
-    "dealer_ratio": -51.75335311883585,
-    "three_inst_ratio": -48.75070588362801,
+    "trust_ratio": 0.7178416340922392,
+    "dealer_ratio": -45.91361758585559,
+    "three_inst_ratio": -42.81577595176335,
     "foreign_net": 17518800,
     "trust_net": 5000000,
     "dealer_net": -1259545,
-    "three_inst_ratio_change_20": -8.17027126510591
+    "three_inst_ratio_change_20": -8.426424279776263
   },
   {
     "date": "2026-03-11",
@@ -649,13 +691,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.43,
-    "trust_ratio": 0.5188616079507206,
-    "dealer_ratio": -51.640828197045266,
-    "three_inst_ratio": -47.69196658909455,
+    "trust_ratio": 0.6142282719632866,
+    "dealer_ratio": -45.790524996199814,
+    "three_inst_ratio": -41.74629672423653,
     "foreign_net": 23150900,
     "trust_net": -2319000,
     "dealer_net": 4557403,
-    "three_inst_ratio_change_20": -6.373370760823903
+    "three_inst_ratio_change_20": -7.313641103516993
   },
   {
     "date": "2026-03-12",
@@ -663,13 +705,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.82,
-    "trust_ratio": 0.4888672098121597,
-    "dealer_ratio": -51.53173321196274,
-    "three_inst_ratio": -48.22286600215058,
+    "trust_ratio": 0.5844284188518512,
+    "dealer_ratio": -45.6694955746275,
+    "three_inst_ratio": -42.26506715577565,
     "foreign_net": -6043350,
     "trust_net": -685000,
     "dealer_net": 4730381,
-    "three_inst_ratio_change_20": -5.581941881774526
+    "three_inst_ratio_change_20": -6.772379010875447
   },
   {
     "date": "2026-03-13",
@@ -677,13 +719,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.95,
-    "trust_ratio": 0.4106829311694136,
-    "dealer_ratio": -51.5091233619439,
-    "three_inst_ratio": -48.148440430774485,
+    "trust_ratio": 0.5063742784563733,
+    "dealer_ratio": -45.63890234579984,
+    "three_inst_ratio": -42.18252806734347,
     "foreign_net": 1936100,
     "trust_net": -1737000,
     "dealer_net": 2044028,
-    "three_inst_ratio_change_20": -5.522593502261834
+    "three_inst_ratio_change_20": -6.55175875069137
   },
   {
     "date": "2026-03-16",
@@ -691,13 +733,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.39,
-    "trust_ratio": 0.36038596115330773,
-    "dealer_ratio": -51.077428871550254,
-    "three_inst_ratio": -47.32704291039695,
+    "trust_ratio": 0.4560773084402674,
+    "dealer_ratio": -45.2072078554062,
+    "three_inst_ratio": -41.36113054696594,
     "foreign_net": 8074038,
     "trust_net": -1108000,
     "dealer_net": 9509867,
-    "three_inst_ratio_change_20": -3.748973470099962
+    "three_inst_ratio_change_20": -4.677055057400587
   },
   {
     "date": "2026-03-17",
@@ -705,13 +747,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.43,
-    "trust_ratio": 0.3985104764614787,
-    "dealer_ratio": -51.03450515204413,
-    "three_inst_ratio": -47.20599467558265,
+    "trust_ratio": 0.4946381895156951,
+    "dealer_ratio": -45.137515116858104,
+    "three_inst_ratio": -41.21287692734241,
     "foreign_net": 478815,
     "trust_net": 800000,
     "dealer_net": 6049024,
-    "three_inst_ratio_change_20": -3.5715182290002474
+    "three_inst_ratio_change_20": -2.426177778972175
   },
   {
     "date": "2026-03-18",
@@ -719,13 +761,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.35,
-    "trust_ratio": 0.45447596723441663,
-    "dealer_ratio": -51.4586815874674,
-    "three_inst_ratio": -47.654205620232986,
+    "trust_ratio": 0.5503850010646448,
+    "dealer_ratio": -45.57510650998491,
+    "three_inst_ratio": -41.67472150892027,
     "foreign_net": -2372900,
     "trust_net": 1250000,
     "dealer_net": -11874767,
-    "three_inst_ratio_change_20": -2.9791683255765378
+    "three_inst_ratio_change_20": -2.636604634420415
   },
   {
     "date": "2026-03-19",
@@ -733,13 +775,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.84,
-    "trust_ratio": 0.45303313142087953,
-    "dealer_ratio": -51.663961801719424,
-    "three_inst_ratio": -48.37092867029855,
+    "trust_ratio": 0.5486376805284192,
+    "dealer_ratio": -45.79906545192651,
+    "three_inst_ratio": -42.41042777139809,
     "foreign_net": -12321526,
     "trust_net": 0,
     "dealer_net": -8128364,
-    "three_inst_ratio_change_20": -1.8478725568794658
+    "three_inst_ratio_change_20": -4.073860195787958
   },
   {
     "date": "2026-03-20",
@@ -747,13 +789,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.06,
-    "trust_ratio": 0.45047929662273567,
-    "dealer_ratio": -51.559930658027184,
-    "three_inst_ratio": -49.04945136140445,
+    "trust_ratio": 0.5455449045194948,
+    "dealer_ratio": -45.728095855716745,
+    "three_inst_ratio": -43.12255095119725,
     "foreign_net": -14740048,
     "trust_net": 0,
     "dealer_net": -4151192,
-    "three_inst_ratio_change_20": -2.444138485666045
+    "three_inst_ratio_change_20": -5.535305890335167
   },
   {
     "date": "2026-03-23",
@@ -761,13 +803,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.56,
-    "trust_ratio": 0.40001503075937545,
-    "dealer_ratio": -52.54659012013872,
-    "three_inst_ratio": -50.586575089379345,
+    "trust_ratio": 0.4943151520790761,
+    "dealer_ratio": -46.761714374416215,
+    "three_inst_ratio": -44.70739922233714,
     "foreign_net": -10897700,
     "trust_net": -1047000,
     "dealer_net": -31336731,
-    "three_inst_ratio_change_20": -6.321940671014403
+    "three_inst_ratio_change_20": -7.820103352758352
   },
   {
     "date": "2026-03-24",
@@ -775,13 +817,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.46,
-    "trust_ratio": 0.34074357584069576,
-    "dealer_ratio": -53.45154601544421,
-    "three_inst_ratio": -51.65080243960351,
+    "trust_ratio": 0.43412468060827064,
+    "dealer_ratio": -47.723047679293494,
+    "three_inst_ratio": -45.82892299868522,
     "foreign_net": -2480495,
     "trust_net": -1250000,
     "dealer_net": -31988869,
-    "three_inst_ratio_change_20": -6.942234033860622
+    "three_inst_ratio_change_20": -8.4114585236711
   },
   {
     "date": "2026-03-25",
@@ -789,13 +831,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.74,
-    "trust_ratio": 0.3403666330960974,
-    "dealer_ratio": -53.10933773644684,
-    "three_inst_ratio": -50.02897110335074,
+    "trust_ratio": 0.43364443634188177,
+    "dealer_ratio": -47.38717647027589,
+    "three_inst_ratio": -44.21353203393401,
     "foreign_net": 23286000,
     "trust_net": 0,
     "dealer_net": 6397331,
-    "three_inst_ratio_change_20": -4.4679826810540675
+    "three_inst_ratio_change_20": -5.943647542366094
   },
   {
     "date": "2026-03-26",
@@ -803,13 +845,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.54,
-    "trust_ratio": 0.03953171755562804,
-    "dealer_ratio": -52.411950500262364,
-    "three_inst_ratio": -48.83241878270674,
+    "trust_ratio": 0.13295420702565483,
+    "dealer_ratio": -46.68091340426588,
+    "three_inst_ratio": -43.007959197240226,
     "foreign_net": 4079477,
     "trust_net": -6800000,
     "dealer_net": 17594784,
-    "three_inst_ratio_change_20": -3.1941401015874575
+    "three_inst_ratio_change_20": -4.413766870399542
   },
   {
     "date": "2026-03-27",
@@ -817,13 +859,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.24,
-    "trust_ratio": 0.039672373795596544,
-    "dealer_ratio": -53.03142772511848,
-    "three_inst_ratio": -49.751755351322885,
+    "trust_ratio": 0.13342726612868794,
+    "dealer_ratio": -47.27999925280731,
+    "three_inst_ratio": -43.90657198667862,
     "foreign_net": -14593950,
     "trust_net": 0,
     "dealer_net": -9735469,
-    "three_inst_ratio_change_20": -3.6964585896124404
+    "three_inst_ratio_change_20": -4.8784767038388495
   },
   {
     "date": "2026-03-30",
@@ -831,13 +873,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.16,
-    "trust_ratio": 0.03969885834628442,
-    "dealer_ratio": -53.067165884260916,
-    "three_inst_ratio": -49.867467025914635,
+    "trust_ratio": 0.13351633972965612,
+    "dealer_ratio": -47.311897863560546,
+    "three_inst_ratio": -44.01838152383089,
     "foreign_net": -8392504,
     "trust_net": 0,
     "dealer_net": -7535,
-    "three_inst_ratio_change_20": -3.88259143072095
+    "three_inst_ratio_change_20": -4.318982628801152
   },
   {
     "date": "2026-03-31",
@@ -845,13 +887,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.65,
-    "trust_ratio": 0.03966355346309066,
-    "dealer_ratio": -53.493185027808956,
-    "three_inst_ratio": -51.803521474345864,
+    "trust_ratio": 0.13339760133326456,
+    "dealer_ratio": -47.74303526676852,
+    "three_inst_ratio": -45.95963766543526,
     "foreign_net": -33650280,
     "trust_net": 0,
     "dealer_net": -10642156,
-    "three_inst_ratio_change_20": -4.039340404963113
+    "three_inst_ratio_change_20": -4.411075376841147
   },
   {
     "date": "2026-04-01",
@@ -859,13 +901,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.19,
-    "trust_ratio": 0.039734226135855415,
-    "dealer_ratio": -52.92593353158871,
-    "three_inst_ratio": -49.69619930545286,
+    "trust_ratio": 0.133635289694581,
+    "dealer_ratio": -47.16553813149356,
+    "three_inst_ratio": -43.841902841798984,
     "foreign_net": 30904000,
     "trust_net": 0,
     "dealer_net": 14874047,
-    "three_inst_ratio_change_20": -0.7261433607102177
+    "three_inst_ratio_change_20": -0.9593481245241975
   },
   {
     "date": "2026-04-02",
@@ -873,13 +915,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.78,
-    "trust_ratio": 0.03989416418148088,
-    "dealer_ratio": -53.063417185618775,
-    "three_inst_ratio": -49.2435230214373,
+    "trust_ratio": 0.13417319791977875,
+    "dealer_ratio": -47.27983506536024,
+    "three_inst_ratio": -43.36566186744046,
     "foreign_net": 2596678,
     "trust_net": 0,
     "dealer_net": 1689315,
-    "three_inst_ratio_change_20": -1.0340045417888177
+    "three_inst_ratio_change_20": -1.1739589997477466
   },
   {
     "date": "2026-04-07",
@@ -887,13 +929,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.15,
-    "trust_ratio": 0.04007339001112351,
-    "dealer_ratio": -52.79156567453579,
-    "three_inst_ratio": -48.60149228452467,
+    "trust_ratio": 0.1347759753737338,
+    "dealer_ratio": -46.982000623563515,
+    "three_inst_ratio": -42.69722464818978,
     "foreign_net": 6861000,
     "trust_net": 0,
     "dealer_net": 11357528,
-    "three_inst_ratio_change_20": -0.35166946166884117
+    "three_inst_ratio_change_20": -0.46521743728973064
   },
   {
     "date": "2026-04-08",
@@ -901,13 +943,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 6.21,
-    "trust_ratio": 0.04039094083723357,
-    "dealer_ratio": -51.71146962347674,
-    "three_inst_ratio": -45.4610786826395,
+    "trust_ratio": 0.13584397142567342,
+    "dealer_ratio": -45.85586823315897,
+    "three_inst_ratio": -39.5100242617333,
     "foreign_net": 43880800,
     "trust_net": 0,
     "dealer_net": 33091538,
-    "three_inst_ratio_change_20": 4.298541036509931
+    "three_inst_ratio_change_20": 4.314665525551476
   },
   {
     "date": "2026-04-09",
@@ -915,13 +957,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 6.37,
-    "trust_ratio": 0.040788032096340236,
-    "dealer_ratio": -51.51361076511398,
-    "three_inst_ratio": -45.10282273301764,
+    "trust_ratio": 0.13717948014464204,
+    "dealer_ratio": -45.60044180937905,
+    "three_inst_ratio": -39.093262329234406,
     "foreign_net": 7724602,
     "trust_net": 0,
     "dealer_net": 15444973,
-    "three_inst_ratio_change_20": 3.647883150610369
+    "three_inst_ratio_change_20": 3.7225136225289432
   },
   {
     "date": "2026-04-10",
@@ -929,13 +971,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.81,
-    "trust_ratio": 0.0410697282952011,
-    "dealer_ratio": -51.42356863709278,
-    "three_inst_ratio": -45.57249890879758,
+    "trust_ratio": 0.1381268888852055,
+    "dealer_ratio": -45.469561299792446,
+    "three_inst_ratio": -39.52143441090724,
     "foreign_net": 237496,
     "trust_net": 0,
     "dealer_net": 9682681,
-    "three_inst_ratio_change_20": 2.119467680296971
+    "three_inst_ratio_change_20": 2.2248623133292895
   },
   {
     "date": "2026-04-13",
@@ -943,13 +985,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.48,
-    "trust_ratio": 0.0412406214573289,
-    "dealer_ratio": -51.677328291990996,
-    "three_inst_ratio": -46.156087670533665,
+    "trust_ratio": 0.13870164167263085,
+    "dealer_ratio": -45.69854603692423,
+    "three_inst_ratio": -40.0798443952516,
     "foreign_net": -477708,
     "trust_net": 0,
     "dealer_net": -860487,
-    "three_inst_ratio_change_20": 2.0667783316169164
+    "three_inst_ratio_change_20": 2.1852227605240486
   },
   {
     "date": "2026-04-14",
@@ -957,13 +999,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.78,
-    "trust_ratio": 0.041278791031210835,
-    "dealer_ratio": -51.24812690544195,
-    "three_inst_ratio": -45.42684811441074,
+    "trust_ratio": 0.13883001467896022,
+    "dealer_ratio": -45.263811087520295,
+    "three_inst_ratio": -39.344981072841335,
     "foreign_net": 4351711,
     "trust_net": 0,
     "dealer_net": 10308228,
-    "three_inst_ratio_change_20": 2.721592316363747
+    "three_inst_ratio_change_20": 2.8375469945021337
   },
   {
     "date": "2026-04-15",
@@ -971,13 +1013,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 6.22,
-    "trust_ratio": 0.04196825468520045,
-    "dealer_ratio": -51.635636317784375,
-    "three_inst_ratio": -45.373668063099174,
+    "trust_ratio": 0.14114883862735578,
+    "dealer_ratio": -45.55136679125405,
+    "three_inst_ratio": -39.19021795262669,
     "foreign_net": 7270228,
     "trust_net": 0,
     "dealer_net": 9956898,
-    "three_inst_ratio_change_20": 1.9533748472977734
+    "three_inst_ratio_change_20": 2.1709125943392493
   },
   {
     "date": "2026-04-16",
@@ -985,13 +1027,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 6.43,
-    "trust_ratio": 0.04224653029057277,
-    "dealer_ratio": -51.50282341329231,
-    "three_inst_ratio": -45.03057688300174,
+    "trust_ratio": 0.14208474312972905,
+    "dealer_ratio": -45.37821139936422,
+    "three_inst_ratio": -38.80612665623449,
     "foreign_net": 13156811,
     "trust_net": 0,
     "dealer_net": 10033222,
-    "three_inst_ratio_change_20": 2.175417792580909
+    "three_inst_ratio_change_20": 2.406750271107917
   },
   {
     "date": "2026-04-17",
@@ -999,13 +1041,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 6.61,
-    "trust_ratio": 0.04264033546280061,
-    "dealer_ratio": -51.72496223557733,
-    "three_inst_ratio": -45.07232190011453,
+    "trust_ratio": 0.14340919998699755,
+    "dealer_ratio": -45.54325905055461,
+    "three_inst_ratio": -38.78984985056761,
     "foreign_net": 2569029,
     "trust_net": 0,
     "dealer_net": 5396093,
-    "three_inst_ratio_change_20": 2.581883720118455
+    "three_inst_ratio_change_20": 2.884871658352658
   },
   {
     "date": "2026-04-20",
@@ -1013,13 +1055,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.91,
-    "trust_ratio": 0.04294829449048493,
-    "dealer_ratio": -52.006906393903265,
-    "three_inst_ratio": -47.05395809941278,
+    "trust_ratio": 0.14444493662719146,
+    "dealer_ratio": -45.78055742264011,
+    "three_inst_ratio": -40.726112486012916,
     "foreign_net": -4855086,
     "trust_net": 0,
     "dealer_net": 1903001,
-    "three_inst_ratio_change_20": 1.3169705708857649
+    "three_inst_ratio_change_20": 1.6843152853851748
   },
   {
     "date": "2026-04-21",
@@ -1027,13 +1069,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.67,
-    "trust_ratio": 0.04294829449048493,
-    "dealer_ratio": -52.199157886019464,
-    "three_inst_ratio": -47.486209591528976,
+    "trust_ratio": 0.14444493662719146,
+    "dealer_ratio": -45.9728089147563,
+    "three_inst_ratio": -41.15836397812911,
     "foreign_net": -4980000,
     "trust_net": 0,
     "dealer_net": -3992902,
-    "three_inst_ratio_change_20": 1.563241769875475
+    "three_inst_ratio_change_20": 1.9641869730681378
   },
   {
     "date": "2026-04-22",
@@ -1041,13 +1083,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.47,
-    "trust_ratio": 0.04294829449048493,
-    "dealer_ratio": -52.30865889617105,
-    "three_inst_ratio": -47.79571060168057,
+    "trust_ratio": 0.14444493662719146,
+    "dealer_ratio": -46.0823099249079,
+    "three_inst_ratio": -41.4678649882807,
     "foreign_net": -4229301,
     "trust_net": 0,
     "dealer_net": -2274244,
-    "three_inst_ratio_change_20": 2.7908644876987765
+    "three_inst_ratio_change_20": 3.2395342340564355
   },
   {
     "date": "2026-04-23",
@@ -1055,13 +1097,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.2,
-    "trust_ratio": 0.04294829449048493,
-    "dealer_ratio": -52.090939113570315,
-    "three_inst_ratio": -47.847990819079826,
+    "trust_ratio": 0.14444493662719146,
+    "dealer_ratio": -45.86459014230715,
+    "three_inst_ratio": -41.52014520567996,
     "foreign_net": -8571970,
     "trust_net": 0,
     "dealer_net": 4521857,
-    "three_inst_ratio_change_20": 3.802811620523684
+    "three_inst_ratio_change_20": 4.308777793005262
   },
   {
     "date": "2026-04-24",
@@ -1069,13 +1111,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.34,
-    "trust_ratio": -0.029330662699308604,
-    "dealer_ratio": -52.52949627481287,
-    "three_inst_ratio": -48.218826937512176,
+    "trust_ratio": 0.07236183231737321,
+    "dealer_ratio": -46.29113263634416,
+    "three_inst_ratio": -41.878770804026786,
     "foreign_net": 701369,
     "trust_net": -1500000,
     "dealer_net": -7007284,
-    "three_inst_ratio_change_20": 1.8101441658385653
+    "three_inst_ratio_change_20": 2.3347612299072225
   },
   {
     "date": "2026-04-27",
@@ -1083,13 +1125,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.1,
-    "trust_ratio": -0.09625939990392325,
-    "dealer_ratio": -52.15813090547765,
-    "three_inst_ratio": -50.15439030538157,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -46.25306249189467,
+    "three_inst_ratio": -44.153062491894666,
     "foreign_net": -46445800,
     "trust_net": -1500000,
     "dealer_net": -53326921,
-    "three_inst_ratio_change_20": -1.3219715226748292
+    "three_inst_ratio_change_20": -1.1451032946544402
   },
   {
     "date": "2026-04-28",
@@ -1097,13 +1139,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.13,
-    "trust_ratio": -0.0939638479889597,
-    "dealer_ratio": -53.75071943857047,
-    "three_inst_ratio": -50.71468328655943,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -47.98647250443074,
+    "three_inst_ratio": -44.85647250443074,
     "foreign_net": -605580,
     "trust_net": 0,
     "dealer_net": -63632986,
-    "three_inst_ratio_change_20": -0.962927935236543
+    "three_inst_ratio_change_20": -0.9499005177521198
   },
   {
     "date": "2026-04-29",
@@ -1111,13 +1153,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.29,
-    "trust_ratio": -0.09323654660323515,
-    "dealer_ratio": -54.421453561299934,
-    "three_inst_ratio": -51.22469010790317,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -48.70182319909276,
+    "three_inst_ratio": -45.41182319909276,
     "foreign_net": -1439820,
     "trust_net": 0,
     "dealer_net": -24571111,
-    "three_inst_ratio_change_20": -1.3572230819885363
+    "three_inst_ratio_change_20": -1.3934416752618688
   },
   {
     "date": "2026-04-30",
@@ -1125,27 +1167,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.25,
-    "trust_ratio": -0.09298977112517623,
-    "dealer_ratio": -54.70983697675609,
-    "three_inst_ratio": -51.55282674788126,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -49.00534514732791,
+    "three_inst_ratio": -45.75534514732791,
     "foreign_net": 1191580,
     "trust_net": 0,
     "dealer_net": -9802697,
-    "three_inst_ratio_change_20": 0.25069472646460156
-  },
-  {
-    "date": "2026-05-01",
-    "code": "00991A",
-    "name": "主動復華未來50",
-    "market": "TWSE",
-    "foreign_ratio": 3.602997640847742,
-    "trust_ratio": -0.09298977112517623,
-    "dealer_ratio": -55.41001682461988,
-    "three_inst_ratio": -51.90000895489732,
-    "foreign_net": 8002160,
-    "trust_net": 0,
-    "dealer_net": -15872489,
-    "three_inst_ratio_change_20": -2.203809649444459
+    "three_inst_ratio_change_20": 0.20429251810735138
   },
   {
     "date": "2026-05-04",
@@ -1153,13 +1181,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.21,
-    "trust_ratio": -0.09195538680588514,
-    "dealer_ratio": -55.06942570632904,
-    "three_inst_ratio": -51.95138109313493,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -48.735997262277,
+    "three_inst_ratio": -45.525997262277,
     "foreign_net": -163732,
     "trust_net": 0,
     "dealer_net": -6321789,
-    "three_inst_ratio_change_20": -2.707858071697629
+    "three_inst_ratio_change_20": -1.6840944204780186
   },
   {
     "date": "2026-05-05",
@@ -1167,13 +1195,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.94,
-    "trust_ratio": -0.09141703340451257,
-    "dealer_ratio": -55.785984224924064,
-    "three_inst_ratio": -52.93740125832858,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -49.48963487828698,
+    "three_inst_ratio": -46.54963487828698,
     "foreign_net": -11645910,
     "trust_net": 0,
     "dealer_net": -23957610,
-    "three_inst_ratio_change_20": -4.33590897380391
+    "three_inst_ratio_change_20": -3.183973010846522
   },
   {
     "date": "2026-05-06",
@@ -1181,13 +1209,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.24,
-    "trust_ratio": -0.08947687438771161,
-    "dealer_ratio": -55.63933510362848,
-    "three_inst_ratio": -52.488811978016194,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -49.476614234123794,
+    "three_inst_ratio": -46.23661423412379,
     "foreign_net": -17040197,
     "trust_net": 0,
     "dealer_net": -24438062,
-    "three_inst_ratio_change_20": -7.027733295376692
+    "three_inst_ratio_change_20": -3.5393895859340105
   },
   {
     "date": "2026-05-07",
@@ -1195,13 +1223,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.14,
-    "trust_ratio": -0.08909868313160738,
-    "dealer_ratio": -56.034775368187205,
-    "three_inst_ratio": -52.983874051318814,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -49.898102426290706,
+    "three_inst_ratio": -46.758102426290705,
     "foreign_net": -8764940,
     "trust_net": 0,
     "dealer_net": -14919718,
-    "three_inst_ratio_change_20": -7.881051318301175
+    "three_inst_ratio_change_20": -7.2480781645574055
   },
   {
     "date": "2026-05-08",
@@ -1209,13 +1237,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.77,
-    "trust_ratio": -0.08801978858548692,
-    "dealer_ratio": -56.41385372180068,
-    "three_inst_ratio": -53.731873510386166,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -50.35148965558709,
+    "three_inst_ratio": -47.581489655587085,
     "foreign_net": -8062837,
     "trust_net": 0,
     "dealer_net": -25328693,
-    "three_inst_ratio_change_20": -8.159374601588588
+    "three_inst_ratio_change_20": -8.488227326352678
   },
   {
     "date": "2026-05-11",
@@ -1223,13 +1251,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.17,
-    "trust_ratio": -0.08756276439136403,
-    "dealer_ratio": -57.161607133956075,
-    "three_inst_ratio": -54.07916989834744,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -51.13072061496642,
+    "three_inst_ratio": -47.96072061496642,
     "foreign_net": 3973030,
     "trust_net": 0,
     "dealer_net": -25053267,
-    "three_inst_ratio_change_20": -7.923082227813772
+    "three_inst_ratio_change_20": -8.43928620405918
   },
   {
     "date": "2026-05-12",
@@ -1237,13 +1265,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.47,
-    "trust_ratio": -0.08734507436761835,
-    "dealer_ratio": -56.97827407293231,
-    "three_inst_ratio": -54.59561914729993,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -50.96238095711638,
+    "three_inst_ratio": -48.49238095711638,
     "foreign_net": -21539180,
     "trust_net": 0,
     "dealer_net": 994893,
-    "three_inst_ratio_change_20": -9.16877103288919
+    "three_inst_ratio_change_20": -8.412536561864783
   },
   {
     "date": "2026-05-13",
@@ -1251,13 +1279,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.25,
-    "trust_ratio": -0.0866449971967795,
-    "dealer_ratio": -56.36101665655534,
-    "three_inst_ratio": -54.19766165375212,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -50.39334136484778,
+    "three_inst_ratio": -48.14334136484778,
     "foreign_net": -30465415,
     "trust_net": 0,
     "dealer_net": 3906591,
-    "three_inst_ratio_change_20": -8.823993590652947
+    "three_inst_ratio_change_20": -8.798360292006443
   },
   {
     "date": "2026-05-14",
@@ -1265,13 +1293,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.37,
-    "trust_ratio": -0.08574626914240714,
-    "dealer_ratio": -56.42204903482567,
-    "three_inst_ratio": -54.137795303968076,
-    "foreign_net": 8002160,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -50.94240942135099,
+    "three_inst_ratio": -48.57240942135099,
+    "foreign_net": 2940659,
     "trust_net": 0,
-    "dealer_net": -15872489,
-    "three_inst_ratio_change_20": -9.107218420966333
+    "dealer_net": -26348679,
+    "three_inst_ratio_change_20": -9.3821914687243
   },
   {
     "date": "2026-05-15",
@@ -1279,13 +1307,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.18,
-    "trust_ratio": -0.0807534124829146,
-    "dealer_ratio": -55.78500526352887,
-    "three_inst_ratio": -52.68575867601179,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -50.62443556889017,
+    "three_inst_ratio": -47.44443556889017,
     "foreign_net": -29474681,
     "trust_net": 0,
     "dealer_net": -69132022,
-    "three_inst_ratio_change_20": -7.613436775897256
+    "three_inst_ratio_change_20": -8.638308912655681
   },
   {
     "date": "2026-05-18",
@@ -1293,13 +1321,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.48,
-    "trust_ratio": -0.08046059491983713,
-    "dealer_ratio": -56.188564518862435,
-    "three_inst_ratio": -52.78902511378227,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -51.04670741352013,
+    "three_inst_ratio": -47.566707413520135,
     "foreign_net": 8002160,
     "trust_net": 0,
     "dealer_net": -15872489,
-    "three_inst_ratio_change_20": -5.735067014369491
+    "three_inst_ratio_change_20": -8.776857562952522
   },
   {
     "date": "2026-05-19",
@@ -1307,13 +1335,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.19,
-    "trust_ratio": -0.07983590464532861,
-    "dealer_ratio": -56.61224602486881,
-    "three_inst_ratio": -53.50208192951414,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -51.51030992843552,
+    "three_inst_ratio": -48.32030992843552,
     "foreign_net": -11293085,
     "trust_net": 0,
     "dealer_net": -22705610,
-    "three_inst_ratio_change_20": -6.015872337985165
+    "three_inst_ratio_change_20": -7.594197442422605
   },
   {
     "date": "2026-05-20",
@@ -1321,13 +1349,27 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.45,
-    "trust_ratio": -0.07968500984344239,
-    "dealer_ratio": -57.10524511078787,
-    "three_inst_ratio": -53.73493012063131,
-    "foreign_net": 8002160,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -52.06114524142895,
+    "three_inst_ratio": -48.61114524142895,
+    "foreign_net": 8973000,
     "trust_net": 0,
-    "dealer_net": -15872489,
-    "three_inst_ratio_change_20": -5.939219518950743
+    "dealer_net": -17147401,
+    "three_inst_ratio_change_20": -7.4527812632998405
+  },
+  {
+    "date": "2026-05-21",
+    "code": "00991A",
+    "name": "主動復華未來50",
+    "market": "TWSE",
+    "foreign_ratio": 3.66,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -51.97042282312545,
+    "three_inst_ratio": -48.31042282312545,
+    "foreign_net": 7711150,
+    "trust_net": 0,
+    "dealer_net": -718240,
+    "three_inst_ratio_change_20": -6.842557834844747
   },
   {
     "date": "2026-05-22",
@@ -1335,13 +1377,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.71,
-    "trust_ratio": -0.07934010710161706,
-    "dealer_ratio": -56.384029830073665,
-    "three_inst_ratio": -52.75336993717528,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -51.388795317578726,
+    "three_inst_ratio": -47.678795317578725,
     "foreign_net": 11316100,
     "trust_net": 0,
     "dealer_net": 12594981,
-    "three_inst_ratio_change_20": -4.905379118095453
+    "three_inst_ratio_change_20": -6.1586501118987655
   },
   {
     "date": "2026-05-25",
@@ -1349,13 +1391,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.65,
-    "trust_ratio": -0.026679977967502065,
-    "dealer_ratio": -56.99771266898567,
-    "three_inst_ratio": -53.374392646953176,
+    "trust_ratio": 0.052199956892938826,
+    "dealer_ratio": -52.03145049273766,
+    "three_inst_ratio": -48.32925053584472,
     "foreign_net": -1868501,
     "trust_net": 1395000,
     "dealer_net": -25139683,
-    "three_inst_ratio_change_20": -5.1555657094409995
+    "three_inst_ratio_change_20": -6.450479731817936
   },
   {
     "date": "2026-05-26",
@@ -1363,13 +1405,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.71,
-    "trust_ratio": -0.008926517209129996,
-    "dealer_ratio": -56.809676568751364,
-    "three_inst_ratio": -53.108603085960496,
+    "trust_ratio": 0.06980611156428436,
+    "dealer_ratio": -51.852688749152165,
+    "three_inst_ratio": -48.07288263758788,
     "foreign_net": 1956052,
     "trust_net": 474000,
     "dealer_net": 2184623,
-    "three_inst_ratio_change_20": -2.9542127805789278
+    "three_inst_ratio_change_20": -3.9198201456932154
   },
   {
     "date": "2026-05-27",
@@ -1377,13 +1419,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.18,
-    "trust_ratio": -0.008845574769904023,
-    "dealer_ratio": -58.004842452541084,
-    "three_inst_ratio": -55.833688027310984,
+    "trust_ratio": 0.06917313491611138,
+    "dealer_ratio": -53.09280281104224,
+    "three_inst_ratio": -50.84362967612613,
     "foreign_net": -44622700,
     "trust_net": 0,
     "dealer_net": -46210749,
-    "three_inst_ratio_change_20": -5.119004740751556
+    "three_inst_ratio_change_20": -5.987157171695387
   },
   {
     "date": "2026-05-28",
@@ -1391,13 +1433,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.93,
-    "trust_ratio": 0.0077153597801436664,
-    "dealer_ratio": -56.981737184822315,
-    "three_inst_ratio": -53.04402182504217,
+    "trust_ratio": 0.0813080222984371,
+    "dealer_ratio": -52.34836043368002,
+    "three_inst_ratio": -48.337052411381585,
     "foreign_net": -11681835,
     "trust_net": 460000,
     "dealer_net": -64951878,
-    "three_inst_ratio_change_20": -1.8193317171390007
+    "three_inst_ratio_change_20": -2.9252292122888264
   },
   {
     "date": "2026-05-29",
@@ -1405,13 +1447,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.97,
-    "trust_ratio": 0.02384487822854232,
-    "dealer_ratio": -56.190463742236865,
-    "three_inst_ratio": -51.19661886400832,
+    "trust_ratio": 0.0952440306515071,
+    "dealer_ratio": -51.69518987161701,
+    "three_inst_ratio": -46.629945840965505,
     "foreign_net": -17083398,
     "trust_net": 483000,
     "dealer_net": -26782245,
-    "three_inst_ratio_change_20": 0.35620788387294056
+    "three_inst_ratio_change_20": -0.8746006936375963
   },
   {
     "date": "2026-06-01",
@@ -1419,13 +1461,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.9,
-    "trust_ratio": 0.05974937559211093,
-    "dealer_ratio": -56.97271340889027,
-    "three_inst_ratio": -52.01296403329816,
+    "trust_ratio": 0.13066811644130566,
+    "dealer_ratio": -52.50768613814486,
+    "three_inst_ratio": -47.47701802170356,
     "foreign_net": -946235,
     "trust_net": 1072000,
     "dealer_net": -34489807,
-    "three_inst_ratio_change_20": -0.1129550784008444
+    "three_inst_ratio_change_20": -1.9510207594265552
   },
   {
     "date": "2026-06-02",
@@ -1433,13 +1475,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.05,
-    "trust_ratio": 0.05939966206408475,
-    "dealer_ratio": -57.00713789283712,
-    "three_inst_ratio": -52.89773823077304,
+    "trust_ratio": 0.12990331500951868,
+    "dealer_ratio": -52.56824445904166,
+    "three_inst_ratio": -48.38834114403214,
     "foreign_net": -28157502,
     "trust_net": 0,
     "dealer_net": -10999488,
-    "three_inst_ratio_change_20": -0.9463571376381097
+    "three_inst_ratio_change_20": -1.8387062657451594
   },
   {
     "date": "2026-06-03",
@@ -1447,13 +1489,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.49,
-    "trust_ratio": 0.05939966206408475,
-    "dealer_ratio": -56.79868013014412,
-    "three_inst_ratio": -52.24928046808004,
+    "trust_ratio": 0.12990331500951868,
+    "dealer_ratio": -52.359786696348664,
+    "three_inst_ratio": -47.73988338133915,
     "foreign_net": 15886214,
     "trust_net": 0,
     "dealer_net": 6232712,
-    "three_inst_ratio_change_20": 0.68812079024854
+    "three_inst_ratio_change_20": -1.5032691472153559
   },
   {
     "date": "2026-06-04",
@@ -1461,13 +1503,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.07,
-    "trust_ratio": 0.058995168774016615,
-    "dealer_ratio": -56.88504701675782,
-    "three_inst_ratio": -52.7560518479838,
+    "trust_ratio": 0.12901871369272552,
+    "dealer_ratio": -52.47638107158612,
+    "three_inst_ratio": -48.277362357893395,
     "foreign_net": -6968180,
     "trust_net": 0,
     "dealer_net": -14243732,
-    "three_inst_ratio_change_20": -0.26723986996760374
+    "three_inst_ratio_change_20": -1.51925993160269
   },
   {
     "date": "2026-06-05",
@@ -1475,13 +1517,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.47,
-    "trust_ratio": 0.05878038641484655,
-    "dealer_ratio": -57.44721752979398,
-    "three_inst_ratio": -53.91843714337914,
+    "trust_ratio": 0.12854899821805404,
+    "dealer_ratio": -53.05460211371093,
+    "three_inst_ratio": -49.45605311549287,
     "foreign_net": -19605760,
     "trust_net": 0,
     "dealer_net": -23242865,
-    "three_inst_ratio_change_20": -0.9345630920603227
+    "three_inst_ratio_change_20": -1.8745634599057865
   },
   {
     "date": "2026-06-08",
@@ -1489,13 +1531,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.29,
-    "trust_ratio": 0.058374660138521495,
-    "dealer_ratio": -57.41501855762,
-    "three_inst_ratio": -54.066643897481484,
+    "trust_ratio": 0.1276617004380729,
+    "dealer_ratio": -53.052722770324635,
+    "three_inst_ratio": -49.63506106988656,
     "foreign_net": -2103710,
     "trust_net": 0,
     "dealer_net": -11084289,
-    "three_inst_ratio_change_20": -0.33477038709531826
+    "three_inst_ratio_change_20": -1.6743404549201415
   },
   {
     "date": "2026-06-09",
@@ -1503,13 +1545,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.86,
-    "trust_ratio": 0.058374660138521495,
-    "dealer_ratio": -57.61785916192921,
-    "three_inst_ratio": -53.69948450179069,
+    "trust_ratio": 0.1276617004380729,
+    "dealer_ratio": -53.25556337463384,
+    "three_inst_ratio": -49.26790167419576,
     "foreign_net": 17291685,
     "trust_net": 0,
     "dealer_net": -6171255,
-    "three_inst_ratio_change_20": 0.37968539655674505
+    "three_inst_ratio_change_20": -0.775520717079381
   },
   {
     "date": "2026-06-10",
@@ -1517,13 +1559,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.66,
-    "trust_ratio": 0.058307583006228667,
-    "dealer_ratio": -58.1965115255969,
-    "three_inst_ratio": -54.47820394259067,
+    "trust_ratio": 0.12751500697983792,
+    "dealer_ratio": -53.839228363487365,
+    "three_inst_ratio": -50.05171335650753,
     "foreign_net": -4922177,
     "trust_net": 0,
     "dealer_net": -19641890,
-    "three_inst_ratio_change_20": 0.11741520470926048
+    "three_inst_ratio_change_20": -1.9083719916597488
   },
   {
     "date": "2026-06-11",
@@ -1531,13 +1573,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.18,
-    "trust_ratio": 0.05721804327178957,
-    "dealer_ratio": -57.41374695706971,
-    "three_inst_ratio": -53.176528913797924,
+    "trust_ratio": 0.1251322522903326,
+    "dealer_ratio": -53.137884304858765,
+    "three_inst_ratio": -48.83275205256843,
     "foreign_net": -2078560,
     "trust_net": 0,
     "dealer_net": -9457622,
-    "three_inst_ratio_change_20": 1.0211327399541972
+    "three_inst_ratio_change_20": -0.2603426312174406
   },
   {
     "date": "2026-06-12",
@@ -1545,13 +1587,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.32,
-    "trust_ratio": 0.05704345323593121,
-    "dealer_ratio": -57.611918548629546,
-    "three_inst_ratio": -53.23487509539361,
+    "trust_ratio": 0.1247504348920928,
+    "dealer_ratio": -53.34910288249306,
+    "three_inst_ratio": -48.904352447600964,
     "foreign_net": 10009651,
     "trust_net": 0,
     "dealer_net": -11624212,
-    "three_inst_ratio_change_20": 0.9029202085744643
+    "three_inst_ratio_change_20": -1.4599168787107928
   },
   {
     "date": "2026-06-15",
@@ -1559,13 +1601,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.94,
-    "trust_ratio": 0.05704345323593121,
-    "dealer_ratio": -57.671576204400566,
-    "three_inst_ratio": -52.674532751164634,
+    "trust_ratio": 0.1247504348920928,
+    "dealer_ratio": -53.408760538264076,
+    "three_inst_ratio": -48.344010103371986,
     "foreign_net": 19339021,
     "trust_net": 0,
     "dealer_net": -1857391,
-    "three_inst_ratio_change_20": 0.011225924847153124
+    "three_inst_ratio_change_20": -0.7773026898518509
   },
   {
     "date": "2026-06-16",
@@ -1573,13 +1615,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.05,
-    "trust_ratio": 0.05704345323593121,
-    "dealer_ratio": -57.47384079095116,
-    "three_inst_ratio": -52.36679733771523,
+    "trust_ratio": 0.1247504348920928,
+    "dealer_ratio": -53.21102512481467,
+    "three_inst_ratio": -48.03627468992258,
     "foreign_net": 11940700,
     "trust_net": 0,
     "dealer_net": 6156326,
-    "three_inst_ratio_change_20": 0.42222777606704653
+    "three_inst_ratio_change_20": 0.2840352385129421
   },
   {
     "date": "2026-06-17",
@@ -1587,13 +1629,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.82,
-    "trust_ratio": 0.05704345323593121,
-    "dealer_ratio": -57.54613125904151,
-    "three_inst_ratio": -52.669087805805574,
+    "trust_ratio": 0.1247504348920928,
+    "dealer_ratio": -53.283315592905026,
+    "three_inst_ratio": -48.33856515801293,
     "foreign_net": 1123200,
     "trust_net": 0,
     "dealer_net": -2250703,
-    "three_inst_ratio_change_20": 0.8329941237085663
+    "three_inst_ratio_change_20": 0.2725800834160168
   },
   {
     "date": "2026-06-18",
@@ -1601,27 +1643,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.77,
-    "trust_ratio": 0.1218832974645451,
-    "dealer_ratio": -57.7302233361438,
-    "three_inst_ratio": -52.838340038679256,
+    "trust_ratio": 0.1895142506246559,
+    "dealer_ratio": -53.472194406265686,
+    "three_inst_ratio": -48.51268015564103,
     "foreign_net": -426368,
     "trust_net": 2023000,
     "dealer_net": -7752110,
-    "three_inst_ratio_change_20": 0.8965900819520556
-  },
-  {
-    "date": "2026-06-19",
-    "code": "00991A",
-    "name": "主動復華未來50",
-    "market": "TWSE",
-    "foreign_ratio": 4.756320837648496,
-    "trust_ratio": 0.1867871960617482,
-    "dealer_ratio": -57.97893424141042,
-    "three_inst_ratio": -53.035826207700175,
-    "foreign_net": -426368,
-    "trust_net": 2023000,
-    "dealer_net": -7752110,
-    "three_inst_ratio_change_20": -0.2824562705248965
+    "three_inst_ratio_change_20": -0.20225733251557898
   },
   {
     "date": "2026-06-22",
@@ -1629,13 +1657,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.76,
-    "trust_ratio": 0.18297151778991022,
-    "dealer_ratio": -58.51332187901881,
-    "three_inst_ratio": -54.570350361228904,
+    "trust_ratio": 0.1856428642365166,
+    "dealer_ratio": -54.09864547021355,
+    "three_inst_ratio": -50.15300260597703,
     "foreign_net": -38895470,
     "trust_net": 0,
     "dealer_net": -54690073,
-    "three_inst_ratio_change_20": -1.1959577142757283
+    "three_inst_ratio_change_20": -2.474207288398304
   },
   {
     "date": "2026-06-23",
@@ -1643,13 +1671,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.47,
-    "trust_ratio": 0.17766705036076602,
-    "dealer_ratio": -59.76532953545346,
-    "three_inst_ratio": -56.117662485092694,
+    "trust_ratio": 0.18026095267623582,
+    "dealer_ratio": -55.478637566541224,
+    "three_inst_ratio": -51.82837661386499,
     "foreign_net": -25935668,
     "trust_net": 0,
     "dealer_net": -96614895,
-    "three_inst_ratio_change_20": -3.009059399132198
+    "three_inst_ratio_change_20": -3.499126078020268
   },
   {
     "date": "2026-06-24",
@@ -1657,13 +1685,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.3,
-    "trust_ratio": 0.17552449323407646,
-    "dealer_ratio": -59.76498165766031,
-    "three_inst_ratio": -57.28945716442623,
+    "trust_ratio": 0.1780871146571092,
+    "dealer_ratio": -55.52998460015267,
+    "three_inst_ratio": -53.051897485495566,
     "foreign_net": -37168620,
     "trust_net": 0,
     "dealer_net": -23894593,
-    "three_inst_ratio_change_20": -1.4557691371152472
+    "three_inst_ratio_change_20": -4.979014847907685
   },
   {
     "date": "2026-06-25",
@@ -1671,13 +1699,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.36,
-    "trust_ratio": 0.1747080796635234,
-    "dealer_ratio": -60.028197499951986,
-    "three_inst_ratio": -57.49348942028846,
+    "trust_ratio": 0.17725878161670092,
+    "dealer_ratio": -55.81289859969464,
+    "three_inst_ratio": -53.27563981807794,
     "foreign_net": 3682150,
     "trust_net": 0,
     "dealer_net": -18035019,
-    "three_inst_ratio_change_20": -4.44946759524629
+    "three_inst_ratio_change_20": -2.432010141951814
   },
   {
     "date": "2026-06-26",
@@ -1685,13 +1713,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.53,
-    "trust_ratio": 0.17314930692692398,
-    "dealer_ratio": -61.0056564387036,
-    "three_inst_ratio": -60.30250713177668,
+    "trust_ratio": 0.17567725111943316,
+    "dealer_ratio": -56.82796709270953,
+    "three_inst_ratio": -56.122289841590096,
     "foreign_net": -55425836,
     "trust_net": 0,
     "dealer_net": -50874695,
-    "three_inst_ratio_change_20": -9.105888267768357
+    "three_inst_ratio_change_20": -7.785237430208511
   },
   {
     "date": "2026-06-29",
@@ -1699,13 +1727,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.6,
-    "trust_ratio": 0.1709880654911898,
-    "dealer_ratio": -60.90639860131645,
-    "three_inst_ratio": -60.13541053582526,
+    "trust_ratio": 0.17348445600420098,
+    "dealer_ratio": -56.78085497557062,
+    "three_inst_ratio": -56.00737051956642,
     "foreign_net": 568644,
     "trust_net": 0,
     "dealer_net": -22547758,
-    "three_inst_ratio_change_20": -8.122446502527097
+    "three_inst_ratio_change_20": -9.377424678600917
   },
   {
     "date": "2026-06-30",
@@ -1713,13 +1741,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.26,
-    "trust_ratio": 0.35477127899430105,
-    "dealer_ratio": -61.89387351744114,
-    "three_inst_ratio": -59.27910223844684,
+    "trust_ratio": 0.3572473081193947,
+    "dealer_ratio": -57.801979192033826,
+    "three_inst_ratio": -55.18473188391443,
     "foreign_net": 57164018,
     "trust_net": 6357000,
     "dealer_net": -50952976,
-    "three_inst_ratio_change_20": -6.3813640076738025
+    "three_inst_ratio_change_20": -7.707713862210873
   },
   {
     "date": "2026-07-01",
@@ -1727,13 +1755,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.4,
-    "trust_ratio": 0.7459726911871645,
-    "dealer_ratio": -61.49398731941955,
-    "three_inst_ratio": -58.34801462823239,
+    "trust_ratio": 0.7484333097113955,
+    "dealer_ratio": -57.42756060648168,
+    "three_inst_ratio": -54.279127296770284,
     "foreign_net": 3938020,
     "trust_net": 13590000,
     "dealer_net": 506550,
-    "three_inst_ratio_change_20": -6.098734160152354
+    "three_inst_ratio_change_20": -5.890786152738144
   },
   {
     "date": "2026-07-02",
@@ -1741,13 +1769,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.66,
-    "trust_ratio": 0.7337590079033781,
-    "dealer_ratio": -61.49868385234727,
-    "three_inst_ratio": -59.10492484444389,
+    "trust_ratio": 0.736179339141369,
+    "dealer_ratio": -57.4988360484704,
+    "three_inst_ratio": -55.10265670932903,
     "foreign_net": -17241064,
     "trust_net": 0,
     "dealer_net": -35523981,
-    "three_inst_ratio_change_20": -6.348872996460095
+    "three_inst_ratio_change_20": -7.362773327989885
   },
   {
     "date": "2026-07-03",
@@ -1755,13 +1783,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.02,
-    "trust_ratio": 0.7303530559664749,
-    "dealer_ratio": -61.33555986708693,
-    "three_inst_ratio": -58.58520681112045,
+    "trust_ratio": 0.7327417592546797,
+    "dealer_ratio": -57.387980522794415,
+    "three_inst_ratio": -54.63523876353973,
     "foreign_net": -14472568,
     "trust_net": 220000,
     "dealer_net": -22792258,
-    "three_inst_ratio_change_20": -4.666769667741313
+    "three_inst_ratio_change_20": -6.357876405646337
   },
   {
     "date": "2026-07-06",
@@ -1769,13 +1797,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.82,
-    "trust_ratio": 0.7143521789513205,
-    "dealer_ratio": -62.685783799253215,
-    "three_inst_ratio": -60.15143162030189,
+    "trust_ratio": 0.7166513926743264,
+    "dealer_ratio": -58.886095220989596,
+    "three_inst_ratio": -56.349443828315266,
     "foreign_net": 1511269,
     "trust_net": 420000,
     "dealer_net": -134866395,
-    "three_inst_ratio_change_20": -6.084787722820408
+    "three_inst_ratio_change_20": -6.893390712822395
   },
   {
     "date": "2026-07-07",
@@ -1783,13 +1811,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.63,
-    "trust_ratio": 0.7055277631377617,
-    "dealer_ratio": -63.565537390129045,
-    "three_inst_ratio": -62.23000962699128,
+    "trust_ratio": 0.7077857495027118,
+    "dealer_ratio": -59.833981286871584,
+    "three_inst_ratio": -58.49619553736887,
     "foreign_net": -57431049,
     "trust_net": 150000,
     "dealer_net": -75430489,
-    "three_inst_ratio_change_20": -8.53052512520059
+    "three_inst_ratio_change_20": -8.861134467482309
   },
   {
     "date": "2026-07-08",
@@ -1797,13 +1825,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.03,
-    "trust_ratio": 0.686737604643514,
-    "dealer_ratio": -63.16180374699799,
-    "three_inst_ratio": -60.44506614235448,
+    "trust_ratio": 0.6889354545774232,
+    "dealer_ratio": -59.529629318387265,
+    "three_inst_ratio": -56.810693863809846,
     "foreign_net": -5957101,
     "trust_net": 0,
     "dealer_net": -49858444,
-    "three_inst_ratio_change_20": -5.96686219976381
+    "three_inst_ratio_change_20": -7.542792189614083
   },
   {
     "date": "2026-07-09",
@@ -1811,13 +1839,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.17,
-    "trust_ratio": 0.6840843433573321,
-    "dealer_ratio": -63.23174891613882,
-    "three_inst_ratio": -60.377664572781484,
+    "trust_ratio": 0.6862737017362385,
+    "dealer_ratio": -59.61360766079679,
+    "three_inst_ratio": -56.75733395906055,
     "foreign_net": 4170750,
     "trust_net": 0,
     "dealer_net": -12189833,
-    "three_inst_ratio_change_20": -7.20113565898356
+    "three_inst_ratio_change_20": -6.705620602553026
   },
   {
     "date": "2026-07-13",
@@ -1825,13 +1853,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.1,
-    "trust_ratio": 0.6770218888194395,
-    "dealer_ratio": -63.632880566395,
-    "three_inst_ratio": -61.85585867757556,
+    "trust_ratio": 0.6791886443655689,
+    "dealer_ratio": -60.05209283094515,
+    "three_inst_ratio": -58.27290418657958,
     "foreign_net": -42495023,
     "trust_net": 0,
     "dealer_net": -41344916,
-    "three_inst_ratio_change_20": -8.62098358218195
+    "three_inst_ratio_change_20": -9.44015213401115
   },
   {
     "date": "2026-07-14",
@@ -1839,13 +1867,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.5,
-    "trust_ratio": 0.40377403521676447,
-    "dealer_ratio": -63.22239402887845,
-    "three_inst_ratio": -61.318619993661684,
+    "trust_ratio": 0.40585257161413757,
+    "dealer_ratio": -59.787397564835665,
+    "three_inst_ratio": -57.881544993221524,
     "foreign_net": -23681602,
     "trust_net": -10047000,
     "dealer_net": -89162244,
-    "three_inst_ratio_change_20": -8.64408724249705
+    "three_inst_ratio_change_20": -8.97719254562056
   },
   {
     "date": "2026-07-15",
@@ -1853,13 +1881,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.49,
-    "trust_ratio": 0.40112563939115975,
-    "dealer_ratio": -63.500687199738806,
-    "three_inst_ratio": -61.60956156034764,
+    "trust_ratio": 0.4031905424524635,
+    "dealer_ratio": -60.08822123419984,
+    "three_inst_ratio": -58.19503069174738,
     "foreign_net": 7320162,
     "trust_net": 0,
     "dealer_net": -28525751,
-    "three_inst_ratio_change_20": -9.242764222632417
+    "three_inst_ratio_change_20": -9.851020588375391
   },
   {
     "date": "2026-07-16",
@@ -1867,13 +1895,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.71,
-    "trust_ratio": 0.3974565859557637,
-    "dealer_ratio": -63.82963968942927,
-    "three_inst_ratio": -62.722183103473505,
+    "trust_ratio": 0.39950260156902917,
+    "dealer_ratio": -60.448387186069,
+    "three_inst_ratio": -59.33888458449997,
     "foreign_net": -40115899,
     "trust_net": 0,
     "dealer_net": -37796316,
-    "three_inst_ratio_change_20": -10.05309529766793
+    "three_inst_ratio_change_20": -11.302609894577394
   },
   {
     "date": "2026-07-17",
@@ -1881,13 +1909,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.31,
-    "trust_ratio": 0.15355617712932626,
-    "dealer_ratio": -63.84396762500708,
-    "three_inst_ratio": -63.380411447877755,
+    "trust_ratio": 0.15553020541970627,
+    "dealer_ratio": -60.58168162128569,
+    "three_inst_ratio": -60.116151415865986,
     "foreign_net": -52264365,
     "trust_net": -9900000,
     "dealer_net": -97318853,
-    "three_inst_ratio_change_20": -10.542071409198499
+    "three_inst_ratio_change_20": -11.777586257853052
   },
   {
     "date": "2026-07-20",
@@ -1895,13 +1923,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.96,
-    "trust_ratio": 0.14914007618504557,
-    "dealer_ratio": -63.374890986995126,
-    "three_inst_ratio": -61.265750910810084,
+    "trust_ratio": 0.1510573336677632,
+    "dealer_ratio": -60.20642461704474,
+    "three_inst_ratio": -58.09536728337697,
     "foreign_net": -2436325,
     "trust_net": 0,
     "dealer_net": -60604940,
-    "three_inst_ratio_change_20": -8.229924703109909
+    "three_inst_ratio_change_20": -9.582687127735944
   },
   {
     "date": "2026-07-21",
@@ -1909,13 +1937,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.09,
-    "trust_ratio": 0.14749328338965084,
-    "dealer_ratio": -63.15783902709754,
-    "three_inst_ratio": -60.920345743707884,
+    "trust_ratio": 0.1493893706685559,
+    "dealer_ratio": -60.02435860944082,
+    "three_inst_ratio": -57.78496923877226,
     "foreign_net": 8174310,
     "trust_net": 0,
     "dealer_net": -21640314,
-    "three_inst_ratio_change_20": -6.34999538247898
+    "three_inst_ratio_change_20": -7.631966632795233
   },
   {
     "date": "2026-07-22",
@@ -1923,13 +1951,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.42,
-    "trust_ratio": 0.14732896070247303,
-    "dealer_ratio": -63.294087812695246,
-    "three_inst_ratio": -60.72675885199277,
+    "trust_ratio": 0.14922293554513943,
+    "dealer_ratio": -60.16409841449796,
+    "three_inst_ratio": -57.594875478952815,
     "foreign_net": 19857826,
     "trust_net": 0,
     "dealer_net": -9272623,
-    "three_inst_ratio_change_20": -4.609096366900076
+    "three_inst_ratio_change_20": -5.766498865087826
   },
   {
     "date": "2026-07-23",
@@ -1937,13 +1965,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.38,
-    "trust_ratio": 0.14713225614363953,
-    "dealer_ratio": -63.33670124230182,
-    "three_inst_ratio": -60.80956898615818,
+    "trust_ratio": 0.14902370226768813,
+    "dealer_ratio": -60.21089081326843,
+    "three_inst_ratio": -57.68186711100074,
     "foreign_net": 6944320,
     "trust_net": 0,
     "dealer_net": -5712657,
-    "three_inst_ratio_change_20": -3.520111821731952
+    "three_inst_ratio_change_20": -4.629969625505176
   },
   {
     "date": "2026-07-24",
@@ -1951,13 +1979,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.72,
-    "trust_ratio": 0.1465940170485383,
-    "dealer_ratio": -63.76823244241773,
-    "three_inst_ratio": -61.901638425369185,
+    "trust_ratio": 0.14847854388597415,
+    "dealer_ratio": -60.65385685045459,
+    "three_inst_ratio": -58.78537830656862,
     "foreign_net": -19662445,
     "trust_net": 0,
     "dealer_net": -29914408,
-    "three_inst_ratio_change_20": -4.408149005080723
+    "three_inst_ratio_change_20": -5.509738488490676
   },
   {
     "date": "2026-07-27",
@@ -1965,13 +1993,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.8,
-    "trust_ratio": 0.146383063134227,
-    "dealer_ratio": -63.91304686649032,
-    "three_inst_ratio": -61.96666380335609,
+    "trust_ratio": 0.14826487807167546,
+    "dealer_ratio": -60.803152969858196,
+    "three_inst_ratio": -58.85488809178652,
     "foreign_net": -718650,
     "trust_net": 0,
     "dealer_net": -10686081,
-    "three_inst_ratio_change_20": -1.6641566715794127
+    "three_inst_ratio_change_20": -2.7325982501964248
   },
   {
     "date": "2026-07-28",
@@ -1979,13 +2007,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.64,
-    "trust_ratio": 0.14485971480250706,
-    "dealer_ratio": -63.44406261392476,
-    "three_inst_ratio": -61.65920289912225,
+    "trust_ratio": 0.14672194646587866,
+    "dealer_ratio": -60.36653210399753,
+    "three_inst_ratio": -58.57981015753165,
     "foreign_net": -46981147,
     "trust_net": 0,
     "dealer_net": -8952305,
-    "three_inst_ratio_change_20": -1.523792363296991
+    "three_inst_ratio_change_20": -2.572439637965225
   },
   {
     "date": "2026-07-29",
@@ -1993,13 +2021,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.92,
-    "trust_ratio": 0.14257940197730806,
-    "dealer_ratio": -61.96224807090845,
-    "three_inst_ratio": -58.89966866893114,
+    "trust_ratio": 0.14441231927435452,
+    "dealer_ratio": -58.93316258450827,
+    "three_inst_ratio": -55.86875026523391,
     "foreign_net": -58924350,
     "trust_net": 0,
     "dealer_net": 22403739,
-    "three_inst_ratio_change_20": 0.3794335695156974
+    "three_inst_ratio_change_20": -0.6840183813194827
   },
   {
     "date": "2026-07-30",
@@ -2007,13 +2035,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.51,
-    "trust_ratio": 0.14020605964991745,
-    "dealer_ratio": -62.0982049298588,
-    "three_inst_ratio": -58.447998870208885,
+    "trust_ratio": 0.1420084666478368,
+    "dealer_ratio": -59.119540869684705,
+    "three_inst_ratio": -55.46753240303687,
     "foreign_net": -4291580,
     "trust_net": 0,
     "dealer_net": -55051976,
-    "three_inst_ratio_change_20": -0.09998424197649314
+    "three_inst_ratio_change_20": -1.1884051062665861
   },
   {
     "date": "2026-07-31",
@@ -2021,13 +2049,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 9.87,
-    "trust_ratio": 0.16090650117360034,
-    "dealer_ratio": -61.657014124878415,
-    "three_inst_ratio": -51.62610762370481,
+    "trust_ratio": 0.16240749465469734,
+    "dealer_ratio": -59.17646708868717,
+    "three_inst_ratio": -49.14405959403247,
     "foreign_net": 340925329,
     "trust_net": 2500000,
     "dealer_net": -563085736,
-    "three_inst_ratio_change_20": 7.4788172207390815
+    "three_inst_ratio_change_20": 5.958597115296563
   },
   {
     "date": "2026-08-03",
@@ -2035,13 +2063,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 11.04,
-    "trust_ratio": 0.16084969309341923,
-    "dealer_ratio": -61.99679608664983,
-    "three_inst_ratio": -50.79594639355641,
+    "trust_ratio": 0.16235015664839514,
+    "dealer_ratio": -59.51712480820546,
+    "three_inst_ratio": -48.314774651557066,
     "foreign_net": 83515901,
     "trust_net": 0,
     "dealer_net": -20481503,
-    "three_inst_ratio_change_20": 7.789260417564037
+    "three_inst_ratio_change_20": 6.320464111982666
   },
   {
     "date": "2026-08-04",
@@ -2049,13 +2077,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 8.62,
-    "trust_ratio": 0.17397892395792125,
-    "dealer_ratio": -66.4466865339702,
-    "three_inst_ratio": -57.65270761001227,
+    "trust_ratio": 0.17560186168140932,
+    "dealer_ratio": -63.76461401958523,
+    "three_inst_ratio": -54.96901215790382,
     "foreign_net": 46618806,
     "trust_net": 0,
     "dealer_net": 31977029,
-    "three_inst_ratio_change_20": 2.498724010289621
+    "three_inst_ratio_change_20": 1.380431670411447
   },
   {
     "date": "2026-08-05",
@@ -2063,13 +2091,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 8.05,
-    "trust_ratio": 0.23412308665189094,
-    "dealer_ratio": -66.47644038586968,
-    "three_inst_ratio": -58.19231729921779,
+    "trust_ratio": 0.235746024375379,
+    "dealer_ratio": -63.79436787148472,
+    "three_inst_ratio": -55.50862184710934,
     "foreign_net": -24729230,
     "trust_net": 3150000,
     "dealer_net": -1558333,
-    "three_inst_ratio_change_20": 4.037692327773492
+    "three_inst_ratio_change_20": 2.9875736902595307
   },
   {
     "date": "2026-08-06",
@@ -2077,13 +2105,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 7.13,
-    "trust_ratio": 0.23594762740055836,
-    "dealer_ratio": -66.99850755717429,
-    "three_inst_ratio": -59.632559929773734,
+    "trust_ratio": 0.23758321281313763,
+    "dealer_ratio": -64.29553342790224,
+    "three_inst_ratio": -56.927950215089105,
     "foreign_net": -436359,
     "trust_net": 0,
     "dealer_net": -208434,
-    "three_inst_ratio_change_20": 0.8125062125807432
+    "three_inst_ratio_change_20": -0.11725635127925926
   },
   {
     "date": "2026-08-07",
@@ -2091,13 +2119,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 6.24,
-    "trust_ratio": 0.2373175797709891,
-    "dealer_ratio": -67.29873288050358,
-    "three_inst_ratio": -60.82141530073259,
+    "trust_ratio": 0.23896266167284316,
+    "dealer_ratio": -64.58006482009772,
+    "three_inst_ratio": -58.10110215842487,
     "foreign_net": -17921549,
     "trust_net": 0,
     "dealer_net": 4587162,
-    "three_inst_ratio_change_20": -0.44375072795110526
+    "three_inst_ratio_change_20": -1.3437681993643196
   },
   {
     "date": "2026-08-10",
@@ -2105,13 +2133,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 6.02,
-    "trust_ratio": 0.28924099011956556,
-    "dealer_ratio": -68.28657213645128,
-    "three_inst_ratio": -61.97733114633172,
+    "trust_ratio": 0.2909121078574776,
+    "dealer_ratio": -65.52487716301616,
+    "three_inst_ratio": -59.21396505515868,
     "foreign_net": -16124694,
     "trust_net": 2450000,
     "dealer_net": 3929866,
-    "three_inst_ratio_change_20": -0.12147246875615991
+    "three_inst_ratio_change_20": -0.9410608685791004
   },
   {
     "date": "2026-08-11",
@@ -2119,13 +2147,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.07,
-    "trust_ratio": 0.28955408827857027,
-    "dealer_ratio": -68.27169909913881,
-    "three_inst_ratio": -63.91214501086024,
+    "trust_ratio": 0.2912270149713162,
+    "dealer_ratio": -65.50701464066717,
+    "three_inst_ratio": -61.145787625695846,
     "foreign_net": -20090000,
     "trust_net": 0,
     "dealer_net": 4511448,
-    "three_inst_ratio_change_20": -2.5935250171985587
+    "three_inst_ratio_change_20": -3.2642426324743212
   },
   {
     "date": "2026-08-12",
@@ -2133,13 +2161,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.17,
-    "trust_ratio": 0.2904114478013453,
-    "dealer_ratio": -68.0055551848866,
-    "three_inst_ratio": -63.545143737085255,
+    "trust_ratio": 0.29208932797148635,
+    "dealer_ratio": -65.23268459248041,
+    "three_inst_ratio": -60.77059526450893,
     "foreign_net": 3940300,
     "trust_net": 0,
     "dealer_net": 23723382,
-    "three_inst_ratio_change_20": -1.9355821767376113
+    "three_inst_ratio_change_20": -2.57556457276155
   },
   {
     "date": "2026-08-13",
@@ -2147,13 +2175,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.67,
-    "trust_ratio": 0.29156252303843344,
-    "dealer_ratio": -67.9024409046841,
-    "three_inst_ratio": -62.94087838164567,
+    "trust_ratio": 0.2932470536568583,
+    "dealer_ratio": -65.118579758363,
+    "three_inst_ratio": -60.15533270470614,
     "foreign_net": 26466152,
     "trust_net": 0,
     "dealer_net": 18804171,
-    "three_inst_ratio_change_20": -0.21869527817216294
+    "three_inst_ratio_change_20": -0.816448120206168
   },
   {
     "date": "2026-08-14",
@@ -2161,13 +2189,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.98,
-    "trust_ratio": 0.2940684992512367,
-    "dealer_ratio": -67.64884151562809,
-    "three_inst_ratio": -62.37477301637686,
+    "trust_ratio": 0.2957675083891075,
+    "dealer_ratio": -64.84105311782169,
+    "three_inst_ratio": -59.56528560943258,
     "foreign_net": 27738964,
     "trust_net": 0,
     "dealer_net": 41885414,
-    "three_inst_ratio_change_20": 1.0056384315008984
+    "three_inst_ratio_change_20": 0.5508658064334071
   },
   {
     "date": "2026-08-17",
@@ -2175,13 +2203,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.44,
-    "trust_ratio": 0.2961104706208176,
-    "dealer_ratio": -67.68017156775922,
-    "three_inst_ratio": -61.9440610971384,
+    "trust_ratio": 0.2978212774453669,
+    "dealer_ratio": -64.85288627200299,
+    "three_inst_ratio": -59.11506499455762,
     "foreign_net": 36601950,
     "trust_net": 0,
     "dealer_net": 21782243,
-    "three_inst_ratio_change_20": -0.6783101863283179
+    "three_inst_ratio_change_20": -1.0196977111806476
   },
   {
     "date": "2026-08-18",
@@ -2189,13 +2217,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.9,
-    "trust_ratio": 0.29839267112551965,
-    "dealer_ratio": -67.63422559070065,
-    "three_inst_ratio": -61.435832919575134,
+    "trust_ratio": 0.30011666358376254,
+    "dealer_ratio": -64.78514967094054,
+    "three_inst_ratio": -58.58503300735678,
     "foreign_net": 21878830,
     "trust_net": 0,
     "dealer_net": 27983793,
-    "three_inst_ratio_change_20": -0.5154871758672499
+    "three_inst_ratio_change_20": -0.8000637685845149
   },
   {
     "date": "2026-08-19",
@@ -2203,13 +2231,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.51,
-    "trust_ratio": 0.19299192172744425,
-    "dealer_ratio": -67.99374902332023,
-    "three_inst_ratio": -62.29075710159279,
+    "trust_ratio": 0.19473966446629282,
+    "dealer_ratio": -65.10542330740368,
+    "three_inst_ratio": -59.40068364293739,
     "foreign_net": 7061261,
     "trust_net": -5326000,
     "dealer_net": 27829811,
-    "three_inst_ratio_change_20": -1.5639982496000187
+    "three_inst_ratio_change_20": -1.8058081639845724
   },
   {
     "date": "2026-08-20",
@@ -2217,13 +2245,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.83,
-    "trust_ratio": 0.1940492661026158,
-    "dealer_ratio": -67.61309222653443,
-    "three_inst_ratio": -61.58904296043182,
+    "trust_ratio": 0.19580658419538402,
+    "dealer_ratio": -64.7089422474982,
+    "three_inst_ratio": -58.683135663302814,
     "foreign_net": 23152100,
     "trust_net": 0,
     "dealer_net": 36430393,
-    "three_inst_ratio_change_20": -0.7794739742736354
+    "three_inst_ratio_change_20": -1.0012685523020721
   },
   {
     "date": "2026-08-21",
@@ -2231,13 +2259,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 6.0,
-    "trust_ratio": 0.19497639759397548,
-    "dealer_ratio": -67.56633073780264,
-    "three_inst_ratio": -61.37135434020867,
+    "trust_ratio": 0.19674211182746024,
+    "dealer_ratio": -64.6483052674787,
+    "three_inst_ratio": -58.45156315565124,
     "foreign_net": 5046390,
     "trust_net": 0,
     "dealer_net": 17802070,
-    "three_inst_ratio_change_20": 0.5302840851605168
+    "three_inst_ratio_change_20": 0.3338151509173741
   },
   {
     "date": "2026-08-24",
@@ -2245,13 +2273,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.81,
-    "trust_ratio": 0.19505743658035593,
-    "dealer_ratio": -67.46232282525297,
-    "three_inst_ratio": -61.45726538867261,
+    "trust_ratio": 0.1968238847062168,
+    "dealer_ratio": -64.5430845218412,
+    "three_inst_ratio": -58.53626063713498,
     "foreign_net": -7520457,
     "trust_net": 0,
     "dealer_net": 6356100,
-    "three_inst_ratio_change_20": 0.5093984146834813
+    "three_inst_ratio_change_20": 0.31862745465154063
   },
   {
     "date": "2026-08-25",
@@ -2259,13 +2287,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.65,
-    "trust_ratio": 0.19505743658035593,
-    "dealer_ratio": -67.61545307524072,
-    "three_inst_ratio": -61.77039563866037,
+    "trust_ratio": 0.1968238847062168,
+    "dealer_ratio": -64.69621477182893,
+    "three_inst_ratio": -58.849390887122716,
     "foreign_net": -5981765,
     "trust_net": 0,
     "dealer_net": -7368499,
-    "three_inst_ratio_change_20": -0.1111927395381187
+    "three_inst_ratio_change_20": -0.2695807295910697
   },
   {
     "date": "2026-08-26",
@@ -2273,13 +2301,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.63,
-    "trust_ratio": 0.19774920698059337,
-    "dealer_ratio": -68.10944590613212,
-    "three_inst_ratio": -62.28169669915153,
+    "trust_ratio": 0.19954003188932448,
+    "dealer_ratio": -65.14992244674718,
+    "three_inst_ratio": -59.32038241485786,
     "foreign_net": -727465,
     "trust_net": 0,
     "dealer_net": 20841167,
-    "three_inst_ratio_change_20": -3.38202803022039
+    "three_inst_ratio_change_20": -3.451632149623947
   },
   {
     "date": "2026-08-27",
@@ -2287,13 +2315,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.69,
-    "trust_ratio": 0.19860700020906003,
-    "dealer_ratio": -68.09294617170512,
-    "three_inst_ratio": -63.20433917149606,
+    "trust_ratio": 0.20040559332836216,
+    "dealer_ratio": -65.12058494057025,
+    "three_inst_ratio": -60.230179347241894,
     "foreign_net": 10512467,
     "trust_net": 0,
     "dealer_net": 14742200,
-    "three_inst_ratio_change_20": -4.7563403012871746
+    "three_inst_ratio_change_20": -4.762646944205024
   },
   {
     "date": "2026-08-28",
@@ -2301,13 +2329,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.19,
-    "trust_ratio": 0.20120405169139166,
-    "dealer_ratio": -68.75064153352386,
-    "three_inst_ratio": -64.35943748183247,
+    "trust_ratio": 0.20302616381516836,
+    "dealer_ratio": -65.73941271396956,
+    "three_inst_ratio": -61.34638655015439,
     "foreign_net": 19654641,
     "trust_net": 0,
     "dealer_net": 10855761,
-    "three_inst_ratio_change_20": -12.73332985812766
+    "three_inst_ratio_change_20": -12.202326956121922
   },
   {
     "date": "2026-08-31",
@@ -2315,13 +2343,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.4,
-    "trust_ratio": 0.08285678728378902,
-    "dealer_ratio": -70.55294795843524,
-    "three_inst_ratio": -68.07009117115145,
+    "trust_ratio": 0.08473237368035948,
+    "dealer_ratio": -67.45334737007482,
+    "three_inst_ratio": -64.96861499639446,
     "foreign_net": 16848251,
     "trust_net": -5631000,
     "dealer_net": 9759340,
-    "three_inst_ratio_change_20": -17.274144777595033
+    "three_inst_ratio_change_20": -16.6538403448374
   },
   {
     "date": "2026-09-01",
@@ -2329,13 +2357,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.13,
-    "trust_ratio": 0.08293914232754401,
-    "dealer_ratio": -70.31430299314223,
-    "three_inst_ratio": -67.10136385081469,
+    "trust_ratio": 0.08481659295280133,
+    "dealer_ratio": -67.21162157398393,
+    "three_inst_ratio": -63.99680498103113,
     "foreign_net": 33257892,
     "trust_net": 0,
     "dealer_net": 13979333,
-    "three_inst_ratio_change_20": -9.448656240802421
+    "three_inst_ratio_change_20": -9.027792823127314
   },
   {
     "date": "2026-09-02",
@@ -2343,13 +2371,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.58,
-    "trust_ratio": 0.08351095628162518,
-    "dealer_ratio": -70.86778058346914,
-    "three_inst_ratio": -68.20426962718751,
+    "trust_ratio": 0.08540135076469793,
+    "dealer_ratio": -67.74370809996229,
+    "three_inst_ratio": -65.0783067491976,
     "foreign_net": -3597079,
     "trust_net": 0,
     "dealer_net": -3089221,
-    "three_inst_ratio_change_20": -10.011952327969723
+    "three_inst_ratio_change_20": -9.569684902088255
   },
   {
     "date": "2026-09-03",
@@ -2357,13 +2385,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.35,
-    "trust_ratio": 0.08351095628162518,
-    "dealer_ratio": -71.29595239853252,
-    "three_inst_ratio": -68.8624414422509,
+    "trust_ratio": 0.08540135076469793,
+    "dealer_ratio": -68.17187991502566,
+    "three_inst_ratio": -65.73647856426096,
     "foreign_net": -10072246,
     "trust_net": 0,
     "dealer_net": -19252386,
-    "three_inst_ratio_change_20": -9.229881512477164
+    "three_inst_ratio_change_20": -8.808528349171858
   },
   {
     "date": "2026-09-04",
@@ -2371,13 +2399,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.41,
-    "trust_ratio": 0.08351095628162518,
-    "dealer_ratio": -71.14628350668622,
-    "three_inst_ratio": -68.65277255040459,
+    "trust_ratio": 0.08540135076469793,
+    "dealer_ratio": -68.02221102317935,
+    "three_inst_ratio": -65.52680967241466,
     "foreign_net": 2112060,
     "trust_net": 0,
     "dealer_net": 6729736,
-    "three_inst_ratio_change_20": -7.831357249672003
+    "three_inst_ratio_change_20": -7.425707513989785
   },
   {
     "date": "2026-09-07",
@@ -2385,13 +2413,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.91,
-    "trust_ratio": 0.08354811837622507,
-    "dealer_ratio": -70.72069441280024,
-    "three_inst_ratio": -67.72714629442402,
+    "trust_ratio": 0.08543935407848317,
+    "dealer_ratio": -67.59523172754814,
+    "three_inst_ratio": -64.59979237346965,
     "foreign_net": 18340613,
     "trust_net": 0,
     "dealer_net": 20550670,
-    "three_inst_ratio_change_20": -5.749815148092296
+    "three_inst_ratio_change_20": -5.385827318310973
   },
   {
     "date": "2026-09-08",
@@ -2399,13 +2427,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.86,
-    "trust_ratio": 0.08357601165924312,
-    "dealer_ratio": -70.74203793260324,
-    "three_inst_ratio": -67.79846192094399,
+    "trust_ratio": 0.08546787876737513,
+    "dealer_ratio": -67.61553178381257,
+    "three_inst_ratio": -64.6700639050452,
     "foreign_net": 584278,
     "trust_net": 0,
     "dealer_net": 101864,
-    "three_inst_ratio_change_20": -3.8863169100837496
+    "three_inst_ratio_change_20": -3.524276279349351
   },
   {
     "date": "2026-09-09",
@@ -2413,13 +2441,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.0,
-    "trust_ratio": 0.08378113289048701,
-    "dealer_ratio": -70.66941388459756,
-    "three_inst_ratio": -67.58563275170707,
+    "trust_ratio": 0.08567764322222907,
+    "dealer_ratio": -67.5352343283542,
+    "three_inst_ratio": -64.44955668513198,
     "foreign_net": 4466163,
     "trust_net": 0,
     "dealer_net": 11036573,
-    "three_inst_ratio_change_20": -4.040489014621812
+    "three_inst_ratio_change_20": -3.678961420623054
   },
   {
     "date": "2026-09-10",
@@ -2427,13 +2455,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.83,
-    "trust_ratio": 0.08397787188666855,
-    "dealer_ratio": -70.66724968108537,
-    "three_inst_ratio": -67.7532718091987,
+    "trust_ratio": 0.08587883569768504,
+    "dealer_ratio": -67.52571028953692,
+    "three_inst_ratio": -64.60983145383923,
     "foreign_net": 1403600,
     "trust_net": 0,
     "dealer_net": 7517059,
-    "three_inst_ratio_change_20": -4.812393427553026
+    "three_inst_ratio_change_20": -4.454498749133094
   },
   {
     "date": "2026-09-11",
@@ -2441,13 +2469,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.5,
-    "trust_ratio": 0.0841283895563398,
-    "dealer_ratio": -70.95002457758811,
-    "three_inst_ratio": -68.36589618803177,
+    "trust_ratio": 0.08603276055828092,
+    "dealer_ratio": -67.80285445049262,
+    "three_inst_ratio": -65.21682168993433,
     "foreign_net": -13882540,
     "trust_net": 0,
     "dealer_net": -6968040,
-    "three_inst_ratio_change_20": -5.9911231716549125
+    "three_inst_ratio_change_20": -5.6515360805017565
   },
   {
     "date": "2026-09-14",
@@ -2455,13 +2483,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.1,
-    "trust_ratio": 0.08415667170784927,
-    "dealer_ratio": -70.96523285064085,
-    "three_inst_ratio": -68.78107617893299,
+    "trust_ratio": 0.08606168291827995,
+    "dealer_ratio": -67.81700471277362,
+    "three_inst_ratio": -65.63094302985535,
     "foreign_net": -9333383,
     "trust_net": 0,
     "dealer_net": 385670,
-    "three_inst_ratio_change_20": -6.83701508179459
+    "three_inst_ratio_change_20": -6.515878035297725
   },
   {
     "date": "2026-09-15",
@@ -2469,13 +2497,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.85,
-    "trust_ratio": 0.08415667170784927,
-    "dealer_ratio": -71.0018512674824,
-    "three_inst_ratio": -69.06769459577454,
+    "trust_ratio": 0.08606168291827995,
+    "dealer_ratio": -67.85362312961517,
+    "three_inst_ratio": -65.9175614466969,
     "foreign_net": -11930370,
     "trust_net": 0,
     "dealer_net": -1633883,
-    "three_inst_ratio_change_20": -7.6318616761994065
+    "three_inst_ratio_change_20": -7.332528439340116
   },
   {
     "date": "2026-09-16",
@@ -2483,13 +2511,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.66,
-    "trust_ratio": 0.08415667170784927,
-    "dealer_ratio": -70.95367604410303,
-    "three_inst_ratio": -69.20951937239518,
+    "trust_ratio": 0.08606168291827995,
+    "dealer_ratio": -67.8054479062358,
+    "three_inst_ratio": -66.05938622331752,
     "foreign_net": -8965290,
     "trust_net": 0,
     "dealer_net": 2149538,
-    "three_inst_ratio_change_20": -6.9187622708023895
+    "three_inst_ratio_change_20": -6.65870258038013
   },
   {
     "date": "2026-09-17",
@@ -2497,13 +2525,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.65,
-    "trust_ratio": 0.08415667170784927,
-    "dealer_ratio": -71.10617147431732,
-    "three_inst_ratio": -69.37201480260947,
+    "trust_ratio": 0.08606168291827995,
+    "dealer_ratio": -67.95794333645007,
+    "three_inst_ratio": -66.2218816535318,
     "foreign_net": -871000,
     "trust_net": 0,
     "dealer_net": -6804218,
-    "three_inst_ratio_change_20": -7.782971842177652
+    "three_inst_ratio_change_20": -7.538745990228982
   },
   {
     "date": "2026-09-18",
@@ -2511,13 +2539,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.02,
-    "trust_ratio": 0.08419441083643728,
-    "dealer_ratio": -70.95257137129937,
-    "three_inst_ratio": -68.84837696046293,
+    "trust_ratio": 0.08610027632807435,
+    "dealer_ratio": -67.8029314453456,
+    "three_inst_ratio": -65.69683116901753,
     "foreign_net": 16138350,
     "trust_net": 0,
     "dealer_net": 8272559,
-    "three_inst_ratio_change_20": -7.47702262025426
+    "three_inst_ratio_change_20": -7.245268013366285
   },
   {
     "date": "2026-09-21",
@@ -2525,13 +2553,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.44,
-    "trust_ratio": 0.08421329309634898,
-    "dealer_ratio": -70.8328399548231,
-    "three_inst_ratio": -68.30862666172675,
+    "trust_ratio": 0.08611958601597339,
+    "dealer_ratio": -67.68249365989402,
+    "three_inst_ratio": -65.15637407387804,
     "foreign_net": 7612307,
     "trust_net": 0,
     "dealer_net": 6048249,
-    "three_inst_ratio_change_20": -6.851361273054138
+    "three_inst_ratio_change_20": -6.620113436743061
   },
   {
     "date": "2026-09-22",
@@ -2539,13 +2567,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.44,
-    "trust_ratio": 0.08481245042254895,
-    "dealer_ratio": -71.07289233720076,
-    "three_inst_ratio": -67.54807988677821,
+    "trust_ratio": 0.08673230615781305,
+    "dealer_ratio": -67.90013208607458,
+    "three_inst_ratio": -64.37339977991677,
     "foreign_net": 43022265,
     "trust_net": 0,
     "dealer_net": 11684227,
-    "three_inst_ratio_change_20": -5.777684248117843
+    "three_inst_ratio_change_20": -5.5240088927940505
   },
   {
     "date": "2026-09-23",
@@ -2553,13 +2581,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.77,
-    "trust_ratio": 0.08580080138633987,
-    "dealer_ratio": -71.54408285226998,
-    "three_inst_ratio": -68.68828205088364,
+    "trust_ratio": 0.0877430299130613,
+    "dealer_ratio": -68.33434924833472,
+    "three_inst_ratio": -65.47660621842165,
     "foreign_net": 14127390,
     "trust_net": 0,
     "dealer_net": 15625918,
-    "three_inst_ratio_change_20": -6.406585351732112
+    "three_inst_ratio_change_20": -6.15622380356379
   },
   {
     "date": "2026-09-24",
@@ -2567,13 +2595,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.02,
-    "trust_ratio": 0.08693304835653709,
-    "dealer_ratio": -72.08004561264764,
-    "three_inst_ratio": -69.9731125642911,
+    "trust_ratio": 0.08890090697446136,
+    "dealer_ratio": -68.827955631039,
+    "three_inst_ratio": -66.71905472406455,
     "foreign_net": 9670354,
     "trust_net": 0,
     "dealer_net": 17629666,
-    "three_inst_ratio_change_20": -6.76877339279504
+    "three_inst_ratio_change_20": -6.488875376822655
   },
   {
     "date": "2026-09-29",
@@ -2581,13 +2609,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.85,
-    "trust_ratio": 0.08693304835653709,
-    "dealer_ratio": -72.05753291648685,
-    "three_inst_ratio": -70.12059986813031,
+    "trust_ratio": 0.08890090697446136,
+    "dealer_ratio": -68.80544293487823,
+    "three_inst_ratio": -66.86654202790376,
     "foreign_net": -9958637,
     "trust_net": 0,
     "dealer_net": 972417,
-    "three_inst_ratio_change_20": -5.7611623862978405
+    "three_inst_ratio_change_20": -5.52015547774937
   },
   {
     "date": "2026-09-30",
@@ -2595,13 +2623,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.16,
-    "trust_ratio": 0.08465711898042719,
-    "dealer_ratio": -71.9778215719773,
-    "three_inst_ratio": -69.73316445299687,
+    "trust_ratio": 0.08662588918927432,
+    "dealer_ratio": -68.7242250920458,
+    "three_inst_ratio": -66.47759920285652,
     "foreign_net": 16038610,
     "trust_net": -100000,
     "dealer_net": 4882621,
-    "three_inst_ratio_change_20": -1.6630732818454277
+    "three_inst_ratio_change_20": -1.5089842064620598
   },
   {
     "date": "2026-10-01",
@@ -2609,13 +2637,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.66,
-    "trust_ratio": 0.08480443702383063,
-    "dealer_ratio": -71.58324401218027,
-    "three_inst_ratio": -68.83843957515644,
+    "trust_ratio": 0.08677663323368716,
+    "dealer_ratio": -68.32398571109043,
+    "three_inst_ratio": -65.57720907785674,
     "foreign_net": 21544755,
     "trust_net": 0,
     "dealer_net": 22404298,
-    "three_inst_ratio_change_20": -1.73707572434175
+    "three_inst_ratio_change_20": -1.5804040968256032
   },
   {
     "date": "2026-10-02",
@@ -2623,13 +2651,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.58,
-    "trust_ratio": 0.08514026363432221,
-    "dealer_ratio": -71.50814767864081,
-    "three_inst_ratio": -67.84300741500648,
+    "trust_ratio": 0.08712026976535296,
+    "dealer_ratio": -68.23598267471341,
+    "three_inst_ratio": -64.56886240494806,
     "foreign_net": 38966100,
     "trust_net": 0,
     "dealer_net": 15392974,
-    "three_inst_ratio_change_20": 0.3612622121810318
+    "three_inst_ratio_change_20": 0.5094443442495304
   },
   {
     "date": "2026-10-05",
@@ -2637,13 +2665,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.9,
-    "trust_ratio": 0.08636749878778312,
-    "dealer_ratio": -71.73700139605795,
-    "three_inst_ratio": -66.75063389727016,
+    "trust_ratio": 0.08837604527121994,
+    "dealer_ratio": -68.41767050669247,
+    "three_inst_ratio": -63.42929446142125,
     "foreign_net": 87616021,
     "trust_net": 0,
     "dealer_net": 33935073,
-    "three_inst_ratio_change_20": 2.111807544980735
+    "three_inst_ratio_change_20": 2.307184102839713
   },
   {
     "date": "2026-10-06",
@@ -2651,13 +2679,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.95,
-    "trust_ratio": 0.08831881570146645,
-    "dealer_ratio": -73.02701473220672,
-    "three_inst_ratio": -69.98869591650525,
+    "trust_ratio": 0.09037274164801219,
+    "dealer_ratio": -69.63268958461401,
+    "three_inst_ratio": -66.592316842966,
     "foreign_net": 5195720,
     "trust_net": 0,
     "dealer_net": 13687978,
-    "three_inst_ratio_change_20": -1.3359233661006584
+    "three_inst_ratio_change_20": -1.0655071705513421
   },
   {
     "date": "2026-10-07",
@@ -2665,13 +2693,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.79,
-    "trust_ratio": 0.08892044016955948,
-    "dealer_ratio": -73.18427786871207,
-    "three_inst_ratio": -70.30535742854251,
+    "trust_ratio": 0.09098835738280506,
+    "dealer_ratio": -69.7668307052133,
+    "three_inst_ratio": -66.88584234783049,
     "foreign_net": 1893160,
     "trust_net": 0,
     "dealer_net": 13983395,
-    "three_inst_ratio_change_20": -2.57821113411849
+    "three_inst_ratio_change_20": -2.286049974360836
   },
   {
     "date": "2026-10-08",
@@ -2679,13 +2707,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.83,
-    "trust_ratio": 0.08914816791368409,
-    "dealer_ratio": -73.36459878690198,
-    "three_inst_ratio": -70.44545061898829,
+    "trust_ratio": 0.09122138112097906,
+    "dealer_ratio": -69.93839944525692,
+    "three_inst_ratio": -67.01717806413595,
     "foreign_net": 683104,
     "trust_net": 0,
     "dealer_net": 291343,
-    "three_inst_ratio_change_20": -2.6469886980442965
+    "three_inst_ratio_change_20": -2.3471141590907507
   },
   {
     "date": "2026-10-12",
@@ -2693,13 +2721,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.86,
-    "trust_ratio": 0.08918079570253483,
-    "dealer_ratio": -73.17822893039653,
-    "three_inst_ratio": -70.229048134694,
+    "trust_ratio": 0.09125476769561704,
+    "dealer_ratio": -69.75077561672607,
+    "three_inst_ratio": -66.79952084903046,
     "foreign_net": -3780294,
     "trust_net": 0,
     "dealer_net": 8738681,
-    "three_inst_ratio_change_20": -2.6434153829869302
+    "three_inst_ratio_change_20": -2.349964163898477
   },
   {
     "date": "2026-10-13",
@@ -2707,13 +2735,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.87,
-    "trust_ratio": 0.0892352284568336,
-    "dealer_ratio": -72.90867945045748,
-    "three_inst_ratio": -70.94944422200065,
+    "trust_ratio": 0.09131046632792274,
+    "dealer_ratio": -69.4791341423994,
+    "three_inst_ratio": -67.51782367607149,
     "foreign_net": -46774746,
     "trust_net": 0,
     "dealer_net": 12869976,
-    "three_inst_ratio_change_20": -3.196172412801957
+    "three_inst_ratio_change_20": -2.9079922222322523
   },
   {
     "date": "2026-10-14",
@@ -2721,13 +2749,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.88,
-    "trust_ratio": 0.08925702016842348,
-    "dealer_ratio": -72.92047060306,
-    "three_inst_ratio": -70.95121358289157,
+    "trust_ratio": 0.0913327648235031,
+    "dealer_ratio": -69.49008778202044,
+    "three_inst_ratio": -67.51875501719694,
     "foreign_net": 721190,
     "trust_net": 0,
     "dealer_net": 246249,
-    "three_inst_ratio_change_20": -2.5853173948598
+    "three_inst_ratio_change_20": -2.301933327262603
   },
   {
     "date": "2026-10-15",
@@ -2735,13 +2763,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.65,
-    "trust_ratio": 0.08921344738334884,
-    "dealer_ratio": -73.71989733253012,
-    "three_inst_ratio": -72.98068388514677,
+    "trust_ratio": 0.09128817871784532,
+    "dealer_ratio": -70.29118912860307,
+    "three_inst_ratio": -69.54990094988521,
     "foreign_net": -50192178,
     "trust_net": 0,
     "dealer_net": -34210251,
-    "three_inst_ratio_change_20": -4.199607706213783
+    "three_inst_ratio_change_20": -3.918957920029868
   },
   {
     "date": "2026-10-16",
@@ -2749,13 +2777,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.7,
-    "trust_ratio": 0.08921344738334884,
-    "dealer_ratio": -73.73161773392474,
-    "three_inst_ratio": -72.94240428654139,
+    "trust_ratio": 0.09128817871784532,
+    "dealer_ratio": -70.30290952999768,
+    "three_inst_ratio": -69.51162135127983,
     "foreign_net": 1951607,
     "trust_net": 0,
     "dealer_net": -480175,
-    "three_inst_ratio_change_20": -3.8747096907668492
+    "three_inst_ratio_change_20": -3.5940599045829345
   },
   {
     "date": "2026-10-19",
@@ -2763,13 +2791,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.53,
-    "trust_ratio": 0.08920256083346187,
-    "dealer_ratio": -74.01473206528212,
-    "three_inst_ratio": -73.39552950444866,
+    "trust_ratio": 0.09127703899237959,
+    "dealer_ratio": -70.5864422601952,
+    "three_inst_ratio": -69.96516522120282,
     "foreign_net": -7037238,
     "trust_net": 0,
     "dealer_net": -11969030,
-    "three_inst_ratio_change_20": -4.186010132053482
+    "three_inst_ratio_change_20": -3.9057789978853066
   },
   {
     "date": "2026-10-20",
@@ -2777,13 +2805,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.48,
-    "trust_ratio": 0.08920256083346187,
-    "dealer_ratio": -74.36520140986417,
-    "three_inst_ratio": -73.79599884903071,
+    "trust_ratio": 0.09127703899237959,
+    "dealer_ratio": -70.93691160477725,
+    "three_inst_ratio": -70.36563456578487,
     "foreign_net": -1342921,
     "trust_net": 0,
     "dealer_net": -14360187,
-    "three_inst_ratio_change_20": -4.423984046421239
+    "three_inst_ratio_change_20": -4.143752912253078
   },
   {
     "date": "2026-10-21",
@@ -2791,13 +2819,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.83,
-    "trust_ratio": 0.08898538643273533,
-    "dealer_ratio": -74.20622612854407,
-    "three_inst_ratio": -73.28724074211134,
+    "trust_ratio": 0.0910548140241943,
+    "dealer_ratio": -70.78628290876794,
+    "three_inst_ratio": -69.86522809474376,
     "foreign_net": 5013356,
     "trust_net": 0,
     "dealer_net": -906744,
-    "three_inst_ratio_change_20": -4.438863781648408
+    "three_inst_ratio_change_20": -4.168396925726228
   },
   {
     "date": "2026-10-22",
@@ -2805,13 +2833,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.58,
-    "trust_ratio": 0.08896372713960807,
-    "dealer_ratio": -74.48498292285883,
-    "three_inst_ratio": -73.81601919571922,
+    "trust_ratio": 0.09103265102657569,
+    "dealer_ratio": -71.06587212687323,
+    "three_inst_ratio": -70.39483947584665,
     "foreign_net": -9231980,
     "trust_net": 0,
     "dealer_net": -12194551,
-    "three_inst_ratio_change_20": -5.507392533992473
+    "three_inst_ratio_change_20": -5.238465401968611
   },
   {
     "date": "2026-10-27",
@@ -2819,13 +2847,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.75,
-    "trust_ratio": 0.08809530007356138,
-    "dealer_ratio": -73.87080777243983,
-    "three_inst_ratio": -73.03271247236627,
+    "trust_ratio": 0.09014402798224885,
+    "dealer_ratio": -70.48507292025195,
+    "three_inst_ratio": -69.6449288922697,
     "foreign_net": -1507032,
     "trust_net": 0,
     "dealer_net": -4684807,
-    "three_inst_ratio_change_20": -5.484632585588059
+    "three_inst_ratio_change_20": -5.271529112352937
   },
   {
     "date": "2026-10-28",
@@ -2833,13 +2861,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.91,
-    "trust_ratio": 0.08808468468815853,
-    "dealer_ratio": -73.89441788916801,
-    "three_inst_ratio": -72.89633320447986,
+    "trust_ratio": 0.09013316572741803,
+    "dealer_ratio": -70.50909101425358,
+    "three_inst_ratio": -69.50895784852617,
     "foreign_net": 6419100,
     "trust_net": 0,
     "dealer_net": -1349036,
-    "three_inst_ratio_change_20": -4.208051153596216
+    "three_inst_ratio_change_20": -4.032351630104515
   },
   {
     "date": "2026-10-29",
@@ -2847,13 +2875,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.8,
-    "trust_ratio": 0.08798926121760767,
-    "dealer_ratio": -73.87488625191266,
-    "three_inst_ratio": -72.98689699069504,
+    "trust_ratio": 0.09003552310638925,
+    "dealer_ratio": -70.49322675277979,
+    "three_inst_ratio": -69.6031912296734,
     "foreign_net": -4605000,
     "trust_net": 0,
     "dealer_net": -2513921,
-    "three_inst_ratio_change_20": -3.0137844264039444
+    "three_inst_ratio_change_20": -2.8841365056088506
   },
   {
     "date": "2026-10-30",
@@ -2861,13 +2889,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.55,
-    "trust_ratio": 0.08785179174390254,
-    "dealer_ratio": -74.05093420946368,
-    "three_inst_ratio": -73.41308241771978,
+    "trust_ratio": 0.08989485666817934,
+    "dealer_ratio": -70.67455802496674,
+    "three_inst_ratio": -70.03466316829856,
     "foreign_net": -15319221,
     "trust_net": 0,
     "dealer_net": -12126195,
-    "three_inst_ratio_change_20": -3.292482549589465
+    "three_inst_ratio_change_20": -3.1681211403948026
   },
   {
     "date": "2026-11-02",
@@ -2875,13 +2903,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.99,
-    "trust_ratio": 0.08719163265676125,
-    "dealer_ratio": -73.78037198264468,
-    "three_inst_ratio": -72.70318034998792,
+    "trust_ratio": 0.08921934504412779,
+    "dealer_ratio": -70.429367453928,
+    "three_inst_ratio": -69.35014810888387,
     "foreign_net": -3629845,
     "trust_net": 0,
     "dealer_net": -11984303,
-    "three_inst_ratio_change_20": -2.9700158969910433
+    "three_inst_ratio_change_20": -2.8725489060273475
   },
   {
     "date": "2026-11-03",
@@ -2889,13 +2917,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 0.8,
-    "trust_ratio": 0.08719163265676125,
-    "dealer_ratio": -73.94273740218077,
-    "three_inst_ratio": -73.055545769524,
+    "trust_ratio": 0.08921934504412779,
+    "dealer_ratio": -70.59173287346407,
+    "three_inst_ratio": -69.70251352841994,
     "foreign_net": -33463826,
     "trust_net": 0,
     "dealer_net": -6806222,
-    "three_inst_ratio_change_20": -4.21710619436756
+    "three_inst_ratio_change_20": -4.125304450563206
   },
   {
     "date": "2026-11-04",
@@ -2903,13 +2931,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.35,
-    "trust_ratio": 0.055002285624136955,
-    "dealer_ratio": -74.01127641891641,
-    "three_inst_ratio": -72.60627413329227,
+    "trust_ratio": 0.05702180799046595,
+    "dealer_ratio": -70.67380674739054,
+    "three_inst_ratio": -69.26678493940008,
     "foreign_net": 3142863,
     "trust_net": -1340000,
     "dealer_net": -15455015,
-    "three_inst_ratio_change_20": -4.7632667182857915
+    "three_inst_ratio_change_20": -4.697922534452019
   },
   {
     "date": "2026-11-05",
@@ -2917,13 +2945,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.85,
-    "trust_ratio": 0.05416578145195179,
-    "dealer_ratio": -73.85427565726607,
-    "three_inst_ratio": -71.95010987581412,
+    "trust_ratio": 0.05615458984219625,
+    "dealer_ratio": -70.5675640092131,
+    "three_inst_ratio": -68.6614094193709,
     "foreign_net": -4980325,
     "trust_net": 0,
     "dealer_net": -41397249,
-    "three_inst_ratio_change_20": -5.199475978543958
+    "three_inst_ratio_change_20": -5.232114957949648
   },
   {
     "date": "2026-11-06",
@@ -2931,13 +2959,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.74,
-    "trust_ratio": 0.053888390741345965,
-    "dealer_ratio": -73.28287401336524,
-    "three_inst_ratio": -71.4889856226239,
+    "trust_ratio": 0.05586701415949474,
+    "dealer_ratio": -70.01299408554543,
+    "three_inst_ratio": -68.21712707138593,
     "foreign_net": -11534132,
     "trust_net": 0,
     "dealer_net": 8298994,
-    "three_inst_ratio_change_20": -1.5002897061186502
+    "three_inst_ratio_change_20": -1.624810228419932
   },
   {
     "date": "2026-11-09",
@@ -2945,13 +2973,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.33,
-    "trust_ratio": 0.05337279154224543,
-    "dealer_ratio": -73.07045498979116,
-    "three_inst_ratio": -70.68708219824892,
+    "trust_ratio": 0.05533248367230628,
+    "dealer_ratio": -69.83186097436815,
+    "three_inst_ratio": -67.44652849069585,
     "foreign_net": 12436600,
     "trust_net": 0,
     "dealer_net": -21198896,
-    "three_inst_ratio_change_20": -0.381724769706409
+    "three_inst_ratio_change_20": -0.5606861428653644
   },
   {
     "date": "2026-11-10",
@@ -2959,13 +2987,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.35,
-    "trust_ratio": 0.05288508106152123,
-    "dealer_ratio": -72.44772808889994,
-    "three_inst_ratio": -69.04484300783841,
+    "trust_ratio": 0.05482686589531358,
+    "dealer_ratio": -69.23872773343909,
+    "three_inst_ratio": -65.83390086754378,
     "foreign_net": 15583198,
     "trust_net": 0,
     "dealer_net": -1968835,
-    "three_inst_ratio_change_20": 1.40060761114988
+    "three_inst_ratio_change_20": 1.1832771965921722
   },
   {
     "date": "2026-11-11",
@@ -2973,13 +3001,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.89,
-    "trust_ratio": 0.05288508106152123,
-    "dealer_ratio": -72.62421983654284,
-    "three_inst_ratio": -68.68133475548132,
+    "trust_ratio": 0.05482686589531358,
+    "dealer_ratio": -69.41521948108199,
+    "three_inst_ratio": -65.47039261518668,
     "foreign_net": 23999040,
     "trust_net": 0,
     "dealer_net": -7725778,
-    "three_inst_ratio_change_20": 1.5477133792126807
+    "three_inst_ratio_change_20": 1.3291282338437753
   },
   {
     "date": "2026-11-12",
@@ -2987,13 +3015,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.0,
-    "trust_ratio": 0.05288508106152123,
-    "dealer_ratio": -72.46479589785389,
-    "three_inst_ratio": -68.41191081679237,
+    "trust_ratio": 0.05482686589531358,
+    "dealer_ratio": -69.25579554239305,
+    "three_inst_ratio": -65.20096867649774,
     "foreign_net": 4968530,
     "trust_net": 0,
     "dealer_net": 6978649,
-    "three_inst_ratio_change_20": 2.537533405208279
+    "three_inst_ratio_change_20": 2.3168549995737493
   },
   {
     "date": "2026-11-13",
@@ -3001,13 +3029,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.57,
-    "trust_ratio": 0.05288508106152123,
-    "dealer_ratio": -72.60949322614071,
-    "three_inst_ratio": -67.98660814507919,
+    "trust_ratio": 0.05482686589531358,
+    "dealer_ratio": -69.40049287067987,
+    "three_inst_ratio": -64.77566600478455,
     "foreign_net": 24780630,
     "trust_net": 0,
     "dealer_net": -6334004,
-    "three_inst_ratio_change_20": 2.9646054378123807
+    "three_inst_ratio_change_20": 2.7430890124123835
   },
   {
     "date": "2026-11-16",
@@ -3015,13 +3043,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.32,
-    "trust_ratio": 0.05293345064818897,
-    "dealer_ratio": -72.77159716798036,
-    "three_inst_ratio": -69.39866371733217,
+    "trust_ratio": 0.054877011471124636,
+    "dealer_ratio": -69.55966180669756,
+    "three_inst_ratio": -66.18478479522643,
     "foreign_net": -25955002,
     "trust_net": 0,
     "dealer_net": -4185100,
-    "three_inst_ratio_change_20": 3.582020167814605
+    "three_inst_ratio_change_20": 3.3651161546587787
   },
   {
     "date": "2026-11-17",
@@ -3029,13 +3057,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.65,
-    "trust_ratio": 0.05289112242501342,
-    "dealer_ratio": -72.89806765768408,
-    "three_inst_ratio": -70.19517653525907,
+    "trust_ratio": 0.0548331290799275,
+    "dealer_ratio": -69.6887007198676,
+    "three_inst_ratio": -66.98386759078767,
     "foreign_net": -16726038,
     "trust_net": 0,
     "dealer_net": -8082513,
-    "three_inst_ratio_change_20": 2.747227751282324
+    "three_inst_ratio_change_20": 2.5277537604921605
   },
   {
     "date": "2026-11-18",
@@ -3043,13 +3071,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.64,
-    "trust_ratio": 0.05286092940245914,
-    "dealer_ratio": -72.82849574007128,
-    "three_inst_ratio": -70.13563481066882,
+    "trust_ratio": 0.05480182745827297,
+    "dealer_ratio": -69.62096087697537,
+    "three_inst_ratio": -66.9261590495171,
     "foreign_net": -1372691,
     "trust_net": 0,
     "dealer_net": 1224392,
-    "three_inst_ratio_change_20": 3.2598946937798416
+    "three_inst_ratio_change_20": 3.0390061716857275
   },
   {
     "date": "2026-11-19",
@@ -3057,13 +3085,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.96,
-    "trust_ratio": 0.05286092940245914,
-    "dealer_ratio": -72.45708402672868,
-    "three_inst_ratio": -70.44422309732622,
+    "trust_ratio": 0.05480182745827297,
+    "dealer_ratio": -69.24954916363278,
+    "three_inst_ratio": -67.23474733617451,
     "foreign_net": -29166122,
     "trust_net": 0,
     "dealer_net": 16265664,
-    "three_inst_ratio_change_20": 3.351775751704494
+    "three_inst_ratio_change_20": 3.130887229610366
   },
   {
     "date": "2026-11-20",
@@ -3071,13 +3099,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.29,
-    "trust_ratio": 0.05345289541519623,
-    "dealer_ratio": -72.15579126909873,
-    "three_inst_ratio": -70.81233837368353,
+    "trust_ratio": 0.055415528724177515,
+    "dealer_ratio": -68.91233665118418,
+    "three_inst_ratio": -67.56692112246,
     "foreign_net": -29987705,
     "trust_net": 0,
     "dealer_net": 48190422,
-    "three_inst_ratio_change_20": 2.4749023684278058
+    "three_inst_ratio_change_20": 2.298306972283754
   },
   {
     "date": "2026-11-23",
@@ -3085,13 +3113,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 1.37,
-    "trust_ratio": 0.05333590144354827,
-    "dealer_ratio": -72.43337060318642,
-    "three_inst_ratio": -71.01003470174287,
+    "trust_ratio": 0.055294239077544646,
+    "dealer_ratio": -69.19701503266047,
+    "three_inst_ratio": -67.77172079358293,
     "foreign_net": 4854510,
     "trust_net": 0,
     "dealer_net": -18902898,
-    "three_inst_ratio_change_20": 2.8059844939763536
+    "three_inst_ratio_change_20": 2.6231186822637227
   },
   {
     "date": "2026-11-24",
@@ -3099,13 +3127,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 7.78,
-    "trust_ratio": 0.29362805914142237,
-    "dealer_ratio": -68.09627110170808,
-    "three_inst_ratio": -60.02264304256666,
+    "trust_ratio": 0.29506949056082876,
+    "dealer_ratio": -65.71415653538223,
+    "three_inst_ratio": -57.6390870448214,
     "foreign_net": 64119800,
     "trust_net": 15000000,
     "dealer_net": -871670299,
-    "three_inst_ratio_change_20": 13.010069429799607
+    "three_inst_ratio_change_20": 12.005841847448302
   },
   {
     "date": "2026-11-25",
@@ -3113,13 +3141,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 10.58,
-    "trust_ratio": 0.2950037959483533,
-    "dealer_ratio": -66.42438099463388,
-    "three_inst_ratio": -55.54937719868553,
+    "trust_ratio": 0.2964519809125814,
+    "dealer_ratio": -64.03110549669677,
+    "three_inst_ratio": -53.15465351578419,
     "foreign_net": 168397500,
     "trust_net": 0,
     "dealer_net": 116856660,
-    "three_inst_ratio_change_20": 17.346956005794333
+    "three_inst_ratio_change_20": 16.354304332741975
   },
   {
     "date": "2026-11-26",
@@ -3127,13 +3155,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 16.12,
-    "trust_ratio": 0.31571273951501855,
-    "dealer_ratio": -69.75332843095782,
-    "three_inst_ratio": -53.3176156914428,
+    "trust_ratio": 0.31726258547856323,
+    "dealer_ratio": -67.19204761272668,
+    "three_inst_ratio": -50.75478502724812,
     "foreign_net": 261476000,
     "trust_net": 0,
     "dealer_net": 73160541,
-    "three_inst_ratio_change_20": 19.66928129925224
+    "three_inst_ratio_change_20": 18.84840620242528
   },
   {
     "date": "2026-11-27",
@@ -3141,13 +3169,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 12.22,
-    "trust_ratio": 0.3345948030847264,
-    "dealer_ratio": -73.01261746084381,
-    "three_inst_ratio": -60.45802265775909,
+    "trust_ratio": 0.33623734182351944,
+    "dealer_ratio": -70.29815224053878,
+    "three_inst_ratio": -57.741914898715265,
     "foreign_net": -1448500,
     "trust_net": 0,
     "dealer_net": 47221082,
-    "three_inst_ratio_change_20": 12.95505975996069
+    "three_inst_ratio_change_20": 12.2927482695833
   },
   {
     "date": "2026-11-30",
@@ -3155,13 +3183,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 8.27,
-    "trust_ratio": 0.36080587856079954,
-    "dealer_ratio": -76.09276415069952,
-    "three_inst_ratio": -67.46195827213873,
+    "trust_ratio": 0.3625225592032663,
+    "dealer_ratio": -73.25577176306737,
+    "three_inst_ratio": -64.6232492038641,
     "foreign_net": -27300900,
     "trust_net": 550000,
     "dealer_net": 10672324,
-    "three_inst_ratio_change_20": 5.241222077849187
+    "three_inst_ratio_change_20": 4.726898905019766
   },
   {
     "date": "2026-12-01",
@@ -3169,13 +3197,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 7.71,
-    "trust_ratio": 0.3800690689428929,
-    "dealer_ratio": -76.12150481898895,
-    "three_inst_ratio": -68.03143575004606,
+    "trust_ratio": 0.3817860963603867,
+    "dealer_ratio": -73.28393934974353,
+    "three_inst_ratio": -65.19215325338314,
     "foreign_net": -24615530,
     "trust_net": 950000,
     "dealer_net": -661855,
-    "three_inst_ratio_change_20": 5.024110019477945
+    "three_inst_ratio_change_20": 4.510360275036803
   },
   {
     "date": "2026-12-02",
@@ -3183,13 +3211,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 8.11,
-    "trust_ratio": 0.07905234985441106,
-    "dealer_ratio": -77.57012171368089,
-    "three_inst_ratio": -69.38106936382648,
+    "trust_ratio": 0.08081367350778589,
+    "dealer_ratio": -74.6593521312845,
+    "three_inst_ratio": -66.46853845777672,
     "foreign_net": 11125400,
     "trust_net": -15000000,
     "dealer_net": 24862239,
-    "three_inst_ratio_change_20": 3.2252047694657904
+    "three_inst_ratio_change_20": 2.798246481623366
   },
   {
     "date": "2026-12-03",
@@ -3197,13 +3225,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 6.64,
-    "trust_ratio": 0.09206048788741086,
-    "dealer_ratio": -77.50165039158883,
-    "three_inst_ratio": -70.76958990370142,
+    "trust_ratio": 0.09382290713750768,
+    "dealer_ratio": -74.58907022224729,
+    "three_inst_ratio": -67.85524731510978,
     "foreign_net": 11929074,
     "trust_net": 625000,
     "dealer_net": 5629418,
-    "three_inst_ratio_change_20": 1.1805199721127053
+    "three_inst_ratio_change_20": 0.8061621042611193
   },
   {
     "date": "2026-12-04",
@@ -3211,13 +3239,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 7.6,
-    "trust_ratio": 0.09274314160290228,
-    "dealer_ratio": -77.71238854112532,
-    "three_inst_ratio": -70.01964539952242,
+    "trust_ratio": 0.09451862967412901,
+    "dealer_ratio": -74.778210792628,
+    "three_inst_ratio": -67.08369216295387,
     "foreign_net": 68143050,
     "trust_net": 0,
     "dealer_net": 17424174,
-    "three_inst_ratio_change_20": 1.469340223101483
+    "three_inst_ratio_change_20": 1.133434908432065
   },
   {
     "date": "2026-12-07",
@@ -3225,13 +3253,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.13,
-    "trust_ratio": 0.09493435417698329,
-    "dealer_ratio": -78.78129305721976,
-    "three_inst_ratio": -73.55635870304278,
+    "trust_ratio": 0.0967517911375787,
+    "dealer_ratio": -75.77779042856446,
+    "three_inst_ratio": -70.55103863742688,
     "foreign_net": -43121950,
     "trust_net": 0,
     "dealer_net": 35880423,
-    "three_inst_ratio_change_20": -2.8692765047938593
+    "three_inst_ratio_change_20": -3.1045101467310303
   },
   {
     "date": "2026-12-08",
@@ -3239,13 +3267,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 5.18,
-    "trust_ratio": 0.0954548034405007,
-    "dealer_ratio": -79.23505323970164,
-    "three_inst_ratio": -73.95959843626115,
+    "trust_ratio": 0.0972822039568166,
+    "dealer_ratio": -76.21508480428325,
+    "three_inst_ratio": -70.93780260032644,
     "foreign_net": 802708,
     "trust_net": 0,
     "dealer_net": -1017044,
-    "three_inst_ratio_change_20": -4.914755428422737
+    "three_inst_ratio_change_20": -5.10390173278266
   },
   {
     "date": "2026-12-09",
@@ -3253,13 +3281,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.94,
-    "trust_ratio": 0.09550613519366666,
-    "dealer_ratio": -79.24051402520502,
-    "three_inst_ratio": -74.20500789001134,
+    "trust_ratio": 0.09733451841246434,
+    "dealer_ratio": -76.2189215722547,
+    "three_inst_ratio": -71.18158705384224,
     "foreign_net": -7603000,
     "trust_net": 0,
     "dealer_net": 1727009,
-    "three_inst_ratio_change_20": -5.5236731345300285
+    "three_inst_ratio_change_20": -5.7111944386555535
   },
   {
     "date": "2026-12-10",
@@ -3267,13 +3295,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 4.89,
-    "trust_ratio": 0.09551640817000888,
-    "dealer_ratio": -79.11125011186606,
-    "three_inst_ratio": -74.12573370369604,
+    "trust_ratio": 0.09734498805614644,
+    "dealer_ratio": -76.0893326457873,
+    "three_inst_ratio": -71.10198765773114,
     "foreign_net": -2287800,
     "trust_net": 0,
     "dealer_net": 6404927,
-    "three_inst_ratio_change_20": -5.713822886903671
+    "three_inst_ratio_change_20": -5.901018981233406
   },
   {
     "date": "2026-12-11",
@@ -3281,13 +3309,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.5,
-    "trust_ratio": 0.09716777811431483,
-    "dealer_ratio": -79.81572829000467,
-    "three_inst_ratio": -76.21856051189036,
+    "trust_ratio": 0.09902797206470149,
+    "dealer_ratio": -76.74156531162845,
+    "three_inst_ratio": -73.14253733956375,
     "foreign_net": -37846529,
     "trust_net": 0,
     "dealer_net": 30307349,
-    "three_inst_ratio_change_20": -8.231952366811171
+    "three_inst_ratio_change_20": -8.36687133477919
   },
   {
     "date": "2026-12-14",
@@ -3295,13 +3323,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.27,
-    "trust_ratio": 0.08622546075909919,
-    "dealer_ratio": -79.65122588969794,
-    "three_inst_ratio": -76.29500042893883,
+    "trust_ratio": 0.08808565470948586,
+    "dealer_ratio": -76.57706291132172,
+    "three_inst_ratio": -73.21897725661223,
     "foreign_net": -10078000,
     "trust_net": -500000,
     "dealer_net": 7516799,
-    "three_inst_ratio_change_20": -6.896336711606665
+    "three_inst_ratio_change_20": -7.0341924613858
   },
   {
     "date": "2026-12-15",
@@ -3309,13 +3337,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.13,
-    "trust_ratio": 0.0862726619013794,
-    "dealer_ratio": -79.6696987638923,
-    "three_inst_ratio": -76.45342610199091,
+    "trust_ratio": 0.08813387415052083,
+    "dealer_ratio": -76.59385294145984,
+    "three_inst_ratio": -73.37571906730932,
     "foreign_net": -3522700,
     "trust_net": 0,
     "dealer_net": 1147640,
-    "three_inst_ratio_change_20": -6.258249566731848
+    "three_inst_ratio_change_20": -6.391851476521651
   },
   {
     "date": "2026-12-16",
@@ -3323,13 +3351,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.05,
-    "trust_ratio": 0.08636721938764326,
-    "dealer_ratio": -79.65247352209029,
-    "three_inst_ratio": -76.51610630270265,
+    "trust_ratio": 0.08823047158255434,
+    "dealer_ratio": -76.57325647819907,
+    "three_inst_ratio": -73.43502600661651,
     "foreign_net": -4054000,
     "trust_net": 0,
     "dealer_net": 4769286,
-    "three_inst_ratio_change_20": -6.380471492033834
+    "three_inst_ratio_change_20": -6.508866957099414
   },
   {
     "date": "2026-12-17",
@@ -3337,13 +3365,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.62,
-    "trust_ratio": 0.08637668653768918,
-    "dealer_ratio": -79.811727586346,
-    "three_inst_ratio": -77.1053508998083,
+    "trust_ratio": 0.08824014297314693,
+    "dealer_ratio": -76.73217301381851,
+    "three_inst_ratio": -74.02393287084536,
     "foreign_net": -11539646,
     "trust_net": 0,
     "dealer_net": -6865978,
-    "three_inst_ratio_change_20": -6.661127802482085
+    "three_inst_ratio_change_20": -6.78918553467085
   },
   {
     "date": "2026-12-18",
@@ -3351,13 +3379,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.77,
-    "trust_ratio": 0.08637668653768918,
-    "dealer_ratio": -79.74372030527363,
-    "three_inst_ratio": -76.88734361873594,
+    "trust_ratio": 0.08824014297314693,
+    "dealer_ratio": -76.66416573274614,
+    "three_inst_ratio": -73.805925589773,
     "foreign_net": 5894181,
     "trust_net": 0,
     "dealer_net": 3102095,
-    "three_inst_ratio_change_20": -6.0750052450524095
+    "three_inst_ratio_change_20": -6.239004467312995
   },
   {
     "date": "2026-12-21",
@@ -3365,13 +3393,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.88,
-    "trust_ratio": 0.08638615576344752,
-    "dealer_ratio": -79.72204388329011,
-    "three_inst_ratio": -76.75565772752667,
+    "trust_ratio": 0.08824981648423255,
+    "dealer_ratio": -76.64215170812179,
+    "three_inst_ratio": -73.67390189163756,
     "foreign_net": 4158500,
     "trust_net": 0,
     "dealer_net": 1387362,
-    "three_inst_ratio_change_20": -5.7456230257838
+    "three_inst_ratio_change_20": -5.902181098054626
   },
   {
     "date": "2026-12-22",
@@ -3379,13 +3407,13 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 3.01,
-    "trust_ratio": 0.08638615576344752,
-    "dealer_ratio": -79.89733296995604,
-    "three_inst_ratio": -76.8009468141926,
+    "trust_ratio": 0.08824981648423255,
+    "dealer_ratio": -76.81744079478771,
+    "three_inst_ratio": -73.71919097830349,
     "foreign_net": 5628700,
     "trust_net": 0,
     "dealer_net": -7994788,
-    "three_inst_ratio_change_20": -16.778303771625936
+    "three_inst_ratio_change_20": -16.080103933482086
   },
   {
     "date": "2026-12-23",
@@ -3393,12 +3421,26 @@
     "name": "主動復華未來50",
     "market": "TWSE",
     "foreign_ratio": 2.65,
-    "trust_ratio": 0.06222726272788544,
-    "dealer_ratio": -79.98986655319686,
-    "three_inst_ratio": -77.27763929046898,
+    "trust_ratio": 0.06408969840812145,
+    "dealer_ratio": -76.91199888429148,
+    "three_inst_ratio": -74.19790918588336,
     "foreign_net": -2040788,
     "trust_net": -1100000,
     "dealer_net": -6620075,
-    "three_inst_ratio_change_20": -21.728262091783456
+    "three_inst_ratio_change_20": -21.04325567009917
+  },
+  {
+    "date": "2026-12-24",
+    "code": "00991A",
+    "name": "主動復華未來50",
+    "market": "TWSE",
+    "foreign_ratio": 2.88,
+    "trust_ratio": 0.06408969840812145,
+    "dealer_ratio": -76.96190595970653,
+    "three_inst_ratio": -74.0178162612984,
+    "foreign_net": 9955700,
+    "trust_net": 0,
+    "dealer_net": -2277717,
+    "three_inst_ratio_change_20": -23.26303123405029
   }
 ]

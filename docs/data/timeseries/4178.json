@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-05-01",
-    "code": "4178",
-    "name": "永笙-KY",
-    "market": "TWSE",
-    "foreign_ratio": 0.0,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
-    "foreign_net": 52000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
-  },
-  {
     "date": "2026-05-04",
     "code": "4178",
     "name": "永笙-KY",
@@ -134,7 +120,7 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0006786586782348154,
     "three_inst_ratio": 5.589321341321765,
-    "foreign_net": 52000,
+    "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": 0.0
@@ -190,7 +176,21 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0006786586782348154,
     "three_inst_ratio": 5.659321341321765,
-    "foreign_net": 52000,
+    "foreign_net": 78000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.0
+  },
+  {
+    "date": "2026-05-21",
+    "code": "4178",
+    "name": "永笙-KY",
+    "market": "TWSE",
+    "foreign_ratio": 5.65,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.0006786586782348154,
+    "three_inst_ratio": 5.649321341321765,
+    "foreign_net": -16000,
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": 0.0
@@ -291,7 +291,7 @@
     "foreign_net": 223000,
     "trust_net": 0,
     "dealer_net": 23000,
-    "three_inst_ratio_change_20": 5.40997605094593
+    "three_inst_ratio_change_20": 0.09997605094592998
   },
   {
     "date": "2026-06-02",
@@ -305,7 +305,7 @@
     "foreign_net": -24000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.07997605094592952
+    "three_inst_ratio_change_20": 0.06997605094592885
   },
   {
     "date": "2026-06-03",
@@ -319,7 +319,7 @@
     "foreign_net": -113000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.02090254743498665
+    "three_inst_ratio_change_20": -0.019097452565013384
   },
   {
     "date": "2026-06-04",
@@ -333,7 +333,7 @@
     "foreign_net": 36131,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0009025474349861895
+    "three_inst_ratio_change_20": 0.0509025474349869
   },
   {
     "date": "2026-06-05",
@@ -347,7 +347,7 @@
     "foreign_net": 20000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.060902547434987575
+    "three_inst_ratio_change_20": -0.07880097368851491
   },
   {
     "date": "2026-06-08",
@@ -361,7 +361,7 @@
     "foreign_net": -11000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.08972747017757321
+    "three_inst_ratio_change_20": -0.15934529037583545
   },
   {
     "date": "2026-06-09",
@@ -375,7 +375,7 @@
     "foreign_net": -48970,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.17980853862036383
+    "three_inst_ratio_change_20": -0.20980853862036408
   },
   {
     "date": "2026-06-10",
@@ -389,7 +389,7 @@
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.20980853862036408
+    "three_inst_ratio_change_20": -0.24980853862036412
   },
   {
     "date": "2026-06-11",
@@ -417,7 +417,7 @@
     "foreign_net": -52000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.33934529037583516
+    "three_inst_ratio_change_20": -0.2993452903758351
   },
   {
     "date": "2026-06-15",
@@ -431,7 +431,7 @@
     "foreign_net": -27800,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.3193452903758356
+    "three_inst_ratio_change_20": -0.33934529037583605
   },
   {
     "date": "2026-06-16",
@@ -445,7 +445,7 @@
     "foreign_net": 143000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.2698085386203646
+    "three_inst_ratio_change_20": -0.3198085386203644
   },
   {
     "date": "2026-06-17",
@@ -459,7 +459,7 @@
     "foreign_net": -26688,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.3298085386203642
+    "three_inst_ratio_change_20": -0.3698085386203642
   },
   {
     "date": "2026-06-18",
@@ -473,21 +473,7 @@
     "foreign_net": 15881,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.35980853862036444
-  },
-  {
-    "date": "2026-06-19",
-    "code": "4178",
-    "name": "永笙-KY",
-    "market": "TWSE",
-    "foreign_ratio": 5.297356845371363,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.009512802701400638,
-    "three_inst_ratio": 5.306869648072763,
-    "foreign_net": 15881,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.3024516932490018
+    "three_inst_ratio_change_20": -0.34980853862036465
   },
   {
     "date": "2026-06-22",
@@ -501,7 +487,7 @@
     "foreign_net": -76000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.20980853862036408
+    "three_inst_ratio_change_20": -0.34980853862036465
   },
   {
     "date": "2026-06-23",
@@ -515,7 +501,7 @@
     "foreign_net": 184000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.049345290375836015
+    "three_inst_ratio_change_20": -0.11934529037583541
   },
   {
     "date": "2026-06-24",
@@ -529,7 +515,7 @@
     "foreign_net": 55899,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 0.039728213135107104
+    "three_inst_ratio_change_20": -0.03027178686489318
   },
   {
     "date": "2026-06-25",
@@ -543,7 +529,7 @@
     "foreign_net": 67000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.09065470962416455
+    "three_inst_ratio_change_20": 0.07065470962416409
   },
   {
     "date": "2026-06-26",
@@ -557,7 +543,7 @@
     "foreign_net": -156000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.04019146137963592
+    "three_inst_ratio_change_20": 0.020191461379636344
   },
   {
     "date": "2026-06-29",
@@ -571,7 +557,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.0809264964890577
+    "three_inst_ratio_change_20": 0.039728213135107104
   },
   {
     "date": "2026-06-30",
@@ -585,7 +571,7 @@
     "foreign_net": 102130,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.010926496489057413
+    "three_inst_ratio_change_20": -0.030926496489057875
   },
   {
     "date": "2026-07-01",
@@ -599,7 +585,7 @@
     "foreign_net": -22000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.028147007021884995
+    "three_inst_ratio_change_20": -0.0209264964890572
   },
   {
     "date": "2026-07-02",
@@ -613,7 +599,7 @@
     "foreign_net": -16000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.0009264964890576266
+    "three_inst_ratio_change_20": 0.019073503510941947
   },
   {
     "date": "2026-07-03",
@@ -627,7 +613,7 @@
     "foreign_net": 149000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05907350351094198
+    "three_inst_ratio_change_20": 0.06907350351094266
   },
   {
     "date": "2026-07-06",
@@ -641,7 +627,7 @@
     "foreign_net": 116000,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": 0.11861025526641367
+    "three_inst_ratio_change_20": 0.10768375877735537
   },
   {
     "date": "2026-07-07",
@@ -655,7 +641,7 @@
     "foreign_net": 71090,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": 0.18046324824452853
+    "three_inst_ratio_change_20": 0.16000000000000014
   },
   {
     "date": "2026-07-08",
@@ -683,7 +669,7 @@
     "foreign_net": 30000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 0.2076837587773559
+    "three_inst_ratio_change_20": 0.13814700702188443
   },
   {
     "date": "2026-07-13",
@@ -697,7 +683,7 @@
     "foreign_net": -53000,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": 0.20953675175547115
+    "three_inst_ratio_change_20": 0.18953675175547158
   },
   {
     "date": "2026-07-14",
@@ -711,7 +697,7 @@
     "foreign_net": 70000,
     "trust_net": 0,
     "dealer_net": 9000,
-    "three_inst_ratio_change_20": 0.26370598595623207
+    "three_inst_ratio_change_20": 0.2437059859562316
   },
   {
     "date": "2026-07-15",
@@ -725,7 +711,7 @@
     "foreign_net": 84030,
     "trust_net": 0,
     "dealer_net": -4000,
-    "three_inst_ratio_change_20": 0.2323162412226445
+    "three_inst_ratio_change_20": 0.30185299297811596
   },
   {
     "date": "2026-07-16",
@@ -739,7 +725,7 @@
     "foreign_net": 21000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.2532427377117026
+    "three_inst_ratio_change_20": 0.2432427377117028
   },
   {
     "date": "2026-07-17",
@@ -753,7 +739,7 @@
     "foreign_net": 40000,
     "trust_net": 0,
     "dealer_net": 5023,
-    "three_inst_ratio_change_20": 0.26556963364397035
+    "three_inst_ratio_change_20": 0.27556963364397014
   },
   {
     "date": "2026-07-20",
@@ -767,7 +753,7 @@
     "foreign_net": 208260,
     "trust_net": 0,
     "dealer_net": -3023,
-    "three_inst_ratio_change_20": 0.346812388829397
+    "three_inst_ratio_change_20": 0.35416923420075985
   },
   {
     "date": "2026-07-21",
@@ -2266,5 +2252,19 @@
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": 0.11185299297811646
+  },
+  {
+    "date": "2026-12-24",
+    "code": "4178",
+    "name": "永笙-KY",
+    "market": "TWSE",
+    "foreign_ratio": 5.53,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.017851271102920552,
+    "three_inst_ratio": 5.547851271102921,
+    "foreign_net": -281000,
+    "trust_net": 0,
+    "dealer_net": 2000,
+    "three_inst_ratio_change_20": -0.018610255266412246
   }
 ]
