@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
 """執行：python -m unittest test_update_all（不會連網路）"""
+import hashlib
 import json
 import os
 import tempfile
@@ -118,6 +119,20 @@ class FinalDataTest(unittest.TestCase):
         u.save_versions(date(2027, 1, 24))  # 超過 30 天的不留
         with open(u.VERSIONS_PATH, encoding="utf-8") as f:
             self.assertEqual(json.load(f), {})
+
+    def test_沒看過但檔數變少的外資持股也是舊版(self):
+        day, rows = date(2026, 12, 24), lambda n: pd.DataFrame({"code": [str(1000 + i) for i in range(n)], "foreign_ratio": 1.5})
+        u.check_version("tpex_foreign", day, rows(904), newer_has_more=True)  # 第一次就拿到新版
+        with self.assertRaises(ValueError):
+            u.check_version("tpex_foreign", day, rows(901), newer_has_more=True)
+        u.check_version("tpex_foreign", day, rows(904), newer_has_more=True)  # 新版還是收
+        u.check_version("tpex_flows", day, rows(904))
+        u.check_version("tpex_flows", day, rows(901))  # 買賣超的檔數不能分辨新舊，沒看過就當作新的
+
+    def test_版本碼在每台電腦都一樣(self):
+        u.check_version("tpex_foreign", date(2026, 12, 24), pd.DataFrame({"code": ["8050"], "foreign_ratio": [16.69]}))
+        expected = hashlib.md5(b"code,foreign_ratio\n8050,16.69\n").hexdigest()[:12] + "/1"  # 換行不能是 Windows 的
+        self.assertEqual(u.VERSIONS, {"tpex_foreign 2026-12-24": [expected]})
 
     def test_最近幾天另外存小檔_開始前先放回歷史檔(self):
         days = ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]

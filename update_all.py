@@ -748,21 +748,24 @@ def append_history(df_new: pd.DataFrame, path: str, key_cols: list[str]) -> pd.D
 
 # ---------- 最近幾天的原始資料：沒抓到或拿到舊版時，網頁才不會退回更早的數字 ----------
 
-VERSIONS: dict[str, list[str]] = {}  # 「報表 日期」→ 看過的版本，舊的在前
+VERSIONS: dict[str, list[str]] = {}  # 「報表 日期」→ 看過的版本（內容的雜湊碼/檔數），舊的在前
 
 
-def check_version(report: str, trade_date: date, df: pd.DataFrame) -> pd.DataFrame:
+def check_version(report: str, trade_date: date, df: pd.DataFrame, newer_has_more: bool = False) -> pd.DataFrame:
     """拿到的是舊版就當作沒抓到。
 
     櫃買中心的外資持股每天 18:00、22:00 各更新一次，但換版以後有時還會給舊的：
     2026-12-24 22:27 拿到 22:00 版，半夜 1:05 又拿到 18:00 版。所以記下看過的版本，只收最新那一版。
+    newer_has_more：新版的檔數一定比較多，沒看過但檔數變少的也是舊版。
     """
     if df.empty:
         return df
-    version = hashlib.md5(df.sort_values("code").to_csv(index=False).encode()).hexdigest()[:12]
+    text = df.sort_values("code").to_csv(index=False, lineterminator="\n")  # Windows 和 GitHub 算出來要一樣
+    version = f"{hashlib.md5(text.encode()).hexdigest()[:12]}/{len(df)}"
     seen = VERSIONS.setdefault(f"{report} {trade_date}", [])
     if version not in seen:
-        seen.append(version)
+        is_old = newer_has_more and seen and len(df) < int(seen[-1].split("/")[1])
+        seen.insert(len(seen) - 1 if is_old else len(seen), version)
     if version != seen[-1]:
         raise ValueError(f"{trade_date} 拿到的是舊版，沿用已經存的")
     return df
@@ -1455,7 +1458,8 @@ def main():
 
         if d in foreign_days_tpex_set:
             try:
-                tpex_f = check_version("tpex_foreign", d, fetch_tpex_qfii(d))
+                # 2025/11～2026/12 有 46 天前後兩版不同，每次都是 22:00 版多 1～5 檔
+                tpex_f = check_version("tpex_foreign", d, fetch_tpex_qfii(d), newer_has_more=True)
             except Exception as e:  # noqa: BLE001
                 print(f"[WARN] TPEX QFII fetch failed at {d}: {e}")
                 tpex_f = empty_foreign_df()
