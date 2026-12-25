@@ -9,6 +9,7 @@
 - 輸出 ranking JSON + 每檔股票時序 JSON。
 """
 import json
+import hashlib
 import os
 import re
 import csv
@@ -67,6 +68,9 @@ BACKFILL_LOOKBACK_DAYS = 120
 # 每次都重抓最近幾個交易日：法人買賣超下午先公布初版（不含鉅額、投信綜合帳戶），約 19:30 才更新成最終版
 RECHECK_DAYS = 3
 META_PATH = os.path.join(DOCS_DIR, "meta.json")
+# 四份歷史檔很大，一天只存一次（見 what_to_save.py）；最近幾天的另外存成小檔，每次都存
+RECENT_DIR = os.path.join(DATA_DIR, "recent")
+VERSIONS_PATH = os.path.join(RECENT_DIR, "versions.json")
 FETCH_SLEEP_TWSE = float(os.environ.get("TW_INST_SLEEP_TWSE", "3.0"))
 FETCH_SLEEP_TPEX = float(os.environ.get("TW_INST_SLEEP_TPEX", "1.5"))
 
@@ -300,6 +304,22 @@ def calc_fetch_dates(
     recheck_dates = set(sorted(existing)[-RECHECK_DAYS:])
 
     return sorted(forward_dates | missing_dates | recheck_dates)
+
+
+def closed_days(paths: list[str], target_date: date) -> set[date]:
+    """四份歷史檔都沒有、又過了 10 天的平日就是休市日，不用每次都再問。
+
+    證交所問太多次會暫時擋連線，也比較容易回錯的報表。
+    """
+    known: set[date] = set()
+    for path in paths:
+        if os.path.exists(path):
+            df = pd.read_csv(path, usecols=["date", "code"], dtype={"code": str})
+            known |= set(pd.to_datetime(df.loc[df["code"] != "0000", "date"]).dt.date)  # 0000 是空殼
+    if not known:
+        return set()
+    start = max(min(known), target_date - timedelta(days=BACKFILL_LOOKBACK_DAYS))
+    return {d for d in iter_trading_days(start, target_date - timedelta(days=10)) if d not in known}
 
 
 def check_report_date(reported: str, trade_date: date) -> None:
@@ -724,6 +744,57 @@ def append_history(df_new: pd.DataFrame, path: str, key_cols: list[str]) -> pd.D
     df_all = df_all.drop_duplicates(subset=key_cols, keep="last").sort_values(["date", "code"])
     df_all.to_csv(path, index=False, date_format="%Y-%m-%d")
     return df_all
+
+
+# ---------- 最近幾天的原始資料：沒抓到或拿到舊版時，網頁才不會退回更早的數字 ----------
+
+VERSIONS: dict[str, list[str]] = {}  # 「報表 日期」→ 看過的版本，舊的在前
+
+
+def check_version(report: str, trade_date: date, df: pd.DataFrame) -> pd.DataFrame:
+    """拿到的是舊版就當作沒抓到。
+
+    櫃買中心的外資持股每天 18:00、22:00 各更新一次，但換版以後有時還會給舊的：
+    2026-12-24 22:27 拿到 22:00 版，半夜 1:05 又拿到 18:00 版。所以記下看過的版本，只收最新那一版。
+    """
+    if df.empty:
+        return df
+    version = hashlib.md5(df.sort_values("code").to_csv(index=False).encode()).hexdigest()[:12]
+    seen = VERSIONS.setdefault(f"{report} {trade_date}", [])
+    if version not in seen:
+        seen.append(version)
+    if version != seen[-1]:
+        raise ValueError(f"{trade_date} 拿到的是舊版，沿用已經存的")
+    return df
+
+
+def restore_recent(path: str) -> None:
+    """把上次存的最近幾天放回歷史檔。"""
+    small = os.path.join(RECENT_DIR, os.path.basename(path))
+    if os.path.exists(small) and os.path.exists(path):  # 刪掉歷史檔要重建時不放
+        append_history(pd.read_csv(small, dtype={"code": str}), path, ["date", "code", "market"])
+
+
+def save_recent(path: str, history: pd.DataFrame) -> None:
+    os.makedirs(RECENT_DIR, exist_ok=True)
+    days = pd.to_datetime(history["date"]).dt.date
+    recent = history[days.isin(sorted(days.unique())[-RECHECK_DAYS:])]
+    recent.to_csv(os.path.join(RECENT_DIR, os.path.basename(path)), index=False, date_format="%Y-%m-%d")
+
+
+def load_versions() -> None:
+    VERSIONS.clear()
+    if os.path.exists(VERSIONS_PATH):
+        with open(VERSIONS_PATH, encoding="utf-8") as f:
+            VERSIONS.update(json.load(f))
+
+
+def save_versions(target_date: date) -> None:
+    os.makedirs(RECENT_DIR, exist_ok=True)
+    oldest = str(target_date - timedelta(days=30))
+    kept = {k: v for k, v in sorted(VERSIONS.items()) if k.split()[1] >= oldest}
+    with open(VERSIONS_PATH, "w", encoding="utf-8") as f:
+        json.dump(kept, f, indent=1)
 
 
 # ---------- model: holdings estimation ----------
@@ -1216,6 +1287,12 @@ def export_timeseries_by_code(
         with open(out_path, "w", encoding="utf-8") as f:
             json.dump(records, f, ensure_ascii=False, indent=2)
 
+    # 資料裡已經沒有的代號要刪檔，不然會一直留在快照（曾經存錯日期，留下矽品、華映等 52 檔下市股票）
+    codes = set(merged["code"].astype(str))
+    for name in os.listdir(out_root):
+        if name.endswith(".json") and name[:-5] not in codes:
+            os.remove(os.path.join(out_root, name))
+
 
 def export_meta(flows_all: pd.DataFrame, foreign_all: pd.DataFrame, path: str = META_PATH) -> dict:
     """這次的資料是初版還是最終版，給網頁顯示、也給排程判斷要不要再抓一次。
@@ -1227,7 +1304,11 @@ def export_meta(flows_all: pd.DataFrame, foreign_all: pd.DataFrame, path: str = 
     real = foreign_all[foreign_all["code"].astype(str) != "0000"]  # 0000 是還沒公布時留下的空殼
     published = real.groupby("market")["date"].max().astype(str).str[:10]
     foreign_date = published.get("TWSE", "")
-    flows_final = T86_IS_FINAL.get(date.fromisoformat(latest))
+    twse_days = flows_all.loc[flows_all["market"] == "TWSE", "date"]
+    if latest not in set(pd.to_datetime(twse_days).dt.date.astype(str)):
+        flows_final = False  # 只有上櫃的，上市這天的買賣超沒抓到
+    else:
+        flows_final = T86_IS_FINAL.get(date.fromisoformat(latest))
     if flows_final is None:  # 這次沒抓到這天的，沿用上次的判斷
         old = {}
         if os.path.exists(path):
@@ -1261,14 +1342,23 @@ def main():
     target_date = get_target_trade_date()
     print(f"[INFO] target trade date (Taipei): {target_date}")
 
-    flow_days_twse = calc_fetch_dates(twse_flows_path, target_date)
-    flow_days_tpex = calc_fetch_dates(tpex_flows_path, target_date)
+    paths = [twse_flows_path, tpex_flows_path, twse_foreign_path, tpex_foreign_path]
+    for path in paths:
+        restore_recent(path)
+    load_versions()
+    closed = closed_days(paths, target_date)
+
+    def days_to_fetch(path: str) -> list[date]:
+        return [d for d in calc_fetch_dates(path, target_date) if d not in closed]
+
+    flow_days_twse = days_to_fetch(twse_flows_path)
+    flow_days_tpex = days_to_fetch(tpex_flows_path)
     flow_days_twse_set = set(flow_days_twse)
     flow_days_tpex_set = set(flow_days_tpex)
     flow_days = sorted(flow_days_twse_set | flow_days_tpex_set)
 
-    foreign_days_twse = calc_fetch_dates(twse_foreign_path, target_date)
-    foreign_days_tpex = calc_fetch_dates(tpex_foreign_path, target_date)
+    foreign_days_twse = days_to_fetch(twse_foreign_path)
+    foreign_days_tpex = days_to_fetch(tpex_foreign_path)
     foreign_days_twse_set = set(foreign_days_twse)
     foreign_days_tpex_set = set(foreign_days_tpex)
     foreign_days = sorted(foreign_days_twse_set | foreign_days_tpex_set)
@@ -1306,7 +1396,7 @@ def main():
 
         if d in flow_days_tpex_set:
             try:
-                tpex_df = fetch_tpex_flows(d)
+                tpex_df = check_version("tpex_flows", d, fetch_tpex_flows(d))
             except Exception as e:  # noqa: BLE001
                 print(f"[WARN] TPEX flows fetch failed at {d}: {e}")
                 tpex_df = empty_flows_df()
@@ -1365,7 +1455,7 @@ def main():
 
         if d in foreign_days_tpex_set:
             try:
-                tpex_f = fetch_tpex_qfii(d)
+                tpex_f = check_version("tpex_foreign", d, fetch_tpex_qfii(d))
             except Exception as e:  # noqa: BLE001
                 print(f"[WARN] TPEX QFII fetch failed at {d}: {e}")
                 tpex_f = empty_foreign_df()
@@ -1431,6 +1521,9 @@ def main():
     export_category_rankings(merged, windows=CATEGORY_WINDOWS, out_dir=DOCS_DIR)
     export_timeseries_by_code(merged, out_root=TIMESERIES_DIR, primary_window=20)
     export_meta(flows_all, pd.concat([twse_foreign_all, tpex_foreign_all], ignore_index=True))
+    for path, history in zip(paths, (twse_flows_all, tpex_flows_all, twse_foreign_all, tpex_foreign_all)):
+        save_recent(path, history)
+    save_versions(target_date)
 
     print("[INFO] update_all.py completed successfully.")
 

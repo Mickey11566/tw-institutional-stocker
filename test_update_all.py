@@ -26,9 +26,11 @@ class FinalDataTest(unittest.TestCase):
         self.dir = tempfile.TemporaryDirectory()
         self.path = os.path.join(self.dir.name, "file")
         u.T86_IS_FINAL.clear()
-        patch = mock.patch.object(u, "META_PATH", os.path.join(self.dir.name, "meta.json"))  # 不要讀到真的 meta.json
-        patch.start()
-        self.addCleanup(patch.stop)
+        u.VERSIONS.clear()
+        for name in ("META_PATH", "RECENT_DIR", "VERSIONS_PATH"):  # 不要動到真的檔案
+            patch = mock.patch.object(u, name, os.path.join(self.dir.name, os.path.basename(getattr(u, name))))
+            patch.start()
+            self.addCleanup(patch.stop)
 
     def tearDown(self):
         self.dir.cleanup()
@@ -99,6 +101,56 @@ class FinalDataTest(unittest.TestCase):
         out = u.append_history(flows([["2026-12-23", "3037", 1, -1666, 0]]), self.path, ["date", "code", "market"])
         self.assertEqual(out.set_index("code")["trust_net"].to_dict(), {"1101": 0, "3037": -1666})
 
+    def test_換成新版以後_再拿到舊版就當作沒抓到(self):
+        day, version = date(2026, 12, 24), lambda ratio: pd.DataFrame({"code": ["8050", "5274"], "foreign_ratio": [ratio, 50.0]})
+        old, new = version(14.48), version(16.69)  # 廣積 18:00 版、22:00 版
+        for df in (old, old, new, new):
+            self.assertIs(u.check_version("tpex_foreign", day, df), df)
+        with self.assertRaisesRegex(ValueError, "舊版"):
+            u.check_version("tpex_foreign", day, old)
+        u.check_version("tpex_foreign", day, new.iloc[::-1])  # 順序不同還是同一版
+        u.check_version("tpex_foreign", date(2026, 12, 23), old)  # 別天的不算
+        u.save_versions(day)
+        u.load_versions()  # 下一次執行也記得
+        with self.assertRaises(ValueError):
+            u.check_version("tpex_foreign", day, old)
+        self.assertTrue(u.check_version("tpex_foreign", day, old.iloc[0:0]).empty)
+        u.save_versions(date(2027, 1, 24))  # 超過 30 天的不留
+        with open(u.VERSIONS_PATH, encoding="utf-8") as f:
+            self.assertEqual(json.load(f), {})
+
+    def test_最近幾天另外存小檔_開始前先放回歷史檔(self):
+        days = ["2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+        path = os.path.join(self.dir.name, "tpex_flows.csv")
+        flows([[d, "0050", 1, 0, 0] for d in days[:3]]).to_csv(path, index=False)  # 大檔只存到 12/23
+        u.restore_recent(path)  # 還沒有小檔，不動
+        latest_rows = flows([[d, "0050", 2, 0, 0] for d in days])
+        u.save_recent(path, latest_rows)
+        u.restore_recent(path)
+        out = pd.read_csv(path, dtype={"code": str})
+        self.assertEqual(dict(zip(out["date"], out["foreign_net"])), dict(zip(days, [1, 2, 2, 2])))
+        self.assertEqual(out["code"].unique().tolist(), ["0050"])
+        os.remove(path)  # 刪掉歷史檔要重建時，不放回去，才會從頭抓
+        u.restore_recent(path)
+        self.assertFalse(os.path.exists(path))
+
+    def test_四份都沒有的平日是休市日_不再重問(self):
+        a, b, target = self.path, self.path + "2", date(2026, 12, 24)
+        self.assertEqual(u.closed_days([a, b], target), set())  # 第一次建檔，什麼都還沒有
+        opened = [d for d in u.iter_trading_days(date(2026, 11, 30), target) if d.day not in (2, 9, 21)]
+        pd.DataFrame({"date": opened, "code": "2330"}).to_csv(a, index=False)
+        pd.DataFrame({"date": ["2026-12-02", "2026-12-09"], "code": ["2330", "0000"]}).to_csv(b, index=False)
+        # 12/2 另一份有，是漏抓；12/9 只有空殼，是休市；12/21 才過幾天，還要再試
+        self.assertEqual(u.closed_days([a, b, a + "不存在"], target), {date(2026, 12, 9)})
+
+    def test_資料裡沒有的代號_舊檔刪掉(self):
+        df = u.add_change_metrics(u.build_estimated_holdings(flows([["2026-12-23", "2330", 1, 0, 0]]), pd.DataFrame(
+            {"date": [date(2026, 12, 23)], "code": ["2330"], "market": ["TWSE"], "total_shares": [1000], "foreign_ratio": [70.0]})), windows=[20])
+        for name in ("2325.json", "2330.json", "說明.txt"):
+            open(os.path.join(self.dir.name, name), "w").close()
+        u.export_timeseries_by_code(df, out_root=self.dir.name)
+        self.assertEqual(sorted(os.listdir(self.dir.name)), ["2330.json", "說明.txt"])
+
     def test_外資持股還沒公布時用前一天加買賣超估(self):
         f = flows([["2026-12-22", "2330", 10, 0, 0], ["2026-12-23", "2330", -20, 0, 0], ["2026-12-23", "0050", 99, 0, 0]])
         foreign = pd.DataFrame({"date": [date(2026, 12, 22)], "code": ["2330"], "market": ["TWSE"], "total_shares": [1000], "foreign_ratio": [70.0]})
@@ -131,6 +183,13 @@ class FinalDataTest(unittest.TestCase):
         self.assertEqual([late["final"], late["foreign_date"], late["otc_foreign_date"]], [True, "2026-12-23", "2026-12-22"])
         u.T86_IS_FINAL[d] = False
         self.assertFalse(self.meta("2026-12-23")["final"])
+
+    def test_只有上櫃的資料_不能算最終版(self):
+        with open(self.path, "w", encoding="utf-8") as f:
+            json.dump({"date": "2026-12-24", "flows_final": True}, f)
+        f = pd.concat([flows([["2026-12-23", "2330", 0, 0, 0]]), flows([["2026-12-24", "8455", 0, 0, 0]]).assign(market="TPEX")])
+        foreign = pd.DataFrame({"date": ["2026-12-24"], "code": ["2330"], "market": ["TWSE"]})
+        self.assertFalse(u.export_meta(f, foreign, self.path)["final"])
 
     def test_這次沒抓到時沿用上次的判斷(self):
         u.T86_IS_FINAL[date(2026, 12, 23)] = True
