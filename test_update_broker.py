@@ -24,6 +24,18 @@ class BrokerDateTest(unittest.TestCase):
         with mock.patch.object(b, "get_latest_trade_date", return_value="2026-12-23"):
             self.assertEqual(b.page_trade_date(trades([["", "2330", 1]]), date(2026, 12, 24)), "2026-12-23")
 
+    def test_休市日抓到的是前一天的_不會多存一份(self):
+        page = trades([["12/24", "2330", 1], ["12/24", "2317", -1]]).assign(side="buy")
+        saved = []
+        with mock.patch.object(b, "fetch_all_broker_data", return_value=page), mock.patch("sys.argv", ["update_broker.py"]), \
+                mock.patch.object(b, "ensure_dirs"), mock.patch("builtins.print"), \
+                mock.patch.object(b, "aggregate_broker_stats", side_effect=InterruptedError), \
+                mock.patch.object(pd.DataFrame, "to_csv", lambda df, path, **k: saved.append(os.path.basename(path))):
+            with self.assertRaises(InterruptedError):  # 存完原始檔就停，後面的不用跑
+                b.main()
+        self.assertEqual(saved, [f"broker_trades_{b.page_trade_date(page)}.csv"])
+        self.assertTrue(saved[0].endswith("-12-24.csv"))
+
     def test_不會蓋掉前一天_同一檔不會變兩檔(self):
         today = date.today()
         prev, now = (today - timedelta(days=1)), today

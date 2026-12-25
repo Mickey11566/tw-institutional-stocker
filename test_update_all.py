@@ -166,6 +166,12 @@ class FinalDataTest(unittest.TestCase):
         u.export_timeseries_by_code(df, out_root=self.dir.name)
         self.assertEqual(sorted(os.listdir(self.dir.name)), ["2330.json", "說明.txt"])
 
+    def test_排行同分的照代號排_每台電腦都一樣(self):
+        codes = [f"{c:04d}" for c in range(1000, 1300)]
+        df = pd.DataFrame({"code": codes, "net": [5] + [1] * 299})
+        self.assertEqual(u.top_rows(df, "net", ascending=False)["code"].tolist(), codes[:200])
+        self.assertEqual(u.top_rows(df, "net", ascending=True)["code"].tolist(), codes[1:201])
+
     def test_外資持股還沒公布時用前一天加買賣超估(self):
         f = flows([["2026-12-22", "2330", 10, 0, 0], ["2026-12-23", "2330", -20, 0, 0], ["2026-12-23", "0050", 99, 0, 0]])
         foreign = pd.DataFrame({"date": [date(2026, 12, 22)], "code": ["2330"], "market": ["TWSE"], "total_shares": [1000], "foreign_ratio": [70.0]})

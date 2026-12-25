@@ -689,9 +689,8 @@ def main():
     
     print(f"\nTotal records fetched: {len(all_trades)}")
     
-    # 2. 儲存原始數據到 CSV
-    today = date.today().isoformat()
-    csv_path = os.path.join(BROKER_DATA_DIR, f"broker_trades_{today}.csv")
+    # 2. 儲存原始數據到 CSV；檔名用頁面上的成交日，休市日抓到的是前一天的，才不會多存一份
+    csv_path = os.path.join(BROKER_DATA_DIR, f"broker_trades_{page_trade_date(all_trades)}.csv")
     all_trades.to_csv(csv_path, index=False, encoding="utf-8-sig")
     print(f"Saved raw data to {csv_path}")
     

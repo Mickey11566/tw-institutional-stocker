@@ -1081,8 +1081,8 @@ def export_change_rankings(
         if tmp.empty:
             continue
 
-        up = tmp.sort_values(col, ascending=False).head(200)
-        down = tmp.sort_values(col, ascending=True).head(200)
+        up = top_rows(tmp, col, ascending=False)
+        down = top_rows(tmp, col, ascending=True)
 
         def to_dict_list(df: pd.DataFrame):
             cols = ["code", "name", "market", "three_inst_ratio_est", col]
@@ -1173,9 +1173,9 @@ def export_category_rankings(
                         recs.append(rec)
                     return recs
 
-                dump(foreign_records(tmp.sort_values(net_col, ascending=False).head(200)),
+                dump(foreign_records(top_rows(tmp, net_col, ascending=False)),
                      f"top_foreign_change_{w}_up.json")
-                dump(foreign_records(tmp.sort_values(net_col, ascending=True).head(200)),
+                dump(foreign_records(top_rows(tmp, net_col, ascending=True)),
                      f"top_foreign_change_{w}_down.json")
 
         # ── 投信 / 自營商：N 日累計買賣超 ──
@@ -1198,9 +1198,9 @@ def export_category_rankings(
                     recs.append(rec)
                 return recs
 
-            dump(net_records(tmp.sort_values(net_col, ascending=False).head(200)),
+            dump(net_records(top_rows(tmp, net_col, ascending=False)),
                  f"top_{category}_change_{w}_up.json")
-            dump(net_records(tmp.sort_values(net_col, ascending=True).head(200)),
+            dump(net_records(top_rows(tmp, net_col, ascending=True)),
                  f"top_{category}_change_{w}_down.json")
 
         # ── 三大法人合計：N 日累計買賣超（外資+投信+自營商）──
@@ -1222,10 +1222,15 @@ def export_category_rankings(
                     recs.append(rec)
                 return recs
 
-            dump(three_records(tmp.sort_values(net_col, ascending=False).head(200)),
+            dump(three_records(top_rows(tmp, net_col, ascending=False)),
                  f"top_three_inst_net_{w}_up.json")
-            dump(three_records(tmp.sort_values(net_col, ascending=True).head(200)),
+            dump(three_records(top_rows(tmp, net_col, ascending=True)),
                  f"top_three_inst_net_{w}_down.json")
+
+
+def top_rows(df: pd.DataFrame, col: str, ascending: bool, n: int = 200) -> pd.DataFrame:
+    """排行前 n 名。同分的照原本順序（代號）；不然每台電腦排出來不一樣，沒有新資料也會一直換名次。"""
+    return df.sort_values(col, ascending=ascending, kind="stable").head(n)
 
 
 def clean_float(val, default: float = 0.0) -> float:
