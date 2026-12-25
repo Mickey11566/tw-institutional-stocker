@@ -15,10 +15,13 @@ from datetime import datetime, timedelta
 from typing import Dict, List, Tuple
 import pandas as pd
 
+from update_broker import _load_stock_names
+
 # Constants
 DATA_DIR = "data"
 BROKER_DATA_DIR = os.path.join(DATA_DIR, "broker")
 DOCS_DIR = os.path.join("docs", "data")
+_names = None  # 名稱只讀一次；以前每查一檔就重讀一百多 MB 的檔案，要 1 分半
 
 
 def ensure_dirs():
@@ -44,7 +47,7 @@ def load_broker_history(days: int = 60) -> pd.DataFrame:
         print(f"Broker history not found at {history_path}")
         return pd.DataFrame()
 
-    df = pd.read_csv(history_path)
+    df = pd.read_csv(history_path, dtype={"stock_code": str, "broker_id": str})  # 代號當文字，才查得到名稱
 
     # Filter to recent days
     if "full_date" in df.columns:
@@ -141,29 +144,11 @@ def get_broker_top_stocks(
 
 
 def get_stock_name(stock_code: str) -> str:
-    """
-    從現有的 flows CSV 中取得股票名稱
-
-    Args:
-        stock_code: 股票代碼
-
-    Returns:
-        股票名稱，找不到則返回空字串
-    """
-    for csv_file in ["twse_flows.csv", "tpex_flows.csv"]:
-        csv_path = os.path.join(DATA_DIR, csv_file)
-        if os.path.exists(csv_path):
-            try:
-                df = pd.read_csv(csv_path)
-                if "code" in df.columns and "name" in df.columns:
-                    df["code"] = df["code"].astype(str)
-                    match = df[df["code"] == stock_code]
-                    if not match.empty:
-                        return match.iloc[0]["name"]
-            except:
-                pass
-
-    return ""
+    """股票名稱，找不到則返回空字串。"""
+    global _names
+    if _names is None:
+        _names = _load_stock_names()
+    return _names.get(stock_code, ("", ""))[0]
 
 
 def analyze_broker_stats(

@@ -495,7 +495,7 @@
         function renderStockRow(stock, isBuy) {
             const rankClass = stock.rank <= 3 ? `rank-${stock.rank}` : 'rank-other';
             const volumeClass = stock.total_net_vol >= 0 ? 'volume-positive' : 'volume-negative';
-            const stockCode = Math.floor(stock.stock_code);
+            const stockCode = stock.stock_code;
 
             return `
                 <tr>
@@ -551,7 +551,7 @@
 
                     // 搜尋股票代碼
                     const hasStock = [...(broker.top_buy_stocks || []), ...(broker.top_sell_stocks || [])]
-                        .some(stock => String(Math.floor(stock.stock_code)).includes(searchTerm));
+                        .some(stock => String(stock.stock_code).includes(searchTerm));
 
                     return hasStock;
                 });

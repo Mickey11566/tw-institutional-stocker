@@ -32,6 +32,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # 排隊等前一次跑完時，要從它剛存好的資料接著做；預設會用排隊當下的舊版，存檔時會衝突
+          ref: ${{ github.ref }}
 
       - name: Set up Python
         uses: actions/setup-python@v5

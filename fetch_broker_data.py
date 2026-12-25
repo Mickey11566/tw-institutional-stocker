@@ -40,6 +40,29 @@ def _page_shows_date(html: str, on_date: str) -> bool:
     """
     return ("最後更新日：" + on_date.replace("-", "/")) in html
 
+
+def _page_date(html: str) -> str:
+    """頁面上寫的成交日「最後更新日：2026/12/24」→ "12/24"。沒有資料的頁面不寫年份，回傳空字串。"""
+    m = re.search(r"最後更新日：\d{4}/(\d{1,2})/(\d{1,2})", html)
+    return f"{int(m[1]):02d}/{int(m[2]):02d}" if m else ""
+
+
+def _open(page: "Page", url: str) -> None:
+    """只載網頁本身，表格和日期都寫在裡面。
+
+    這個網站大約每 10 次有 1 次完全沒回應，等再久都沒用，馬上再試就好；正常不到 1 秒。
+    以前連圖表、選單的十幾個檔案都等，也不重試，2026-12-26 半夜 82 檔少了 13 檔。
+    """
+    page.route("**/*", lambda r: r.continue_() if r.request.resource_type == "document" else r.abort())
+    for attempt in range(3):
+        try:
+            page.goto(url, wait_until="domcontentloaded", timeout=8000)
+            return
+        except Exception:
+            if attempt == 2:
+                raise
+
+
 # Browser singleton
 _browser: Optional["Browser"] = None
 _playwright = None
@@ -133,12 +156,15 @@ def fetch_broker_trading(stock_code: str, target_date: Optional[str] = None,
             url = BROKER_TRADING_ON_DATE_URL.format(code=stock_code, d=on_date)
         else:
             url = BROKER_TRADING_URL.format(code=stock_code)
-        page.goto(url, wait_until="networkidle", timeout=30000)
+        _open(page, url)
         
         # Wait for table to load
         page.wait_for_selector("table.t01", timeout=10000)
 
-        if on_date and not _page_shows_date(page.content(), on_date):
+        # 成交日讀「最後更新日」。以前讀圖表上的字，圖還沒畫好時會把 2026/12/24 看成 "26/12"，那一檔就被丟掉
+        html = page.content()
+        date_text = _page_date(html)
+        if not date_text or (on_date and not _page_shows_date(html, on_date)):
             return pd.DataFrame()
         
         # If target_date specified, try to select it
@@ -165,18 +191,6 @@ def fetch_broker_trading(stock_code: str, target_date: Optional[str] = None,
             return pd.DataFrame()
         
         rows = table.query_selector_all("tr")
-        
-        # Get the displayed date from page header
-        # Look for pattern like "12/12" in the page content
-        date_text = ""
-        if on_date:
-            date_text = on_date[5:7] + "/" + on_date[8:10]  # 與既有歷史同格式，如 "10/20"
-        for row in ([] if on_date else rows[:5]):
-            row_text = row.inner_text()
-            match = re.search(r"(\d{1,2}/\d{1,2})", row_text)
-            if match:
-                date_text = match.group(1)
-                break
         
         # Find the header row (contains "買超券商" and "賣超券商")
         data_start_idx = 0

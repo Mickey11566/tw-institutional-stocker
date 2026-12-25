@@ -70,6 +70,10 @@ TARGET_BROKERS = [
 ]
 
 
+RANK_DAYS = 20  # 網頁最長的主力排行是 20 日，這段時間缺的都要補齊
+MAX_FAILS = 10  # 連續這麼多檔都抓不到就先停，不要拖到晚上的更新
+
+
 def get_latest_trade_date() -> str:
     """最近一個「官方已公布資料」的交易日（來自 twse_flows.csv）。
 
@@ -173,35 +177,40 @@ def ensure_dirs():
 
 
 
-def fetch_all_broker_data(stock_codes: list[str], delay: float = 1.5) -> pd.DataFrame:
+def fetch_all_broker_data(todo: list[tuple[str, Optional[str]]], delay: float = 1.5) -> pd.DataFrame:
     """
     抓取多支股票的券商分點數據
     
     Args:
-        stock_codes: 股票代碼清單
+        todo: （股票代碼, 成交日）清單，成交日 None＝最新一天
         delay: 每次請求間隔（秒）
     
     Returns:
-        合併的 DataFrame
+        合併的 DataFrame；抓不到的跳過，由 backfill_missing 補
     """
     from fetch_broker_data import fetch_broker_trading, close_browser
     
     all_data = []
-    total = len(stock_codes)
+    fails = 0
     
-    for i, code in enumerate(stock_codes, 1):
-        print(f"[{i}/{total}] Fetching broker data for {code}...")
+    for i, (code, day) in enumerate(todo, 1):
+        print(f"[{i}/{len(todo)}] Fetching broker data for {code} {day or ''}...")
         try:
-            df = fetch_broker_trading(code)
+            df = fetch_broker_trading(code, on_date=day)
+            fails = 0
             if not df.empty:
-                all_data.append(df)
+                all_data.append(df.assign(full_date=day))
                 print(f"  -> Got {len(df)} records")
             else:
                 print(f"  -> No data")
         except Exception as e:
             print(f"  -> Error: {e}")
+            fails += 1
+            if fails >= MAX_FAILS:
+                print(f"::warning::分點網站連續 {fails} 檔沒有回應，先停，下次更新再補")
+                break
         
-        if i < total:
+        if i < len(todo):
             time.sleep(delay)
     
     close_browser()
@@ -497,9 +506,10 @@ def build_broker_history(new_trades: pd.DataFrame, history_path: str,
     # 載入歷史數據
     if os.path.exists(history_path):
         # 代號一律當文字：不然讀出來是數字，和今天新抓的（文字）會被當成兩檔
-        history = pd.read_csv(history_path, dtype={"stock_code": str})
-        # 移除同一成交日的舊數據（重跑覆蓋）
-        history = history[history["full_date"] != trade_date]
+        history = pd.read_csv(history_path, dtype={"stock_code": str, "broker_id": str})
+        # 同一天重抓時，只換掉這次有抓到的股票；沒抓到的留著原本的
+        fetched_again = (history["full_date"] == trade_date) & history["stock_code"].isin(new_trades["stock_code"])
+        history = history[~fetched_again]
         # 合併
         combined = pd.concat([history, new_trades], ignore_index=True)
     else:
@@ -512,7 +522,8 @@ def build_broker_history(new_trades: pd.DataFrame, history_path: str,
         combined = combined[combined["full_date"] >= cutoff]
         combined["full_date"] = combined["full_date"].dt.strftime("%Y-%m-%d")
     
-    # 儲存
+    # 儲存；照日期、代號排，補了舊的日子順序也不會亂
+    combined = combined.sort_values(["full_date", "stock_code", "side", "rank"], ignore_index=True)
     combined.to_csv(history_path, index=False, encoding="utf-8-sig")
     
     return combined
@@ -573,73 +584,32 @@ def export_broker_trends(history_df: pd.DataFrame, output_path: str):
 
 
 
-def find_missing_broker_dates(history_dates: list[str], official: list[str],
-                              max_days: int, not_before: str = "") -> list[str]:
-    """分點歷史範圍內、官方有交易但分點缺資料的日子（舊到新，最多取最新 max_days 天）。
+def find_missing(history: pd.DataFrame, official: list[str], stock_codes: list[str]) -> list[tuple[str, str]]:
+    """最近 RANK_DAYS 個交易日裡還沒有資料的（股票代碼, 成交日），新的日子排前面。"""
+    have = set(zip(history["stock_code"], history["full_date"]))
+    newest = max(history["full_date"])
+    days = [d for d in official if d <= newest][:RANK_DAYS]
+    return [(c, d) for d in days for c in stock_codes if (c, d) not in have]
 
-    not_before：保留期限（build_broker_history 只留 60 天），更早的補了也會被立刻刪掉。
+
+def backfill_missing(history_path: str, history: pd.DataFrame, stock_codes: list[str],
+                     delay: float, limit: int) -> pd.DataFrame:
+    """把缺的補上：這次沒回應的、以前整天沒抓到的、最近才變熱門的股票。回傳補好的歷史。
+
+    來源可以指定成交日查，頁面日期對不上就當作沒有資料。網頁只列每天都有資料的股票，缺一天就整檔不見。
     """
-    have = set(str(d) for d in history_dates)
-    if not have:
-        return []
-    lo, hi = max(min(have), not_before), max(have)
-    missing = sorted((d for d in official if lo <= d < hi and d not in have), reverse=True)
-    return sorted(missing[:max_days])
-
-
-def backfill_missing_days(history_path: str, stock_codes: list[str], delay: float,
-                          max_days: int, ref_stocks: int, min_coverage: float = 0.8,
-                          max_consecutive_empty: int = 20) -> list[str]:
-    """回補分點歷史的斷層（例如 workflow 被停用的日子）。回傳成功補上的日期。
-
-    分點來源可用「自設區間」查指定成交日，頁面日期對不上就視為無資料。
-    當天抓到的股票數未達今日的 min_coverage，整天不寫入，下次執行再補，
-    避免寫進殘缺的一天後被當成「已有資料」而永遠不再重抓。
-    """
-    from fetch_broker_data import fetch_broker_trading, close_browser
-
-    if max_days <= 0 or not os.path.exists(history_path):
-        return []
-    hist_dates = pd.read_csv(history_path, usecols=["full_date"])["full_date"].astype(str).unique()
-    keep_from = (datetime.now() - timedelta(days=59)).strftime("%Y-%m-%d")
-    todo = find_missing_broker_dates(list(hist_dates), _official_trade_dates(), max_days,
-                                     not_before=keep_from)
-    if not todo:
-        print("[BACKFILL] 分點歷史沒有斷層")
-        return []
-    print(f"[BACKFILL] 分點歷史缺 {len(todo)} 天：{', '.join(todo)}")
-
-    need = max(1, int(ref_stocks * min_coverage))
-    done = []
-    try:
-        for d in todo:
-            frames, empty_run = [], 0
-            for i, code in enumerate(stock_codes, 1):
-                try:
-                    df = fetch_broker_trading(code, on_date=d)
-                except Exception as e:  # noqa: BLE001
-                    print(f"  [{d}] {code} error: {e}")
-                    df = pd.DataFrame()
-                if df.empty:
-                    empty_run += 1
-                    if empty_run >= max_consecutive_empty:
-                        print(f"  [{d}] 連續 {empty_run} 檔無資料，停止這一天")
-                        break
-                else:
-                    empty_run = 0
-                    frames.append(df)
-                if i < len(stock_codes):
-                    time.sleep(delay)
-            got = sum(f["stock_code"].nunique() for f in frames)
-            if got < need:
-                print(f"  [{d}] 只抓到 {got} 檔（需要 ≥ {need}），不寫入，下次再補")
-                continue
-            build_broker_history(pd.concat(frames, ignore_index=True), history_path, trade_date=d)
-            done.append(d)
-            print(f"  [{d}] 補上 {got} 檔")
-    finally:
-        close_browser()
-    return done
+    todo = find_missing(history, _official_trade_dates(), stock_codes)
+    if not todo or limit <= 0:
+        return history
+    print(f"\n[BACKFILL] 最近 {RANK_DAYS} 天缺 {len(todo)} 筆，這次補 {min(len(todo), limit)} 筆")
+    found = fetch_all_broker_data(todo[:limit], delay)
+    if not found.empty:
+        for day, trades in found.groupby("full_date"):
+            history = build_broker_history(trades, history_path, trade_date=day)
+    left = find_missing(history, _official_trade_dates()[:1], stock_codes)
+    if left:
+        print(f"::warning::最新一天還有 {len(left)} 檔沒有分點資料：{'、'.join(c for c, _ in left)}")
+    return history
 
 
 def main():
@@ -651,8 +621,7 @@ def main():
     parser.add_argument("--top50", action="store_true", help="抓取前 50 支熱門股")
     parser.add_argument("--top100", action="store_true", help="抓取前 100 支熱門股")
     parser.add_argument("--delay", type=float, default=1.5, help="每次請求間隔秒數（預設 1.5）")
-    parser.add_argument("--backfill-days", type=int, default=12,
-                        help="自動回補分點歷史斷層的最多天數（0 = 不回補）")
+    parser.add_argument("--backfill", type=int, default=600, help="最多補幾筆以前缺的（0 = 不補）")
     args = parser.parse_args()
     
     print("=" * 60)
@@ -681,7 +650,7 @@ def main():
     
     # 1. 抓取分點數據
     print(f"\nFetching broker data for {len(stock_codes)} stocks...")
-    all_trades = fetch_all_broker_data(stock_codes, delay=args.delay)
+    all_trades = fetch_all_broker_data([(code, None) for code in stock_codes], delay=args.delay)
     
     if all_trades.empty:
         print("[WARN] No broker trades fetched, aborting.")
@@ -689,8 +658,16 @@ def main():
     
     print(f"\nTotal records fetched: {len(all_trades)}")
     
-    # 2. 儲存原始數據到 CSV；檔名用頁面上的成交日，休市日抓到的是前一天的，才不會多存一份
-    csv_path = os.path.join(BROKER_DATA_DIR, f"broker_trades_{page_trade_date(all_trades)}.csv")
+    # 2. 先併進歷史、把缺的補上；下面每一份都用併好的這一天，少抓幾檔也不會蓋掉原本的
+    trade_date = page_trade_date(all_trades)
+    history_path = os.path.join(BROKER_DATA_DIR, "broker_history.csv")
+    history_df = build_broker_history(all_trades, history_path, trade_date)
+    history_df = backfill_missing(history_path, history_df, stock_codes, args.delay, args.backfill)
+    print(f"Broker history: {len(history_df)} records from {history_df['full_date'].nunique()} days")
+    all_trades = history_df[history_df["full_date"] == trade_date].drop(columns="full_date")
+    
+    # 儲存原始數據到 CSV；檔名用頁面上的成交日，休市日抓到的是前一天的，才不會多存一份
+    csv_path = os.path.join(BROKER_DATA_DIR, f"broker_trades_{trade_date}.csv")
     all_trades.to_csv(csv_path, index=False, encoding="utf-8-sig")
     print(f"Saved raw data to {csv_path}")
     
@@ -714,18 +691,6 @@ def main():
     # 4.3b 個股主力買賣超彙總
     main_force_path = os.path.join(DOCS_DIR, "main_force_latest.json")
     export_main_force_latest(all_trades, main_force_path)
-    
-    # 4.4 累積歷史數據並生成趨勢圖數據
-    history_path = os.path.join(BROKER_DATA_DIR, "broker_history.csv")
-    history_df = build_broker_history(all_trades, history_path)
-
-    # 4.4b 回補斷層（例如 2026-10-15~10-30 workflow 被 GitHub 停用）
-    filled = backfill_missing_days(history_path, stock_codes, delay=args.delay,
-                                   max_days=args.backfill_days,
-                                   ref_stocks=int(all_trades["stock_code"].nunique()))
-    if filled:
-        history_df = pd.read_csv(history_path, dtype={"stock_code": str})
-    print(f"Broker history: {len(history_df)} records from {history_df['full_date'].nunique()} days")
     
     # 4.5 匯出券商趨勢數據
     trends_path = os.path.join(DOCS_DIR, "broker_trends.json")

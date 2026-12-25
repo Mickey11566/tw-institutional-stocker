@@ -24,7 +24,7 @@
 - `top_three_inst_change_{w}_{up,down}.json`（w ∈ 5/20/60/120）— 舊版合成估計指標（向下相容，僅供參考）
 - `timeseries/{code}.json` — 個股時序，含官方 `foreign_ratio` 與每日 `foreign_net` / `trust_net` / `dealer_net`（股）
 - `stock_three_inst_latest.json` — 全市場最新快照
-- `broker_*.json` / `target_broker_trades.json` / `main_force_latest.json` / `main_force_rankings.json`（主力 3/5/10/20 日累計，成交日標記）— 券商分點主力（富邦 e-Broker，熱門股＋法人榜活躍股 ~150 檔）
+- `broker_*.json` / `target_broker_trades.json` / `main_force_latest.json` / `main_force_rankings.json`（主力 3/5/10/20 日累計，成交日標記）— 券商分點主力（富邦 e-Broker，熱門股＋法人榜活躍股約 85 檔）
 
 ## 結構概覽
 
@@ -38,6 +38,8 @@
   - 環境變數：`TW_INST_INIT_DAYS`（首抓回溯天數，預設 60）、`TW_INST_SLEEP_TWSE` / `TW_INST_SLEEP_TPEX`（逐日抓取節流秒數）。
   - 投信/自營商持股估計支援 `data/inst_baseline.csv` 基準點校正（格式見檔內註解；無 baseline 時退化為純 cumsum）。
 - `update_broker.py` / `fetch_broker_data.py` — 券商分點主力進出（Playwright 抓富邦 e-Broker）。
+  - 這個網站大約每 10 次有 1 次完全沒回應，所以每檔最多試 3 次；還是沒有的留著原本的資料，不會整天蓋掉。
+  - 最近 20 個交易日缺的會指定日期補抓（沒回應的、最近才變熱門的股票），主力 20 日排行才不會缺一堆。
 - `docs/` — 靜態前端：外資/投信/自營商/合計 排名切換（買超/賣超）、個股持股% + 每日買賣超雙圖、券商分點主力頁。
 - `.github/workflows/update.yml` — 每交易日台北 18:00 主跑（初版）、20:10 換成最終版、22:10 補上櫃外資持股（`final=true`，由 TWSE 的 twse-scheduler 觸發）、22:00 補跑，自動 commit + push。
 

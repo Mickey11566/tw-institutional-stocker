@@ -12,7 +12,7 @@ fi
 if ! git diff --cached --quiet; then
   git commit -m "chore: update data ($(date -u '+%Y-%m-%d'))"
   # 一般 commit + push（不再 --amend / --force，避免被分支保護擋下導致資料不更新）
-  git pull --rebase --autostash origin main || true
+  git pull --rebase --autostash origin main  # 合併不了就讓這次失敗，會寄信；不能當作成功
   git push origin HEAD:main
 else
   echo "No changes to commit."
