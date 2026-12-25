@@ -97,6 +97,15 @@ class BrokerUpdateTest(unittest.TestCase):
         self.assertEqual({r["code"]: r["days"] for r in self.saved("main_force_rankings.json")["windows"]["3"]},
                          {"2330": 2, "2317": 1, "2454": 1})
 
+    def test_以前存成50的_補回0050_不會重複計算(self):
+        path = os.path.join(b.BROKER_DATA_DIR, "broker_history.csv")
+        old = trades([[f"{self.prev[5:7]}/{self.prev[8:]}", code, 4] for code in ("50", "0050")])
+        old.assign(full_date=self.prev).to_csv(path, index=False)  # 同一天存了兩種寫法
+        asked = self.update({("0050", None): 5}, ["0050"])
+        self.assertEqual(asked, [("0050", None)])  # 前一天已經有了，不用再抓
+        rows = self.saved("main_force_rankings.json")["windows"]["3"]
+        self.assertEqual([(r["code"], r["net_lots"], r["days"]) for r in rows], [("0050", 9, 2)])
+
     def test_網站整個沒回應就先停(self):
         codes = [str(n) for n in range(1101, 1141)]
         self.assertEqual(len(self.update({}, codes)), b.MAX_FAILS)

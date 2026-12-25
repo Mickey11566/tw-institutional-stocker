@@ -485,6 +485,13 @@ def export_main_force_rankings(history_df: pd.DataFrame, output_path: str):
           f"{len(dates)} days) to {output_path}")
 
 
+def load_history(path: str) -> pd.DataFrame:
+    """讀分點歷史。代號當文字並補滿 4 碼：2026-12-22 以前把 0050 存成 50，會和新抓的 0050 變成兩檔、重複計算。"""
+    history = pd.read_csv(path, dtype={"stock_code": str, "broker_id": str})
+    history["stock_code"] = history["stock_code"].str.zfill(4)
+    return history.drop_duplicates(["full_date", "stock_code", "side", "rank"], keep="last")
+
+
 def build_broker_history(new_trades: pd.DataFrame, history_path: str,
                          trade_date: Optional[str] = None) -> pd.DataFrame:
     """
@@ -505,8 +512,7 @@ def build_broker_history(new_trades: pd.DataFrame, history_path: str,
 
     # 載入歷史數據
     if os.path.exists(history_path):
-        # 代號一律當文字：不然讀出來是數字，和今天新抓的（文字）會被當成兩檔
-        history = pd.read_csv(history_path, dtype={"stock_code": str, "broker_id": str})
+        history = load_history(history_path)
         # 同一天重抓時，只換掉這次有抓到的股票；沒抓到的留著原本的
         fetched_again = (history["full_date"] == trade_date) & history["stock_code"].isin(new_trades["stock_code"])
         history = history[~fetched_again]
