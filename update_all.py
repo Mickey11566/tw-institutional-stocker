@@ -323,6 +323,45 @@ def closed_days(paths: list[str], target_date: date) -> set[date]:
     return {d for d in iter_trading_days(start, target_date - timedelta(days=10)) if d not in known}
 
 
+def is_trading_day(day: date) -> bool:
+    """這天有沒有開盤，看證交所的每月成交資訊（颱風假也看得出來）；問不到就當作有，寧可多提醒。"""
+    url = "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK"
+    try:
+        report = SESSION.get(url, params={"date": f"{day:%Y%m}01", "response": "json"}, timeout=20).json()
+        rows = report["data"]
+    except Exception as e:  # noqa: BLE001
+        print(f"[WARN] 查不到 {day} 有沒有開盤，當作有：{e}")
+        return True
+    return f"{day.year - 1911}/{day:%m/%d}" in {row[0] for row in rows}
+
+
+def last_common_day(flows_all: pd.DataFrame) -> date:
+    """上市、上櫃都有買賣超的最新一天。
+
+    只抓到一邊時先用前一天的，不然另一邊會整個從排行消失：2026-12-24 20:46 上櫃是 0 檔，威剛、廣積都不見了。
+    """
+    days = pd.to_datetime(flows_all["date"]).dt.date
+    newest = days.groupby(flows_all["market"]).max()
+    if newest.nunique() > 1:
+        print(f"::warning::{newest.max()} 的買賣超只抓到一邊，排行先用 {newest.min()} 的：{newest.astype(str).to_dict()}")
+    return newest.min()
+
+
+def fetch_again(fetch, trade_date: date, tries: int = 3, wait: float = 5.0) -> pd.DataFrame:
+    """沒回應或回空的，隔幾秒再問（上市的 T86 自己會重試）。"""
+    for attempt in range(1, tries + 1):
+        try:
+            df = fetch(trade_date)
+            if not df.empty or attempt == tries:
+                return df
+            print(f"[WARN] {trade_date} 第 {attempt} 次是空的，再問一次")
+        except Exception as e:  # noqa: BLE001 — 重試中容忍單次失敗
+            if attempt == tries:
+                raise
+            print(f"[WARN] {trade_date} 第 {attempt} 次失敗，再問一次：{e}")
+        time.sleep(wait)
+
+
 def check_report_date(reported: str, trade_date: date) -> None:
     """報表上寫的日期要是我們要的那天，不然就當作抓取失敗（外面會重試，或保留原本的）。
 
@@ -384,10 +423,11 @@ def fetch_twse_t86(trade_date: date, max_attempts: int = 3) -> pd.DataFrame:
             return out
         print(f"[WARN] TWSE T86 {trade_date} attempt {attempt + 1}: {n_bad} inconsistent rows")
         if best_bad is None or n_bad < best_bad:
-            best, best_bad = out, n_bad
+            best, best_bad, best_final = out, n_bad, T86_IS_FINAL.get(trade_date)
     if best is None:
         return empty_flows_df()
     print(f"[WARN] TWSE T86 {trade_date}: keeping best attempt with {best_bad} rows dropped")
+    T86_IS_FINAL[trade_date] = best_final  # 留下的是哪一次，就記那一次是不是最終版
     return best
 
 
@@ -555,6 +595,9 @@ def fetch_twse_mi_qfiis(trade_date: date) -> pd.DataFrame:
     out["date"] = trade_date
     out["market"] = "TWSE"
 
+    # 和買賣超一樣，只給一部分的不能用；少掉的股票會變成沒有外資持股
+    if len(out) < 1000:
+        raise ValueError(f"{trade_date} 的外資持股只有 {len(out)} 檔，不完整")
     return drop_shifted_rows(out, trade_date)[FOREIGN_COLUMNS]
 
 
@@ -1435,7 +1478,7 @@ def main():
 
         if d in flow_days_tpex_set:
             try:
-                tpex_df = check_version("tpex_flows", d, fetch_tpex_flows(d))
+                tpex_df = check_version("tpex_flows", d, fetch_again(fetch_tpex_flows, d))
             except Exception as e:  # noqa: BLE001
                 print(f"[WARN] TPEX flows fetch failed at {d}: {e}")
                 tpex_df = empty_flows_df()
@@ -1541,7 +1584,11 @@ def main():
         print("[WARN] no foreign holdings history available, aborting model/export.")
         return
 
-    foreign_master = build_foreign_master(twse_foreign_all, tpex_foreign_all)
+    # 輸出只到兩邊都有的那天；歷史檔照存，另一邊補到就會換成新的一天
+    last_day = last_common_day(flows_all)
+    until_last_day = lambda df: df[pd.to_datetime(df["date"]).dt.date <= last_day]  # noqa: E731
+    flows_all = until_last_day(flows_all)
+    foreign_master = build_foreign_master(until_last_day(twse_foreign_all), until_last_day(tpex_foreign_all))
     if foreign_master.empty:
         print("[WARN] foreign_master is empty, aborting model/export.")
         return

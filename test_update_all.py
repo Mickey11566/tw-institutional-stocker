@@ -39,6 +39,36 @@ class TradingDaysTest(unittest.TestCase):
         self.assertTrue(pd.isna(out.loc["7999", "foreign_net_sum_2"]))
 
 
+class OneMarketMissingTest(unittest.TestCase):
+    def test_只抓到一邊_排行先用兩邊都有的那天(self):
+        both = [["2026-12-24", "2330", 1, 0, 0], ["2026-12-28", "2330", 2, 0, 0]]
+        twse, tpex = flows(both), flows([["2026-12-24", "3260", 5, 0, 0]]).assign(market="TPEX")
+        with mock.patch("builtins.print") as log:
+            self.assertEqual(u.last_common_day(pd.concat([twse, tpex])), date(2026, 12, 24))
+        self.assertIn("::warning::2026-12-28 的買賣超只抓到一邊，排行先用 2026-12-24 的", log.call_args[0][0])
+        with mock.patch("builtins.print") as log:
+            full = pd.concat([twse, tpex.assign(date=date(2026, 12, 28))])
+            self.assertEqual(u.last_common_day(full), date(2026, 12, 28))
+        log.assert_not_called()
+
+    def test_沒回應或回空的會再問_三次都不行才放棄(self):
+        good, empty = flows([["2026-12-28", "3260", 5, 0, 0]]), u.empty_flows_df()
+        day = date(2026, 12, 28)
+        with mock.patch.object(u.time, "sleep"), mock.patch("builtins.print"):
+            self.assertEqual(len(u.fetch_again(mock.Mock(side_effect=[OSError("斷線"), empty, good]), day)), 1)
+            self.assertTrue(u.fetch_again(mock.Mock(side_effect=[empty, empty, empty]), day).empty)
+            with self.assertRaises(OSError):
+                u.fetch_again(mock.Mock(side_effect=[OSError("斷線")] * 3), day)
+
+    def test_有沒有開盤看證交所的每月成交資訊_問不到當作有(self):
+        reply = mock.Mock(json=lambda: {"stat": "OK", "data": [["115/12/24", "1"], ["115/12/28", "1"]]})
+        with mock.patch.object(u.SESSION, "get", return_value=reply):
+            self.assertTrue(u.is_trading_day(date(2026, 12, 28)))
+            self.assertFalse(u.is_trading_day(date(2026, 12, 25)))
+        with mock.patch.object(u.SESSION, "get", side_effect=OSError("斷線")), mock.patch("builtins.print"):
+            self.assertTrue(u.is_trading_day(date(2026, 12, 28)))
+
+
 class FinalDataTest(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
@@ -75,16 +105,18 @@ class FinalDataTest(unittest.TestCase):
                 u.fetch_twse_t86(date(2026, 12, 24))
 
     def test_外資持股_數字跑到隔壁欄的不存_太多就當作沒抓到(self):
-        def fetch(n_bad):
-            rows = [(c, "1,000", "250", "25.00") for c in range(1101, 1201 - n_bad)] + [(c, "750", "1,000", "250") for c in range(1201 - n_bad, 1201)]
+        def fetch(n_bad, end=2201):
+            rows = [(c, "1,000", "250", "25.00") for c in range(1101, end - n_bad)] + [(c, "750", "1,000", "250") for c in range(end - n_bad, end)]
             text = '"115年12月24日 外資及陸資投資持股統計"\n"證券代號","證券名稱","發行股數","全體外資及陸資持有股數","全體外資及陸資持股比率",\n'
             text += "".join(f'"{c}","名","{a}","{b}","{r}",\n' for c, a, b, r in rows)
             with mock.patch.object(u.SESSION, "get", return_value=mock.Mock(content=text.encode("cp950"))):
                 return u.fetch_twse_mi_qfiis(date(2026, 12, 24))
 
-        self.assertEqual([len(fetch(0)), len(fetch(5))], [100, 95])
-        with self.assertRaisesRegex(ValueError, "6 列數字對不上"):
-            fetch(6)
+        self.assertEqual([len(fetch(0)), len(fetch(55))], [1100, 1045])
+        with self.assertRaisesRegex(ValueError, "56 列數字對不上"):
+            fetch(56)
+        with self.assertRaisesRegex(ValueError, "只有 300 檔，不完整"):
+            fetch(0, end=1401)
 
     def test_有最終版之後又拿到初版_當作沒抓到(self):
         head = '"115年12月24日 三大法人買賣超日報"\n"證券代號","證券名稱","外陸資買賣超股數(不含外資自營商)","外資自營商買賣超股數","投信買賣超股數","自營商買賣超股數","三大法人買賣超股數",\n'
@@ -96,6 +128,18 @@ class FinalDataTest(unittest.TestCase):
             u.fetch_twse_t86(date(2026, 12, 24))
         with fetch(FINAL):
             self.assertEqual(len(u.fetch_twse_t86(date(2026, 12, 24))), 1100)
+
+    def test_每次都有壞列_留下哪一次就記那一次是不是最終版(self):
+        d = date(2026, 12, 24)
+        def once(rows, final):
+            def run(day):
+                u.T86_IS_FINAL[day] = final
+                return u.empty_flows_df(), rows
+            return run
+        attempts = [once(1, True), once(3, False), once(2, False)]
+        with mock.patch.object(u, "_fetch_twse_t86_once", side_effect=lambda day: attempts.pop(0)(day)), mock.patch.object(u.time, "sleep"):
+            u.fetch_twse_t86(d)
+        self.assertTrue(u.T86_IS_FINAL[d])
 
     def test_有最終版的日子不能換回初版(self):
         with open(self.path, "w", encoding="utf-8") as f:

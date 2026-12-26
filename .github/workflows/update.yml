@@ -92,8 +92,12 @@ jobs:
         run: |
           python - <<'PY'
           import json, sys
+          import update_all as u
           meta = json.load(open("docs/data/meta.json", encoding="utf-8"))
           print(meta)
+          day = u.get_target_trade_date()
+          if meta["date"] < day.isoformat() and u.is_trading_day(day):
+              sys.exit(f"{day} 有開盤，資料卻只到 {meta['date']}（上市或上櫃的買賣超沒抓到）")
           if not meta["final"]:
               sys.exit(f"{meta['date']} 還不是最終版（買賣超最終版：{meta['flows_final']}，外資持股到 {meta['foreign_date']}）")
           PY
