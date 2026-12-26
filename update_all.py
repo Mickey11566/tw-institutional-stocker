@@ -22,6 +22,7 @@ import math
 import ssl
 import requests
 from requests.adapters import HTTPAdapter
+import numpy as np
 import pandas as pd
 
 from utils_columns import find_col_any, normalize_columns
@@ -991,8 +992,42 @@ def build_estimated_holdings(
     return merged
 
 
+class TradingDays:
+    """把每檔的紀錄排到交易日曆上，再算「近 N 個交易日」。
+
+    法人那天沒有買賣的股票，官方不會列出來。直接數 N 筆紀錄，冷門股會多加到好幾天以前的
+    （2026-12-24：6108 的外資 10 日賣超，正確是 1,821 張，曾經寫成 5,481 張）。
+    """
+
+    def __init__(self, merged: pd.DataFrame):
+        self.dates = pd.Index(sorted(merged["date"].unique()))
+        self.codes = pd.Index(sorted(merged["code"].unique()))
+        self.rows = self.dates.get_indexer(merged["date"])
+        self.columns = self.codes.get_indexer(merged["code"])
+        seen = np.zeros((len(self.dates), len(self.codes)), dtype=bool)
+        seen[self.rows, self.columns] = True
+        self.age = np.maximum.accumulate(seen, axis=0).cumsum(axis=0)  # 從第一筆紀錄起，第幾個交易日
+
+    def _grid(self, values: pd.Series) -> np.ndarray:
+        grid = np.full((len(self.dates), len(self.codes)), np.nan)
+        grid[self.rows, self.columns] = values.to_numpy(dtype="float64")
+        return grid
+
+    def total(self, values: pd.Series, days: int) -> np.ndarray:
+        """近 days 個交易日的合計，沒有紀錄的那天算 0；紀錄不到 days 天的是 NaN。"""
+        summed = np.nan_to_num(self._grid(values)).cumsum(axis=0)
+        result = summed.copy()
+        result[days:] -= summed[:-days]
+        return np.where(self.age >= days, result, np.nan)[self.rows, self.columns]
+
+    def change(self, values: pd.Series, days: int) -> np.ndarray:
+        """和 days 個交易日前相差多少；那天沒有紀錄就用更早最近的一筆。"""
+        filled = pd.DataFrame(self._grid(values)).ffill()
+        return filled.diff(days).to_numpy()[self.rows, self.columns]
+
+
 def add_change_metrics(merged: pd.DataFrame, windows: list[int]) -> pd.DataFrame:
-    """計算各視窗變化指標。
+    """計算各視窗變化指標；N 日都是 N 個交易日。
 
     - three_inst_ratio_change_w：舊版合成指標（向下相容）。
     - foreign_ratio_change_w：官方外資持股比率的 N 日變化（pp），可與官方數據直接對帳。
@@ -1023,23 +1058,19 @@ def add_change_metrics(merged: pd.DataFrame, windows: list[int]) -> pd.DataFrame
 
     merged = merged.sort_values(["code", "date"]).reset_index(drop=True)
 
-    # 外資比率：官方資料偶有單日缺漏（被 fillna 成 0），0→NaN 後組內 ffill，
-    # 避免 diff 出現「-30pp 隔日 +30pp」的假尖峰。
-    fr = merged["foreign_ratio"].mask(merged["foreign_ratio"] <= 0.0)
-    merged["_foreign_ratio_ff"] = fr.groupby(merged["code"]).ffill()
+    # 外資比率：官方資料偶有單日缺漏（被 fillna 成 0），0→NaN 再用前一天的補，
+    # 避免出現「-30pp 隔日 +30pp」的假尖峰。
+    foreign_ratio = merged["foreign_ratio"].mask(merged["foreign_ratio"] <= 0.0)
     # 三大法人單日合計買賣超（＝官方「三大法人買賣超股數」，抓取時已逐列驗證）
     merged["_three_net"] = merged["foreign_net"] + merged["trust_net"] + merged["dealer_net"]
 
-    grouped = merged.groupby("code")
+    calendar = TradingDays(merged)
     for w in windows:
-        merged[f"three_inst_ratio_change_{w}"] = grouped["three_inst_ratio_est"].diff(periods=w)
-        merged[f"foreign_ratio_change_{w}"] = grouped["_foreign_ratio_ff"].diff(periods=w)
+        merged[f"three_inst_ratio_change_{w}"] = calendar.change(merged["three_inst_ratio_est"], w)
+        merged[f"foreign_ratio_change_{w}"] = calendar.change(foreign_ratio, w)
         for cat, src in (("foreign", "foreign_net"), ("trust", "trust_net"),
                          ("dealer", "dealer_net"), ("three", "_three_net")):
-            merged[f"{cat}_net_sum_{w}"] = (
-                grouped[src].rolling(w, min_periods=w).sum().reset_index(level=0, drop=True)
-            )
-    merged = merged.drop(columns=["_foreign_ratio_ff"])
+            merged[f"{cat}_net_sum_{w}"] = calendar.total(merged[src], w)
     return merged
 
 

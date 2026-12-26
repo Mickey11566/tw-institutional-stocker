@@ -22,6 +22,23 @@ def flows(rows):
     return df.assign(date=pd.to_datetime(df["date"]).dt.date, name="", market="TWSE")
 
 
+class TradingDaysTest(unittest.TestCase):
+    def test_missing_day_counts_as_zero_instead_of_reaching_back(self):
+        # 2330 每天都有；6108 在 12-22、12-23 法人沒有買賣，官方沒列
+        days = ["2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24"]
+        rows = [[d, "2330", 1, 0, 0] for d in days] + [[d, "6108", n, 0, 0] for d, n in (("2026-12-18", 500), ("2026-12-21", 30), ("2026-12-24", 7))]
+        df = flows(rows).assign(three_inst_ratio_est=[10, 11, 12, 13, 14, 20, 21, 25], foreign_ratio=[10, 11, 12, 13, 14, 20, 21, 25])
+        last = u.add_change_metrics(df, [3, 4]).query("date == @date(2026, 12, 24)", local_dict={"date": date}).set_index("code")
+        self.assertEqual(last["foreign_net_sum_3"].to_dict(), {"2330": 3, "6108": 7})
+        self.assertEqual(last["foreign_net_sum_4"].to_dict(), {"2330": 4, "6108": 37})
+        self.assertEqual(last["foreign_ratio_change_3"].to_dict(), {"2330": 3, "6108": 4})
+
+    def test_newly_listed_stock_is_not_ranked_until_it_has_enough_days(self):
+        rows = [[d, "2330", 1, 0, 0] for d in ("2026-12-22", "2026-12-23", "2026-12-24")] + [["2026-12-24", "7999", 9, 0, 0]]
+        out = u.add_change_metrics(flows(rows).assign(three_inst_ratio_est=1.0, foreign_ratio=1.0), [2]).set_index("code")
+        self.assertTrue(pd.isna(out.loc["7999", "foreign_net_sum_2"]))
+
+
 class FinalDataTest(unittest.TestCase):
     def setUp(self):
         self.dir = tempfile.TemporaryDirectory()
