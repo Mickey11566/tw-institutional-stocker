@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:15:52.101956",
+  "updated": "2026-12-28T20:47:08.101668",
   "date": "2026-12-28",
   "coverage": 148,
   "note": "主力=每日前15大買超+前15大賣超分點合計(張)；僅涵蓋爬取清單(熱門股+法人榜活躍股)",
@@ -222,6 +222,14 @@
         "days": 3
       },
       {
+        "code": "9933",
+        "name": "中鼎",
+        "market": "TWSE",
+        "net_lots": 766,
+        "n_brokers": 63,
+        "days": 3
+      },
+      {
         "code": "2308",
         "name": "台達電",
         "market": "TWSE",
@@ -358,6 +366,14 @@
         "days": 3
       },
       {
+        "code": "2352",
+        "name": "佳世達",
+        "market": "TWSE",
+        "net_lots": -493,
+        "n_brokers": 70,
+        "days": 3
+      },
+      {
         "code": "2812",
         "name": "台中銀",
         "market": "TWSE",
@@ -371,6 +387,14 @@
         "market": "TWSE",
         "net_lots": -655,
         "n_brokers": 55,
+        "days": 3
+      },
+      {
+        "code": "1216",
+        "name": "統一",
+        "market": "TWSE",
+        "net_lots": -808,
+        "n_brokers": 57,
         "days": 3
       },
       {
@@ -491,6 +515,14 @@
         "market": "TWSE",
         "net_lots": -2947,
         "n_brokers": 63,
+        "days": 3
+      },
+      {
+        "code": "4904",
+        "name": "遠傳",
+        "market": "TWSE",
+        "net_lots": -3066,
+        "n_brokers": 55,
         "days": 3
       },
       {
@@ -864,6 +896,14 @@
         "days": 5
       },
       {
+        "code": "2352",
+        "name": "佳世達",
+        "market": "TWSE",
+        "net_lots": 3509,
+        "n_brokers": 93,
+        "days": 5
+      },
+      {
         "code": "2379",
         "name": "瑞昱",
         "market": "TWSE",
@@ -893,6 +933,14 @@
         "market": "TWSE",
         "net_lots": 2656,
         "n_brokers": 69,
+        "days": 5
+      },
+      {
+        "code": "9933",
+        "name": "中鼎",
+        "market": "TWSE",
+        "net_lots": 2510,
+        "n_brokers": 81,
         "days": 5
       },
       {
@@ -934,14 +982,6 @@
         "net_lots": 1851,
         "n_brokers": 30,
         "days": 1
-      },
-      {
-        "code": "9933",
-        "name": "中鼎",
-        "market": "TWSE",
-        "net_lots": 1744,
-        "n_brokers": 42,
-        "days": 2
       },
       {
         "code": "1402",
@@ -1064,14 +1104,6 @@
         "days": 5
       },
       {
-        "code": "1216",
-        "name": "統一",
-        "market": "TWSE",
-        "net_lots": -259,
-        "n_brokers": 30,
-        "days": 1
-      },
-      {
         "code": "2327",
         "name": "國巨*",
         "market": "TWSE",
@@ -1152,6 +1184,14 @@
         "days": 5
       },
       {
+        "code": "1216",
+        "name": "統一",
+        "market": "TWSE",
+        "net_lots": -1294,
+        "n_brokers": 74,
+        "days": 5
+      },
+      {
         "code": "3711",
         "name": "日月光投控",
         "market": "TWSE",
@@ -1221,6 +1261,14 @@
         "market": "TWSE",
         "net_lots": -3537,
         "n_brokers": 96,
+        "days": 5
+      },
+      {
+        "code": "4904",
+        "name": "遠傳",
+        "market": "TWSE",
+        "net_lots": -3619,
+        "n_brokers": 80,
         "days": 5
       },
       {
@@ -1602,6 +1650,14 @@
         "days": 10
       },
       {
+        "code": "2352",
+        "name": "佳世達",
+        "market": "TWSE",
+        "net_lots": 8185,
+        "n_brokers": 156,
+        "days": 10
+      },
+      {
         "code": "2851",
         "name": "中再保",
         "market": "TWSE",
@@ -1687,6 +1743,14 @@
         "market": "TWSE",
         "net_lots": 3148,
         "n_brokers": 94,
+        "days": 10
+      },
+      {
+        "code": "9933",
+        "name": "中鼎",
+        "market": "TWSE",
+        "net_lots": 2976,
+        "n_brokers": 123,
         "days": 10
       },
       {
@@ -1778,28 +1842,12 @@
         "days": 10
       },
       {
-        "code": "9933",
-        "name": "中鼎",
-        "market": "TWSE",
-        "net_lots": 861,
-        "n_brokers": 80,
-        "days": 5
-      },
-      {
         "code": "2481",
         "name": "強茂",
         "market": "TWSE",
         "net_lots": 806,
         "n_brokers": 61,
         "days": 3
-      },
-      {
-        "code": "4904",
-        "name": "遠傳",
-        "market": "TWSE",
-        "net_lots": 798,
-        "n_brokers": 45,
-        "days": 2
       },
       {
         "code": "8112",
@@ -2018,14 +2066,6 @@
         "days": 10
       },
       {
-        "code": "1216",
-        "name": "統一",
-        "market": "TWSE",
-        "net_lots": -1669,
-        "n_brokers": 79,
-        "days": 6
-      },
-      {
         "code": "2912",
         "name": "統一超",
         "market": "TWSE",
@@ -2074,6 +2114,14 @@
         "days": 3
       },
       {
+        "code": "1216",
+        "name": "統一",
+        "market": "TWSE",
+        "net_lots": -2704,
+        "n_brokers": 107,
+        "days": 10
+      },
+      {
         "code": "2449",
         "name": "京元電子",
         "market": "TWSE",
@@ -2096,6 +2144,14 @@
         "net_lots": -3712,
         "n_brokers": 83,
         "days": 4
+      },
+      {
+        "code": "4904",
+        "name": "遠傳",
+        "market": "TWSE",
+        "net_lots": -3998,
+        "n_brokers": 117,
+        "days": 10
       },
       {
         "code": "1605",
@@ -2508,6 +2564,22 @@
         "days": 20
       },
       {
+        "code": "9933",
+        "name": "中鼎",
+        "market": "TWSE",
+        "net_lots": 12075,
+        "n_brokers": 172,
+        "days": 20
+      },
+      {
+        "code": "2352",
+        "name": "佳世達",
+        "market": "TWSE",
+        "net_lots": 11425,
+        "n_brokers": 242,
+        "days": 20
+      },
+      {
         "code": "2851",
         "name": "中再保",
         "market": "TWSE",
@@ -2530,14 +2602,6 @@
         "net_lots": 8137,
         "n_brokers": 169,
         "days": 20
-      },
-      {
-        "code": "9933",
-        "name": "中鼎",
-        "market": "TWSE",
-        "net_lots": 7831,
-        "n_brokers": 133,
-        "days": 13
       },
       {
         "code": "2603",
@@ -2812,14 +2876,6 @@
         "days": 6
       },
       {
-        "code": "1216",
-        "name": "統一",
-        "market": "TWSE",
-        "net_lots": -624,
-        "n_brokers": 135,
-        "days": 15
-      },
-      {
         "code": "1301",
         "name": "台塑",
         "market": "TWSE",
@@ -2868,14 +2924,6 @@
         "days": 20
       },
       {
-        "code": "4904",
-        "name": "遠傳",
-        "market": "TWSE",
-        "net_lots": -1579,
-        "n_brokers": 72,
-        "days": 5
-      },
-      {
         "code": "2912",
         "name": "統一超",
         "market": "TWSE",
@@ -2906,6 +2954,14 @@
         "net_lots": -2254,
         "n_brokers": 146,
         "days": 14
+      },
+      {
+        "code": "1216",
+        "name": "統一",
+        "market": "TWSE",
+        "net_lots": -2348,
+        "n_brokers": 160,
+        "days": 20
       },
       {
         "code": "3532",
@@ -2953,6 +3009,14 @@
         "market": "TWSE",
         "net_lots": -4963,
         "n_brokers": 121,
+        "days": 20
+      },
+      {
+        "code": "4904",
+        "name": "遠傳",
+        "market": "TWSE",
+        "net_lots": -5625,
+        "n_brokers": 165,
         "days": 20
       },
       {
