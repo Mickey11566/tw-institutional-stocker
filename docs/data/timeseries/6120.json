@@ -193,7 +193,7 @@
     "foreign_net": -712200,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 6.659911519139874
   },
   {
     "date": "2025-10-09",
@@ -207,7 +207,7 @@
     "foreign_net": 205600,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 6.689911519139875
   },
   {
     "date": "2025-10-13",
@@ -221,7 +221,7 @@
     "foreign_net": 91100,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 6.709911519139874
   },
   {
     "date": "2025-10-14",
@@ -235,7 +235,7 @@
     "foreign_net": -303000,
     "trust_net": 0,
     "dealer_net": 7000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 6.671080134273612
   },
   {
     "date": "2025-10-15",
@@ -249,7 +249,7 @@
     "foreign_net": 582635,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 6.921080134273612
   },
   {
     "date": "2025-10-16",
@@ -263,7 +263,7 @@
     "foreign_net": -1270740,
     "trust_net": 0,
     "dealer_net": 9000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 6.80258263944556
   },
   {
     "date": "2025-10-17",
@@ -277,7 +277,7 @@
     "foreign_net": -779822,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 6.723250419521982
   },
   {
     "date": "2025-10-20",
@@ -4310,5 +4310,19 @@
     "trust_net": 0,
     "dealer_net": -2002,
     "three_inst_ratio_change_20": -0.5794710916018282
+  },
+  {
+    "date": "2026-12-28",
+    "code": "6120",
+    "name": "達運",
+    "market": "TWSE",
+    "foreign_ratio": 5.46,
+    "trust_ratio": 0.6439236331913288,
+    "dealer_ratio": 0.013130225752637479,
+    "three_inst_ratio": 6.117053858943966,
+    "foreign_net": -239776,
+    "trust_net": 0,
+    "dealer_net": -368,
+    "three_inst_ratio_change_20": -0.6293570681537792
   }
 ]

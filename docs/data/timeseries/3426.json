@@ -18,10 +18,10 @@
     "code": "3426",
     "name": "台興",
     "market": "TPEX",
-    "foreign_ratio": 0.41,
+    "foreign_ratio": 0.4,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.41,
+    "three_inst_ratio": 0.4,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -32,10 +32,10 @@
     "code": "3426",
     "name": "台興",
     "market": "TPEX",
-    "foreign_ratio": 0.41,
+    "foreign_ratio": 0.4,
     "trust_ratio": 0.0,
     "dealer_ratio": -3.409090909090909e-05,
-    "three_inst_ratio": 0.4099659090909091,
+    "three_inst_ratio": 0.3999659090909091,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -9,
@@ -46,10 +46,10 @@
     "code": "3426",
     "name": "台興",
     "market": "TPEX",
-    "foreign_ratio": 0.41,
+    "foreign_ratio": 0.4,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0011250000000000001,
-    "three_inst_ratio": 0.408875,
+    "three_inst_ratio": 0.39887500000000004,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -288,
@@ -102,14 +102,14 @@
     "code": "3426",
     "name": "台興",
     "market": "TPEX",
-    "foreign_ratio": 0.41,
+    "foreign_ratio": 0.4,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0011250000000000001,
-    "three_inst_ratio": 0.408875,
+    "three_inst_ratio": 0.39887500000000004,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999953
   },
   {
     "date": "2025-11-25",
@@ -123,7 +123,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999953
   },
   {
     "date": "2025-11-28",
@@ -137,21 +137,21 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999953
   },
   {
     "date": "2025-12-17",
     "code": "3426",
     "name": "台興",
     "market": "TPEX",
-    "foreign_ratio": 0.4,
+    "foreign_ratio": 0.39,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0011250000000000001,
-    "three_inst_ratio": 0.39887500000000004,
+    "three_inst_ratio": 0.388875,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.010000000000000009
   },
   {
     "date": "2025-12-31",
@@ -207,49 +207,49 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-01-27",
     "code": "3426",
     "name": "台興",
     "market": "TPEX",
-    "foreign_ratio": 0.42,
+    "foreign_ratio": 0.41,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0011250000000000001,
-    "three_inst_ratio": 0.418875,
+    "three_inst_ratio": 0.408875,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.019999999999999962
   },
   {
     "date": "2026-01-29",
     "code": "3426",
     "name": "台興",
     "market": "TPEX",
-    "foreign_ratio": 0.42,
+    "foreign_ratio": 0.41,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.001090909090909091,
-    "three_inst_ratio": 0.4189090909090909,
+    "three_inst_ratio": 0.4089090909090909,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 9,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.010034090909090854
   },
   {
     "date": "2026-02-02",
     "code": "3426",
     "name": "台興",
     "market": "TPEX",
-    "foreign_ratio": 0.42,
+    "foreign_ratio": 0.41,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.001090909090909091,
-    "three_inst_ratio": 0.4189090909090909,
+    "three_inst_ratio": 0.4089090909090909,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.010034090909090854
   },
   {
     "date": "2026-02-03",
@@ -263,7 +263,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.020034090909090863
   },
   {
     "date": "2026-02-10",
@@ -277,35 +277,35 @@
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.03003409090909087
   },
   {
     "date": "2026-03-10",
     "code": "3426",
     "name": "台興",
     "market": "TPEX",
-    "foreign_ratio": 0.45,
+    "foreign_ratio": 0.44,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.001090909090909091,
-    "three_inst_ratio": 0.4489090909090909,
+    "three_inst_ratio": 0.4389090909090909,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.4489090909090909
+    "three_inst_ratio_change_20": 0.030000000000000027
   },
   {
     "date": "2026-03-23",
     "code": "3426",
     "name": "台興",
     "market": "TPEX",
-    "foreign_ratio": 0.45,
+    "foreign_ratio": 0.44,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.001090909090909091,
-    "three_inst_ratio": 0.4489090909090909,
+    "three_inst_ratio": 0.4389090909090909,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03890909090909095
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-03-24",
@@ -319,7 +319,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.02894318181818184
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-04-24",
@@ -333,7 +333,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -1,
-    "three_inst_ratio_change_20": 0.03003030303030302
+    "three_inst_ratio_change_20": -3.7878787879086495e-06
   },
   {
     "date": "2026-05-19",
@@ -347,6 +347,6 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -8,
-    "three_inst_ratio_change_20": 0.030000000000000027
+    "three_inst_ratio_change_20": -3.409090909090029e-05
   }
 ]

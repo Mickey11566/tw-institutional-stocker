@@ -543,7 +543,7 @@
     "foreign_net": 30000,
     "trust_net": 0,
     "dealer_net": 796,
-    "three_inst_ratio_change_20": 54.57099255465992
+    "three_inst_ratio_change_20": 0.09720378532272633
   },
   {
     "date": "2025-11-07",
@@ -557,7 +557,7 @@
     "foreign_net": -60000,
     "trust_net": 0,
     "dealer_net": -2730,
-    "three_inst_ratio_change_20": 0.013812453380836587
+    "three_inst_ratio_change_20": 0.023812453380834597
   },
   {
     "date": "2025-11-10",
@@ -599,7 +599,7 @@
     "foreign_net": 6501,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06365220362972934
+    "three_inst_ratio_change_20": 0.06992546523204624
   },
   {
     "date": "2025-11-13",
@@ -613,7 +613,7 @@
     "foreign_net": -26000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0399254652320451
+    "three_inst_ratio_change_20": 0.04116771136460784
   },
   {
     "date": "2025-11-14",
@@ -627,7 +627,7 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": 0.046136695894858804
+    "three_inst_ratio_change_20": 0.04489444976229606
   },
   {
     "date": "2025-11-17",
@@ -669,7 +669,7 @@
     "foreign_net": 28000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.12359017269022843
+    "three_inst_ratio_change_20": 0.10483241882279515
   },
   {
     "date": "2025-11-20",
@@ -683,7 +683,7 @@
     "foreign_net": -122000,
     "trust_net": 0,
     "dealer_net": 3189,
-    "three_inst_ratio_change_20": -0.04120605826046386
+    "three_inst_ratio_change_20": -0.022570044514026222
   },
   {
     "date": "2025-11-21",
@@ -697,7 +697,7 @@
     "foreign_net": 52249,
     "trust_net": 0,
     "dealer_net": -2189,
-    "three_inst_ratio_change_20": 0.044710678701797235
+    "three_inst_ratio_change_20": 0.12712436293736573
   },
   {
     "date": "2025-11-24",
@@ -711,7 +711,7 @@
     "foreign_net": -98000,
     "trust_net": 0,
     "dealer_net": 6000,
-    "three_inst_ratio_change_20": 0.004577839732732514
+    "three_inst_ratio_change_20": -0.016470616003147143
   },
   {
     "date": "2025-11-25",
@@ -4394,5 +4394,19 @@
     "trust_net": 0,
     "dealer_net": 1000,
     "three_inst_ratio_change_20": 0.0026085541441389637
+  },
+  {
+    "date": "2026-12-28",
+    "code": "6573",
+    "name": "虹揚-KY",
+    "market": "TWSE",
+    "foreign_ratio": 54.38,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.02462256059350545,
+    "three_inst_ratio": 54.40462256059351,
+    "foreign_net": -4000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.0025465232046357755
   }
 ]

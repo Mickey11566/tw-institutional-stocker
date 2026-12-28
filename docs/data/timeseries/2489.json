@@ -207,7 +207,7 @@
     "foreign_net": -98939,
     "trust_net": 0,
     "dealer_net": 179691,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 10.637954262295082
   },
   {
     "date": "2025-10-09",
@@ -221,7 +221,7 @@
     "foreign_net": -1394761,
     "trust_net": 0,
     "dealer_net": 68657,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 10.49920950819672
   },
   {
     "date": "2025-10-13",
@@ -235,7 +235,7 @@
     "foreign_net": -651161,
     "trust_net": 0,
     "dealer_net": 226417,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 10.456327049180327
   },
   {
     "date": "2025-10-14",
@@ -249,7 +249,7 @@
     "foreign_net": -1912851,
     "trust_net": 0,
     "dealer_net": 63278,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 10.286700491803279
   },
   {
     "date": "2025-10-15",
@@ -263,7 +263,7 @@
     "foreign_net": -868152,
     "trust_net": 0,
     "dealer_net": 24169,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 10.27066262295082
   },
   {
     "date": "2025-10-16",
@@ -277,7 +277,7 @@
     "foreign_net": -413758,
     "trust_net": 0,
     "dealer_net": -35076,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 10.204912459016393
   },
   {
     "date": "2025-10-17",
@@ -4324,5 +4324,19 @@
     "trust_net": -20500,
     "dealer_net": 38450,
     "three_inst_ratio_change_20": 0.728475081967213
+  },
+  {
+    "date": "2026-12-28",
+    "code": "2489",
+    "name": "瑞軒",
+    "market": "TWSE",
+    "foreign_ratio": 6.16,
+    "trust_ratio": 0.13904622950819673,
+    "dealer_ratio": -0.0997283606557377,
+    "three_inst_ratio": 6.199317868852459,
+    "foreign_net": 322732,
+    "trust_net": 0,
+    "dealer_net": -4980,
+    "three_inst_ratio_change_20": 0.8803055737704915
   }
 ]

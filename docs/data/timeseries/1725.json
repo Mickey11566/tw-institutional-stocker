@@ -893,7 +893,7 @@
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.022649179333893987
+    "three_inst_ratio_change_20": 0.014299072290488823
   },
   {
     "date": "2025-12-12",
@@ -907,7 +907,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 17043,
-    "three_inst_ratio_change_20": 0.02367211417690429
+    "three_inst_ratio_change_20": 0.022572185539174394
   },
   {
     "date": "2025-12-15",
@@ -921,7 +921,7 @@
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.023122149858039343
+    "three_inst_ratio_change_20": 0.022022221220309446
   },
   {
     "date": "2025-12-16",
@@ -935,7 +935,7 @@
     "foreign_net": -27000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.013122149858039334
+    "three_inst_ratio_change_20": 0.013672114176904282
   },
   {
     "date": "2025-12-17",
@@ -949,7 +949,7 @@
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.003672114176904273
+    "three_inst_ratio_change_20": 0.0042220784957692215
   },
   {
     "date": "2025-12-18",
@@ -963,7 +963,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0042220784957692215
+    "three_inst_ratio_change_20": 0.02367211417690429
   },
   {
     "date": "2025-12-19",
@@ -977,7 +977,7 @@
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.03477204281463425
+    "three_inst_ratio_change_20": 0.0353220071334992
   },
   {
     "date": "2025-12-22",
@@ -991,7 +991,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0353220071334992
+    "three_inst_ratio_change_20": 0.029272399625984685
   },
   {
     "date": "2025-12-23",
@@ -1005,7 +1005,7 @@
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 3110,
-    "three_inst_ratio_change_20": 0.030982788657654664
+    "three_inst_ratio_change_20": 0.04263268161424952
   },
   {
     "date": "2025-12-24",
@@ -1019,7 +1019,7 @@
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.04263268161424952
+    "three_inst_ratio_change_20": 0.02208271729538458
   },
   {
     "date": "2025-12-26",
@@ -1047,7 +1047,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01208271729538457
+    "three_inst_ratio_change_20": 0.010982788657654674
   },
   {
     "date": "2025-12-30",
@@ -1089,7 +1089,7 @@
     "foreign_net": 13000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.023182645933114532
+    "three_inst_ratio_change_20": 0.020432824338789735
   },
   {
     "date": "2026-01-05",
@@ -1103,7 +1103,7 @@
     "foreign_net": -12000,
     "trust_net": 0,
     "dealer_net": -4028,
-    "three_inst_ratio_change_20": 0.018217568062401712
+    "three_inst_ratio_change_20": 0.007667603743536755
   },
   {
     "date": "2026-01-06",
@@ -1117,7 +1117,7 @@
     "foreign_net": -35000,
     "trust_net": 0,
     "dealer_net": -7971,
-    "three_inst_ratio_change_20": -0.016716161842135813
+    "three_inst_ratio_change_20": -0.01726612616100076
   },
   {
     "date": "2026-01-07",
@@ -1131,7 +1131,7 @@
     "foreign_net": -22000,
     "trust_net": 0,
     "dealer_net": -1001,
-    "three_inst_ratio_change_20": -0.02781664044418461
+    "three_inst_ratio_change_20": -0.031116426357374355
   },
   {
     "date": "2026-01-08",
@@ -4394,5 +4394,19 @@
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": -0.012749821594324806
+  },
+  {
+    "date": "2026-12-28",
+    "code": "1725",
+    "name": "元禎",
+    "market": "TWSE",
+    "foreign_ratio": 0.75,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.032620583609156026,
+    "three_inst_ratio": 0.782620583609156,
+    "foreign_net": 7000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.012199857275459913
   }
 ]

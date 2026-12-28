@@ -235,7 +235,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 15.15
   },
   {
     "date": "2025-10-09",
@@ -249,7 +249,7 @@
     "foreign_net": -17000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 15.11
   },
   {
     "date": "2025-10-13",
@@ -263,7 +263,7 @@
     "foreign_net": -17000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 15.06
   },
   {
     "date": "2025-10-14",
@@ -277,7 +277,7 @@
     "foreign_net": -26000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 15.0
   },
   {
     "date": "2025-10-15",
@@ -4352,5 +4352,19 @@
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": -0.014970923823824478
+  },
+  {
+    "date": "2026-12-28",
+    "code": "6796",
+    "name": "晉弘",
+    "market": "TWSE",
+    "foreign_ratio": 15.54,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.26352855559617905,
+    "three_inst_ratio": 15.27647144440382,
+    "foreign_net": -6000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.02751453808808968
   }
 ]

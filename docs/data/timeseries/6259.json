@@ -46,10 +46,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.93,
+    "foreign_ratio": 39.92,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 39.93,
+    "three_inst_ratio": 39.92,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -60,10 +60,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.93,
+    "foreign_ratio": 39.92,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.92623581079469,
+    "three_inst_ratio": 39.91623581079469,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -1000,
@@ -81,35 +81,35 @@
     "foreign_net": -15000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.05000000000000426
   },
   {
     "date": "2025-11-27",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.88,
+    "foreign_ratio": 39.87,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.87623581079469,
+    "three_inst_ratio": 39.866235810794684,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.05000000000000426
   },
   {
     "date": "2025-11-28",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.88,
+    "foreign_ratio": 39.87,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.87623581079469,
+    "three_inst_ratio": 39.866235810794684,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.05000000000000426
   },
   {
     "date": "2025-12-03",
@@ -123,21 +123,21 @@
     "foreign_net": 900,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.03999999999999915
   },
   {
     "date": "2025-12-04",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.84,
+    "foreign_ratio": 39.83,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.002834434471601564,
-    "three_inst_ratio": 39.8371655655284,
+    "three_inst_ratio": 39.8271655655284,
     "foreign_net": -12000,
     "trust_net": 0,
     "dealer_net": 247,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.08907024526629215
   },
   {
     "date": "2025-12-05",
@@ -151,24 +151,10 @@
     "foreign_net": 12000,
     "trust_net": 0,
     "dealer_net": -119,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.03951818378172334
   },
   {
     "date": "2025-12-08",
-    "code": "6259",
-    "name": "百徽",
-    "market": "TPEX",
-    "foreign_ratio": 39.89,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.88623581079469,
-    "foreign_net": 1000,
-    "trust_net": 0,
-    "dealer_net": -128,
-    "three_inst_ratio_change_20": 0.0
-  },
-  {
-    "date": "2025-12-09",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
@@ -176,10 +162,24 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
     "three_inst_ratio": 39.87623581079469,
+    "foreign_net": 1000,
+    "trust_net": 0,
+    "dealer_net": -128,
+    "three_inst_ratio_change_20": -0.03999999999999915
+  },
+  {
+    "date": "2025-12-09",
+    "code": "6259",
+    "name": "百徽",
+    "market": "TPEX",
+    "foreign_ratio": 39.87,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.003764189205314162,
+    "three_inst_ratio": 39.866235810794684,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.05000000000000426
   },
   {
     "date": "2025-12-10",
@@ -193,7 +193,7 @@
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 193,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.029273511483374648
   },
   {
     "date": "2025-12-11",
@@ -207,7 +207,7 @@
     "foreign_net": -10000,
     "trust_net": 0,
     "dealer_net": -108,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.06968004391755045
   },
   {
     "date": "2025-12-12",
@@ -221,35 +221,35 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.06968004391755045
   },
   {
     "date": "2025-12-15",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.98,
+    "foreign_ratio": 39.97,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.976235810794684,
+    "three_inst_ratio": 39.966235810794686,
     "foreign_net": 33000,
     "trust_net": 0,
     "dealer_net": -85,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.04999999999999716
   },
   {
     "date": "2025-12-16",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.94,
+    "foreign_ratio": 39.93,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.936235810794685,
+    "three_inst_ratio": 39.92623581079469,
     "foreign_net": -11000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.00999999999999801
   },
   {
     "date": "2025-12-17",
@@ -263,7 +263,7 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.01999999999999602
   },
   {
     "date": "2025-12-18",
@@ -277,7 +277,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.07000000000000028
   },
   {
     "date": "2025-12-19",
@@ -291,24 +291,10 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 3000,
-    "three_inst_ratio_change_20": 0.017528378410624157
+    "three_inst_ratio_change_20": 0.0812925676159395
   },
   {
     "date": "2025-12-22",
-    "code": "6259",
-    "name": "百徽",
-    "market": "TPEX",
-    "foreign_ratio": 39.96,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.007528378410628324,
-    "three_inst_ratio": 39.96752837841063,
-    "foreign_net": 4000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03752837841062728
-  },
-  {
-    "date": "2025-12-23",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
@@ -316,10 +302,24 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.007528378410628324,
     "three_inst_ratio": 39.95752837841063,
+    "foreign_net": 4000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.09129256761594462
+  },
+  {
+    "date": "2025-12-23",
+    "code": "6259",
+    "name": "百徽",
+    "market": "TPEX",
+    "foreign_ratio": 39.94,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.007528378410628324,
+    "three_inst_ratio": 39.947528378410624,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.027528378410629273
+    "three_inst_ratio_change_20": 0.0812925676159395
   },
   {
     "date": "2025-12-24",
@@ -333,7 +333,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": 0.006235810794684937
+    "three_inst_ratio_change_20": 0.07000000000000028
   },
   {
     "date": "2025-12-26",
@@ -347,21 +347,21 @@
     "foreign_net": -11000,
     "trust_net": 0,
     "dealer_net": 24,
-    "three_inst_ratio_change_20": -0.029909659459072202
+    "three_inst_ratio_change_20": 0.03009034054093007
   },
   {
     "date": "2025-12-29",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.92,
+    "foreign_ratio": 39.91,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003673848664386622,
-    "three_inst_ratio": 39.91632615133562,
+    "three_inst_ratio": 39.90632615133561,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0500903405409332
+    "three_inst_ratio_change_20": 0.04009034054092808
   },
   {
     "date": "2025-12-30",
@@ -375,7 +375,7 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": -9,
-    "three_inst_ratio_change_20": 0.04005646283808062
+    "three_inst_ratio_change_20": 0.050056462838085736
   },
   {
     "date": "2025-12-31",
@@ -389,7 +389,7 @@
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.08005646283807977
+    "three_inst_ratio_change_20": 0.09005646283808488
   },
   {
     "date": "2026-01-02",
@@ -417,7 +417,7 @@
     "foreign_net": -22000,
     "trust_net": 0,
     "dealer_net": 2292,
-    "three_inst_ratio_change_20": 0.08769776692486886
+    "three_inst_ratio_change_20": 0.09769776692487397
   },
   {
     "date": "2026-01-06",
@@ -438,10 +438,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.0,
+    "foreign_ratio": 39.99,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.99623581079469,
+    "three_inst_ratio": 39.98623581079469,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": -292,
@@ -452,14 +452,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.0,
+    "foreign_ratio": 39.99,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.99623581079469,
+    "three_inst_ratio": 39.98623581079469,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.11999999999999744
+    "three_inst_ratio_change_20": 0.12000000000000455
   },
   {
     "date": "2026-01-09",
@@ -480,14 +480,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.94,
+    "foreign_ratio": 39.93,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.936235810794685,
+    "three_inst_ratio": 39.92623581079469,
     "foreign_net": -20000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.08968004391754647
+    "three_inst_ratio_change_20": 0.07968004391754846
   },
   {
     "date": "2026-01-13",
@@ -515,17 +515,17 @@
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.030000000000001137
+    "three_inst_ratio_change_20": 0.03999999999999915
   },
   {
     "date": "2026-01-15",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.04,
+    "foreign_ratio": 40.03,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 40.036235810794686,
+    "three_inst_ratio": 40.02623581079469,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -550,28 +550,28 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.01,
+    "foreign_ratio": 40.0,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 40.006235810794685,
+    "three_inst_ratio": 39.99623581079469,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.07000000000000028
+    "three_inst_ratio_change_20": 0.060000000000002274
   },
   {
     "date": "2026-01-20",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.94,
+    "foreign_ratio": 39.93,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.936235810794685,
+    "three_inst_ratio": 39.92623581079469,
     "foreign_net": -19000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.01129256761593922
+    "three_inst_ratio_change_20": -0.02129256761593723
   },
   {
     "date": "2026-01-21",
@@ -585,10 +585,24 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.02129256761593723
+    "three_inst_ratio_change_20": -0.01129256761593922
   },
   {
     "date": "2026-01-22",
+    "code": "6259",
+    "name": "百徽",
+    "market": "TPEX",
+    "foreign_ratio": 39.96,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.003764189205314162,
+    "three_inst_ratio": 39.95623581079469,
+    "foreign_net": 5000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.008707432384063907
+  },
+  {
+    "date": "2026-01-23",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
@@ -596,52 +610,38 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
     "three_inst_ratio": 39.966235810794686,
-    "foreign_net": 5000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.008707432384056801
-  },
-  {
-    "date": "2026-01-23",
-    "code": "6259",
-    "name": "百徽",
-    "market": "TPEX",
-    "foreign_ratio": 39.98,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.976235810794684,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03999999999999915
+    "three_inst_ratio_change_20": 0.030000000000001137
   },
   {
     "date": "2026-01-26",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.0,
+    "foreign_ratio": 39.99,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 39.99623581079469,
+    "three_inst_ratio": 39.98623581079469,
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.09990965945907249
+    "three_inst_ratio_change_20": 0.08990965945907448
   },
   {
     "date": "2026-01-27",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.07,
+    "foreign_ratio": 40.06,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 40.06623581079469,
+    "three_inst_ratio": 40.05623581079469,
     "foreign_net": 19000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.14990965945906964
+    "three_inst_ratio_change_20": 0.14990965945907675
   },
   {
     "date": "2026-01-28",
@@ -704,24 +704,24 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.05,
+    "foreign_ratio": 40.04,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 40.046235810794684,
+    "three_inst_ratio": 40.036235810794686,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.04890085675204858
+    "three_inst_ratio_change_20": 0.03890085675205057
   },
   {
     "date": "2026-02-04",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.12,
+    "foreign_ratio": 40.11,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 40.116235810794684,
+    "three_inst_ratio": 40.106235810794686,
     "foreign_net": 18000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -732,10 +732,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.14,
+    "foreign_ratio": 40.13,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 40.13623581079469,
+    "three_inst_ratio": 40.12623581079469,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -746,14 +746,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.13,
+    "foreign_ratio": 40.12,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 40.12623581079469,
+    "three_inst_ratio": 40.116235810794684,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.12000000000000455
+    "three_inst_ratio_change_20": 0.10999999999999943
   },
   {
     "date": "2026-02-09",
@@ -767,45 +767,45 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.17999999999999972
+    "three_inst_ratio_change_20": 0.18999999999999773
   },
   {
     "date": "2026-02-10",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.06,
+    "foreign_ratio": 40.05,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 40.05623581079469,
+    "three_inst_ratio": 40.046235810794684,
     "foreign_net": -17000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.13000000000000256
+    "three_inst_ratio_change_20": 0.11999999999999744
   },
   {
     "date": "2026-02-11",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.09,
+    "foreign_ratio": 40.08,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 40.08623581079469,
+    "three_inst_ratio": 40.076235810794685,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0800000000000054
+    "three_inst_ratio_change_20": 0.07000000000000028
   },
   {
     "date": "2026-02-23",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.14,
+    "foreign_ratio": 40.13,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.003764189205314162,
-    "three_inst_ratio": 40.143764189205314,
+    "three_inst_ratio": 40.133764189205316,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": 2000,
@@ -830,24 +830,24 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.24,
+    "foreign_ratio": 40.23,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.003764189205314162,
-    "three_inst_ratio": 40.243764189205315,
+    "three_inst_ratio": 40.23376418920531,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.23752837841063013
+    "three_inst_ratio_change_20": 0.23752837841062302
   },
   {
     "date": "2026-02-26",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.26,
+    "foreign_ratio": 40.25,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.003764189205314162,
-    "three_inst_ratio": 40.26376418920531,
+    "three_inst_ratio": 40.25376418920531,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -879,7 +879,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.35752837841062757
+    "three_inst_ratio_change_20": 0.3675283784106256
   },
   {
     "date": "2026-03-04",
@@ -893,21 +893,21 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.3675283784106327
+    "three_inst_ratio_change_20": 0.3775283784106307
   },
   {
     "date": "2026-03-05",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.34,
+    "foreign_ratio": 40.33,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0038244162325991884,
-    "three_inst_ratio": 40.3438244162326,
+    "three_inst_ratio": 40.333824416232595,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 16,
-    "three_inst_ratio_change_20": 0.34758860543791315
+    "three_inst_ratio_change_20": 0.34758860543790604
   },
   {
     "date": "2026-03-06",
@@ -921,7 +921,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.26758860543790774
+    "three_inst_ratio_change_20": 0.27758860543790576
   },
   {
     "date": "2026-03-09",
@@ -949,52 +949,24 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.28758860543791087
+    "three_inst_ratio_change_20": 0.2975886054379089
   },
   {
     "date": "2026-03-12",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.34,
+    "foreign_ratio": 40.33,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0038244162325991884,
-    "three_inst_ratio": 40.3438244162326,
+    "three_inst_ratio": 40.333824416232595,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.307588605437914
+    "three_inst_ratio_change_20": 0.27758860543790576
   },
   {
     "date": "2026-03-13",
-    "code": "6259",
-    "name": "百徽",
-    "market": "TPEX",
-    "foreign_ratio": 40.39,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0038244162325991884,
-    "three_inst_ratio": 40.3938244162326,
-    "foreign_net": 13000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.33758860543790803
-  },
-  {
-    "date": "2026-03-16",
-    "code": "6259",
-    "name": "百徽",
-    "market": "TPEX",
-    "foreign_ratio": 40.39,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0038244162325991884,
-    "three_inst_ratio": 40.3938244162326,
-    "foreign_net": 0,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.34758860543791315
-  },
-  {
-    "date": "2026-03-17",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
@@ -1002,34 +974,62 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0038244162325991884,
     "three_inst_ratio": 40.3838244162326,
+    "foreign_net": 13000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.34758860543791315
+  },
+  {
+    "date": "2026-03-16",
+    "code": "6259",
+    "name": "百徽",
+    "market": "TPEX",
+    "foreign_ratio": 40.38,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0038244162325991884,
+    "three_inst_ratio": 40.3838244162326,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.27758860543791286
+  },
+  {
+    "date": "2026-03-17",
+    "code": "6259",
+    "name": "百徽",
+    "market": "TPEX",
+    "foreign_ratio": 40.37,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0038244162325991884,
+    "three_inst_ratio": 40.373824416232594,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.26758860543791485
+    "three_inst_ratio_change_20": 0.24758860543790462
   },
   {
     "date": "2026-03-18",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.42,
+    "foreign_ratio": 40.41,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0038206520433938743,
-    "three_inst_ratio": 40.423820652043396,
+    "three_inst_ratio": 40.41382065204339,
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": -1,
-    "three_inst_ratio_change_20": 0.28758484124870876
+    "three_inst_ratio_change_20": 0.29758484124870677
   },
   {
     "date": "2026-03-19",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.42,
+    "foreign_ratio": 40.41,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0038206520433938743,
-    "three_inst_ratio": 40.423820652043396,
+    "three_inst_ratio": 40.41382065204339,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1047,21 +1047,21 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 3,
-    "three_inst_ratio_change_20": 0.30759613381632533
+    "three_inst_ratio_change_20": 0.3775961338163256
   },
   {
     "date": "2026-03-23",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.42,
+    "foreign_ratio": 40.41,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003696433799618507,
-    "three_inst_ratio": 40.416303566200384,
+    "three_inst_ratio": 40.40630356620038,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 0.36006775540569436
+    "three_inst_ratio_change_20": 0.3300677554056932
   },
   {
     "date": "2026-03-24",
@@ -1075,21 +1075,21 @@
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.3100677554056901
+    "three_inst_ratio_change_20": 0.2625393769950648
   },
   {
     "date": "2026-03-27",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.4,
+    "foreign_ratio": 40.39,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003696433799618507,
-    "three_inst_ratio": 40.39630356620038,
+    "three_inst_ratio": 40.38630356620038,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.2525393769950668
+    "three_inst_ratio_change_20": 0.13253937699506935
   },
   {
     "date": "2026-03-31",
@@ -1103,7 +1103,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.14253937699506736
+    "three_inst_ratio_change_20": 0.06253937699506906
   },
   {
     "date": "2026-04-02",
@@ -1117,21 +1117,21 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.14253937699506736
+    "three_inst_ratio_change_20": 0.052479149967787464
   },
   {
     "date": "2026-04-09",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.39,
+    "foreign_ratio": 40.38,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003696433799618507,
-    "three_inst_ratio": 40.38630356620038,
+    "three_inst_ratio": 40.376303566200384,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.12253937699507134
+    "three_inst_ratio_change_20": 0.042479149967789454
   },
   {
     "date": "2026-04-10",
@@ -1145,49 +1145,49 @@
     "foreign_net": -25000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.04746062300493037
+    "three_inst_ratio_change_20": -0.04752085003221396
   },
   {
     "date": "2026-04-13",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.14,
+    "foreign_ratio": 40.13,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.026740800114551804,
-    "three_inst_ratio": 40.16674080011455,
+    "three_inst_ratio": 40.156740800114555,
     "foreign_net": -41070,
     "trust_net": 0,
     "dealer_net": 8086,
-    "three_inst_ratio_change_20": -0.1570233890907602
+    "three_inst_ratio_change_20": -0.1770836161180398
   },
   {
     "date": "2026-04-14",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.15,
+    "foreign_ratio": 40.14,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.022585135231884972,
-    "three_inst_ratio": 40.172585135231884,
+    "three_inst_ratio": 40.162585135231886,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": -1104,
-    "three_inst_ratio_change_20": -0.17117905397343236
+    "three_inst_ratio_change_20": -0.2212392810007131
   },
   {
     "date": "2026-04-15",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.32,
+    "foreign_ratio": 40.31,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.05017287791763246,
-    "three_inst_ratio": 40.37017287791763,
+    "three_inst_ratio": 40.360172877917634,
     "foreign_net": 45000,
     "trust_net": 0,
     "dealer_net": 7329,
-    "three_inst_ratio_change_20": 0.02634846168503202
+    "three_inst_ratio_change_20": -0.023651538314965137
   },
   {
     "date": "2026-04-16",
@@ -1201,7 +1201,7 @@
     "foreign_net": -70000,
     "trust_net": 0,
     "dealer_net": -2818,
-    "three_inst_ratio_change_20": -0.24425902349553752
+    "three_inst_ratio_change_20": -0.28425902349553667
   },
   {
     "date": "2026-04-17",
@@ -1215,7 +1215,7 @@
     "foreign_net": 13000,
     "trust_net": 0,
     "dealer_net": -11147,
-    "three_inst_ratio_change_20": -0.23621844056717123
+    "three_inst_ratio_change_20": -0.3162146763779674
   },
   {
     "date": "2026-04-20",
@@ -1229,21 +1229,21 @@
     "foreign_net": -32843,
     "trust_net": 0,
     "dealer_net": -364,
-    "three_inst_ratio_change_20": -0.35758860543791116
+    "three_inst_ratio_change_20": -0.43758484124870733
   },
   {
     "date": "2026-04-21",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.19,
+    "foreign_ratio": 40.18,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 40.186235810794685,
+    "three_inst_ratio": 40.17623581079469,
     "foreign_net": 55000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.15758860543791542
+    "three_inst_ratio_change_20": -0.24759613381632306
   },
   {
     "date": "2026-04-22",
@@ -1257,7 +1257,7 @@
     "foreign_net": 20000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.1375886054379123
+    "three_inst_ratio_change_20": -0.1500677554056935
   },
   {
     "date": "2026-04-23",
@@ -1271,21 +1271,21 @@
     "foreign_net": -38000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.27758860543791286
+    "three_inst_ratio_change_20": -0.28006775540569606
   },
   {
     "date": "2026-04-24",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.2,
+    "foreign_ratio": 40.19,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.003764189205314162,
-    "three_inst_ratio": 40.19623581079469,
+    "three_inst_ratio": 40.186235810794685,
     "foreign_net": 20000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.18758860543790945
+    "three_inst_ratio_change_20": -0.21006775540569578
   },
   {
     "date": "2026-04-27",
@@ -1299,21 +1299,21 @@
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.18758484124870733
+    "three_inst_ratio_change_20": -0.16006775540569151
   },
   {
     "date": "2026-04-28",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.09,
+    "foreign_ratio": 41.08,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.015045464253640707,
-    "three_inst_ratio": 41.10504546425364,
+    "three_inst_ratio": 41.09504546425364,
     "foreign_net": 224000,
     "trust_net": 0,
     "dealer_net": 4997,
-    "three_inst_ratio_change_20": 0.681224812210246
+    "three_inst_ratio_change_20": 0.7087418980532547
   },
   {
     "date": "2026-04-29",
@@ -1327,7 +1327,7 @@
     "foreign_net": -257000,
     "trust_net": 0,
     "dealer_net": -4000,
-    "three_inst_ratio_change_20": -0.25384323717862145
+    "three_inst_ratio_change_20": -0.21631485876799417
   },
   {
     "date": "2026-04-30",
@@ -1341,7 +1341,7 @@
     "foreign_net": -26000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -2.456314259044653
+    "three_inst_ratio_change_20": -2.426314259044652
   },
   {
     "date": "2026-05-04",
@@ -1355,17 +1355,17 @@
     "foreign_net": -17000,
     "trust_net": 0,
     "dealer_net": -997,
-    "three_inst_ratio_change_20": -2.499867847623783
+    "three_inst_ratio_change_20": -2.4898678476237848
   },
   {
     "date": "2026-05-05",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 37.89,
+    "foreign_ratio": 37.88,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.01782140711700032,
-    "three_inst_ratio": 37.907821407117,
+    "three_inst_ratio": 37.897821407117,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 6000,
@@ -1411,21 +1411,21 @@
     "foreign_net": 148000,
     "trust_net": 0,
     "dealer_net": 3800,
-    "three_inst_ratio_change_20": -1.8349378896744568
+    "three_inst_ratio_change_20": -1.8249378896744588
   },
   {
     "date": "2026-05-11",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 38.82,
+    "foreign_ratio": 38.81,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.02307159365366861,
-    "three_inst_ratio": 38.84307159365367,
+    "three_inst_ratio": 38.83307159365367,
     "foreign_net": 82200,
     "trust_net": 0,
     "dealer_net": -2327,
-    "three_inst_ratio_change_20": -1.4432319725467124
+    "three_inst_ratio_change_20": -1.4532319725467104
   },
   {
     "date": "2026-05-12",
@@ -1439,17 +1439,17 @@
     "foreign_net": -65812,
     "trust_net": 0,
     "dealer_net": 15527,
-    "three_inst_ratio_change_20": -1.5083266087997558
+    "three_inst_ratio_change_20": -1.4983266087997578
   },
   {
     "date": "2026-05-13",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 38.78,
+    "foreign_ratio": 38.77,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.10671102153517452,
-    "three_inst_ratio": 38.88671102153518,
+    "three_inst_ratio": 38.87671102153518,
     "foreign_net": 54800,
     "trust_net": 0,
     "dealer_net": 7939,
@@ -1460,66 +1460,66 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.02,
+    "foreign_ratio": 39.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.18855405157928676,
-    "three_inst_ratio": 39.20855405157929,
+    "three_inst_ratio": 39.198554051579286,
     "foreign_net": 67027,
     "trust_net": 0,
     "dealer_net": 22962,
-    "three_inst_ratio_change_20": -1.1616188263383407
+    "three_inst_ratio_change_20": -1.1616188263383478
   },
   {
     "date": "2026-05-15",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 38.38,
+    "foreign_ratio": 38.37,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1746497897466031,
-    "three_inst_ratio": 38.554649789746605,
+    "three_inst_ratio": 38.5446497897466,
     "foreign_net": -178984,
     "trust_net": 0,
     "dealer_net": -3901,
-    "three_inst_ratio_change_20": -1.534915602990452
+    "three_inst_ratio_change_20": -1.5449156029904572
   },
   {
     "date": "2026-05-18",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 38.48,
+    "foreign_ratio": 38.47,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.17821407117000318,
-    "three_inst_ratio": 38.65821407117,
+    "three_inst_ratio": 38.64821407117,
     "foreign_net": 26975,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -1.439391904495423
+    "three_inst_ratio_change_20": -1.449391904495421
   },
   {
     "date": "2026-05-19",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 38.3,
+    "foreign_ratio": 38.29,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.14969981978280267,
-    "three_inst_ratio": 38.4496998197828,
+    "three_inst_ratio": 38.4396998197828,
     "foreign_net": -52967,
     "trust_net": 0,
     "dealer_net": -8000,
-    "three_inst_ratio_change_20": -1.5265359910118832
+    "three_inst_ratio_change_20": -1.5365359910118812
   },
   {
     "date": "2026-05-20",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 38.39,
+    "foreign_ratio": 38.38,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.15326410120620274,
-    "three_inst_ratio": 38.543264101206205,
+    "three_inst_ratio": 38.53326410120621,
     "foreign_net": 25000,
     "trust_net": 0,
     "dealer_net": 1000,
@@ -1544,14 +1544,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 38.8,
+    "foreign_ratio": 38.79,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11468788336074386,
-    "three_inst_ratio": 38.91468788336074,
+    "three_inst_ratio": 38.904687883360744,
     "foreign_net": 57000,
     "trust_net": 0,
     "dealer_net": -12000,
-    "three_inst_ratio_change_20": -1.2015479274339427
+    "three_inst_ratio_change_20": -1.2115479274339407
   },
   {
     "date": "2026-05-25",
@@ -1565,7 +1565,7 @@
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 2077,
-    "three_inst_ratio_change_20": -1.3041449149175435
+    "three_inst_ratio_change_20": -1.2941449149175384
   },
   {
     "date": "2026-05-26",
@@ -1586,10 +1586,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.02,
+    "foreign_ratio": 39.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1613015558159699,
-    "three_inst_ratio": 39.18130155581597,
+    "three_inst_ratio": 39.171301555815965,
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": 10001,
@@ -1600,52 +1600,52 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.42,
+    "foreign_ratio": 39.41,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.16039266405300287,
-    "three_inst_ratio": 39.58039266405301,
+    "three_inst_ratio": 39.570392664053,
     "foreign_net": 101011,
     "trust_net": 0,
     "dealer_net": -255,
-    "three_inst_ratio_change_20": -0.5895960433793803
+    "three_inst_ratio_change_20": -0.5995960433793854
   },
   {
     "date": "2026-05-29",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.41,
+    "foreign_ratio": 39.4,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.16039266405300287,
-    "three_inst_ratio": 39.570392664053,
+    "three_inst_ratio": 39.560392664053005,
     "foreign_net": -8985,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 1.6104033568972724
+    "three_inst_ratio_change_20": 1.6004033568972744
   },
   {
     "date": "2026-06-01",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.36,
+    "foreign_ratio": 39.35,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.16039266405300287,
-    "three_inst_ratio": 39.520392664053006,
+    "three_inst_ratio": 39.51039266405301,
     "foreign_net": -20000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 1.623956945476408
+    "three_inst_ratio_change_20": 1.61395694547641
   },
   {
     "date": "2026-06-02",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.94,
+    "foreign_ratio": 39.93,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.16039266405300287,
-    "three_inst_ratio": 40.100392664053004,
+    "three_inst_ratio": 40.090392664053006,
     "foreign_net": 160000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1656,14 +1656,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.23,
+    "foreign_ratio": 40.22,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1746497897466031,
-    "three_inst_ratio": 40.4046497897466,
+    "three_inst_ratio": 40.3946497897466,
     "foreign_net": 81000,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": 2.5168283826296047
+    "three_inst_ratio_change_20": 2.5068283826296067
   },
   {
     "date": "2026-06-04",
@@ -1705,7 +1705,7 @@
     "foreign_net": -62615,
     "trust_net": 0,
     "dealer_net": -5000,
-    "three_inst_ratio_change_20": 1.5173210703993405
+    "three_inst_ratio_change_20": 1.5273210703993385
   },
   {
     "date": "2026-06-09",
@@ -1733,45 +1733,45 @@
     "foreign_net": 20000,
     "trust_net": 0,
     "dealer_net": -6000,
-    "three_inst_ratio_change_20": 1.9626880249340033
+    "three_inst_ratio_change_20": 1.9726880249340013
   },
   {
     "date": "2026-06-11",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.53,
+    "foreign_ratio": 40.52,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.07165631373603489,
-    "three_inst_ratio": 40.60165631373604,
+    "three_inst_ratio": 40.59165631373604,
     "foreign_net": -65000,
     "trust_net": 0,
     "dealer_net": -19006,
-    "three_inst_ratio_change_20": 1.393102262156745
+    "three_inst_ratio_change_20": 1.3931022621567521
   },
   {
     "date": "2026-06-12",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.4,
+    "foreign_ratio": 39.39,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.06059278419780108,
-    "three_inst_ratio": 39.4605927841978,
+    "three_inst_ratio": 39.4505927841978,
     "foreign_net": -336000,
     "trust_net": 0,
     "dealer_net": -3104,
-    "three_inst_ratio_change_20": 0.9059429944511947
+    "three_inst_ratio_change_20": 0.9059429944512019
   },
   {
     "date": "2026-06-15",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.82,
+    "foreign_ratio": 41.81,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.060749612580430684,
-    "three_inst_ratio": 41.88074961258043,
+    "three_inst_ratio": 41.87074961258043,
     "foreign_net": 680000,
     "trust_net": 0,
     "dealer_net": 44,
@@ -1782,10 +1782,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.0,
+    "foreign_ratio": 40.99,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.07949060430466821,
-    "three_inst_ratio": 41.07949060430467,
+    "three_inst_ratio": 41.06949060430467,
     "foreign_net": -246290,
     "trust_net": 0,
     "dealer_net": 5258,
@@ -1803,31 +1803,31 @@
     "foreign_net": -453819,
     "trust_net": 0,
     "dealer_net": -4302,
-    "three_inst_ratio_change_20": 0.9208929644149961
+    "three_inst_ratio_change_20": 0.9308929644149941
   },
   {
     "date": "2026-06-18",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.27,
+    "foreign_ratio": 41.26,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.08356814225303788,
-    "three_inst_ratio": 41.35356814225304,
+    "three_inst_ratio": 41.343568142253034,
     "foreign_net": 508940,
     "trust_net": 0,
     "dealer_net": 5446,
-    "three_inst_ratio_change_20": 2.626108881811497
+    "three_inst_ratio_change_20": 2.616108881811492
   },
   {
     "date": "2026-06-22",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.19,
+    "foreign_ratio": 41.18,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.09926880192311516,
-    "three_inst_ratio": 41.289268801923114,
+    "three_inst_ratio": 41.279268801923116,
     "foreign_net": -24000,
     "trust_net": 0,
     "dealer_net": 4405,
@@ -1838,14 +1838,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.17,
+    "foreign_ratio": 41.16,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.13187841266580236,
-    "three_inst_ratio": 41.3018784126658,
+    "three_inst_ratio": 41.291878412665795,
     "foreign_net": -8000,
     "trust_net": 0,
     "dealer_net": 9149,
-    "three_inst_ratio_change_20": 2.409787516788654
+    "three_inst_ratio_change_20": 2.399787516788649
   },
   {
     "date": "2026-06-24",
@@ -1866,10 +1866,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.56,
+    "foreign_ratio": 41.55,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.15318925129631134,
-    "three_inst_ratio": 41.71318925129631,
+    "three_inst_ratio": 41.70318925129631,
     "foreign_net": -58000,
     "trust_net": 0,
     "dealer_net": 7979,
@@ -1887,7 +1887,7 @@
     "foreign_net": -15000,
     "trust_net": 0,
     "dealer_net": 110226,
-    "three_inst_ratio_change_20": 2.4656730714189976
+    "three_inst_ratio_change_20": 2.4756730714190027
   },
   {
     "date": "2026-06-29",
@@ -1901,17 +1901,17 @@
     "foreign_net": -63931,
     "trust_net": 0,
     "dealer_net": -122000,
-    "three_inst_ratio_change_20": 1.8108307377641992
+    "three_inst_ratio_change_20": 1.8208307377641972
   },
   {
     "date": "2026-06-30",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.72,
+    "foreign_ratio": 40.71,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11049272412540197,
-    "three_inst_ratio": 40.8304927241254,
+    "three_inst_ratio": 40.8204927241254,
     "foreign_net": -156909,
     "trust_net": 0,
     "dealer_net": -205,
@@ -1922,10 +1922,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.8,
+    "foreign_ratio": 41.79,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11376473447208323,
-    "three_inst_ratio": 41.91376473447208,
+    "three_inst_ratio": 41.903764734472084,
     "foreign_net": 303149,
     "trust_net": 0,
     "dealer_net": 918,
@@ -1936,10 +1936,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.26,
+    "foreign_ratio": 40.25,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11203249370031079,
-    "three_inst_ratio": 40.37203249370031,
+    "three_inst_ratio": 40.36203249370031,
     "foreign_net": -431995,
     "trust_net": 0,
     "dealer_net": -486,
@@ -1950,14 +1950,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 38.78795177213577,
+    "foreign_ratio": 38.78,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11413185545869345,
-    "three_inst_ratio": 38.902083627594465,
+    "three_inst_ratio": 38.894131855458696,
     "foreign_net": -413000,
     "trust_net": 0,
     "dealer_net": 589,
-    "three_inst_ratio_change_20": -1.3361304435755414
+    "three_inst_ratio_change_20": -1.3440822157113104
   },
   {
     "date": "2026-07-06",
@@ -1992,52 +1992,52 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.25,
+    "foreign_ratio": 41.24,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.13330412523516239,
-    "three_inst_ratio": 41.38330412523516,
+    "three_inst_ratio": 41.373304125235165,
     "foreign_net": -560821,
     "trust_net": 0,
     "dealer_net": 4814,
-    "three_inst_ratio_change_20": 0.5825193902255847
+    "three_inst_ratio_change_20": 0.5725193902255867
   },
   {
     "date": "2026-07-09",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.72,
+    "foreign_ratio": 40.73,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.12936202998088192,
-    "three_inst_ratio": 40.84936202998088,
+    "three_inst_ratio": 40.85936202998088,
     "foreign_net": -147000,
     "trust_net": 0,
     "dealer_net": -1106,
-    "three_inst_ratio_change_20": -3.701648829945725e-05
+    "three_inst_ratio_change_20": 0.009962983511698553
   },
   {
     "date": "2026-07-13",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.34,
+    "foreign_ratio": 40.35,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.12859570947485088,
-    "three_inst_ratio": 40.468595709474855,
+    "three_inst_ratio": 40.47859570947485,
     "foreign_net": -111764,
     "trust_net": 0,
     "dealer_net": -215,
-    "three_inst_ratio_change_20": -0.13306060426118194
+    "three_inst_ratio_change_20": -0.11306060426118592
   },
   {
     "date": "2026-07-14",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.05,
+    "foreign_ratio": 41.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.06256026754351791,
-    "three_inst_ratio": 41.112560267543515,
+    "three_inst_ratio": 41.10256026754352,
     "foreign_net": 194858,
     "trust_net": 0,
     "dealer_net": -18527,
@@ -2048,14 +2048,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 38.92,
+    "foreign_ratio": 38.93,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.06260660320202212,
-    "three_inst_ratio": 38.98260660320202,
+    "three_inst_ratio": 38.99260660320202,
     "foreign_net": -597000,
     "trust_net": 0,
     "dealer_net": 13,
-    "three_inst_ratio_change_20": -2.8981430093784084
+    "three_inst_ratio_change_20": -2.8781430093784124
   },
   {
     "date": "2026-07-16",
@@ -2069,21 +2069,21 @@
     "foreign_net": 511347,
     "trust_net": 0,
     "dealer_net": -3377,
-    "three_inst_ratio_change_20": -0.2689205794694658
+    "three_inst_ratio_change_20": -0.2589205794694678
   },
   {
     "date": "2026-07-17",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.35,
+    "foreign_ratio": 39.34,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.048702341369338466,
-    "three_inst_ratio": 39.39870234136934,
+    "three_inst_ratio": 39.38870234136934,
     "foreign_net": -396158,
     "trust_net": 0,
     "dealer_net": -524,
-    "three_inst_ratio_change_20": -0.0654547242518646
+    "three_inst_ratio_change_20": -0.07545472425186261
   },
   {
     "date": "2026-07-20",
@@ -2097,49 +2097,49 @@
     "foreign_net": 332446,
     "trust_net": 0,
     "dealer_net": -3003,
-    "three_inst_ratio_change_20": -0.7855693379981687
+    "three_inst_ratio_change_20": -0.7755693379981636
   },
   {
     "date": "2026-07-21",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.56,
+    "foreign_ratio": 40.55,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.005920271444267506,
-    "three_inst_ratio": 40.56592027144427,
+    "three_inst_ratio": 40.555920271444265,
     "foreign_net": 6130,
     "trust_net": 0,
     "dealer_net": -9000,
-    "three_inst_ratio_change_20": -0.7233485304788445
+    "three_inst_ratio_change_20": -0.7233485304788516
   },
   {
     "date": "2026-07-22",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.84,
+    "foreign_ratio": 41.86,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.00029939963956560533,
-    "three_inst_ratio": 41.83970060036044,
+    "three_inst_ratio": 41.85970060036043,
     "foreign_net": 360127,
     "trust_net": 0,
     "dealer_net": -1745,
-    "three_inst_ratio_change_20": 0.537822187694637
+    "three_inst_ratio_change_20": 0.5678221876946381
   },
   {
     "date": "2026-07-23",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.96,
+    "foreign_ratio": 39.95,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0008518632601926152,
-    "three_inst_ratio": 39.959148136739806,
+    "three_inst_ratio": 39.94914813673981,
     "foreign_net": -534959,
     "trust_net": 0,
     "dealer_net": -155,
-    "three_inst_ratio_change_20": -1.925601713079196
+    "three_inst_ratio_change_20": -1.935601713079194
   },
   {
     "date": "2026-07-24",
@@ -2153,7 +2153,7 @@
     "foreign_net": -49475,
     "trust_net": 0,
     "dealer_net": -723,
-    "three_inst_ratio_change_20": -1.9366180900256253
+    "three_inst_ratio_change_20": -1.9266180900256202
   },
   {
     "date": "2026-07-27",
@@ -2188,38 +2188,38 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.07,
+    "foreign_ratio": 41.11,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0024344042121822434,
-    "three_inst_ratio": 41.06756559578782,
+    "three_inst_ratio": 41.10756559578782,
     "foreign_net": 179939,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.23707287166241997
+    "three_inst_ratio_change_20": 0.28707287166241713
   },
   {
     "date": "2026-07-30",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.65,
+    "foreign_ratio": 40.68,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0024344042121822434,
-    "three_inst_ratio": 40.64756559578782,
+    "three_inst_ratio": 40.67756559578782,
     "foreign_net": -131000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -1.2661991386842644
+    "three_inst_ratio_change_20": -1.2261991386842652
   },
   {
     "date": "2026-07-31",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.01,
+    "foreign_ratio": 41.0,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0024344042121822434,
-    "three_inst_ratio": 41.00756559578782,
+    "three_inst_ratio": 40.99756559578782,
     "foreign_net": 90000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2230,14 +2230,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.67,
+    "foreign_ratio": 40.7,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0018356049330510327,
-    "three_inst_ratio": 40.66816439506695,
+    "three_inst_ratio": 40.698164395066954,
     "foreign_net": -95000,
     "trust_net": 0,
     "dealer_net": 168,
-    "three_inst_ratio_change_20": 1.7660807674724879
+    "three_inst_ratio_change_20": 1.804032539608258
   },
   {
     "date": "2026-08-04",
@@ -2258,24 +2258,24 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.34,
+    "foreign_ratio": 40.35,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.020537389561631165,
-    "three_inst_ratio": 40.360537389561635,
+    "three_inst_ratio": 40.37053738956163,
     "foreign_net": -24210,
     "trust_net": 0,
     "dealer_net": 6247,
-    "three_inst_ratio_change_20": -2.99560828490128
+    "three_inst_ratio_change_20": -2.985608284901282
   },
   {
     "date": "2026-08-06",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.62,
+    "foreign_ratio": 40.61,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.020045518725201956,
-    "three_inst_ratio": 40.6400455187252,
+    "three_inst_ratio": 40.630045518725204,
     "foreign_net": 72030,
     "trust_net": 0,
     "dealer_net": -138,
@@ -2286,10 +2286,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.61,
+    "foreign_ratio": 40.62,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.02006690441374236,
-    "three_inst_ratio": 40.630066904413745,
+    "three_inst_ratio": 40.64006690441374,
     "foreign_net": -2735,
     "trust_net": 0,
     "dealer_net": 6,
@@ -2300,10 +2300,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.86,
+    "foreign_ratio": 40.87,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.021004310428096574,
-    "three_inst_ratio": 40.8810043104281,
+    "three_inst_ratio": 40.891004310428094,
     "foreign_net": 64768,
     "trust_net": 0,
     "dealer_net": 263,
@@ -2321,7 +2321,7 @@
     "foreign_net": -65040,
     "trust_net": 0,
     "dealer_net": -644,
-    "three_inst_ratio_change_20": -0.45385135435208923
+    "three_inst_ratio_change_20": -0.4438513543520912
   },
   {
     "date": "2026-08-12",
@@ -2335,7 +2335,7 @@
     "foreign_net": 90000,
     "trust_net": 0,
     "dealer_net": -24,
-    "three_inst_ratio_change_20": 1.996016767235247
+    "three_inst_ratio_change_20": 1.986016767235249
   },
   {
     "date": "2026-08-13",
@@ -2363,7 +2363,7 @@
     "foreign_net": 11000,
     "trust_net": 0,
     "dealer_net": 510,
-    "three_inst_ratio_change_20": 2.4117388125938604
+    "three_inst_ratio_change_20": 2.4217388125938584
   },
   {
     "date": "2026-08-17",
@@ -2384,98 +2384,98 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.72,
+    "foreign_ratio": 40.73,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.06614949893688178,
-    "three_inst_ratio": 40.78614949893688,
+    "three_inst_ratio": 40.79614949893688,
     "foreign_net": -214305,
     "trust_net": 0,
     "dealer_net": 10145,
-    "three_inst_ratio_change_20": 0.22022922749260943
+    "three_inst_ratio_change_20": 0.24022922749261255
   },
   {
     "date": "2026-08-19",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.75,
+    "foreign_ratio": 40.74,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.06629207019381779,
-    "three_inst_ratio": 40.81629207019382,
+    "three_inst_ratio": 40.80629207019382,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 40,
-    "three_inst_ratio_change_20": -1.0234085301666198
+    "three_inst_ratio_change_20": -1.0534085301666138
   },
   {
     "date": "2026-08-20",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.45,
+    "foreign_ratio": 40.44,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.06579663507596517,
-    "three_inst_ratio": 40.515796635075965,
+    "three_inst_ratio": 40.50579663507596,
     "foreign_net": -84185,
     "trust_net": 0,
     "dealer_net": -139,
-    "three_inst_ratio_change_20": 0.556648498336159
+    "three_inst_ratio_change_20": 0.5566484983361519
   },
   {
     "date": "2026-08-21",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.08,
+    "foreign_ratio": 40.1,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.06541169268223797,
-    "three_inst_ratio": 40.14541169268224,
+    "three_inst_ratio": 40.16541169268224,
     "foreign_net": -103060,
     "trust_net": 0,
     "dealer_net": -108,
-    "three_inst_ratio_change_20": 0.36884053141154993
+    "three_inst_ratio_change_20": 0.38884053141155306
   },
   {
     "date": "2026-08-24",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.99,
+    "foreign_ratio": 40.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.06421765840539895,
-    "three_inst_ratio": 40.0542176584054,
+    "three_inst_ratio": 40.0842176584054,
     "foreign_net": -31864,
     "trust_net": 0,
     "dealer_net": -335,
-    "three_inst_ratio_change_20": 0.2566877054318155
+    "three_inst_ratio_change_20": 0.28668770543181665
   },
   {
     "date": "2026-08-25",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.06,
+    "foreign_ratio": 40.05,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0837178420728207,
-    "three_inst_ratio": 40.143717842072824,
+    "three_inst_ratio": 40.13371784207282,
     "foreign_net": 9050,
     "trust_net": 0,
     "dealer_net": 5471,
-    "three_inst_ratio_change_20": -0.28384775371499416
+    "three_inst_ratio_change_20": -0.29384775371499927
   },
   {
     "date": "2026-08-26",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.17,
+    "foreign_ratio": 40.19,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0841669415321691,
-    "three_inst_ratio": 40.25416694153217,
+    "three_inst_ratio": 40.274166941532165,
     "foreign_net": 31316,
     "trust_net": 0,
     "dealer_net": 126,
-    "three_inst_ratio_change_20": -0.8133986542556499
+    "three_inst_ratio_change_20": -0.8333986542556531
   },
   {
     "date": "2026-08-27",
@@ -2489,7 +2489,7 @@
     "foreign_net": 50910,
     "trust_net": 0,
     "dealer_net": 181,
-    "three_inst_ratio_change_20": -0.19275351931801765
+    "three_inst_ratio_change_20": -0.2227535193180188
   },
   {
     "date": "2026-08-28",
@@ -2503,77 +2503,77 @@
     "foreign_net": 226973,
     "trust_net": 0,
     "dealer_net": 1395,
-    "three_inst_ratio_change_20": 0.26221865326763094
+    "three_inst_ratio_change_20": 0.27221865326762895
   },
   {
     "date": "2026-08-31",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.64,
+    "foreign_ratio": 40.63,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.08366437785146968,
-    "three_inst_ratio": 40.72366437785147,
+    "three_inst_ratio": 40.71366437785147,
     "foreign_net": -151966,
     "trust_net": 0,
     "dealer_net": -1717,
-    "three_inst_ratio_change_20": 0.055499982784517954
+    "three_inst_ratio_change_20": 0.015499982784518807
   },
   {
     "date": "2026-09-01",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.79,
+    "foreign_ratio": 40.78,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.08195352276823765,
-    "three_inst_ratio": 40.87195352276824,
+    "three_inst_ratio": 40.86195352276824,
     "foreign_net": 40000,
     "trust_net": 0,
     "dealer_net": -480,
-    "three_inst_ratio_change_20": 0.4436821992585891
+    "three_inst_ratio_change_20": 0.4336821992585911
   },
   {
     "date": "2026-09-02",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.36,
+    "foreign_ratio": 40.35,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.06769639707463741,
-    "three_inst_ratio": 40.427696397074634,
+    "three_inst_ratio": 40.417696397074636,
     "foreign_net": -119935,
     "trust_net": 0,
     "dealer_net": -4000,
-    "three_inst_ratio_change_20": 0.06715900751299841
+    "three_inst_ratio_change_20": 0.04715900751300239
   },
   {
     "date": "2026-09-03",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 39.76,
+    "foreign_ratio": 39.78,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.05485429110612698,
-    "three_inst_ratio": 39.81485429110612,
+    "three_inst_ratio": 39.834854291106126,
     "foreign_net": -166718,
     "trust_net": 0,
     "dealer_net": -3603,
-    "three_inst_ratio_change_20": -0.8251912276190794
+    "three_inst_ratio_change_20": -0.7951912276190782
   },
   {
     "date": "2026-09-04",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.53,
+    "foreign_ratio": 40.52,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.047793449606371455,
-    "three_inst_ratio": 40.577793449606375,
+    "three_inst_ratio": 40.56779344960638,
     "foreign_net": 207999,
     "trust_net": 0,
     "dealer_net": -1981,
-    "three_inst_ratio_change_20": -0.05227345480737
+    "three_inst_ratio_change_20": -0.07227345480736602
   },
   {
     "date": "2026-09-07",
@@ -2587,7 +2587,7 @@
     "foreign_net": 15029,
     "trust_net": 0,
     "dealer_net": 149,
-    "three_inst_ratio_change_20": -0.25267978288964343
+    "three_inst_ratio_change_20": -0.26267978288964144
   },
   {
     "date": "2026-09-08",
@@ -2608,14 +2608,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.39,
+    "foreign_ratio": 40.38,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.046207344372958425,
-    "three_inst_ratio": 40.43620734437296,
+    "three_inst_ratio": 40.42620734437296,
     "foreign_net": 18000,
     "trust_net": 0,
     "dealer_net": -196,
-    "three_inst_ratio_change_20": -0.5424160260643092
+    "three_inst_ratio_change_20": -0.5524160260643072
   },
   {
     "date": "2026-09-10",
@@ -2650,28 +2650,28 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.36,
+    "foreign_ratio": 40.35,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.05402737781589817,
-    "three_inst_ratio": 40.4140273778159,
+    "three_inst_ratio": 40.4040273778159,
     "foreign_net": 30000,
     "trust_net": 0,
     "dealer_net": 1993,
-    "three_inst_ratio_change_20": -1.0959624860805874
+    "three_inst_ratio_change_20": -1.1059624860805854
   },
   {
     "date": "2026-09-15",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.42,
+    "foreign_ratio": 40.41,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.054038070660168365,
-    "three_inst_ratio": 40.47403807066017,
+    "three_inst_ratio": 40.464038070660166,
     "foreign_net": 17000,
     "trust_net": 0,
     "dealer_net": 3,
-    "three_inst_ratio_change_20": -0.3121114282767081
+    "three_inst_ratio_change_20": -0.33211142827671125
   },
   {
     "date": "2026-09-16",
@@ -2685,7 +2685,7 @@
     "foreign_net": 14412,
     "trust_net": 0,
     "dealer_net": 330,
-    "three_inst_ratio_change_20": -0.2910777866639265
+    "three_inst_ratio_change_20": -0.28107778666392846
   },
   {
     "date": "2026-09-17",
@@ -2699,7 +2699,7 @@
     "foreign_net": 12000,
     "trust_net": 0,
     "dealer_net": 2,
-    "three_inst_ratio_change_20": 0.04942477701676751
+    "three_inst_ratio_change_20": 0.05942477701677262
   },
   {
     "date": "2026-09-18",
@@ -2713,7 +2713,7 @@
     "foreign_net": 75000,
     "trust_net": 0,
     "dealer_net": -120,
-    "three_inst_ratio_change_20": 0.6893820056396933
+    "three_inst_ratio_change_20": 0.6693820056396902
   },
   {
     "date": "2026-09-21",
@@ -2727,7 +2727,7 @@
     "foreign_net": 49002,
     "trust_net": 0,
     "dealer_net": 112,
-    "three_inst_ratio_change_20": 0.9509752394359552
+    "three_inst_ratio_change_20": 0.920975239435954
   },
   {
     "date": "2026-09-22",
@@ -2741,7 +2741,7 @@
     "foreign_net": 26730,
     "trust_net": 0,
     "dealer_net": -265,
-    "three_inst_ratio_change_20": 0.9605305211913233
+    "three_inst_ratio_change_20": 0.9705305211913284
   },
   {
     "date": "2026-09-23",
@@ -2755,35 +2755,35 @@
     "foreign_net": 30379,
     "trust_net": 0,
     "dealer_net": 359,
-    "three_inst_ratio_change_20": 0.9613609987629772
+    "three_inst_ratio_change_20": 0.9413609987629812
   },
   {
     "date": "2026-09-24",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.18,
+    "foreign_ratio": 41.17,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0555279402951496,
-    "three_inst_ratio": 41.23552794029515,
+    "three_inst_ratio": 41.22552794029515,
     "foreign_net": 3950,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.7807158638253497
+    "three_inst_ratio_change_20": 0.7707158638253517
   },
   {
     "date": "2026-09-29",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.32,
+    "foreign_ratio": 41.31,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.052836907820482545,
-    "three_inst_ratio": 41.372836907820485,
+    "three_inst_ratio": 41.36283690782049,
     "foreign_net": 39000,
     "trust_net": 0,
     "dealer_net": -755,
-    "three_inst_ratio_change_20": 0.10305265876503711
+    "three_inst_ratio_change_20": 0.0930526587650391
   },
   {
     "date": "2026-09-30",
@@ -2797,7 +2797,7 @@
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": -4000,
-    "three_inst_ratio_change_20": 0.5949154042754117
+    "three_inst_ratio_change_20": 0.6049154042754097
   },
   {
     "date": "2026-10-01",
@@ -2811,17 +2811,17 @@
     "foreign_net": 77800,
     "trust_net": 0,
     "dealer_net": 8976,
-    "three_inst_ratio_change_20": 0.7586192494150836
+    "three_inst_ratio_change_20": 0.7686192494150816
   },
   {
     "date": "2026-10-02",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 42.08,
+    "foreign_ratio": 42.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.08126561645352144,
-    "three_inst_ratio": 42.16126561645352,
+    "three_inst_ratio": 42.15126561645352,
     "foreign_net": 143100,
     "trust_net": 0,
     "dealer_net": 3000,
@@ -2839,7 +2839,7 @@
     "foreign_net": 85843,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 2.6599756067708
+    "three_inst_ratio_change_20": 2.639975606770797
   },
   {
     "date": "2026-10-06",
@@ -2853,45 +2853,45 @@
     "foreign_net": -7770,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 1.8670364482705466
+    "three_inst_ratio_change_20": 1.8770364482705446
   },
   {
     "date": "2026-10-07",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 42.62,
+    "foreign_ratio": 42.61,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.08482989787692151,
-    "three_inst_ratio": 42.70482989787692,
+    "three_inst_ratio": 42.69482989787692,
     "foreign_net": 70986,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 2.0765053703384666
+    "three_inst_ratio_change_20": 2.0665053703384686
   },
   {
     "date": "2026-10-08",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 42.45,
+    "foreign_ratio": 42.44,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.08839417930032158,
-    "three_inst_ratio": 42.538394179300326,
+    "three_inst_ratio": 42.52839417930032,
     "foreign_net": -48030,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 2.2014882357683803
+    "three_inst_ratio_change_20": 2.191488235768375
   },
   {
     "date": "2026-10-12",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 42.22,
+    "foreign_ratio": 42.21,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.08839417930032158,
-    "three_inst_ratio": 42.30839417930032,
+    "three_inst_ratio": 42.298394179300324,
     "foreign_net": -65083,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2916,14 +2916,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 42.17,
+    "foreign_ratio": 42.16,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.009088917629670162,
-    "three_inst_ratio": 42.17908891762967,
+    "three_inst_ratio": 42.169088917629665,
     "foreign_net": -15960,
     "trust_net": 0,
     "dealer_net": -22250,
-    "three_inst_ratio_change_20": 1.882165152690611
+    "three_inst_ratio_change_20": 1.8721651526906058
   },
   {
     "date": "2026-10-15",
@@ -2937,7 +2937,7 @@
     "foreign_net": -42560,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": 1.5943686955435723
+    "three_inst_ratio_change_20": 1.6043686955435703
   },
   {
     "date": "2026-10-16",
@@ -2951,7 +2951,7 @@
     "foreign_net": -67999,
     "trust_net": 0,
     "dealer_net": -170,
-    "three_inst_ratio_change_20": 1.2937520748573235
+    "three_inst_ratio_change_20": 1.3037520748573286
   },
   {
     "date": "2026-10-19",
@@ -2972,14 +2972,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.67,
+    "foreign_ratio": 41.66,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.002694596756090448,
-    "three_inst_ratio": 41.66730540324391,
+    "three_inst_ratio": 41.6573054032439,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": -136,
-    "three_inst_ratio_change_20": 1.1020839911511757
+    "three_inst_ratio_change_20": 1.0920839911511706
   },
   {
     "date": "2026-10-21",
@@ -3049,21 +3049,21 @@
     "foreign_net": -19000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.28169548447602466
+    "three_inst_ratio_change_20": 0.29169548447602267
   },
   {
     "date": "2026-10-30",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.24,
+    "foreign_ratio": 41.23,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0027765752288286495,
-    "three_inst_ratio": 41.23722342477117,
+    "three_inst_ratio": 41.22722342477117,
     "foreign_net": -80000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.13561348304931187
+    "three_inst_ratio_change_20": -0.13561348304931897
   },
   {
     "date": "2026-11-02",
@@ -3105,7 +3105,7 @@
     "foreign_net": 22000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.8840421916823473
+    "three_inst_ratio_change_20": -0.8740421916823493
   },
   {
     "date": "2026-11-05",
@@ -3140,14 +3140,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.99,
+    "foreign_ratio": 40.98,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0006023635605546107,
-    "three_inst_ratio": 40.990602363560555,
+    "three_inst_ratio": 40.98060236356055,
     "foreign_net": -53000,
     "trust_net": 0,
     "dealer_net": -52,
-    "three_inst_ratio_change_20": -1.7142275343163647
+    "three_inst_ratio_change_20": -1.7142275343163718
   },
   {
     "date": "2026-11-10",
@@ -3161,17 +3161,17 @@
     "foreign_net": 16298,
     "trust_net": 0,
     "dealer_net": 832,
-    "three_inst_ratio_change_20": -1.4748263335955016
+    "three_inst_ratio_change_20": -1.4648263335954965
   },
   {
     "date": "2026-11-11",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.19,
+    "foreign_ratio": 41.18,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0035678457048234635,
-    "three_inst_ratio": 41.19356784570482,
+    "three_inst_ratio": 41.18356784570482,
     "foreign_net": 35996,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3182,14 +3182,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.47,
+    "foreign_ratio": 41.46,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0035678457048234635,
-    "three_inst_ratio": 41.47356784570482,
+    "three_inst_ratio": 41.46356784570482,
     "foreign_net": 78400,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.8348263335955011
+    "three_inst_ratio_change_20": -0.8448263335954991
   },
   {
     "date": "2026-11-13",
@@ -3203,7 +3203,7 @@
     "foreign_net": 48000,
     "trust_net": 0,
     "dealer_net": 6999,
-    "three_inst_ratio_change_20": -0.5105746662424693
+    "three_inst_ratio_change_20": -0.5005746662424642
   },
   {
     "date": "2026-11-16",
@@ -3224,14 +3224,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.71,
+    "foreign_ratio": 41.7,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.028514251387200505,
-    "three_inst_ratio": 41.7385142513872,
+    "three_inst_ratio": 41.7285142513872,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.029275894130293523
+    "three_inst_ratio_change_20": -0.03927589413029153
   },
   {
     "date": "2026-11-18",
@@ -3259,63 +3259,63 @@
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.04120884814329173
+    "three_inst_ratio_change_20": 0.05120884814329685
   },
   {
     "date": "2026-11-20",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.8,
+    "foreign_ratio": 41.79,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.028514251387200505,
-    "three_inst_ratio": 41.8285142513872,
+    "three_inst_ratio": 41.8185142513872,
     "foreign_net": 32000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.09129082661602439
+    "three_inst_ratio_change_20": 0.08129082661602638
   },
   {
     "date": "2026-11-23",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.84,
+    "foreign_ratio": 41.83,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.028514251387200505,
-    "three_inst_ratio": 41.868514251387204,
+    "three_inst_ratio": 41.8585142513872,
     "foreign_net": 12000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.29129082661603434
+    "three_inst_ratio_change_20": 0.2812908266160292
   },
   {
     "date": "2026-11-24",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.75,
+    "foreign_ratio": 41.74,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.028514251387200505,
-    "three_inst_ratio": 41.7785142513872,
+    "three_inst_ratio": 41.7685142513872,
     "foreign_net": -26000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.1712908266160298
+    "three_inst_ratio_change_20": 0.16129082661603178
   },
   {
     "date": "2026-11-25",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.69,
+    "foreign_ratio": 41.68,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.028514251387200505,
-    "three_inst_ratio": 41.7185142513872,
+    "three_inst_ratio": 41.7085142513872,
     "foreign_net": -17000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.14129082661602865
+    "three_inst_ratio_change_20": 0.13129082661603064
   },
   {
     "date": "2026-11-26",
@@ -3336,14 +3336,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 41.54,
+    "foreign_ratio": 41.53,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.028514251387200505,
-    "three_inst_ratio": 41.5685142513872,
+    "three_inst_ratio": 41.5585142513872,
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.3312908266160264
+    "three_inst_ratio_change_20": 0.3312908266160335
   },
   {
     "date": "2026-11-30",
@@ -3406,14 +3406,14 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.88,
+    "foreign_ratio": 40.87,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.028514251387200505,
-    "three_inst_ratio": 40.9085142513872,
+    "three_inst_ratio": 40.8985142513872,
     "foreign_net": -182000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.25227345480736574
+    "three_inst_ratio_change_20": -0.26227345480737085
   },
   {
     "date": "2026-12-07",
@@ -3427,21 +3427,21 @@
     "foreign_net": 13000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.042088112173352954
+    "three_inst_ratio_change_20": -0.03208811217334784
   },
   {
     "date": "2026-12-08",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.93,
+    "foreign_ratio": 40.92,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.028514251387200505,
-    "three_inst_ratio": 40.9585142513872,
+    "three_inst_ratio": 40.9485142513872,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.10505359431762429
+    "three_inst_ratio_change_20": -0.1150535943176223
   },
   {
     "date": "2026-12-09",
@@ -3455,17 +3455,17 @@
     "foreign_net": -10000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.2750535943176189
+    "three_inst_ratio_change_20": -0.2650535943176209
   },
   {
     "date": "2026-12-10",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.91,
+    "foreign_ratio": 40.9,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.028514251387200505,
-    "three_inst_ratio": 40.9385142513872,
+    "three_inst_ratio": 40.9285142513872,
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3511,21 +3511,21 @@
     "foreign_net": -14000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.9606928442702056
+    "three_inst_ratio_change_20": -0.9506928442702076
   },
   {
     "date": "2026-12-16",
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.56,
+    "foreign_ratio": 40.55,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.01782140711700032,
-    "three_inst_ratio": 40.577821407117,
+    "three_inst_ratio": 40.567821407116995,
     "foreign_net": -58000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -1.1506928442702034
+    "three_inst_ratio_change_20": -1.1606928442702085
   },
   {
     "date": "2026-12-17",
@@ -3546,10 +3546,10 @@
     "code": "6259",
     "name": "百徽",
     "market": "TPEX",
-    "foreign_ratio": 40.69,
+    "foreign_ratio": 40.68,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.01782140711700032,
-    "three_inst_ratio": 40.707821407116995,
+    "three_inst_ratio": 40.697821407117,
     "foreign_net": 17000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3567,7 +3567,7 @@
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -1.1906928442702096
+    "three_inst_ratio_change_20": -1.1806928442702045
   },
   {
     "date": "2026-12-22",
@@ -3581,7 +3581,7 @@
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -1.1206928442702022
+    "three_inst_ratio_change_20": -1.1106928442702042
   },
   {
     "date": "2026-12-23",
@@ -3595,7 +3595,7 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -1.040692844270204
+    "three_inst_ratio_change_20": -1.030692844270206
   },
   {
     "date": "2026-12-24",
@@ -3610,5 +3610,19 @@
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": -0.8506928442702062
+  },
+  {
+    "date": "2026-12-28",
+    "code": "6259",
+    "name": "百徽",
+    "market": "TPEX",
+    "foreign_ratio": 40.66,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.01782140711700032,
+    "three_inst_ratio": 40.677821407116994,
+    "foreign_net": -1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.8806928442702073
   }
 ]

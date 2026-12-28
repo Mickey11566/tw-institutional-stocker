@@ -207,7 +207,7 @@
     "foreign_net": -201000,
     "trust_net": -900,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 12.602094608409127
   },
   {
     "date": "2025-10-09",
@@ -221,7 +221,7 @@
     "foreign_net": 11000,
     "trust_net": -450,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 12.672459422462474
   },
   {
     "date": "2025-10-13",
@@ -235,7 +235,7 @@
     "foreign_net": -17600,
     "trust_net": -450,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 12.652824236515823
   },
   {
     "date": "2025-10-14",
@@ -249,7 +249,7 @@
     "foreign_net": -140600,
     "trust_net": -450,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 12.603852348847987
   },
   {
     "date": "2025-10-15",
@@ -263,7 +263,7 @@
     "foreign_net": -470721,
     "trust_net": -5900,
     "dealer_net": 49000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 12.432440504664923
   },
   {
     "date": "2025-10-16",
@@ -277,7 +277,7 @@
     "foreign_net": 128280,
     "trust_net": 0,
     "dealer_net": 6000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 12.486420294337815
   },
   {
     "date": "2025-10-17",
@@ -4324,5 +4324,19 @@
     "trust_net": 0,
     "dealer_net": 2000,
     "three_inst_ratio_change_20": 0.055459723281510165
+  },
+  {
+    "date": "2026-12-28",
+    "code": "9924",
+    "name": "福興",
+    "market": "TWSE",
+    "foreign_ratio": 10.43,
+    "trust_ratio": -0.2396463516445579,
+    "dealer_ratio": -0.03987284943442147,
+    "three_inst_ratio": 10.15048079892102,
+    "foreign_net": -6000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.08811291639676888
   }
 ]

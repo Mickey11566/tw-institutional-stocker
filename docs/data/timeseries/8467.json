@@ -2489,7 +2489,7 @@
     "foreign_net": 15000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.04999999999999716
+    "three_inst_ratio_change_20": 0.060000000000002274
   },
   {
     "date": "2026-06-09",
@@ -2503,7 +2503,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.060000000000002274
+    "three_inst_ratio_change_20": 0.0799999999999983
   },
   {
     "date": "2026-06-10",
@@ -2531,7 +2531,7 @@
     "foreign_net": -1910,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.042067244358101163
+    "three_inst_ratio_change_20": 0.0720672443581023
   },
   {
     "date": "2026-06-12",
@@ -2545,7 +2545,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -24,
-    "three_inst_ratio_change_20": 0.07201763049351229
+    "three_inst_ratio_change_20": 0.052017630493516265
   },
   {
     "date": "2026-06-15",
@@ -2587,7 +2587,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": -327,
-    "three_inst_ratio_change_20": 0.061341641588413154
+    "three_inst_ratio_change_20": 0.07134164158841116
   },
   {
     "date": "2026-06-18",
@@ -2601,7 +2601,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.07134164158841116
+    "three_inst_ratio_change_20": 0.05134164158840804
   },
   {
     "date": "2026-06-22",
@@ -2615,7 +2615,7 @@
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06134164158840605
+    "three_inst_ratio_change_20": 0.07134164158841116
   },
   {
     "date": "2026-06-23",
@@ -2657,7 +2657,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -590,
-    "three_inst_ratio_change_20": 0.08012196741713495
+    "three_inst_ratio_change_20": 0.10012196741713097
   },
   {
     "date": "2026-06-26",
@@ -2685,7 +2685,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.08805472305902384
+    "three_inst_ratio_change_20": 0.048054723059024695
   },
   {
     "date": "2026-06-30",
@@ -2699,7 +2699,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.048054723059024695
+    "three_inst_ratio_change_20": 0.008054723059025548
   },
   {
     "date": "2026-07-01",
@@ -2713,7 +2713,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.008054723059025548
+    "three_inst_ratio_change_20": 0.02805472305902157
   },
   {
     "date": "2026-07-02",
@@ -2727,7 +2727,7 @@
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.038054723059026685
+    "three_inst_ratio_change_20": 0.018054723059030664
   },
   {
     "date": "2026-07-03",
@@ -4281,7 +4281,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.010336221790517186
+    "three_inst_ratio_change_20": -0.005865511283786873
   },
   {
     "date": "2026-12-16",
@@ -4295,7 +4295,7 @@
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.004134488716211138
+    "three_inst_ratio_change_20": -0.005865511283793978
   },
   {
     "date": "2026-12-17",
@@ -4323,7 +4323,7 @@
     "foreign_net": 13000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.02826897743241119
+    "three_inst_ratio_change_20": 0.03620173307431429
   },
   {
     "date": "2026-12-21",
@@ -4351,6 +4351,20 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.044134488716210285
+    "three_inst_ratio_change_20": 0.05620173307431031
+  },
+  {
+    "date": "2026-12-28",
+    "code": "8467",
+    "name": "波力-KY",
+    "market": "TWSE",
+    "foreign_ratio": 46.55,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.013151808606248348,
+    "three_inst_ratio": 46.53684819139375,
+    "foreign_net": 1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.054134488716208296
   }
 ]

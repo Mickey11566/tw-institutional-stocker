@@ -46,10 +46,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "three_inst_ratio": 0.04,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -60,10 +60,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "three_inst_ratio": 0.04,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -74,10 +74,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.0,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.0,
+    "three_inst_ratio": 0.04,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -263,7 +263,7 @@
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.04
   },
   {
     "date": "2025-10-15",
@@ -277,7 +277,7 @@
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.04
   },
   {
     "date": "2025-10-16",
@@ -291,7 +291,7 @@
     "foreign_net": 12000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.04
   },
   {
     "date": "2025-10-17",
@@ -1054,28 +1054,28 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.15,
+    "foreign_ratio": 0.14,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.017171962742305796,
-    "three_inst_ratio": 0.16717196274230578,
+    "three_inst_ratio": 0.1571719627423058,
     "foreign_net": 107000,
     "trust_net": 0,
     "dealer_net": 6781,
-    "three_inst_ratio_change_20": 0.16717196274230578
+    "three_inst_ratio_change_20": 0.1571719627423058
   },
   {
     "date": "2026-01-12",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.43,
+    "foreign_ratio": 0.42,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.009536079747697991,
-    "three_inst_ratio": 0.439536079747698,
+    "three_inst_ratio": 0.429536079747698,
     "foreign_net": 111000,
     "trust_net": 0,
     "dealer_net": -3046,
-    "three_inst_ratio_change_20": 0.439536079747698
+    "three_inst_ratio_change_20": 0.429536079747698
   },
   {
     "date": "2026-01-13",
@@ -1096,14 +1096,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.04,
+    "foreign_ratio": 0.03,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1754799112352417,
-    "three_inst_ratio": 0.2154799112352417,
+    "three_inst_ratio": 0.2054799112352417,
     "foreign_net": -50980,
     "trust_net": 0,
     "dealer_net": -804,
-    "three_inst_ratio_change_20": 0.2154799112352417
+    "three_inst_ratio_change_20": 0.2054799112352417
   },
   {
     "date": "2026-01-15",
@@ -1138,84 +1138,84 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.18,
+    "foreign_ratio": 0.17,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.3685078135940076,
-    "three_inst_ratio": 0.5485078135940076,
+    "three_inst_ratio": 0.5385078135940076,
     "foreign_net": 87020,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.5485078135940076
+    "three_inst_ratio_change_20": 0.5385078135940076
   },
   {
     "date": "2026-01-20",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.22,
+    "foreign_ratio": 0.21,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1754799112352417,
-    "three_inst_ratio": 0.39547991123524173,
+    "three_inst_ratio": 0.3854799112352417,
     "foreign_net": -36000,
     "trust_net": 0,
     "dealer_net": -77000,
-    "three_inst_ratio_change_20": 0.39547991123524173
+    "three_inst_ratio_change_20": 0.3854799112352417
   },
   {
     "date": "2026-01-21",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.14,
+    "foreign_ratio": 0.13,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1754799112352417,
-    "three_inst_ratio": 0.3154799112352417,
+    "three_inst_ratio": 0.3054799112352417,
     "foreign_net": -42960,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.3154799112352417
+    "three_inst_ratio_change_20": 0.3054799112352417
   },
   {
     "date": "2026-01-22",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.19,
+    "foreign_ratio": 0.18,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1754799112352417,
-    "three_inst_ratio": 0.3654799112352417,
+    "three_inst_ratio": 0.3554799112352417,
     "foreign_net": 21000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.3654799112352417
+    "three_inst_ratio_change_20": 0.3554799112352417
   },
   {
     "date": "2026-01-23",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.78,
+    "foreign_ratio": 0.77,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.20305532585792255,
-    "three_inst_ratio": 0.9830553258579225,
+    "three_inst_ratio": 0.9730553258579225,
     "foreign_net": 206000,
     "trust_net": 0,
     "dealer_net": 11000,
-    "three_inst_ratio_change_20": 0.9830553258579225
+    "three_inst_ratio_change_20": 0.9730553258579225
   },
   {
     "date": "2026-01-26",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 1.03,
+    "foreign_ratio": 1.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2055120446152159,
-    "three_inst_ratio": 1.235512044615216,
+    "three_inst_ratio": 1.225512044615216,
     "foreign_net": 99000,
     "trust_net": 0,
     "dealer_net": 980,
-    "three_inst_ratio_change_20": 1.235512044615216
+    "three_inst_ratio_change_20": 1.225512044615216
   },
   {
     "date": "2026-01-27",
@@ -1250,28 +1250,28 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.46,
+    "foreign_ratio": 0.45,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1754799112352417,
-    "three_inst_ratio": 0.6354799112352417,
+    "three_inst_ratio": 0.6254799112352417,
     "foreign_net": 62000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.6354799112352417
+    "three_inst_ratio_change_20": 0.6254799112352417
   },
   {
     "date": "2026-01-30",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.44,
+    "foreign_ratio": 0.43,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1754799112352417,
-    "three_inst_ratio": 0.6154799112352417,
+    "three_inst_ratio": 0.6054799112352417,
     "foreign_net": -9990,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.6154799112352417
+    "three_inst_ratio_change_20": 0.6054799112352417
   },
   {
     "date": "2026-02-02",
@@ -1341,7 +1341,7 @@
     "foreign_net": 40000,
     "trust_net": 0,
     "dealer_net": -1449,
-    "three_inst_ratio_change_20": 0.7487992922443947
+    "three_inst_ratio_change_20": 0.7587992922443946
   },
   {
     "date": "2026-02-09",
@@ -1355,31 +1355,31 @@
     "foreign_net": -93000,
     "trust_net": 0,
     "dealer_net": 351,
-    "three_inst_ratio_change_20": 0.2673150816510534
+    "three_inst_ratio_change_20": 0.2773150816510534
   },
   {
     "date": "2026-02-10",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 1.08,
+    "foreign_ratio": 1.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.17593114529270373,
-    "three_inst_ratio": 1.2559311452927038,
+    "three_inst_ratio": 1.2459311452927038,
     "foreign_net": 208000,
     "trust_net": 0,
     "dealer_net": -367,
-    "three_inst_ratio_change_20": 0.9184357219341316
+    "three_inst_ratio_change_20": 0.9084357219341316
   },
   {
     "date": "2026-02-11",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.76,
+    "foreign_ratio": 0.75,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.17592863843682896,
-    "three_inst_ratio": 0.9359286384368289,
+    "three_inst_ratio": 0.9259286384368289,
     "foreign_net": -128000,
     "trust_net": 0,
     "dealer_net": -1,
@@ -1425,35 +1425,35 @@
     "foreign_net": -88200,
     "trust_net": 0,
     "dealer_net": 54351,
-    "three_inst_ratio_change_20": 1.2377684425250395
+    "three_inst_ratio_change_20": 1.2477684425250395
   },
   {
     "date": "2026-02-26",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 1.95,
+    "foreign_ratio": 1.94,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.396374023498164,
-    "three_inst_ratio": 2.346374023498164,
+    "three_inst_ratio": 2.336374023498164,
     "foreign_net": 150000,
     "trust_net": 0,
     "dealer_net": 39,
-    "three_inst_ratio_change_20": 1.950894112262922
+    "three_inst_ratio_change_20": 1.9508941122629224
   },
   {
     "date": "2026-03-02",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.32,
+    "foreign_ratio": 3.31,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.4102720324679951,
-    "three_inst_ratio": 3.7302720324679948,
+    "three_inst_ratio": 3.720272032467995,
     "foreign_net": 507000,
     "trust_net": 0,
     "dealer_net": 5544,
-    "three_inst_ratio_change_20": 3.414792121232753
+    "three_inst_ratio_change_20": 3.4147921212327534
   },
   {
     "date": "2026-03-03",
@@ -1467,35 +1467,35 @@
     "foreign_net": 57000,
     "trust_net": 0,
     "dealer_net": 4119,
-    "three_inst_ratio_change_20": 3.6551178605810106
+    "three_inst_ratio_change_20": 3.6651178605810104
   },
   {
     "date": "2026-03-04",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.11,
+    "foreign_ratio": 4.1,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.4218336517625227,
-    "three_inst_ratio": 4.531833651762523,
+    "three_inst_ratio": 4.521833651762522,
     "foreign_net": 197000,
     "trust_net": 0,
     "dealer_net": 493,
-    "three_inst_ratio_change_20": 3.5487783259046
+    "three_inst_ratio_change_20": 3.5487783259045997
   },
   {
     "date": "2026-03-05",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.07,
+    "foreign_ratio": 4.06,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.5321353102532461,
-    "three_inst_ratio": 4.602135310253247,
+    "three_inst_ratio": 4.592135310253246,
     "foreign_net": -15000,
     "trust_net": 0,
     "dealer_net": 44000,
-    "three_inst_ratio_change_20": 3.366623265638031
+    "three_inst_ratio_change_20": 3.3666232656380304
   },
   {
     "date": "2026-03-06",
@@ -1516,24 +1516,24 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.03,
+    "foreign_ratio": 4.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.5779581287885173,
-    "three_inst_ratio": 4.607958128788518,
+    "three_inst_ratio": 4.597958128788517,
     "foreign_net": -16000,
     "trust_net": 0,
     "dealer_net": 23000,
-    "three_inst_ratio_change_20": 4.1424782175532755
+    "three_inst_ratio_change_20": 4.132478217553276
   },
   {
     "date": "2026-03-10",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.73,
+    "foreign_ratio": 3.72,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.5779581287885173,
-    "three_inst_ratio": 4.307958128788517,
+    "three_inst_ratio": 4.297958128788517,
     "foreign_net": -121000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1551,49 +1551,49 @@
     "foreign_net": -48000,
     "trust_net": 0,
     "dealer_net": 13041,
-    "three_inst_ratio_change_20": 3.605170125016401
+    "three_inst_ratio_change_20": 3.615170125016401
   },
   {
     "date": "2026-03-12",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.55,
+    "foreign_ratio": 3.54,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.6357185949995345,
-    "three_inst_ratio": 4.185718594999535,
+    "three_inst_ratio": 4.175718594999535,
     "foreign_net": -29000,
     "trust_net": 0,
     "dealer_net": 10000,
-    "three_inst_ratio_change_20": 3.5877343347453783
+    "three_inst_ratio_change_20": 3.5777343347453785
   },
   {
     "date": "2026-03-13",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.68,
+    "foreign_ratio": 3.67,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.6256911715003778,
-    "three_inst_ratio": 4.305691171500378,
+    "three_inst_ratio": 4.295691171500378,
     "foreign_net": 52000,
     "trust_net": 0,
     "dealer_net": -4000,
-    "three_inst_ratio_change_20": 3.488491557135031
+    "three_inst_ratio_change_20": 3.478491557135031
   },
   {
     "date": "2026-03-16",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.44,
+    "foreign_ratio": 3.43,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.25068558747891667,
-    "three_inst_ratio": 3.6906855874789164,
+    "three_inst_ratio": 3.6806855874789166,
     "foreign_net": -95000,
     "trust_net": 0,
     "dealer_net": -149592,
-    "three_inst_ratio_change_20": 2.6719643115975726
+    "three_inst_ratio_change_20": 2.661964311597573
   },
   {
     "date": "2026-03-17",
@@ -1628,14 +1628,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.33,
+    "foreign_ratio": 4.32,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.27829108437209504,
-    "three_inst_ratio": 4.6082910843720954,
+    "three_inst_ratio": 4.598291084372096,
     "foreign_net": 452000,
     "trust_net": 0,
     "dealer_net": 10986,
-    "three_inst_ratio_change_20": 3.901439922973344
+    "three_inst_ratio_change_20": 3.891439922973344
   },
   {
     "date": "2026-03-20",
@@ -1649,17 +1649,17 @@
     "foreign_net": 566000,
     "trust_net": 0,
     "dealer_net": -10642,
-    "three_inst_ratio_change_20": 4.755681978859885
+    "three_inst_ratio_change_20": 4.7656819788598845
   },
   {
     "date": "2026-03-23",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 6.61,
+    "foreign_ratio": 6.6,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2519139468575634,
-    "three_inst_ratio": 6.861913946857563,
+    "three_inst_ratio": 6.851913946857563,
     "foreign_net": 332000,
     "trust_net": 0,
     "dealer_net": 120,
@@ -1684,14 +1684,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 5.76,
+    "foreign_ratio": 5.75,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.28351537201515564,
-    "three_inst_ratio": 6.043515372015156,
+    "three_inst_ratio": 6.033515372015156,
     "foreign_net": 101000,
     "trust_net": 0,
     "dealer_net": 13825,
-    "three_inst_ratio_change_20": 4.273489239546775
+    "three_inst_ratio_change_20": 4.263489239546775
   },
   {
     "date": "2026-03-26",
@@ -1719,7 +1719,7 @@
     "foreign_net": -901000,
     "trust_net": 0,
     "dealer_net": -219,
-    "three_inst_ratio_change_20": 1.3311830078490163
+    "three_inst_ratio_change_20": 1.3411830078490161
   },
   {
     "date": "2026-03-30",
@@ -1733,21 +1733,21 @@
     "foreign_net": 778000,
     "trust_net": 0,
     "dealer_net": -5314,
-    "three_inst_ratio_change_20": 1.8839635667605554
+    "three_inst_ratio_change_20": 1.8939635667605552
   },
   {
     "date": "2026-03-31",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 2.7,
+    "foreign_ratio": 2.69,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.235022751973234,
-    "three_inst_ratio": 2.9350227519732344,
+    "three_inst_ratio": 2.925022751973234,
     "foreign_net": -1072000,
     "trust_net": 0,
     "dealer_net": 314,
-    "three_inst_ratio_change_20": -1.0855750198430179
+    "three_inst_ratio_change_20": -1.095575019843018
   },
   {
     "date": "2026-04-01",
@@ -1761,21 +1761,21 @@
     "foreign_net": -458000,
     "trust_net": 0,
     "dealer_net": -524,
-    "three_inst_ratio_change_20": -2.7481244922676784
+    "three_inst_ratio_change_20": -2.7381244922676777
   },
   {
     "date": "2026-04-02",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 2.17,
+    "foreign_ratio": 2.16,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.23469435385363663,
-    "three_inst_ratio": 2.4046943538536367,
+    "three_inst_ratio": 2.394694353853637,
     "foreign_net": 244000,
     "trust_net": 0,
     "dealer_net": 393,
-    "three_inst_ratio_change_20": -2.19744095639961
+    "three_inst_ratio_change_20": -2.197440956399609
   },
   {
     "date": "2026-04-07",
@@ -1803,7 +1803,7 @@
     "foreign_net": 180000,
     "trust_net": 0,
     "dealer_net": 235,
-    "three_inst_ratio_change_20": -1.6174781034913335
+    "three_inst_ratio_change_20": -1.6074781034913328
   },
   {
     "date": "2026-04-09",
@@ -1817,7 +1817,7 @@
     "foreign_net": -299000,
     "trust_net": 0,
     "dealer_net": -8593,
-    "three_inst_ratio_change_20": -2.079019516023396
+    "three_inst_ratio_change_20": -2.0690195160233964
   },
   {
     "date": "2026-04-10",
@@ -1838,24 +1838,24 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 2.77,
+    "foreign_ratio": 2.76,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2306858913098487,
-    "three_inst_ratio": 3.000685891309849,
+    "three_inst_ratio": 2.9906858913098486,
     "foreign_net": 133000,
     "trust_net": 0,
     "dealer_net": 502,
-    "three_inst_ratio_change_20": -1.1850327036896857
+    "three_inst_ratio_change_20": -1.1850327036896862
   },
   {
     "date": "2026-04-14",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 1.19,
+    "foreign_ratio": 1.18,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.23005917734115144,
-    "three_inst_ratio": 1.4200591773411513,
+    "three_inst_ratio": 1.4100591773411515,
     "foreign_net": -635000,
     "trust_net": 0,
     "dealer_net": -250,
@@ -1873,7 +1873,7 @@
     "foreign_net": -64000,
     "trust_net": 0,
     "dealer_net": -748,
-    "three_inst_ratio_change_20": -2.432501538332107
+    "three_inst_ratio_change_20": -2.4225015383321074
   },
   {
     "date": "2026-04-16",
@@ -1908,10 +1908,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 1.45,
+    "foreign_ratio": 1.44,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.22997143738553383,
-    "three_inst_ratio": 1.6799714373855337,
+    "three_inst_ratio": 1.6699714373855339,
     "foreign_net": 116000,
     "trust_net": 0,
     "dealer_net": 548,
@@ -1936,38 +1936,38 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 1.65,
+    "foreign_ratio": 1.64,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2052362904689891,
-    "three_inst_ratio": 1.855236290468989,
+    "three_inst_ratio": 1.845236290468989,
     "foreign_net": 63000,
     "trust_net": 0,
     "dealer_net": -12237,
-    "three_inst_ratio_change_20": -5.006677656388574
+    "three_inst_ratio_change_20": -5.0066776563885735
   },
   {
     "date": "2026-04-23",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 1.41,
+    "foreign_ratio": 1.4,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.18722202415275416,
-    "three_inst_ratio": 1.5972220241527542,
+    "three_inst_ratio": 1.5872220241527542,
     "foreign_net": -97000,
     "trust_net": 0,
     "dealer_net": -7186,
-    "three_inst_ratio_change_20": -4.111636065393442
+    "three_inst_ratio_change_20": -4.121636065393441
   },
   {
     "date": "2026-04-24",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 2.25,
+    "foreign_ratio": 2.24,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.19205273542347287,
-    "three_inst_ratio": 2.4420527354234727,
+    "three_inst_ratio": 2.432052735423473,
     "foreign_net": 332000,
     "trust_net": 0,
     "dealer_net": 1927,
@@ -1992,14 +1992,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 1.75,
+    "foreign_ratio": 1.74,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.19323597139637336,
-    "three_inst_ratio": 1.9432359713963734,
+    "three_inst_ratio": 1.9332359713963734,
     "foreign_net": -79000,
     "trust_net": 0,
     "dealer_net": -1341,
-    "three_inst_ratio_change_20": -1.7343210599508068
+    "three_inst_ratio_change_20": -1.7443210599508068
   },
   {
     "date": "2026-04-29",
@@ -2027,7 +2027,7 @@
     "foreign_net": 75000,
     "trust_net": 0,
     "dealer_net": 224,
-    "three_inst_ratio_change_20": -0.9762038606282395
+    "three_inst_ratio_change_20": -0.9662038606282393
   },
   {
     "date": "2026-05-04",
@@ -2055,77 +2055,77 @@
     "foreign_net": -201000,
     "trust_net": 0,
     "dealer_net": 87842,
-    "three_inst_ratio_change_20": -0.4359417798766958
+    "three_inst_ratio_change_20": -0.425941779876696
   },
   {
     "date": "2026-05-06",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.99,
+    "foreign_ratio": 0.98,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.40183144873758,
-    "three_inst_ratio": 1.39183144873758,
+    "three_inst_ratio": 1.38183144873758,
     "foreign_net": -317985,
     "trust_net": 0,
     "dealer_net": -10739,
-    "three_inst_ratio_change_20": -1.1380594654290281
+    "three_inst_ratio_change_20": -1.1480594654290281
   },
   {
     "date": "2026-05-07",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.88,
+    "foreign_ratio": 0.87,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.4005153494033156,
-    "three_inst_ratio": 1.2805153494033157,
+    "three_inst_ratio": 1.2705153494033157,
     "foreign_net": -44000,
     "trust_net": 0,
     "dealer_net": -525,
-    "three_inst_ratio_change_20": -1.7099646758938685
+    "three_inst_ratio_change_20": -1.7199646758938685
   },
   {
     "date": "2026-05-08",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 2.46,
+    "foreign_ratio": 2.45,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.45052963096123433,
-    "three_inst_ratio": 2.9105296309612343,
+    "three_inst_ratio": 2.9005296309612345,
     "foreign_net": 606000,
     "trust_net": 0,
     "dealer_net": 19951,
-    "three_inst_ratio_change_20": 0.6815910181961136
+    "three_inst_ratio_change_20": 0.6715910181961138
   },
   {
     "date": "2026-05-11",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 0.72,
+    "foreign_ratio": 0.71,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.49173482097514387,
-    "three_inst_ratio": 1.2117348209751437,
+    "three_inst_ratio": 1.201734820975144,
     "foreign_net": -702000,
     "trust_net": 0,
     "dealer_net": 16437,
-    "three_inst_ratio_change_20": -1.4376926286855607
+    "three_inst_ratio_change_20": -1.4476926286855605
   },
   {
     "date": "2026-05-12",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 1.11,
+    "foreign_ratio": 1.1,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.48691163027204953,
-    "three_inst_ratio": 1.5969116302720496,
+    "three_inst_ratio": 1.5869116302720496,
     "foreign_net": 153000,
     "trust_net": 0,
     "dealer_net": -1924,
-    "three_inst_ratio_change_20": -1.4037742610377992
+    "three_inst_ratio_change_20": -1.403774261037799
   },
   {
     "date": "2026-05-13",
@@ -2139,21 +2139,21 @@
     "foreign_net": 42000,
     "trust_net": 0,
     "dealer_net": -1313,
-    "three_inst_ratio_change_20": 0.28356095116730007
+    "three_inst_ratio_change_20": 0.29356095116729986
   },
   {
     "date": "2026-05-14",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 1.38,
+    "foreign_ratio": 1.37,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.5162769399893299,
-    "three_inst_ratio": 1.8962769399893298,
+    "three_inst_ratio": 1.88627693998933,
     "foreign_net": 59000,
     "trust_net": 0,
     "dealer_net": 13027,
-    "three_inst_ratio_change_20": 0.6380928908425205
+    "three_inst_ratio_change_20": 0.6280928908425207
   },
   {
     "date": "2026-05-15",
@@ -2174,24 +2174,24 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 2.02,
+    "foreign_ratio": 2.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.5859374510379712,
-    "three_inst_ratio": 2.6059374510379714,
+    "three_inst_ratio": 2.595937451037971,
     "foreign_net": 53000,
     "trust_net": 0,
     "dealer_net": 26177,
-    "three_inst_ratio_change_20": 1.237339770671822
+    "three_inst_ratio_change_20": 1.2273397706718219
   },
   {
     "date": "2026-05-19",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.88,
+    "foreign_ratio": 3.87,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.5740674884708444,
-    "three_inst_ratio": 4.454067488470844,
+    "three_inst_ratio": 4.444067488470845,
     "foreign_net": 741097,
     "trust_net": 0,
     "dealer_net": -4735,
@@ -2216,10 +2216,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 5.47,
+    "foreign_ratio": 5.46,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.9205375320695806,
-    "three_inst_ratio": 6.3905375320695805,
+    "three_inst_ratio": 6.380537532069581,
     "foreign_net": 662500,
     "trust_net": 0,
     "dealer_net": 146420,
@@ -2237,17 +2237,17 @@
     "foreign_net": -317013,
     "trust_net": 0,
     "dealer_net": -38752,
-    "three_inst_ratio_change_20": 3.926169829056997
+    "three_inst_ratio_change_20": 3.936169829056997
   },
   {
     "date": "2026-05-25",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.17,
+    "foreign_ratio": 4.16,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.8374126981174466,
-    "three_inst_ratio": 5.007412698117447,
+    "three_inst_ratio": 4.997412698117447,
     "foreign_net": -218000,
     "trust_net": 0,
     "dealer_net": 5593,
@@ -2258,14 +2258,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.38,
+    "foreign_ratio": 4.37,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.8573672708807681,
-    "three_inst_ratio": 5.237367270880768,
+    "three_inst_ratio": 5.227367270880769,
     "foreign_net": 81482,
     "trust_net": 0,
     "dealer_net": 7960,
-    "three_inst_ratio_change_20": 2.8207696057563023
+    "three_inst_ratio_change_20": 2.8107696057563025
   },
   {
     "date": "2026-05-27",
@@ -2279,21 +2279,21 @@
     "foreign_net": 37000,
     "trust_net": 0,
     "dealer_net": -2467,
-    "three_inst_ratio_change_20": 3.45794688604129
+    "three_inst_ratio_change_20": 3.46794688604129
   },
   {
     "date": "2026-05-28",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.41,
+    "foreign_ratio": 4.4,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.7022355087811902,
-    "three_inst_ratio": 5.112235508781191,
+    "three_inst_ratio": 5.102235508781191,
     "foreign_net": -85000,
     "trust_net": 0,
     "dealer_net": -59416,
-    "three_inst_ratio_change_20": 3.363978153152148
+    "three_inst_ratio_change_20": 3.3539781531521484
   },
   {
     "date": "2026-05-29",
@@ -2328,14 +2328,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.23,
+    "foreign_ratio": 4.22,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.5779556219326425,
-    "three_inst_ratio": 4.807955621932643,
+    "three_inst_ratio": 4.797955621932642,
     "foreign_net": -83958,
     "trust_net": 0,
     "dealer_net": -56898,
-    "three_inst_ratio_change_20": 2.839203047955702
+    "three_inst_ratio_change_20": 2.8292030479557013
   },
   {
     "date": "2026-06-03",
@@ -2349,7 +2349,7 @@
     "foreign_net": -62000,
     "trust_net": 0,
     "dealer_net": 19302,
-    "three_inst_ratio_change_20": 3.3345115052902425
+    "three_inst_ratio_change_20": 3.3445115052902428
   },
   {
     "date": "2026-06-04",
@@ -2363,21 +2363,21 @@
     "foreign_net": -56000,
     "trust_net": 0,
     "dealer_net": 585,
-    "three_inst_ratio_change_20": 3.3272941153112594
+    "three_inst_ratio_change_20": 3.337294115311259
   },
   {
     "date": "2026-06-05",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.87,
+    "foreign_ratio": 3.86,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.6166664903511367,
-    "three_inst_ratio": 4.486666490351137,
+    "three_inst_ratio": 4.476666490351136,
     "foreign_net": -87874,
     "trust_net": 0,
     "dealer_net": -4445,
-    "three_inst_ratio_change_20": 1.5761368593899028
+    "three_inst_ratio_change_20": 1.576136859389902
   },
   {
     "date": "2026-06-08",
@@ -2391,21 +2391,21 @@
     "foreign_net": 104000,
     "trust_net": 0,
     "dealer_net": -84762,
-    "three_inst_ratio_change_20": 3.3424455517171143
+    "three_inst_ratio_change_20": 3.352445551717114
   },
   {
     "date": "2026-06-09",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.19,
+    "foreign_ratio": 4.18,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.40780027257545304,
-    "three_inst_ratio": 4.597800272575453,
+    "three_inst_ratio": 4.5878002725754525,
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": 1444,
-    "three_inst_ratio_change_20": 3.0008886423034036
+    "three_inst_ratio_change_20": 3.000888642303403
   },
   {
     "date": "2026-06-10",
@@ -2426,10 +2426,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.52,
+    "foreign_ratio": 4.51,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.4158823759157732,
-    "three_inst_ratio": 4.935882375915773,
+    "three_inst_ratio": 4.925882375915773,
     "foreign_net": 31000,
     "trust_net": 0,
     "dealer_net": 2108,
@@ -2440,14 +2440,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.47,
+    "foreign_ratio": 4.46,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.40884563147524,
-    "three_inst_ratio": 4.87884563147524,
+    "three_inst_ratio": 4.86884563147524,
     "foreign_net": -56993,
     "trust_net": 0,
     "dealer_net": -2807,
-    "three_inst_ratio_change_20": 2.4985301466716248
+    "three_inst_ratio_change_20": 2.488530146671625
   },
   {
     "date": "2026-06-15",
@@ -2461,17 +2461,17 @@
     "foreign_net": 363000,
     "trust_net": 0,
     "dealer_net": -23010,
-    "three_inst_ratio_change_20": 3.2552254267583693
+    "three_inst_ratio_change_20": 3.2652254267583696
   },
   {
     "date": "2026-06-16",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.87,
+    "foreign_ratio": 4.86,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.337219745420764,
-    "three_inst_ratio": 5.2072197454207645,
+    "three_inst_ratio": 5.197219745420765,
     "foreign_net": -257600,
     "trust_net": 0,
     "dealer_net": -5562,
@@ -2496,10 +2496,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.89,
+    "foreign_ratio": 4.88,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.35093224705586074,
-    "three_inst_ratio": 5.24093224705586,
+    "three_inst_ratio": 5.23093224705586,
     "foreign_net": 30000,
     "trust_net": 0,
     "dealer_net": 690,
@@ -2510,14 +2510,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.8,
+    "foreign_ratio": 4.79,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.3392202164088457,
-    "three_inst_ratio": 5.139220216408845,
+    "three_inst_ratio": 5.129220216408846,
     "foreign_net": -37000,
     "trust_net": 0,
     "dealer_net": -4672,
-    "three_inst_ratio_change_20": -0.3841716368009056
+    "three_inst_ratio_change_20": -0.3941716368009054
   },
   {
     "date": "2026-06-23",
@@ -2531,17 +2531,17 @@
     "foreign_net": -115000,
     "trust_net": 0,
     "dealer_net": -4573,
-    "three_inst_ratio_change_20": -0.1496563336240122
+    "three_inst_ratio_change_20": -0.13965633362401242
   },
   {
     "date": "2026-06-24",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.31,
+    "foreign_ratio": 4.3,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.3166635272474928,
-    "three_inst_ratio": 4.6266635272474925,
+    "three_inst_ratio": 4.616663527247493,
     "foreign_net": -105000,
     "trust_net": 0,
     "dealer_net": -4425,
@@ -2566,10 +2566,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.45,
+    "foreign_ratio": 4.44,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.29944894795531557,
-    "three_inst_ratio": 4.749448947955316,
+    "three_inst_ratio": 4.739448947955316,
     "foreign_net": 45000,
     "trust_net": 0,
     "dealer_net": -4824,
@@ -2580,98 +2580,98 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.59,
+    "foreign_ratio": 4.58,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.29712007884763647,
-    "three_inst_ratio": 4.887120078847636,
+    "three_inst_ratio": 4.8771200788476365,
     "foreign_net": 20000,
     "trust_net": 0,
     "dealer_net": -929,
-    "three_inst_ratio_change_20": -0.06581704574756309
+    "three_inst_ratio_change_20": -0.07581704574756287
   },
   {
     "date": "2026-06-30",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.76,
+    "foreign_ratio": 4.75,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.3165231433185046,
-    "three_inst_ratio": 5.0765231433185045,
+    "three_inst_ratio": 5.066523143318505,
     "foreign_net": 66000,
     "trust_net": 0,
     "dealer_net": 7740,
-    "three_inst_ratio_change_20": 0.07593243582210807
+    "three_inst_ratio_change_20": 0.06593243582210828
   },
   {
     "date": "2026-07-01",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.21,
+    "foreign_ratio": 4.2,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2974033535614876,
-    "three_inst_ratio": 4.507403353561488,
+    "three_inst_ratio": 4.497403353561488,
     "foreign_net": -354610,
     "trust_net": 0,
     "dealer_net": -7627,
-    "three_inst_ratio_change_20": -0.30055226837115523
+    "three_inst_ratio_change_20": -0.30055226837115434
   },
   {
     "date": "2026-07-02",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.21,
+    "foreign_ratio": 4.2,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2903816502562032,
-    "three_inst_ratio": 4.5003816502562035,
+    "three_inst_ratio": 4.490381650256204,
     "foreign_net": -62080,
     "trust_net": 0,
     "dealer_net": -2801,
-    "three_inst_ratio_change_20": -0.22596130377161927
+    "three_inst_ratio_change_20": -0.23596130377161906
   },
   {
     "date": "2026-07-03",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.320301658490723,
+    "foreign_ratio": 4.61,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.29258768342601765,
-    "three_inst_ratio": 4.61288934191674,
+    "three_inst_ratio": 4.902587683426018,
     "foreign_net": 44000,
     "trust_net": 0,
     "dealer_net": 880,
-    "three_inst_ratio_change_20": 0.005079877202165406
+    "three_inst_ratio_change_20": 0.2947782187114427
   },
   {
     "date": "2026-07-06",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.5,
+    "foreign_ratio": 4.59,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.28030158278367595,
-    "three_inst_ratio": 4.780301582783676,
+    "three_inst_ratio": 4.870301582783676,
     "foreign_net": -45580,
     "trust_net": 0,
     "dealer_net": -4901,
-    "three_inst_ratio_change_20": 0.29363509243253905
+    "three_inst_ratio_change_20": 0.3936350924325396
   },
   {
     "date": "2026-07-07",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.61,
+    "foreign_ratio": 4.67,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2685544561544139,
-    "three_inst_ratio": 4.878554456154414,
+    "three_inst_ratio": 4.938554456154414,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": -4686,
-    "three_inst_ratio_change_20": 0.324374083462156
+    "three_inst_ratio_change_20": 0.3843740834621556
   },
   {
     "date": "2026-07-08",
@@ -2685,329 +2685,329 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": -1832,
-    "three_inst_ratio_change_20": 0.3461616236163465
+    "three_inst_ratio_change_20": 0.3561616236163472
   },
   {
     "date": "2026-07-09",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.67,
+    "foreign_ratio": 4.71,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2631446611766189,
-    "three_inst_ratio": 4.933144661176619,
+    "three_inst_ratio": 4.973144661176619,
     "foreign_net": -8000,
     "trust_net": 0,
     "dealer_net": -326,
-    "three_inst_ratio_change_20": 0.14254673744490098
+    "three_inst_ratio_change_20": 0.18254673744490102
   },
   {
     "date": "2026-07-13",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.56,
+    "foreign_ratio": 4.6,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2550650646921734,
-    "three_inst_ratio": 4.815065064692173,
+    "three_inst_ratio": 4.855065064692173,
     "foreign_net": -62000,
     "trust_net": 0,
     "dealer_net": -3223,
-    "three_inst_ratio_change_20": -0.12081731122359951
+    "three_inst_ratio_change_20": -0.07081731122359969
   },
   {
     "date": "2026-07-14",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.6,
+    "foreign_ratio": 4.69,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.25933925395868895,
-    "three_inst_ratio": 4.859339253958689,
+    "three_inst_ratio": 4.949339253958689,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 1705,
-    "three_inst_ratio_change_20": -0.019506377516551154
+    "three_inst_ratio_change_20": 0.08049362248344849
   },
   {
     "date": "2026-07-15",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.72,
+    "foreign_ratio": 4.76,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2201946994738561,
-    "three_inst_ratio": 4.940194699473856,
+    "three_inst_ratio": 4.980194699473856,
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": -15615,
-    "three_inst_ratio_change_20": -0.920968178322485
+    "three_inst_ratio_change_20": -0.880968178322485
   },
   {
     "date": "2026-07-16",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.61,
+    "foreign_ratio": 4.67,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.20679555482310796,
-    "three_inst_ratio": 4.816795554823108,
+    "three_inst_ratio": 4.876795554823108,
     "foreign_net": -62000,
     "trust_net": 0,
     "dealer_net": -5345,
-    "three_inst_ratio_change_20": -0.3904241905976562
+    "three_inst_ratio_change_20": -0.3204241905976568
   },
   {
     "date": "2026-07-17",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.69,
+    "foreign_ratio": 2.37,
     "trust_ratio": 0.0,
-    "dealer_ratio": 0.19590577290302383,
-    "three_inst_ratio": 4.885905772903024,
+    "dealer_ratio": 0.1865525650309284,
+    "three_inst_ratio": 2.5565525650309286,
     "foreign_net": 4725,
     "trust_net": 0,
     "dealer_net": -4344,
-    "three_inst_ratio_change_20": -0.2732967435992313
+    "three_inst_ratio_change_20": -2.602649951471327
   },
   {
     "date": "2026-07-20",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 2.51,
+    "foreign_ratio": 2.57,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1857767347648301,
-    "three_inst_ratio": 2.69577673476483,
+    "three_inst_ratio": 2.75577673476483,
     "foreign_net": 54574,
     "trust_net": 0,
     "dealer_net": -325,
-    "three_inst_ratio_change_20": -2.5451555122910303
+    "three_inst_ratio_change_20": -2.4751555122910305
   },
   {
     "date": "2026-07-21",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 2.3,
+    "foreign_ratio": 2.4,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1744448385396955,
-    "three_inst_ratio": 2.4744448385396955,
+    "three_inst_ratio": 2.574444838539695,
     "foreign_net": -115000,
     "trust_net": 0,
     "dealer_net": -4747,
-    "three_inst_ratio_change_20": -2.66477537786915
+    "three_inst_ratio_change_20": -2.5547753778691504
   },
   {
     "date": "2026-07-22",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 1.87,
+    "foreign_ratio": 2.29,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.21812050176595676,
-    "three_inst_ratio": 2.0881205017659568,
+    "three_inst_ratio": 2.5081205017659567,
     "foreign_net": -223000,
     "trust_net": 0,
     "dealer_net": 18296,
-    "three_inst_ratio_change_20": -2.769635862727478
+    "three_inst_ratio_change_20": -2.349635862727478
   },
   {
     "date": "2026-07-23",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 2.19,
+    "foreign_ratio": 2.4,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.22336750153483098,
-    "three_inst_ratio": 2.413367501534831,
+    "three_inst_ratio": 2.623367501534831,
     "foreign_net": -44353,
     "trust_net": 0,
     "dealer_net": 2198,
-    "three_inst_ratio_change_20": -2.2132960257126615
+    "three_inst_ratio_change_20": -1.9932960257126617
   },
   {
     "date": "2026-07-24",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 2.21,
+    "foreign_ratio": 2.32,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2208323269422266,
-    "three_inst_ratio": 2.4308323269422267,
+    "three_inst_ratio": 2.5408323269422266,
     "foreign_net": -80910,
     "trust_net": 0,
     "dealer_net": -1062,
-    "three_inst_ratio_change_20": -2.2107096937530715
+    "three_inst_ratio_change_20": -2.1007096937530716
   },
   {
     "date": "2026-07-27",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 2.63,
+    "foreign_ratio": 2.69,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.22184926138332778,
-    "three_inst_ratio": 2.8518492613833275,
+    "three_inst_ratio": 2.9118492613833276,
     "foreign_net": 125000,
     "trust_net": 0,
     "dealer_net": 426,
-    "three_inst_ratio_change_20": -1.8975996865719886
+    "three_inst_ratio_change_20": -1.8275996865719888
   },
   {
     "date": "2026-07-28",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.16,
+    "foreign_ratio": 3.36,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.2287099881056865,
-    "three_inst_ratio": 3.3887099881056866,
+    "three_inst_ratio": 3.5887099881056863,
     "foreign_net": 193000,
     "trust_net": 0,
     "dealer_net": 2874,
-    "three_inst_ratio_change_20": -1.4984100907419498
+    "three_inst_ratio_change_20": -1.2884100907419502
   },
   {
     "date": "2026-07-29",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.38,
+    "foreign_ratio": 3.46,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.18356144095886318,
-    "three_inst_ratio": 3.563561440958863,
+    "three_inst_ratio": 3.6435614409588633,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": -18913,
-    "three_inst_ratio_change_20": -1.5129617023596413
+    "three_inst_ratio_change_20": -1.4229617023596415
   },
   {
     "date": "2026-07-30",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.37,
+    "foreign_ratio": 3.46,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.17902343069470036,
-    "three_inst_ratio": 3.5490234306947004,
+    "three_inst_ratio": 3.6390234306947002,
     "foreign_net": -41000,
     "trust_net": 0,
     "dealer_net": -1901,
-    "three_inst_ratio_change_20": -0.9583799228667873
+    "three_inst_ratio_change_20": -0.8583799228667877
   },
   {
     "date": "2026-07-31",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.45,
+    "foreign_ratio": 3.48,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.18374525305267725,
-    "three_inst_ratio": 3.6337452530526773,
+    "three_inst_ratio": 3.663745253052677,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 1978,
-    "three_inst_ratio_change_20": -0.8666363972035263
+    "three_inst_ratio_change_20": -0.8266363972035267
   },
   {
     "date": "2026-08-03",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.51,
+    "foreign_ratio": 3.54,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1818928090942394,
-    "three_inst_ratio": 3.6918928090942393,
+    "three_inst_ratio": 3.7218928090942396,
     "foreign_net": 11999,
     "trust_net": 0,
     "dealer_net": -776,
-    "three_inst_ratio_change_20": -0.9209965328225009
+    "three_inst_ratio_change_20": -1.180694874331778
   },
   {
     "date": "2026-08-04",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.62,
+    "foreign_ratio": 3.63,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1753901578793107,
-    "three_inst_ratio": 3.7953901578793108,
+    "three_inst_ratio": 3.8053901578793106,
     "foreign_net": 30000,
     "trust_net": 0,
     "dealer_net": -2724,
-    "three_inst_ratio_change_20": -0.9849114249043653
+    "three_inst_ratio_change_20": -1.0649114249043654
   },
   {
     "date": "2026-08-05",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.75,
+    "foreign_ratio": 3.76,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.17075666081316657,
-    "three_inst_ratio": 3.9207566608131668,
+    "three_inst_ratio": 3.9307566608131665,
     "foreign_net": 47000,
     "trust_net": 0,
     "dealer_net": -1941,
-    "three_inst_ratio_change_20": -0.9577977953412473
+    "three_inst_ratio_change_20": -1.0077977953412471
   },
   {
     "date": "2026-08-06",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.7,
+    "foreign_ratio": 3.72,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.16333494912916752,
-    "three_inst_ratio": 3.8633349491291678,
+    "three_inst_ratio": 3.8833349491291678,
     "foreign_net": -25000,
     "trust_net": 0,
     "dealer_net": -3109,
-    "three_inst_ratio_change_20": -1.080626947062632
+    "three_inst_ratio_change_20": -1.060626947062632
   },
   {
     "date": "2026-08-07",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.72,
+    "foreign_ratio": 3.73,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.38909200788358134,
-    "three_inst_ratio": 4.109092007883581,
+    "three_inst_ratio": 4.119092007883581,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 94571,
-    "three_inst_ratio_change_20": -0.8240526532930375
+    "three_inst_ratio_change_20": -0.8540526532930377
   },
   {
     "date": "2026-08-10",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.43,
+    "foreign_ratio": 3.64,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.14047302156478708,
-    "three_inst_ratio": 3.570473021564787,
+    "three_inst_ratio": 3.780473021564787,
     "foreign_net": -126000,
     "trust_net": 0,
     "dealer_net": -104148,
-    "three_inst_ratio_change_20": -1.244592043127386
+    "three_inst_ratio_change_20": -1.074592043127386
   },
   {
     "date": "2026-08-11",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.73,
+    "foreign_ratio": 3.76,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.13760841750534714,
-    "three_inst_ratio": 3.8676084175053473,
+    "three_inst_ratio": 3.8976084175053467,
     "foreign_net": 36000,
     "trust_net": 0,
     "dealer_net": -1200,
-    "three_inst_ratio_change_20": -0.9917308364533417
+    "three_inst_ratio_change_20": -1.0517308364533422
   },
   {
     "date": "2026-08-12",
@@ -3021,7 +3021,7 @@
     "foreign_net": 48000,
     "trust_net": 0,
     "dealer_net": 114,
-    "three_inst_ratio_change_20": -0.9223141445828622
+    "three_inst_ratio_change_20": -0.9623141445828622
   },
   {
     "date": "2026-08-13",
@@ -3035,63 +3035,63 @@
     "foreign_net": 27201,
     "trust_net": 0,
     "dealer_net": 6005,
-    "three_inst_ratio_change_20": -0.7145800437846663
+    "three_inst_ratio_change_20": -0.7745800437846659
   },
   {
     "date": "2026-08-14",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.19,
+    "foreign_ratio": 4.18,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.15106012073446728,
-    "three_inst_ratio": 4.3410601207344675,
+    "three_inst_ratio": 4.331060120734467,
     "foreign_net": 99000,
     "trust_net": 0,
     "dealer_net": -484,
-    "three_inst_ratio_change_20": -0.544845652168557
+    "three_inst_ratio_change_20": 1.7745075557035381
   },
   {
     "date": "2026-08-17",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.19,
+    "foreign_ratio": 4.22,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1506304301255513,
-    "three_inst_ratio": 4.340630430125552,
+    "three_inst_ratio": 4.370630430125551,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": -180,
-    "three_inst_ratio_change_20": 1.6448536953607222
+    "three_inst_ratio_change_20": 1.6148536953607215
   },
   {
     "date": "2026-08-18",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.51,
+    "foreign_ratio": 3.76,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.14036798608260764,
-    "three_inst_ratio": 3.6503679860826073,
+    "three_inst_ratio": 3.9003679860826073,
     "foreign_net": -299757,
     "trust_net": 0,
     "dealer_net": -4299,
-    "three_inst_ratio_change_20": 1.1759231475429117
+    "three_inst_ratio_change_20": 1.325923147542912
   },
   {
     "date": "2026-08-19",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 3.59,
+    "foreign_ratio": 3.67,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1388020025301138,
-    "three_inst_ratio": 3.728802002530114,
+    "three_inst_ratio": 3.808802002530114,
     "foreign_net": -73000,
     "trust_net": 0,
     "dealer_net": -656,
-    "three_inst_ratio_change_20": 1.640681500764157
+    "three_inst_ratio_change_20": 1.3006815007641572
   },
   {
     "date": "2026-08-20",
@@ -3105,49 +3105,49 @@
     "foreign_net": 129000,
     "trust_net": 0,
     "dealer_net": 472,
-    "three_inst_ratio_change_20": 1.7065612452586625
+    "three_inst_ratio_change_20": 1.4965612452586625
   },
   {
     "date": "2026-08-21",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.07,
+    "foreign_ratio": 4.11,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.14068547969919556,
-    "three_inst_ratio": 4.210685479699196,
+    "three_inst_ratio": 4.250685479699196,
     "foreign_net": 35078,
     "trust_net": 0,
     "dealer_net": 317,
-    "three_inst_ratio_change_20": 1.779853152756969
+    "three_inst_ratio_change_20": 1.7098531527569691
   },
   {
     "date": "2026-08-24",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.28,
+    "foreign_ratio": 4.31,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.14130136957197517,
-    "three_inst_ratio": 4.421301369571975,
+    "three_inst_ratio": 4.451301369571975,
     "foreign_net": 69014,
     "trust_net": 0,
     "dealer_net": 258,
-    "three_inst_ratio_change_20": 1.5694521081886479
+    "three_inst_ratio_change_20": 1.5394521081886472
   },
   {
     "date": "2026-08-25",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 4.71,
+    "foreign_ratio": 4.72,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.13932240560091205,
-    "three_inst_ratio": 4.849322405600912,
+    "three_inst_ratio": 4.859322405600912,
     "foreign_net": 165000,
     "trust_net": 0,
     "dealer_net": -829,
-    "three_inst_ratio_change_20": 1.4606124174952253
+    "three_inst_ratio_change_20": 1.2706124174952254
   },
   {
     "date": "2026-08-26",
@@ -3161,21 +3161,21 @@
     "foreign_net": 300020,
     "trust_net": 0,
     "dealer_net": -12165,
-    "three_inst_ratio_change_20": 1.9867210409894769
+    "three_inst_ratio_change_20": 1.9067210409894768
   },
   {
     "date": "2026-08-27",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 6.91,
+    "foreign_ratio": 6.9,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.10951381319238972,
-    "three_inst_ratio": 7.01951381319239,
+    "three_inst_ratio": 7.00951381319239,
     "foreign_net": 606291,
     "trust_net": 0,
     "dealer_net": -322,
-    "three_inst_ratio_change_20": 3.4704903824976894
+    "three_inst_ratio_change_20": 3.3704903824976897
   },
   {
     "date": "2026-08-28",
@@ -3189,7 +3189,7 @@
     "foreign_net": -141912,
     "trust_net": 0,
     "dealer_net": 20812,
-    "three_inst_ratio_change_20": 3.1454503432105994
+    "three_inst_ratio_change_20": 3.1154503432105995
   },
   {
     "date": "2026-08-31",
@@ -3203,7 +3203,7 @@
     "foreign_net": 237596,
     "trust_net": 0,
     "dealer_net": 7281,
-    "three_inst_ratio_change_20": 3.6846837722996892
+    "three_inst_ratio_change_20": 3.654683772299689
   },
   {
     "date": "2026-09-01",
@@ -3217,17 +3217,17 @@
     "foreign_net": 475038,
     "trust_net": 0,
     "dealer_net": 7743,
-    "three_inst_ratio_change_20": 4.739670281208154
+    "three_inst_ratio_change_20": 4.729670281208154
   },
   {
     "date": "2026-09-02",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 7.81,
+    "foreign_ratio": 7.82,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.19424641410057425,
-    "three_inst_ratio": 8.004246414100574,
+    "three_inst_ratio": 8.014246414100574,
     "foreign_net": -221973,
     "trust_net": 0,
     "dealer_net": -341,
@@ -3238,14 +3238,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 7.98,
+    "foreign_ratio": 7.99,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.26485412982567025,
-    "three_inst_ratio": 8.24485412982567,
+    "three_inst_ratio": 8.25485412982567,
     "foreign_net": 68064,
     "trust_net": 0,
     "dealer_net": 29578,
-    "three_inst_ratio_change_20": 4.381519180696502
+    "three_inst_ratio_change_20": 4.371519180696502
   },
   {
     "date": "2026-09-04",
@@ -3259,7 +3259,7 @@
     "foreign_net": -93000,
     "trust_net": 0,
     "dealer_net": -35094,
-    "three_inst_ratio_change_20": 3.941986776223767
+    "three_inst_ratio_change_20": 3.9319867762237672
   },
   {
     "date": "2026-09-07",
@@ -3273,17 +3273,17 @@
     "foreign_net": 68060,
     "trust_net": 0,
     "dealer_net": -682,
-    "three_inst_ratio_change_20": 4.71897771256878
+    "three_inst_ratio_change_20": 4.50897771256878
   },
   {
     "date": "2026-09-08",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 7.98,
+    "foreign_ratio": 8.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.17544267562040042,
-    "three_inst_ratio": 8.155442675620401,
+    "three_inst_ratio": 8.1854426756204,
     "foreign_net": -55946,
     "trust_net": 0,
     "dealer_net": -1679,
@@ -3308,28 +3308,28 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 8.02,
+    "foreign_ratio": 8.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1385441881647642,
-    "three_inst_ratio": 8.158544188164763,
+    "three_inst_ratio": 8.178544188164762,
     "foreign_net": 60546,
     "trust_net": 0,
     "dealer_net": -2399,
-    "three_inst_ratio_change_20": 4.056328677126321
+    "three_inst_ratio_change_20": 4.0763286771263205
   },
   {
     "date": "2026-09-11",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 8.11,
+    "foreign_ratio": 8.14,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.13621908453651876,
-    "three_inst_ratio": 8.246219084536518,
+    "three_inst_ratio": 8.27621908453652,
     "foreign_net": 30077,
     "trust_net": 0,
     "dealer_net": -974,
-    "three_inst_ratio_change_20": 3.9051589638020507
+    "three_inst_ratio_change_20": 3.9451589638020526
   },
   {
     "date": "2026-09-14",
@@ -3343,115 +3343,115 @@
     "foreign_net": 11773,
     "trust_net": 0,
     "dealer_net": -52,
-    "three_inst_ratio_change_20": 3.9854645215683906
+    "three_inst_ratio_change_20": 3.9554645215683912
   },
   {
     "date": "2026-09-15",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 7.98,
+    "foreign_ratio": 7.97,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.12054015165118404,
-    "three_inst_ratio": 8.100540151651185,
+    "three_inst_ratio": 8.090540151651183,
     "foreign_net": -101900,
     "trust_net": 0,
     "dealer_net": -6516,
-    "three_inst_ratio_change_20": 4.450172165568578
+    "three_inst_ratio_change_20": 4.190172165568576
   },
   {
     "date": "2026-09-16",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 7.97,
+    "foreign_ratio": 7.96,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11448151406546851,
-    "three_inst_ratio": 8.084481514065468,
+    "three_inst_ratio": 8.074481514065468,
     "foreign_net": -14621,
     "trust_net": 0,
     "dealer_net": -2538,
-    "three_inst_ratio_change_20": 4.355679511535354
+    "three_inst_ratio_change_20": 4.265679511535354
   },
   {
     "date": "2026-09-17",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 7.86,
+    "foreign_ratio": 7.85,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.10615029059259731,
-    "three_inst_ratio": 7.966150290592598,
+    "three_inst_ratio": 7.956150290592597,
     "foreign_net": -58946,
     "trust_net": 0,
     "dealer_net": -3490,
-    "three_inst_ratio_change_20": 3.8462215437991043
+    "three_inst_ratio_change_20": 3.8362215437991036
   },
   {
     "date": "2026-09-18",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 7.77,
+    "foreign_ratio": 7.79,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.09920601291850492,
-    "three_inst_ratio": 7.869206012918505,
+    "three_inst_ratio": 7.889206012918505,
     "foreign_net": -33950,
     "trust_net": 0,
     "dealer_net": -2909,
-    "three_inst_ratio_change_20": 3.658520533219309
+    "three_inst_ratio_change_20": 3.6385205332193093
   },
   {
     "date": "2026-09-21",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 7.86,
+    "foreign_ratio": 7.85,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0983370830204748,
-    "three_inst_ratio": 7.958337083020475,
+    "three_inst_ratio": 7.9483370830204745,
     "foreign_net": 23000,
     "trust_net": 0,
     "dealer_net": -364,
-    "three_inst_ratio_change_20": 3.5370357134484998
+    "three_inst_ratio_change_20": 3.4970357134484997
   },
   {
     "date": "2026-09-22",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 7.77,
+    "foreign_ratio": 7.76,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.09847315171329821,
-    "three_inst_ratio": 7.868473151713298,
+    "three_inst_ratio": 7.858473151713298,
     "foreign_net": -48000,
     "trust_net": 0,
     "dealer_net": 57,
-    "three_inst_ratio_change_20": 3.019150746112386
+    "three_inst_ratio_change_20": 2.9991507461123863
   },
   {
     "date": "2026-09-23",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 7.85,
+    "foreign_ratio": 7.84,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.09885032458112446,
-    "three_inst_ratio": 7.948850324581124,
+    "three_inst_ratio": 7.938850324581124,
     "foreign_net": 20052,
     "trust_net": 0,
     "dealer_net": 158,
-    "three_inst_ratio_change_20": 2.398567842632784
+    "three_inst_ratio_change_20": 2.388567842632784
   },
   {
     "date": "2026-09-24",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 8.27,
+    "foreign_ratio": 8.26,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.10039959794327158,
-    "three_inst_ratio": 8.37039959794327,
+    "three_inst_ratio": 8.360399597943271,
     "foreign_net": 164000,
     "trust_net": 0,
     "dealer_net": 649,
@@ -3476,14 +3476,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 8.65,
+    "foreign_ratio": 8.64,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.07522927694099246,
-    "three_inst_ratio": 8.725229276940993,
+    "three_inst_ratio": 8.715229276940994,
     "foreign_net": 85191,
     "trust_net": 0,
     "dealer_net": -8914,
-    "three_inst_ratio_change_20": 1.3486526955470648
+    "three_inst_ratio_change_20": 1.338652695547065
   },
   {
     "date": "2026-10-01",
@@ -3504,14 +3504,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 8.74,
+    "foreign_ratio": 8.73,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.07779787191429029,
-    "three_inst_ratio": 8.81779787191429,
+    "three_inst_ratio": 8.80779787191429,
     "foreign_net": 74230,
     "trust_net": 0,
     "dealer_net": 685,
-    "three_inst_ratio_change_20": 0.8135514578137162
+    "three_inst_ratio_change_20": 0.7935514578137166
   },
   {
     "date": "2026-10-05",
@@ -3525,35 +3525,35 @@
     "foreign_net": 195173,
     "trust_net": 0,
     "dealer_net": -575,
-    "three_inst_ratio_change_20": 1.0615711193101394
+    "three_inst_ratio_change_20": 1.0515711193101396
   },
   {
     "date": "2026-10-06",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.4,
+    "foreign_ratio": 9.39,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0809179031690303,
-    "three_inst_ratio": 9.480917903169031,
+    "three_inst_ratio": 9.470917903169031,
     "foreign_net": 65005,
     "trust_net": 0,
     "dealer_net": 1882,
-    "three_inst_ratio_change_20": 1.4298391190616826
+    "three_inst_ratio_change_20": 1.4198391190616828
   },
   {
     "date": "2026-10-07",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.82,
+    "foreign_ratio": 9.81,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.09885509892122353,
-    "three_inst_ratio": 9.918855098921224,
+    "three_inst_ratio": 9.908855098921224,
     "foreign_net": 175450,
     "trust_net": 0,
     "dealer_net": 7514,
-    "three_inst_ratio_change_20": 1.629404364787657
+    "three_inst_ratio_change_20": 1.6194043647876573
   },
   {
     "date": "2026-10-08",
@@ -3567,7 +3567,7 @@
     "foreign_net": -99625,
     "trust_net": 0,
     "dealer_net": 1498,
-    "three_inst_ratio_change_20": 1.5269884040350234
+    "three_inst_ratio_change_20": 1.496988404035024
   },
   {
     "date": "2026-10-12",
@@ -3588,42 +3588,42 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.56,
+    "foreign_ratio": 9.55,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.060729606060127186,
-    "three_inst_ratio": 9.620729606060127,
+    "three_inst_ratio": 9.610729606060127,
     "foreign_net": -107660,
     "trust_net": 0,
     "dealer_net": -16523,
-    "three_inst_ratio_change_20": 1.4621854178953644
+    "three_inst_ratio_change_20": 1.432185417895365
   },
   {
     "date": "2026-10-14",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.65,
+    "foreign_ratio": 9.64,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.05834243601059388,
-    "three_inst_ratio": 9.708342436010595,
+    "three_inst_ratio": 9.698342436010595,
     "foreign_net": 35000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 1.4621233514740766
+    "three_inst_ratio_change_20": 1.4221233514740756
   },
   {
     "date": "2026-10-15",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.42,
+    "foreign_ratio": 9.41,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.03713481729054003,
-    "three_inst_ratio": 9.45713481729054,
+    "three_inst_ratio": 9.44713481729054,
     "foreign_net": -108000,
     "trust_net": 0,
     "dealer_net": -8884,
-    "three_inst_ratio_change_20": 1.1310398655965965
+    "three_inst_ratio_change_20": 1.1210398655965967
   },
   {
     "date": "2026-10-16",
@@ -3637,17 +3637,17 @@
     "foreign_net": 81000,
     "trust_net": 0,
     "dealer_net": 2303,
-    "three_inst_ratio_change_20": 1.5720923182634312
+    "three_inst_ratio_change_20": 1.5820923182634328
   },
   {
     "date": "2026-10-19",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.67,
+    "foreign_ratio": 9.66,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.04329371601833595,
-    "three_inst_ratio": 9.713293716018336,
+    "three_inst_ratio": 9.703293716018337,
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": 277,
@@ -3658,14 +3658,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.73,
+    "foreign_ratio": 9.72,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.04129565468687657,
-    "three_inst_ratio": 9.771295654686877,
+    "three_inst_ratio": 9.761295654686878,
     "foreign_net": 18017,
     "trust_net": 0,
     "dealer_net": -837,
-    "three_inst_ratio_change_20": 1.8051453640942796
+    "three_inst_ratio_change_20": 1.8051453640942805
   },
   {
     "date": "2026-10-21",
@@ -3679,31 +3679,31 @@
     "foreign_net": 20020,
     "trust_net": 0,
     "dealer_net": -162,
-    "three_inst_ratio_change_20": 1.9417029202203464
+    "three_inst_ratio_change_20": 1.921702920220346
   },
   {
     "date": "2026-10-22",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.69,
+    "foreign_ratio": 9.68,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.045921990242872114,
-    "three_inst_ratio": 9.735921990242872,
+    "three_inst_ratio": 9.725921990242872,
     "foreign_net": -41901,
     "trust_net": 0,
     "dealer_net": 2100,
-    "three_inst_ratio_change_20": 1.7775849072223968
+    "three_inst_ratio_change_20": 1.7775849072223977
   },
   {
     "date": "2026-10-27",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.45,
+    "foreign_ratio": 9.44,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.04795824629512402,
-    "three_inst_ratio": 9.497958246295124,
+    "three_inst_ratio": 9.487958246295124,
     "foreign_net": -107140,
     "trust_net": 0,
     "dealer_net": 853,
@@ -3714,10 +3714,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.51,
+    "foreign_ratio": 9.5,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.04795824629512402,
-    "three_inst_ratio": 9.557958246295124,
+    "three_inst_ratio": 9.547958246295124,
     "foreign_net": 24000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3728,10 +3728,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.44,
+    "foreign_ratio": 9.43,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0469962167651621,
-    "three_inst_ratio": 9.486996216765162,
+    "three_inst_ratio": 9.476996216765162,
     "foreign_net": -32888,
     "trust_net": 0,
     "dealer_net": -403,
@@ -3763,31 +3763,31 @@
     "foreign_net": 16559,
     "trust_net": 0,
     "dealer_net": 1705,
-    "three_inst_ratio_change_20": 0.6157535138068884
+    "three_inst_ratio_change_20": 0.6257535138068882
   },
   {
     "date": "2026-11-03",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.34,
+    "foreign_ratio": 9.33,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.060519535095768254,
-    "three_inst_ratio": 9.400519535095768,
+    "three_inst_ratio": 9.390519535095768,
     "foreign_net": 13000,
     "trust_net": 0,
     "dealer_net": 3995,
-    "three_inst_ratio_change_20": 0.7643568746654079
+    "three_inst_ratio_change_20": 0.7543568746654081
   },
   {
     "date": "2026-11-04",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.42,
+    "foreign_ratio": 9.41,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.07531998940287471,
-    "three_inst_ratio": 9.495319989402875,
+    "three_inst_ratio": 9.485319989402875,
     "foreign_net": 22000,
     "trust_net": 0,
     "dealer_net": 6200,
@@ -3812,10 +3812,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.01,
+    "foreign_ratio": 9.0,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.07484255539296807,
-    "three_inst_ratio": 9.084842555392967,
+    "three_inst_ratio": 9.074842555392967,
     "foreign_net": -160999,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3833,7 +3833,7 @@
     "foreign_net": 170170,
     "trust_net": 0,
     "dealer_net": 4873,
-    "three_inst_ratio_change_20": -0.3723798638768798
+    "three_inst_ratio_change_20": -0.36237986387688004
   },
   {
     "date": "2026-11-10",
@@ -3875,7 +3875,7 @@
     "foreign_net": 7374,
     "trust_net": 0,
     "dealer_net": -696,
-    "three_inst_ratio_change_20": 0.2311073575779723
+    "three_inst_ratio_change_20": 0.24110735757797208
   },
   {
     "date": "2026-11-13",
@@ -3889,7 +3889,7 @@
     "foreign_net": -29565,
     "trust_net": 0,
     "dealer_net": 510,
-    "three_inst_ratio_change_20": 0.08471198435276861
+    "three_inst_ratio_change_20": 0.0947119843527684
   },
   {
     "date": "2026-11-16",
@@ -3903,7 +3903,7 @@
     "foreign_net": -84000,
     "trust_net": 0,
     "dealer_net": 662,
-    "three_inst_ratio_change_20": 0.13749990964561398
+    "three_inst_ratio_change_20": 0.14749990964561377
   },
   {
     "date": "2026-11-17",
@@ -3931,17 +3931,17 @@
     "foreign_net": 26000,
     "trust_net": 0,
     "dealer_net": 2400,
-    "three_inst_ratio_change_20": 0.004608902053123032
+    "three_inst_ratio_change_20": 0.014608902053122819
   },
   {
     "date": "2026-11-19",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.62,
+    "foreign_ratio": 9.61,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.09908665441602825,
-    "three_inst_ratio": 9.719086654416028,
+    "three_inst_ratio": 9.709086654416028,
     "foreign_net": -14000,
     "trust_net": 0,
     "dealer_net": 496,
@@ -3966,10 +3966,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.86,
+    "foreign_ratio": 9.85,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.09973119032940225,
-    "three_inst_ratio": 9.959731190329402,
+    "three_inst_ratio": 9.949731190329402,
     "foreign_net": 9085,
     "trust_net": 0,
     "dealer_net": -70,
@@ -3980,10 +3980,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.91,
+    "foreign_ratio": 9.9,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.09973119032940225,
-    "three_inst_ratio": 10.009731190329402,
+    "three_inst_ratio": 9.999731190329403,
     "foreign_net": 21000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -3994,10 +3994,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 9.86,
+    "foreign_ratio": 9.85,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1152907647122603,
-    "three_inst_ratio": 9.975290764712259,
+    "three_inst_ratio": 9.96529076471226,
     "foreign_net": -21000,
     "trust_net": 0,
     "dealer_net": 6518,
@@ -4008,10 +4008,10 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 10.09,
+    "foreign_ratio": 10.08,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11544831793552951,
-    "three_inst_ratio": 10.205448317935529,
+    "three_inst_ratio": 10.19544831793553,
     "foreign_net": 96000,
     "trust_net": 0,
     "dealer_net": 66,
@@ -4036,24 +4036,24 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 10.51,
+    "foreign_ratio": 10.5,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11574432702167164,
-    "three_inst_ratio": 10.625744327021671,
+    "three_inst_ratio": 10.615744327021671,
     "foreign_net": 124000,
     "trust_net": 0,
     "dealer_net": -570,
-    "three_inst_ratio_change_20": 1.2847615362737894
+    "three_inst_ratio_change_20": 1.2747615362737896
   },
   {
     "date": "2026-12-01",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 10.59,
+    "foreign_ratio": 10.58,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11644615501623441,
-    "three_inst_ratio": 10.706446155016234,
+    "three_inst_ratio": 10.696446155016234,
     "foreign_net": 33600,
     "trust_net": 0,
     "dealer_net": 294,
@@ -4071,31 +4071,31 @@
     "foreign_net": -15820,
     "trust_net": 0,
     "dealer_net": 197,
-    "three_inst_ratio_change_20": 1.1715964381131183
+    "three_inst_ratio_change_20": 1.181596438113118
   },
   {
     "date": "2026-12-03",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 10.8,
+    "foreign_ratio": 10.79,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11617640480063716,
-    "three_inst_ratio": 10.916176404800638,
+    "three_inst_ratio": 10.906176404800636,
     "foreign_net": 104000,
     "trust_net": 0,
     "dealer_net": -310,
-    "three_inst_ratio_change_20": 1.5713338494076705
+    "three_inst_ratio_change_20": 1.561333849407669
   },
   {
     "date": "2026-12-04",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 10.56,
+    "foreign_ratio": 10.55,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11375820154045993,
-    "three_inst_ratio": 10.67375820154046,
+    "three_inst_ratio": 10.66375820154046,
     "foreign_net": -100700,
     "trust_net": 0,
     "dealer_net": -1013,
@@ -4134,14 +4134,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 10.62,
+    "foreign_ratio": 10.61,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.11319244223872053,
-    "three_inst_ratio": 10.73319244223872,
+    "three_inst_ratio": 10.72319244223872,
     "foreign_net": -40000,
     "trust_net": 0,
     "dealer_net": -1,
-    "three_inst_ratio_change_20": 0.9396940082461427
+    "three_inst_ratio_change_20": 0.9296940082461429
   },
   {
     "date": "2026-12-10",
@@ -4162,28 +4162,28 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 10.55,
+    "foreign_ratio": 10.54,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.12859923773840845,
-    "three_inst_ratio": 10.678599237738409,
+    "three_inst_ratio": 10.668599237738407,
     "foreign_net": -61000,
     "trust_net": 0,
     "dealer_net": 6432,
-    "three_inst_ratio_change_20": 0.8855448173750453
+    "three_inst_ratio_change_20": 0.8755448173750437
   },
   {
     "date": "2026-12-14",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 10.5,
+    "foreign_ratio": 10.49,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.12930822724311986,
-    "three_inst_ratio": 10.62930822724312,
+    "three_inst_ratio": 10.61930822724312,
     "foreign_net": -21730,
     "trust_net": 0,
     "dealer_net": 297,
-    "three_inst_ratio_change_20": 1.0346735003069671
+    "three_inst_ratio_change_20": 1.0246735003069674
   },
   {
     "date": "2026-12-15",
@@ -4204,14 +4204,14 @@
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 10.53,
+    "foreign_ratio": 10.52,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.1379641058427276,
-    "three_inst_ratio": 10.667964105842726,
+    "three_inst_ratio": 10.657964105842726,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 2384,
-    "three_inst_ratio_change_20": 0.9500614877712668
+    "three_inst_ratio_change_20": 0.940061487771267
   },
   {
     "date": "2026-12-17",
@@ -4225,21 +4225,21 @@
     "foreign_net": 18590,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.9888774514266991
+    "three_inst_ratio_change_20": 0.9988774514266989
   },
   {
     "date": "2026-12-18",
     "code": "5291",
     "name": "邑昇",
     "market": "TPEX",
-    "foreign_ratio": 10.57,
+    "foreign_ratio": 10.56,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.13795933150262854,
-    "three_inst_ratio": 10.707959331502629,
+    "three_inst_ratio": 10.697959331502629,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": -2,
-    "three_inst_ratio_change_20": 1.1280610392697579
+    "three_inst_ratio_change_20": 1.118061039269758
   },
   {
     "date": "2026-12-21",
@@ -4253,7 +4253,7 @@
     "foreign_net": -1130,
     "trust_net": 0,
     "dealer_net": -630,
-    "three_inst_ratio_change_20": 0.7367242240420211
+    "three_inst_ratio_change_20": 0.7467242240420209
   },
   {
     "date": "2026-12-22",
@@ -4267,7 +4267,7 @@
     "foreign_net": 37400,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.7767242240420202
+    "three_inst_ratio_change_20": 0.78672422404202
   },
   {
     "date": "2026-12-23",
@@ -4281,7 +4281,7 @@
     "foreign_net": -42950,
     "trust_net": 0,
     "dealer_net": 1253,
-    "three_inst_ratio_change_20": 0.7141557737312301
+    "three_inst_ratio_change_20": 0.7241557737312299
   },
   {
     "date": "2026-12-24",
@@ -4295,6 +4295,20 @@
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": -286,
-    "three_inst_ratio_change_20": 0.463315489873791
+    "three_inst_ratio_change_20": 0.4733154898737908
+  },
+  {
+    "date": "2026-12-28",
+    "code": "5291",
+    "name": "邑昇",
+    "market": "TPEX",
+    "foreign_ratio": 10.49,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.13606153131324955,
+    "three_inst_ratio": 10.62606153131325,
+    "foreign_net": -22930,
+    "trust_net": 0,
+    "dealer_net": -1132,
+    "three_inst_ratio_change_20": 0.2989565173633437
   }
 ]

@@ -585,7 +585,7 @@
     "foreign_net": 15000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.08888888888888857
+    "three_inst_ratio_change_20": 0.07711111111112245
   },
   {
     "date": "2025-11-12",
@@ -613,7 +613,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.06622222222222263
+    "three_inst_ratio_change_20": 0.0544444444444423
   },
   {
     "date": "2025-11-14",
@@ -627,7 +627,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0544444444444423
+    "three_inst_ratio_change_20": 0.04444444444443718
   },
   {
     "date": "2025-11-17",
@@ -641,7 +641,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -1878,
-    "three_inst_ratio_change_20": 0.012775111111096749
+    "three_inst_ratio_change_20": -0.03811377777779512
   },
   {
     "date": "2025-11-18",
@@ -655,7 +655,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.039891555555570335
+    "three_inst_ratio_change_20": -0.06989155555557147
   },
   {
     "date": "2025-11-19",
@@ -669,7 +669,7 @@
     "foreign_net": 12000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.059891555555566356
+    "three_inst_ratio_change_20": -0.039891555555556124
   },
   {
     "date": "2025-11-20",
@@ -683,7 +683,7 @@
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.029002666666670507
+    "three_inst_ratio_change_20": -0.03900266666667562
   },
   {
     "date": "2025-11-21",
@@ -697,7 +697,7 @@
     "foreign_net": 349,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.039891555555570335
+    "three_inst_ratio_change_20": -0.02989155555556522
   },
   {
     "date": "2025-11-24",
@@ -711,7 +711,7 @@
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.03811377777778091
+    "three_inst_ratio_change_20": -0.04989155555556124
   },
   {
     "date": "2025-11-25",
@@ -725,7 +725,7 @@
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.07989155555556238
+    "three_inst_ratio_change_20": -0.06989155555555726
   },
   {
     "date": "2025-11-26",
@@ -739,7 +739,7 @@
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.07989155555556238
+    "three_inst_ratio_change_20": -0.0916693333333427
   },
   {
     "date": "2025-11-27",
@@ -753,7 +753,7 @@
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.0916693333333427
+    "three_inst_ratio_change_20": -0.07166933333334669
   },
   {
     "date": "2025-11-28",
@@ -767,7 +767,7 @@
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.07989155555554817
+    "three_inst_ratio_change_20": -0.08255822222221809
   },
   {
     "date": "2025-12-01",
@@ -795,7 +795,7 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.08078044444444288
+    "three_inst_ratio_change_20": -0.07078044444443776
   },
   {
     "date": "2025-12-03",
@@ -809,7 +809,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.07078044444443776
+    "three_inst_ratio_change_20": -0.06989155555554305
   },
   {
     "date": "2025-12-04",
@@ -823,7 +823,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.06989155555554305
+    "three_inst_ratio_change_20": -0.05900266666665743
   },
   {
     "date": "2025-12-05",
@@ -837,7 +837,7 @@
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.06900266666666255
+    "three_inst_ratio_change_20": -0.06989155555554305
   },
   {
     "date": "2025-12-08",
@@ -4394,5 +4394,19 @@
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": -0.169111111111107
+  },
+  {
+    "date": "2026-12-28",
+    "code": "2762",
+    "name": "世界健身-KY",
+    "market": "TWSE",
+    "foreign_ratio": 82.0,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.025226666666666665,
+    "three_inst_ratio": 82.02522666666667,
+    "foreign_net": -1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.12000000000000455
   }
 ]

@@ -207,7 +207,7 @@
     "foreign_net": -2207293,
     "trust_net": -640860,
     "dealer_net": -16784,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 11.955819878197843
   },
   {
     "date": "2025-10-09",
@@ -221,7 +221,7 @@
     "foreign_net": -2987132,
     "trust_net": 3000,
     "dealer_net": -80119,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 11.870940493028847
   },
   {
     "date": "2025-10-13",
@@ -235,7 +235,7 @@
     "foreign_net": -627100,
     "trust_net": 20000,
     "dealer_net": 50920,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 11.885427662159477
   },
   {
     "date": "2025-10-14",
@@ -249,7 +249,7 @@
     "foreign_net": 12931,
     "trust_net": -14000,
     "dealer_net": 3656,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 11.824773188421645
   },
   {
     "date": "2025-10-15",
@@ -263,7 +263,7 @@
     "foreign_net": -298218,
     "trust_net": -10000,
     "dealer_net": -21000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 11.802811791875541
   },
   {
     "date": "2025-10-16",
@@ -277,7 +277,7 @@
     "foreign_net": 288128,
     "trust_net": 0,
     "dealer_net": 6846,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 11.803244944157948
   },
   {
     "date": "2025-10-17",
@@ -4324,5 +4324,19 @@
     "trust_net": 0,
     "dealer_net": -13353,
     "three_inst_ratio_change_20": 1.1571188731045439
+  },
+  {
+    "date": "2026-12-28",
+    "code": "2352",
+    "name": "佳世達",
+    "market": "TWSE",
+    "foreign_ratio": 8.3,
+    "trust_ratio": 3.692243329299046,
+    "dealer_ratio": 0.046379625625140974,
+    "three_inst_ratio": 12.038622954924188,
+    "foreign_net": 4016030,
+    "trust_net": -3916820,
+    "dealer_net": 68370,
+    "three_inst_ratio_change_20": 1.0908378241062664
   }
 ]

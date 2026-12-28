@@ -4379,7 +4379,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.06565109351814691
+    "three_inst_ratio_change_20": -0.053767395678764984
   },
   {
     "date": "2026-12-24",
@@ -4393,6 +4393,20 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.053767395678764984
+    "three_inst_ratio_change_20": -0.06470924459845584
+  },
+  {
+    "date": "2026-12-28",
+    "code": "6582",
+    "name": "申豐",
+    "market": "TWSE",
+    "foreign_ratio": 13.13,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.03202286326950364,
+    "three_inst_ratio": 13.162022863269504,
+    "foreign_net": -4000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.06565109351814691
   }
 ]

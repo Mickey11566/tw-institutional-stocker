@@ -95,7 +95,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-01-08",
@@ -109,7 +109,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-01-09",
@@ -123,7 +123,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-01-12",
@@ -137,7 +137,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-01-13",
@@ -151,7 +151,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-01-14",
@@ -179,7 +179,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.01
   },
   {
     "date": "2026-01-30",
@@ -193,7 +193,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.01
   },
   {
     "date": "2026-02-02",
@@ -207,7 +207,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.01
   },
   {
     "date": "2026-02-04",
@@ -221,7 +221,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.01
   },
   {
     "date": "2026-02-05",
@@ -235,7 +235,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.01
   },
   {
     "date": "2026-02-06",
@@ -249,7 +249,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.01
   },
   {
     "date": "2026-02-09",
@@ -263,7 +263,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.01
   },
   {
     "date": "2026-02-10",
@@ -277,7 +277,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.01
   },
   {
     "date": "2026-02-11",
@@ -333,7 +333,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-10",
@@ -347,7 +347,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-13",
@@ -361,7 +361,7 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-16",
@@ -375,7 +375,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-17",
@@ -389,91 +389,91 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-18",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.02
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-19",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.02
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-23",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.02
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-24",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-25",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-26",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-03-31",
@@ -508,42 +508,42 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-04-13",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-04-14",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-04-20",
@@ -620,14 +620,14 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-04-30",
@@ -641,7 +641,7 @@
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-05-04",
@@ -655,7 +655,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-05-05",
@@ -669,7 +669,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-05-06",
@@ -725,7 +725,7 @@
     "foreign_net": -118500,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-05-12",
@@ -739,7 +739,7 @@
     "foreign_net": -500,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-05-13",
@@ -753,17 +753,17 @@
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-05-14",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -781,17 +781,17 @@
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-05-18",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -802,94 +802,94 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-05-20",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-05-21",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-05-22",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-05-25",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-05-26",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01
   },
   {
     "date": "2026-05-27",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": -357,
     "trust_net": 0,
     "dealer_net": 0,
@@ -907,7 +907,7 @@
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.01
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-05-29",
@@ -984,14 +984,14 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.03,
+    "foreign_ratio": 0.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.03,
+    "three_inst_ratio": 0.02,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.020000000000000004
+    "three_inst_ratio_change_20": -0.030000000000000002
   },
   {
     "date": "2026-06-08",
@@ -1047,7 +1047,7 @@
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.02
+    "three_inst_ratio_change_20": 0.03
   },
   {
     "date": "2026-06-12",
@@ -1068,112 +1068,112 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.06,
+    "foreign_ratio": 0.05,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.06,
+    "three_inst_ratio": 0.05,
     "foreign_net": 21000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.039999999999999994
+    "three_inst_ratio_change_20": 0.04
   },
   {
     "date": "2026-06-16",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -25000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.030000000000000002
+    "three_inst_ratio_change_20": 0.03
   },
   {
     "date": "2026-06-17",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.030000000000000002
+    "three_inst_ratio_change_20": 0.03
   },
   {
     "date": "2026-06-18",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.030000000000000002
+    "three_inst_ratio_change_20": 0.03
   },
   {
     "date": "2026-06-22",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.030000000000000002
+    "three_inst_ratio_change_20": 0.03
   },
   {
     "date": "2026-06-23",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.030000000000000002
+    "three_inst_ratio_change_20": 0.03
   },
   {
     "date": "2026-06-24",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.030000000000000002
+    "three_inst_ratio_change_20": 0.03
   },
   {
     "date": "2026-06-25",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.030000000000000002
+    "three_inst_ratio_change_20": 0.03
   },
   {
     "date": "2026-06-26",
@@ -1250,14 +1250,14 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.04752913117939473,
+    "foreign_ratio": 0.05,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.04752913117939473,
+    "three_inst_ratio": 0.05,
     "foreign_net": 19000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01752913117939473
+    "three_inst_ratio_change_20": 0.020000000000000004
   },
   {
     "date": "2026-07-06",
@@ -1271,35 +1271,35 @@
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
+    "three_inst_ratio_change_20": 0.030000000000000002
   },
   {
     "date": "2026-07-07",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -14000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.010000000000000002
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-07-08",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.010000000000000002
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-07-09",
@@ -1348,14 +1348,14 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.04,
+    "foreign_ratio": 0.05,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.04,
+    "three_inst_ratio": 0.05,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.019999999999999997
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-07-16",
@@ -1369,17 +1369,17 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.010000000000000002
   },
   {
     "date": "2026-07-20",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -10000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1397,7 +1397,7 @@
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.010000000000000002
   },
   {
     "date": "2026-07-22",
@@ -1411,7 +1411,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.010000000000000002
   },
   {
     "date": "2026-07-23",
@@ -1425,17 +1425,17 @@
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.010000000000000002
   },
   {
     "date": "2026-07-24",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1446,10 +1446,10 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1474,80 +1474,80 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.010000000000000002
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-07-30",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.010000000000000002
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-07-31",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.010000000000000002
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-08-03",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.010000000000000002
+    "three_inst_ratio_change_20": -0.010000000000000002
   },
   {
     "date": "2026-08-05",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0024708688206052723
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-08-07",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1558,10 +1558,10 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.05,
+    "three_inst_ratio": 0.04,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1579,7 +1579,7 @@
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.010000000000000002
   },
   {
     "date": "2026-08-12",
@@ -1593,21 +1593,21 @@
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.019999999999999997
+    "three_inst_ratio_change_20": 0.009999999999999995
   },
   {
     "date": "2026-08-13",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.06,
+    "foreign_ratio": 0.05,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.06,
+    "three_inst_ratio": 0.05,
     "foreign_net": -12000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.019999999999999997
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-08-14",
@@ -1621,7 +1621,7 @@
     "foreign_net": 20000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.019999999999999997
+    "three_inst_ratio_change_20": 0.009999999999999995
   },
   {
     "date": "2026-08-17",
@@ -1691,7 +1691,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.009999999999999995
+    "three_inst_ratio_change_20": 0.019999999999999997
   },
   {
     "date": "2026-08-24",
@@ -1705,35 +1705,35 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.009999999999999995
+    "three_inst_ratio_change_20": 0.019999999999999997
   },
   {
     "date": "2026-08-25",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.06,
+    "foreign_ratio": 0.05,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.06,
+    "three_inst_ratio": 0.05,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.009999999999999995
+    "three_inst_ratio_change_20": 0.010000000000000002
   },
   {
     "date": "2026-08-26",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.06,
+    "foreign_ratio": 0.05,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.06,
+    "three_inst_ratio": 0.05,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.009999999999999995
+    "three_inst_ratio_change_20": 0.010000000000000002
   },
   {
     "date": "2026-08-28",
@@ -1761,7 +1761,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.009999999999999995
+    "three_inst_ratio_change_20": 0.019999999999999997
   },
   {
     "date": "2026-09-01",
@@ -1775,7 +1775,7 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.009999999999999995
+    "three_inst_ratio_change_20": 0.019999999999999997
   },
   {
     "date": "2026-09-02",
@@ -1789,7 +1789,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.009999999999999995
+    "three_inst_ratio_change_20": 0.019999999999999997
   },
   {
     "date": "2026-09-03",
@@ -1803,7 +1803,7 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.009999999999999995
+    "three_inst_ratio_change_20": 0.019999999999999997
   },
   {
     "date": "2026-09-04",
@@ -1817,35 +1817,35 @@
     "foreign_net": 16000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
+    "three_inst_ratio_change_20": 0.030000000000000006
   },
   {
     "date": "2026-09-07",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.07,
+    "foreign_ratio": 0.06,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.07,
+    "three_inst_ratio": 0.06,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
+    "three_inst_ratio_change_20": 0.019999999999999997
   },
   {
     "date": "2026-09-08",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.07,
+    "foreign_ratio": 0.06,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.07,
+    "three_inst_ratio": 0.06,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
+    "three_inst_ratio_change_20": 0.009999999999999995
   },
   {
     "date": "2026-09-09",
@@ -1859,17 +1859,17 @@
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03
+    "three_inst_ratio_change_20": 0.020000000000000004
   },
   {
     "date": "2026-09-10",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1880,28 +1880,28 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-09-14",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-09-15",
@@ -1950,14 +1950,14 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
+    "three_inst_ratio_change_20": 0.010000000000000009
   },
   {
     "date": "2026-09-21",
@@ -1985,17 +1985,17 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
+    "three_inst_ratio_change_20": 0.03
   },
   {
     "date": "2026-09-23",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.09,
+    "foreign_ratio": 0.08,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.09,
+    "three_inst_ratio": 0.08,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2006,10 +2006,10 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.09,
+    "foreign_ratio": 0.08,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.09,
+    "three_inst_ratio": 0.08,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2069,7 +2069,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
+    "three_inst_ratio_change_20": 0.009999999999999995
   },
   {
     "date": "2026-10-12",
@@ -2083,7 +2083,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-10-13",
@@ -2132,14 +2132,14 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-10-19",
@@ -2174,10 +2174,10 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2202,80 +2202,80 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-10-30",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-11-02",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-11-03",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-11-04",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-11-06",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2286,10 +2286,10 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2300,42 +2300,42 @@
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-11-12",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-11-16",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-11-18",
@@ -2377,7 +2377,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-11-23",
@@ -2433,7 +2433,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-11-27",
@@ -2447,7 +2447,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-11-30",
@@ -2461,7 +2461,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-12-01",
@@ -2475,7 +2475,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-12-04",
@@ -2489,7 +2489,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-12-08",
@@ -2503,7 +2503,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-12-14",
@@ -2517,21 +2517,21 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-12-16",
     "code": "6020",
     "name": "大展證",
     "market": "TPEX",
-    "foreign_ratio": 0.07,
+    "foreign_ratio": 0.06,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.07,
+    "three_inst_ratio": 0.06,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
+    "three_inst_ratio_change_20": -0.010000000000000009
   },
   {
     "date": "2026-12-22",
@@ -2545,6 +2545,20 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
+    "three_inst_ratio_change_20": 0.0
+  },
+  {
+    "date": "2026-12-28",
+    "code": "6020",
+    "name": "大展證",
+    "market": "TPEX",
+    "foreign_ratio": 0.06,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 0.06,
+    "foreign_net": -2000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.010000000000000009
   }
 ]

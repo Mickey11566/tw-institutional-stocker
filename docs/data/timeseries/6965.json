@@ -4253,7 +4253,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03319823968888613
+    "three_inst_ratio_change_20": 0.04319823968889125
   },
   {
     "date": "2026-12-11",
@@ -4267,7 +4267,7 @@
     "foreign_net": -14000,
     "trust_net": 0,
     "dealer_net": -5000,
-    "three_inst_ratio_change_20": 0.030000000000001137
+    "three_inst_ratio_change_20": -0.01127929587555343
   },
   {
     "date": "2026-12-14",
@@ -4281,7 +4281,7 @@
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.012558591751101744
+    "three_inst_ratio_change_20": -0.039360352062217885
   },
   {
     "date": "2026-12-15",
@@ -4295,7 +4295,7 @@
     "foreign_net": -13000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.048720704124448844
+    "three_inst_ratio_change_20": -0.09063964793777757
   },
   {
     "date": "2026-12-16",
@@ -4309,7 +4309,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.09063964793777757
+    "three_inst_ratio_change_20": -0.11063964793777359
   },
   {
     "date": "2026-12-17",
@@ -4351,7 +4351,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": -0.10936035206222527
+    "three_inst_ratio_change_20": -0.09936035206223437
   },
   {
     "date": "2026-12-22",
@@ -4365,7 +4365,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.09936035206223437
+    "three_inst_ratio_change_20": -0.08936035206222925
   },
   {
     "date": "2026-12-23",
@@ -4379,7 +4379,7 @@
     "foreign_net": -8000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.09936035206222016
+    "three_inst_ratio_change_20": -0.09680176031112353
   },
   {
     "date": "2026-12-24",
@@ -4393,6 +4393,20 @@
     "foreign_net": -41000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.12680176031112467
+    "three_inst_ratio_change_20": -0.12872070412444714
+  },
+  {
+    "date": "2026-12-28",
+    "code": "6965",
+    "name": "中傑-KY",
+    "market": "TWSE",
+    "foreign_ratio": 77.37,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.01586390850475898,
+    "three_inst_ratio": 77.38586390850476,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.12127929587553865
   }
 ]

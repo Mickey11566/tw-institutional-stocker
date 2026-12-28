@@ -32,10 +32,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.17,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.14321247053275551,
-    "three_inst_ratio": -0.01321247053275551,
+    "three_inst_ratio": 0.026787529467244497,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -46,10 +46,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.16,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.14321247053275551,
-    "three_inst_ratio": -0.01321247053275551,
+    "three_inst_ratio": 0.01678752946724449,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -60,10 +60,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.15,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.1790155881659444,
-    "three_inst_ratio": -0.049015588165944396,
+    "three_inst_ratio": -0.029015588165944406,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": -14000,
@@ -74,10 +74,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.15,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.21226134025390547,
-    "three_inst_ratio": -0.08226134025390547,
+    "three_inst_ratio": -0.06226134025390548,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": -13000,
@@ -88,10 +88,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.14,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.23527763016095546,
-    "three_inst_ratio": -0.10527763016095545,
+    "three_inst_ratio": -0.09527763016095545,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": -9000,
@@ -235,7 +235,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -13000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.42494832331442756
   },
   {
     "date": "2025-10-09",
@@ -249,7 +249,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -9000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.4479646132214776
   },
   {
     "date": "2025-10-13",
@@ -263,7 +263,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -8000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.4684235375832998
   },
   {
     "date": "2025-10-14",
@@ -277,7 +277,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -10000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.49399719303557754
   },
   {
     "date": "2025-11-28",
@@ -291,7 +291,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.49399719303557754
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2025-12-04",
@@ -305,21 +305,21 @@
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.5039971930355776
+    "three_inst_ratio_change_20": -0.010000000000000009
   },
   {
     "date": "2025-12-10",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.12,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6239971930355775,
-    "three_inst_ratio": -0.49399719303557754,
+    "three_inst_ratio": -0.5039971930355776,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.480784722502822
+    "three_inst_ratio_change_20": -0.010000000000000009
   },
   {
     "date": "2026-01-05",
@@ -333,21 +333,21 @@
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.510784722502822
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2026-01-22",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.1,
+    "foreign_ratio": 0.09,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6239971930355775,
-    "three_inst_ratio": -0.5239971930355776,
+    "three_inst_ratio": -0.5339971930355776,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.47498160486963314
+    "three_inst_ratio_change_20": -0.030000000000000027
   },
   {
     "date": "2026-01-23",
@@ -361,35 +361,35 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.4517358527816721
+    "three_inst_ratio_change_20": -0.030000000000000027
   },
   {
     "date": "2026-01-26",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.1,
+    "foreign_ratio": 0.09,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6239971930355775,
-    "three_inst_ratio": -0.5239971930355776,
+    "three_inst_ratio": -0.5339971930355776,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.4187195628746221
+    "three_inst_ratio_change_20": -0.030000000000000027
   },
   {
     "date": "2026-01-27",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6239971930355775,
-    "three_inst_ratio": -0.5739971930355775,
+    "three_inst_ratio": -0.5839971930355775,
     "foreign_net": -20000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.46616219732939423
+    "three_inst_ratio_change_20": -0.07999999999999996
   },
   {
     "date": "2026-01-28",
@@ -403,21 +403,21 @@
     "foreign_net": -10000,
     "trust_net": 0,
     "dealer_net": 5000,
-    "three_inst_ratio_change_20": -0.4629164452414331
+    "three_inst_ratio_change_20": -0.08721317227386105
   },
   {
     "date": "2026-01-29",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.03,
+    "foreign_ratio": 0.02,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6014974909686636,
-    "three_inst_ratio": -0.5714974909686635,
+    "three_inst_ratio": -0.5814974909686635,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 3798,
-    "three_inst_ratio_change_20": -0.3843841633604192
+    "three_inst_ratio_change_20": -0.077500297933086
   },
   {
     "date": "2026-01-30",
@@ -431,7 +431,7 @@
     "foreign_net": 13000,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": -0.323695776817686
+    "three_inst_ratio_change_20": -0.045172394568769425
   },
   {
     "date": "2026-02-02",
@@ -445,21 +445,21 @@
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.27533529363926934
+    "three_inst_ratio_change_20": -0.015172394568769398
   },
   {
     "date": "2026-02-03",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.07,
+    "foreign_ratio": 0.06,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6092335217429776,
-    "three_inst_ratio": -0.5392335217429776,
+    "three_inst_ratio": -0.5492335217429776,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": -25,
-    "three_inst_ratio_change_20": -0.23703874459948326
+    "three_inst_ratio_change_20": -0.025236328707400002
   },
   {
     "date": "2026-02-04",
@@ -473,7 +473,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 2218,
-    "three_inst_ratio_change_20": -0.2106781212774348
+    "three_inst_ratio_change_20": -0.019564091928084837
   },
   {
     "date": "2026-02-05",
@@ -487,7 +487,7 @@
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 5745,
-    "three_inst_ratio_change_20": -0.15552713185827916
+    "three_inst_ratio_change_20": 0.015127973129248629
   },
   {
     "date": "2026-02-06",
@@ -501,35 +501,35 @@
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": -8736,
-    "three_inst_ratio_change_20": -0.1495077940829722
+    "three_inst_ratio_change_20": -0.0172131722738611
   },
   {
     "date": "2026-02-09",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6112103653094386,
-    "three_inst_ratio": -0.5612103653094386,
+    "three_inst_ratio": -0.5712103653094386,
     "foreign_net": -11000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.13626204199501102
+    "three_inst_ratio_change_20": -0.047213172273861015
   },
   {
     "date": "2026-02-10",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6112103653094386,
-    "three_inst_ratio": -0.5612103653094386,
+    "three_inst_ratio": -0.5712103653094386,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.11324575208796095
+    "three_inst_ratio_change_20": -0.047213172273861015
   },
   {
     "date": "2026-02-11",
@@ -543,38 +543,24 @@
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": -5000,
-    "three_inst_ratio_change_20": -0.07557365545227779
+    "three_inst_ratio_change_20": -0.020000000000000018
   },
   {
     "date": "2026-02-23",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6234550315399893,
-    "three_inst_ratio": -0.5434550315399893,
+    "three_inst_ratio": -0.5534550315399893,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 212,
-    "three_inst_ratio_change_20": -0.049457838504411766
+    "three_inst_ratio_change_20": -0.02945783850441175
   },
   {
     "date": "2026-02-24",
-    "code": "7709",
-    "name": "榮田",
-    "market": "TPEX",
-    "foreign_ratio": 0.09,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.6235240804097104,
-    "three_inst_ratio": -0.5335240804097104,
-    "foreign_net": -1000,
-    "trust_net": 0,
-    "dealer_net": -27,
-    "three_inst_ratio_change_20": -0.0395268873741329
-  },
-  {
-    "date": "2026-02-25",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
@@ -582,10 +568,24 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6235240804097104,
     "three_inst_ratio": -0.5435240804097105,
+    "foreign_net": -1000,
+    "trust_net": 0,
+    "dealer_net": -27,
+    "three_inst_ratio_change_20": -0.019526887374132884
+  },
+  {
+    "date": "2026-02-25",
+    "code": "7709",
+    "name": "榮田",
+    "market": "TPEX",
+    "foreign_ratio": 0.07,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.6235240804097104,
+    "three_inst_ratio": -0.5535240804097104,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.0395268873741329
+    "three_inst_ratio_change_20": -0.029526887374132782
   },
   {
     "date": "2026-02-26",
@@ -599,31 +599,31 @@
     "foreign_net": 26000,
     "trust_net": 0,
     "dealer_net": -185,
-    "three_inst_ratio_change_20": 0.010000000000000009
+    "three_inst_ratio_change_20": 0.040000000000000036
   },
   {
     "date": "2026-03-02",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.16,
+    "foreign_ratio": 0.15,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6239971930355775,
-    "three_inst_ratio": -0.4639971930355775,
+    "three_inst_ratio": -0.4739971930355775,
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06000000000000005
+    "three_inst_ratio_change_20": 0.050000000000000044
   },
   {
     "date": "2026-03-03",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.12,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6239971930355775,
-    "three_inst_ratio": -0.49399719303557754,
+    "three_inst_ratio": -0.5039971930355776,
     "foreign_net": -14000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -655,21 +655,21 @@
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.10999999999999999
+    "three_inst_ratio_change_20": 0.12
   },
   {
     "date": "2026-03-06",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.21,
+    "foreign_ratio": 0.2,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6239971930355775,
-    "three_inst_ratio": -0.4139971930355776,
+    "three_inst_ratio": -0.42399719303557754,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.15999999999999992
+    "three_inst_ratio_change_20": 0.15999999999999998
   },
   {
     "date": "2026-03-09",
@@ -690,10 +690,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.26,
+    "foreign_ratio": 0.25,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6224346426874434,
-    "three_inst_ratio": -0.3624346426874434,
+    "three_inst_ratio": -0.3724346426874434,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 611,
@@ -704,28 +704,28 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.28,
+    "foreign_ratio": 0.27,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6203836355201707,
-    "three_inst_ratio": -0.3403836355201707,
+    "three_inst_ratio": -0.3503836355201707,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 802,
-    "three_inst_ratio_change_20": 0.20878595208417627
+    "three_inst_ratio_change_20": 0.19878595208417627
   },
   {
     "date": "2026-03-12",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.22,
+    "foreign_ratio": 0.21,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6229410010653985,
-    "three_inst_ratio": -0.40294100106539854,
+    "three_inst_ratio": -0.41294100106539855,
     "foreign_net": -23000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.13622858653894843
+    "three_inst_ratio_change_20": 0.12622858653894842
   },
   {
     "date": "2026-03-13",
@@ -739,7 +739,7 @@
     "foreign_net": -8859,
     "trust_net": 0,
     "dealer_net": -413,
-    "three_inst_ratio_change_20": 0.12523632870739998
+    "three_inst_ratio_change_20": 0.1352363287074
   },
   {
     "date": "2026-03-16",
@@ -774,14 +774,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.29,
+    "foreign_ratio": 0.28,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6112103653094386,
-    "three_inst_ratio": -0.32121036530943864,
+    "three_inst_ratio": -0.3312103653094386,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": -256,
-    "three_inst_ratio_change_20": 0.22000000000000003
+    "three_inst_ratio_change_20": 0.21000000000000008
   },
   {
     "date": "2026-03-19",
@@ -795,17 +795,17 @@
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.21999999999999997
+    "three_inst_ratio_change_20": 0.22999999999999998
   },
   {
     "date": "2026-03-20",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.25,
+    "foreign_ratio": 0.24,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6112103653094386,
-    "three_inst_ratio": -0.3612103653094386,
+    "three_inst_ratio": -0.37121036530943863,
     "foreign_net": -10000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -837,7 +837,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.23224466623055068
+    "three_inst_ratio_change_20": 0.2422446662305507
   },
   {
     "date": "2026-03-25",
@@ -851,45 +851,45 @@
     "foreign_net": 19000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.2723137151002718
+    "three_inst_ratio_change_20": 0.2823137151002718
   },
   {
     "date": "2026-03-26",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.38,
+    "foreign_ratio": 0.37,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6028222063210915,
-    "three_inst_ratio": -0.2228222063210915,
+    "three_inst_ratio": -0.23282220632109152,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 3280,
-    "three_inst_ratio_change_20": 0.32070187408861894
+    "three_inst_ratio_change_20": 0.32070187408861883
   },
   {
     "date": "2026-03-27",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.36,
+    "foreign_ratio": 0.35,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.609877977860375,
-    "three_inst_ratio": -0.24987797786037502,
+    "three_inst_ratio": -0.25987797786037503,
     "foreign_net": -30071,
     "trust_net": 0,
     "dealer_net": -2759,
-    "three_inst_ratio_change_20": 0.2341192151752025
+    "three_inst_ratio_change_20": 0.2241192151752025
   },
   {
     "date": "2026-03-30",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.85,
+    "foreign_ratio": 0.84,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.586368116403096,
-    "three_inst_ratio": 0.2636318835969039,
+    "three_inst_ratio": 0.2536318835969039,
     "foreign_net": 181000,
     "trust_net": 0,
     "dealer_net": 9193,
@@ -907,45 +907,45 @@
     "foreign_net": -54950,
     "trust_net": 0,
     "dealer_net": -933,
-    "three_inst_ratio_change_20": 0.6752430545787841
+    "three_inst_ratio_change_20": 0.6852430545787841
   },
   {
     "date": "2026-04-01",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.11,
+    "foreign_ratio": 1.1,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5856367098571609,
-    "three_inst_ratio": 0.5243632901428392,
+    "three_inst_ratio": 0.5143632901428392,
     "foreign_net": 116000,
     "trust_net": 0,
     "dealer_net": 1219,
-    "three_inst_ratio_change_20": 0.9583604831784167
+    "three_inst_ratio_change_20": 0.9483604831784167
   },
   {
     "date": "2026-04-02",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.35,
+    "foreign_ratio": 1.34,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5984235375832998,
-    "three_inst_ratio": 0.7515764624167003,
+    "three_inst_ratio": 0.7415764624167003,
     "foreign_net": 94000,
     "trust_net": 0,
     "dealer_net": -5000,
-    "three_inst_ratio_change_20": 1.165573655452278
+    "three_inst_ratio_change_20": 1.1555736554522777
   },
   {
     "date": "2026-04-07",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.2,
+    "foreign_ratio": 1.19,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5984235375832998,
-    "three_inst_ratio": 0.6015764624167002,
+    "three_inst_ratio": 0.5915764624167001,
     "foreign_net": -59000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -970,10 +970,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.04,
+    "foreign_ratio": 1.03,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5984235375832998,
-    "three_inst_ratio": 0.44157646241670023,
+    "three_inst_ratio": 0.4315764624167002,
     "foreign_net": -116600,
     "trust_net": 0,
     "dealer_net": -2029,
@@ -984,24 +984,24 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 0.82,
+    "foreign_ratio": 0.81,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6060956342189832,
-    "three_inst_ratio": 0.2139043657810168,
+    "three_inst_ratio": 0.2039043657810169,
     "foreign_net": -85000,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": 0.5542880013011875
+    "three_inst_ratio_change_20": 0.5542880013011876
   },
   {
     "date": "2026-04-13",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.06,
+    "foreign_ratio": 1.05,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6060956342189832,
-    "three_inst_ratio": 0.4539043657810169,
+    "three_inst_ratio": 0.4439043657810169,
     "foreign_net": 93000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1061,7 +1061,7 @@
     "foreign_net": 38000,
     "trust_net": 0,
     "dealer_net": 1,
-    "three_inst_ratio_change_20": 0.6551172884560006
+    "three_inst_ratio_change_20": 0.6651172884560006
   },
   {
     "date": "2026-04-20",
@@ -1089,21 +1089,21 @@
     "foreign_net": 84000,
     "trust_net": 0,
     "dealer_net": 42,
-    "three_inst_ratio_change_20": 1.3357412856490365
+    "three_inst_ratio_change_20": 1.3457412856490363
   },
   {
     "date": "2026-04-22",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.68,
+    "foreign_ratio": 1.67,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6054128176184073,
-    "three_inst_ratio": 1.0745871823815927,
+    "three_inst_ratio": 1.0645871823815927,
     "foreign_net": 35000,
     "trust_net": 0,
     "dealer_net": 22,
-    "three_inst_ratio_change_20": 1.3857975476910314
+    "three_inst_ratio_change_20": 1.3757975476910314
   },
   {
     "date": "2026-04-23",
@@ -1124,14 +1124,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.61,
+    "foreign_ratio": 1.6,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5933088064928442,
-    "three_inst_ratio": 1.0166911935071559,
+    "three_inst_ratio": 1.0066911935071559,
     "foreign_net": -22000,
     "trust_net": 0,
     "dealer_net": -3,
-    "three_inst_ratio_change_20": 1.2779015588165945
+    "three_inst_ratio_change_20": 1.2679015588165945
   },
   {
     "date": "2026-04-27",
@@ -1145,17 +1145,17 @@
     "foreign_net": -9998,
     "trust_net": 0,
     "dealer_net": 2,
-    "three_inst_ratio_change_20": 1.209518514559338
+    "three_inst_ratio_change_20": 1.2195185145593377
   },
   {
     "date": "2026-04-28",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.62,
+    "foreign_ratio": 1.61,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5932576591819396,
-    "three_inst_ratio": 1.0267423408180605,
+    "three_inst_ratio": 1.0167423408180605,
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": 18,
@@ -1166,10 +1166,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.64,
+    "foreign_ratio": 1.63,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5830077380766667,
-    "three_inst_ratio": 1.0569922619233332,
+    "three_inst_ratio": 1.0469922619233332,
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 4008,
@@ -1201,17 +1201,17 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 3116,
-    "three_inst_ratio_change_20": 0.5008330004495849
+    "three_inst_ratio_change_20": 0.5108330004495849
   },
   {
     "date": "2026-05-05",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.62,
+    "foreign_ratio": 1.61,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5748113815042117,
-    "three_inst_ratio": 1.0451886184957884,
+    "three_inst_ratio": 1.0351886184957884,
     "foreign_net": 2950,
     "trust_net": 0,
     "dealer_net": -3,
@@ -1222,14 +1222,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.93,
+    "foreign_ratio": 1.92,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5829207876481289,
-    "three_inst_ratio": 1.3470792123518711,
+    "three_inst_ratio": 1.3370792123518709,
     "foreign_net": 94000,
     "trust_net": 0,
     "dealer_net": -3171,
-    "three_inst_ratio_change_20": 0.745502749935171
+    "three_inst_ratio_change_20": 0.7455027499351707
   },
   {
     "date": "2026-05-07",
@@ -1250,38 +1250,38 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.83,
+    "foreign_ratio": 1.82,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5754072476762498,
-    "three_inst_ratio": 1.2545927523237501,
+    "three_inst_ratio": 1.2445927523237503,
     "foreign_net": -176987,
     "trust_net": 0,
     "dealer_net": -172,
-    "three_inst_ratio_change_20": 0.8130162899070499
+    "three_inst_ratio_change_20": 0.8130162899070501
   },
   {
     "date": "2026-05-11",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.3,
+    "foreign_ratio": 1.29,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5956206649457302,
-    "three_inst_ratio": 0.7043793350542699,
+    "three_inst_ratio": 0.6943793350542699,
     "foreign_net": -217000,
     "trust_net": 0,
     "dealer_net": -7904,
-    "three_inst_ratio_change_20": 0.49047496927325307
+    "three_inst_ratio_change_20": 0.49047496927325296
   },
   {
     "date": "2026-05-12",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.48,
+    "foreign_ratio": 1.47,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6035382686737554,
-    "three_inst_ratio": 0.8764617313262446,
+    "three_inst_ratio": 0.8664617313262446,
     "foreign_net": 69029,
     "trust_net": 0,
     "dealer_net": -3096,
@@ -1320,14 +1320,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.46,
+    "foreign_ratio": 1.45,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6009809031285276,
-    "three_inst_ratio": 0.8590190968714724,
+    "three_inst_ratio": 0.8490190968714724,
     "foreign_net": -20000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.6351147310904556
+    "three_inst_ratio_change_20": 0.6251147310904556
   },
   {
     "date": "2026-05-18",
@@ -1362,14 +1362,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.69,
+    "foreign_ratio": 1.68,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6007021502840978,
-    "three_inst_ratio": 1.0892978497159023,
+    "three_inst_ratio": 1.079297849715902,
     "foreign_net": -19024,
     "trust_net": 0,
     "dealer_net": -7126,
-    "three_inst_ratio_change_20": 0.1147669293763045
+    "three_inst_ratio_change_20": 0.10476692937630427
   },
   {
     "date": "2026-05-21",
@@ -1383,7 +1383,7 @@
     "foreign_net": -33000,
     "trust_net": 0,
     "dealer_net": 6752,
-    "three_inst_ratio_change_20": -0.03802200050431237
+    "three_inst_ratio_change_20": -0.02802200050431236
   },
   {
     "date": "2026-05-22",
@@ -1404,10 +1404,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.64,
+    "foreign_ratio": 1.63,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.600211136099414,
-    "three_inst_ratio": 1.039788863900586,
+    "three_inst_ratio": 1.0297888639005859,
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": -353,
@@ -1418,24 +1418,24 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.7,
+    "foreign_ratio": 1.69,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6007251665740048,
-    "three_inst_ratio": 1.0992748334259952,
+    "three_inst_ratio": 1.0892748334259952,
     "foreign_net": 23000,
     "trust_net": 0,
     "dealer_net": -201,
-    "three_inst_ratio_change_20": 0.11257852518774891
+    "three_inst_ratio_change_20": 0.1025785251877489
   },
   {
     "date": "2026-05-27",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.77,
+    "foreign_ratio": 1.76,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.6004412989984844,
-    "three_inst_ratio": 1.1695587010015156,
+    "three_inst_ratio": 1.1595587010015156,
     "foreign_net": 21000,
     "trust_net": 0,
     "dealer_net": 111,
@@ -1453,35 +1453,35 @@
     "foreign_net": 15000,
     "trust_net": 0,
     "dealer_net": 18981,
-    "three_inst_ratio_change_20": 0.20110779449215088
+    "three_inst_ratio_change_20": 0.2111077944921509
   },
   {
     "date": "2026-05-29",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.78,
+    "foreign_ratio": 1.77,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.3728945848807526,
-    "three_inst_ratio": 1.4071054151192475,
+    "three_inst_ratio": 1.3971054151192475,
     "foreign_net": -13000,
     "trust_net": 0,
     "dealer_net": 69996,
-    "three_inst_ratio_change_20": 0.38987787556575304
+    "three_inst_ratio_change_20": 0.37987787556575303
   },
   {
     "date": "2026-06-01",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.78,
+    "foreign_ratio": 1.77,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.1993466442505052,
-    "three_inst_ratio": 1.5806533557494948,
+    "three_inst_ratio": 1.5706533557494948,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 67862,
-    "three_inst_ratio_change_20": 0.5554570651570707
+    "three_inst_ratio_change_20": 0.5454570651570707
   },
   {
     "date": "2026-06-02",
@@ -1495,21 +1495,21 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 64021,
-    "three_inst_ratio_change_20": 0.709189836824734
+    "three_inst_ratio_change_20": 0.719189836824734
   },
   {
     "date": "2026-06-03",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 2.28,
+    "foreign_ratio": 2.27,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.36493606330400374,
-    "three_inst_ratio": 1.915063936695996,
+    "three_inst_ratio": 1.9050639366959963,
     "foreign_net": 182151,
     "trust_net": 0,
     "dealer_net": -128771,
-    "three_inst_ratio_change_20": 0.567984724344125
+    "three_inst_ratio_change_20": 0.5679847243441254
   },
   {
     "date": "2026-06-04",
@@ -1530,10 +1530,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 2.28,
+    "foreign_ratio": 2.27,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.3819553310074946,
-    "three_inst_ratio": 1.8980446689925052,
+    "three_inst_ratio": 1.8880446689925054,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": -655,
@@ -1544,10 +1544,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 2.21,
+    "foreign_ratio": 2.2,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.3226091061649388,
-    "three_inst_ratio": 1.8873908938350612,
+    "three_inst_ratio": 1.8773908938350614,
     "foreign_net": -27900,
     "trust_net": 0,
     "dealer_net": 23206,
@@ -1558,14 +1558,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 2.16,
+    "foreign_ratio": 2.15,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.3277494109108467,
-    "three_inst_ratio": 1.8322505890891534,
+    "three_inst_ratio": 1.8222505890891532,
     "foreign_net": -17990,
     "trust_net": 0,
     "dealer_net": -2010,
-    "three_inst_ratio_change_20": 0.9557888577629088
+    "three_inst_ratio_change_20": 0.9557888577629086
   },
   {
     "date": "2026-06-10",
@@ -1607,35 +1607,35 @@
     "foreign_net": -3900,
     "trust_net": 0,
     "dealer_net": 8000,
-    "three_inst_ratio_change_20": 0.9901819207554252
+    "three_inst_ratio_change_20": 1.0001819207554252
   },
   {
     "date": "2026-06-15",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 2.09,
+    "foreign_ratio": 2.08,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.21778269246605225,
-    "three_inst_ratio": 1.8722173075339477,
+    "three_inst_ratio": 1.8622173075339479,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 9000,
-    "three_inst_ratio_change_20": 0.8671193527614687
+    "three_inst_ratio_change_20": 0.8571193527614689
   },
   {
     "date": "2026-06-16",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 2.07,
+    "foreign_ratio": 2.06,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.19220903701377448,
-    "three_inst_ratio": 1.8777909629862253,
+    "three_inst_ratio": 1.8677909629862255,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 10000,
-    "three_inst_ratio_change_20": 0.77026932639503
+    "three_inst_ratio_change_20": 0.7602693263950302
   },
   {
     "date": "2026-06-17",
@@ -1649,7 +1649,7 @@
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": -78000,
-    "three_inst_ratio_change_20": 0.5690186007425564
+    "three_inst_ratio_change_20": 0.5790186007425566
   },
   {
     "date": "2026-06-18",
@@ -1684,10 +1684,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.61,
+    "foreign_ratio": 1.6,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.44019421656896673,
-    "three_inst_ratio": 1.1698057834310334,
+    "three_inst_ratio": 1.1598057834310334,
     "foreign_net": -15113,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1698,14 +1698,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.63,
+    "foreign_ratio": 1.62,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.4403757895226779,
-    "three_inst_ratio": 1.189624210477322,
+    "three_inst_ratio": 1.1796242104773222,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": -71,
-    "three_inst_ratio_change_20": 0.09034937705132684
+    "three_inst_ratio_change_20": 0.09034937705132706
   },
   {
     "date": "2026-06-25",
@@ -1719,21 +1719,21 @@
     "foreign_net": -50000,
     "trust_net": 0,
     "dealer_net": -1591,
-    "three_inst_ratio_change_20": -0.10400325910665109
+    "three_inst_ratio_change_20": -0.09400325910665108
   },
   {
     "date": "2026-06-26",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.57,
+    "foreign_ratio": 1.56,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.4550371661934688,
-    "three_inst_ratio": 1.1149628338065312,
+    "three_inst_ratio": 1.1049628338065314,
     "foreign_net": 19000,
     "trust_net": 0,
     "dealer_net": -4142,
-    "three_inst_ratio_change_20": -0.1431372226089529
+    "three_inst_ratio_change_20": -0.15313722260895268
   },
   {
     "date": "2026-06-29",
@@ -1747,17 +1747,17 @@
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": -2001,
-    "three_inst_ratio_change_20": -0.297259869768717
+    "three_inst_ratio_change_20": -0.287259869768717
   },
   {
     "date": "2026-06-30",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.46,
+    "foreign_ratio": 1.45,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.4654737749835433,
-    "three_inst_ratio": 0.9945262250164566,
+    "three_inst_ratio": 0.9845262250164566,
     "foreign_net": -45000,
     "trust_net": 0,
     "dealer_net": -2080,
@@ -1768,42 +1768,42 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.44,
+    "foreign_ratio": 1.43,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.47350390279555854,
-    "three_inst_ratio": 0.9664960972044414,
+    "three_inst_ratio": 0.9564960972044414,
     "foreign_net": -17000,
     "trust_net": 0,
     "dealer_net": -3140,
-    "three_inst_ratio_change_20": -0.787882358116081
+    "three_inst_ratio_change_20": -0.797882358116081
   },
   {
     "date": "2026-07-02",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.43,
+    "foreign_ratio": 1.42,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.4713915188552005,
-    "three_inst_ratio": 0.9586084811447995,
+    "three_inst_ratio": 0.9486084811447995,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 826,
-    "three_inst_ratio_change_20": -0.9564554555511966
+    "three_inst_ratio_change_20": -0.9564554555511968
   },
   {
     "date": "2026-07-03",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.3430495714622555,
+    "foreign_ratio": 1.34,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.47385170450970954,
-    "three_inst_ratio": 0.869197866952546,
+    "three_inst_ratio": 0.8661482954902906,
     "foreign_net": -34000,
     "trust_net": 0,
     "dealer_net": -962,
-    "three_inst_ratio_change_20": -1.0205218764720836
+    "three_inst_ratio_change_20": -1.023571447934339
   },
   {
     "date": "2026-07-06",
@@ -1817,21 +1817,21 @@
     "foreign_net": -13000,
     "trust_net": 0,
     "dealer_net": -541,
-    "three_inst_ratio_change_20": -1.0632799082621829
+    "three_inst_ratio_change_20": -1.053279908262183
   },
   {
     "date": "2026-07-07",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.32,
+    "foreign_ratio": 1.35,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.4900730741630894,
-    "three_inst_ratio": 0.8299269258369106,
+    "three_inst_ratio": 0.8599269258369107,
     "foreign_net": -51,
     "trust_net": 0,
     "dealer_net": -5802,
-    "three_inst_ratio_change_20": -1.0574639679981506
+    "three_inst_ratio_change_20": -1.0174639679981508
   },
   {
     "date": "2026-07-08",
@@ -1845,7 +1845,7 @@
     "foreign_net": -12999,
     "trust_net": 0,
     "dealer_net": -650,
-    "three_inst_ratio_change_20": -1.0039859508566407
+    "three_inst_ratio_change_20": -0.9939859508566404
   },
   {
     "date": "2026-07-09",
@@ -1901,7 +1901,7 @@
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 342,
-    "three_inst_ratio_change_20": -0.8978373075646361
+    "three_inst_ratio_change_20": -0.8878373075646363
   },
   {
     "date": "2026-07-16",
@@ -1915,7 +1915,7 @@
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 227,
-    "three_inst_ratio_change_20": -0.9128304410381469
+    "three_inst_ratio_change_20": -0.9028304410381471
   },
   {
     "date": "2026-07-17",
@@ -1936,14 +1936,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.54,
+    "foreign_ratio": 1.56,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.49581180244658046,
-    "three_inst_ratio": 1.0441881975534195,
+    "three_inst_ratio": 1.0641881975534195,
     "foreign_net": 15000,
     "trust_net": 0,
     "dealer_net": 439,
-    "three_inst_ratio_change_20": -0.010048799649333917
+    "three_inst_ratio_change_20": 0.0099512003506661
   },
   {
     "date": "2026-07-21",
@@ -1971,35 +1971,35 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 2799,
-    "three_inst_ratio_change_20": -0.09590471153683877
+    "three_inst_ratio_change_20": -0.08590471153683876
   },
   {
     "date": "2026-07-23",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.36,
+    "foreign_ratio": 1.5,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.4975866141349685,
-    "three_inst_ratio": 0.8624133858650316,
+    "three_inst_ratio": 1.0024133858650315,
     "foreign_net": -79000,
     "trust_net": 0,
     "dealer_net": -4492,
-    "three_inst_ratio_change_20": -0.32721082461229045
+    "three_inst_ratio_change_20": -0.17721082461229076
   },
   {
     "date": "2026-07-24",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.46,
+    "foreign_ratio": 1.49,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5058034296317854,
-    "three_inst_ratio": 0.9541965703682146,
+    "three_inst_ratio": 0.9841965703682146,
     "foreign_net": -16000,
     "trust_net": 0,
     "dealer_net": -3213,
-    "three_inst_ratio_change_20": -0.11135887152664992
+    "three_inst_ratio_change_20": -0.08135887152664989
   },
   {
     "date": "2026-07-27",
@@ -2013,21 +2013,21 @@
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": -572,
-    "three_inst_ratio_change_20": -0.1422290765301869
+    "three_inst_ratio_change_20": -0.13222907653018712
   },
   {
     "date": "2026-07-28",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.43,
+    "foreign_ratio": 1.46,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5087776457608854,
-    "three_inst_ratio": 0.9212223542391146,
+    "three_inst_ratio": 0.9512223542391146,
     "foreign_net": -23000,
     "trust_net": 0,
     "dealer_net": -591,
-    "three_inst_ratio_change_20": -0.1886231911114159
+    "three_inst_ratio_change_20": -0.15862319111141587
   },
   {
     "date": "2026-07-29",
@@ -2041,21 +2041,21 @@
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": -793,
-    "three_inst_ratio_change_20": -0.005331861654707559
+    "three_inst_ratio_change_20": 0.00466813834529245
   },
   {
     "date": "2026-07-30",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.4,
+    "foreign_ratio": 1.42,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5137926395950769,
-    "three_inst_ratio": 0.886207360404923,
+    "three_inst_ratio": 0.906207360404923,
     "foreign_net": -37965,
     "trust_net": 0,
     "dealer_net": -1168,
-    "three_inst_ratio_change_20": -0.08028873679951842
+    "three_inst_ratio_change_20": -0.050288736799518396
   },
   {
     "date": "2026-07-31",
@@ -2069,7 +2069,7 @@
     "foreign_net": -24035,
     "trust_net": 0,
     "dealer_net": 59,
-    "three_inst_ratio_change_20": -0.1122502361727079
+    "three_inst_ratio_change_20": -0.1022502361727079
   },
   {
     "date": "2026-08-03",
@@ -2083,7 +2083,7 @@
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 44,
-    "three_inst_ratio_change_20": 0.0072729021035354835
+    "three_inst_ratio_change_20": 0.010322473565790857
   },
   {
     "date": "2026-08-04",
@@ -2111,7 +2111,7 @@
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 31,
-    "three_inst_ratio_change_20": 0.1168507270845981
+    "three_inst_ratio_change_20": 0.08685072708459807
   },
   {
     "date": "2026-08-06",
@@ -2160,28 +2160,28 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.47,
+    "foreign_ratio": 1.46,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5121635977427669,
-    "three_inst_ratio": 0.9578364022572331,
+    "three_inst_ratio": 0.9478364022572331,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.02566897869561069
+    "three_inst_ratio_change_20": -0.0356689786956107
   },
   {
     "date": "2026-08-12",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.49,
+    "foreign_ratio": 1.48,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5121635977427669,
-    "three_inst_ratio": 0.9778364022572331,
+    "three_inst_ratio": 0.9678364022572331,
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.003456402287921545
+    "three_inst_ratio_change_20": -0.006543597712078464
   },
   {
     "date": "2026-08-13",
@@ -2202,42 +2202,42 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.5,
+    "foreign_ratio": 1.51,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5101330494998559,
-    "three_inst_ratio": 0.9898669505001441,
+    "three_inst_ratio": 0.9998669505001441,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 27,
-    "three_inst_ratio_change_20": -0.013198563578920464
+    "three_inst_ratio_change_20": -0.0031985635789204547
   },
   {
     "date": "2026-08-17",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.53,
+    "foreign_ratio": 1.52,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5101330494998559,
-    "three_inst_ratio": 1.019866950500144,
+    "three_inst_ratio": 1.009866950500144,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.02432124705327543
+    "three_inst_ratio_change_20": -0.05432124705327546
   },
   {
     "date": "2026-08-18",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.53,
+    "foreign_ratio": 1.52,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5098798703108784,
-    "three_inst_ratio": 1.0201201296891216,
+    "three_inst_ratio": 1.0101201296891216,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 99,
-    "three_inst_ratio_change_20": -0.04662287604398063
+    "three_inst_ratio_change_20": -0.05662287604398064
   },
   {
     "date": "2026-08-19",
@@ -2265,35 +2265,35 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": -186,
-    "three_inst_ratio_change_20": 0.16723107383267766
+    "three_inst_ratio_change_20": 0.027231073832677755
   },
   {
     "date": "2026-08-21",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.56,
+    "foreign_ratio": 1.55,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5103555403022908,
-    "three_inst_ratio": 1.0496444596977093,
+    "three_inst_ratio": 1.0396444596977092,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.09544788932949466
+    "three_inst_ratio_change_20": 0.055447889329494626
   },
   {
     "date": "2026-08-24",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.56,
+    "foreign_ratio": 1.55,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5103555403022908,
-    "three_inst_ratio": 1.0496444596977093,
+    "three_inst_ratio": 1.0396444596977092,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.076910702421365
+    "three_inst_ratio_change_20": 0.06691070242136499
   },
   {
     "date": "2026-08-25",
@@ -2307,7 +2307,7 @@
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": -353,
-    "three_inst_ratio_change_20": 0.10751935542112923
+    "three_inst_ratio_change_20": 0.0775193554211292
   },
   {
     "date": "2026-08-26",
@@ -2328,28 +2328,28 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.57,
+    "foreign_ratio": 1.56,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5120024837134175,
-    "three_inst_ratio": 1.0579975162865827,
+    "three_inst_ratio": 1.0479975162865824,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": -206,
-    "three_inst_ratio_change_20": 0.1717901558816597
+    "three_inst_ratio_change_20": 0.14179015588165944
   },
   {
     "date": "2026-08-28",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.58,
+    "foreign_ratio": 1.57,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5123298265032067,
-    "three_inst_ratio": 1.0676701734967935,
+    "three_inst_ratio": 1.0576701734967933,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": -128,
-    "three_inst_ratio_change_20": 0.22131192852470194
+    "three_inst_ratio_change_20": 0.2113119285247017
   },
   {
     "date": "2026-08-31",
@@ -2384,14 +2384,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.53,
+    "foreign_ratio": 1.56,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5119717953268748,
-    "three_inst_ratio": 1.0180282046731253,
+    "three_inst_ratio": 1.0480282046731253,
     "foreign_net": -40000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.07125055175161654
+    "three_inst_ratio_change_20": 0.10125055175161657
   },
   {
     "date": "2026-09-03",
@@ -2412,14 +2412,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.61,
+    "foreign_ratio": 1.6,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5057778559763331,
-    "three_inst_ratio": 1.104222144023667,
+    "three_inst_ratio": 1.094222144023667,
     "foreign_net": 26000,
     "trust_net": 0,
     "dealer_net": 2433,
-    "three_inst_ratio_change_20": 0.1773140654593517
+    "three_inst_ratio_change_20": 0.16731406545935168
   },
   {
     "date": "2026-09-07",
@@ -2440,24 +2440,24 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.53,
+    "foreign_ratio": 1.55,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5122300892469428,
-    "three_inst_ratio": 1.0177699107530573,
+    "three_inst_ratio": 1.0377699107530574,
     "foreign_net": -28000,
     "trust_net": 0,
     "dealer_net": -7518,
-    "three_inst_ratio_change_20": 0.05993350849582424
+    "three_inst_ratio_change_20": 0.08993350849582427
   },
   {
     "date": "2026-09-09",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.51,
+    "foreign_ratio": 1.5,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5165366928251064,
-    "three_inst_ratio": 0.9934633071748936,
+    "three_inst_ratio": 0.9834633071748936,
     "foreign_net": -40000,
     "trust_net": 0,
     "dealer_net": -1684,
@@ -2468,14 +2468,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.4,
+    "foreign_ratio": 1.41,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5160175476194251,
-    "three_inst_ratio": 0.8839824523805748,
+    "three_inst_ratio": 0.8939824523805748,
     "foreign_net": -43000,
     "trust_net": 0,
     "dealer_net": 203,
-    "three_inst_ratio_change_20": -0.09581544924984797
+    "three_inst_ratio_change_20": -0.08581544924984796
   },
   {
     "date": "2026-09-11",
@@ -2489,17 +2489,17 @@
     "foreign_net": 13000,
     "trust_net": 0,
     "dealer_net": -499,
-    "three_inst_ratio_change_20": -0.05716062352663798
+    "three_inst_ratio_change_20": -0.06716062352663799
   },
   {
     "date": "2026-09-14",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.46,
+    "foreign_ratio": 1.45,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5163090872915811,
-    "three_inst_ratio": 0.9436909127084189,
+    "three_inst_ratio": 0.9336909127084189,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 385,
@@ -2517,21 +2517,21 @@
     "foreign_net": -26000,
     "trust_net": 0,
     "dealer_net": -71,
-    "three_inst_ratio_change_20": -0.146610789934414
+    "three_inst_ratio_change_20": -0.136610789934414
   },
   {
     "date": "2026-09-16",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.42,
+    "foreign_ratio": 1.41,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5164037098167545,
-    "three_inst_ratio": 0.9035962901832454,
+    "three_inst_ratio": 0.8935962901832454,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 34,
-    "three_inst_ratio_change_20": -0.10652383950587618
+    "three_inst_ratio_change_20": -0.11652383950587619
   },
   {
     "date": "2026-09-17",
@@ -2559,7 +2559,7 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 38,
-    "three_inst_ratio_change_20": -0.12881268166885507
+    "three_inst_ratio_change_20": -0.11881268166885506
   },
   {
     "date": "2026-09-21",
@@ -2573,7 +2573,7 @@
     "foreign_net": 65000,
     "trust_net": 0,
     "dealer_net": 3836,
-    "three_inst_ratio_change_20": 0.05099737256263892
+    "three_inst_ratio_change_20": 0.06099737256263893
   },
   {
     "date": "2026-09-22",
@@ -2594,24 +2594,24 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.51,
+    "foreign_ratio": 1.5,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5189764195552536,
-    "three_inst_ratio": 0.9910235804447464,
+    "three_inst_ratio": 0.9810235804447464,
     "foreign_net": -28000,
     "trust_net": 0,
     "dealer_net": -843,
-    "three_inst_ratio_change_20": -0.04750075314415303
+    "three_inst_ratio_change_20": -0.05750075314415304
   },
   {
     "date": "2026-09-24",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.53,
+    "foreign_ratio": 1.52,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5171734768458681,
-    "three_inst_ratio": 1.012826523154132,
+    "three_inst_ratio": 1.0028265231541318,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 705,
@@ -2622,14 +2622,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.39,
+    "foreign_ratio": 1.38,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5205236257101165,
-    "three_inst_ratio": 0.8694763742898834,
+    "three_inst_ratio": 0.8594763742898834,
     "foreign_net": -64000,
     "trust_net": 0,
     "dealer_net": -1310,
-    "three_inst_ratio_change_20": -0.19819379920691005
+    "three_inst_ratio_change_20": -0.19819379920690983
   },
   {
     "date": "2026-09-30",
@@ -2664,38 +2664,38 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.5,
+    "foreign_ratio": 1.49,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.521707685957557,
-    "three_inst_ratio": 0.978292314042443,
+    "three_inst_ratio": 0.968292314042443,
     "foreign_net": 25000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.03973589063068228
+    "three_inst_ratio_change_20": -0.07973589063068232
   },
   {
     "date": "2026-10-05",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.53,
+    "foreign_ratio": 1.52,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5224058467514041,
-    "three_inst_ratio": 1.007594153248596,
+    "three_inst_ratio": 0.9975941532485959,
     "foreign_net": 11000,
     "trust_net": 0,
     "dealer_net": -273,
-    "three_inst_ratio_change_20": -0.02040592040353184
+    "three_inst_ratio_change_20": -0.03040592040353185
   },
   {
     "date": "2026-10-06",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.46,
+    "foreign_ratio": 1.45,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5231142370074322,
-    "three_inst_ratio": 0.9368857629925678,
+    "three_inst_ratio": 0.9268857629925678,
     "foreign_net": -32000,
     "trust_net": 0,
     "dealer_net": -277,
@@ -2706,14 +2706,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.3,
+    "foreign_ratio": 1.29,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.533755435041125,
-    "three_inst_ratio": 0.766244564958875,
+    "three_inst_ratio": 0.756244564958875,
     "foreign_net": -65000,
     "trust_net": 0,
     "dealer_net": -4161,
-    "three_inst_ratio_change_20": -0.3407516199632047
+    "three_inst_ratio_change_20": -0.3507516199632047
   },
   {
     "date": "2026-10-08",
@@ -2727,7 +2727,7 @@
     "foreign_net": -20000,
     "trust_net": 0,
     "dealer_net": -749,
-    "three_inst_ratio_change_20": -0.30344081258755795
+    "three_inst_ratio_change_20": -0.32344081258755797
   },
   {
     "date": "2026-10-12",
@@ -2741,7 +2741,7 @@
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 1,
-    "three_inst_ratio_change_20": -0.289131651643849
+    "three_inst_ratio_change_20": -0.279131651643849
   },
   {
     "date": "2026-10-13",
@@ -2755,7 +2755,7 @@
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.18965079684953023
+    "three_inst_ratio_change_20": -0.19965079684953024
   },
   {
     "date": "2026-10-14",
@@ -2783,7 +2783,7 @@
     "foreign_net": -20000,
     "trust_net": 0,
     "dealer_net": -1899,
-    "three_inst_ratio_change_20": -0.3093380975348531
+    "three_inst_ratio_change_20": -0.2993380975348531
   },
   {
     "date": "2026-10-16",
@@ -2804,10 +2804,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.2,
+    "foreign_ratio": 1.19,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5505317530178192,
-    "three_inst_ratio": 0.6494682469821808,
+    "three_inst_ratio": 0.6394682469821807,
     "foreign_net": 3030,
     "trust_net": 0,
     "dealer_net": -587,
@@ -2832,52 +2832,52 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.3,
+    "foreign_ratio": 1.29,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5415170394708912,
-    "three_inst_ratio": 0.7584829605291088,
+    "three_inst_ratio": 0.7484829605291088,
     "foreign_net": 21000,
     "trust_net": 0,
     "dealer_net": 3638,
-    "three_inst_ratio_change_20": -0.1623488174997454
+    "three_inst_ratio_change_20": -0.1723488174997454
   },
   {
     "date": "2026-10-22",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.23,
+    "foreign_ratio": 1.22,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.552439547714559,
-    "three_inst_ratio": 0.6775604522854409,
+    "three_inst_ratio": 0.6675604522854409,
     "foreign_net": -31000,
     "trust_net": 0,
     "dealer_net": -4271,
-    "three_inst_ratio_change_20": -0.42308137997490725
+    "three_inst_ratio_change_20": -0.43308137997490725
   },
   {
     "date": "2026-10-27",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.24,
+    "foreign_ratio": 1.23,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5528794145883382,
-    "three_inst_ratio": 0.6871205854116618,
+    "three_inst_ratio": 0.6771205854116618,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": -172,
-    "three_inst_ratio_change_20": -0.36605885418771167
+    "three_inst_ratio_change_20": -0.3760588541877117
   },
   {
     "date": "2026-10-28",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.26,
+    "foreign_ratio": 1.25,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5524114166935616,
-    "three_inst_ratio": 0.7075885833064384,
+    "three_inst_ratio": 0.6975885833064384,
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 183,
@@ -2895,17 +2895,17 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 589,
-    "three_inst_ratio_change_20": -0.31373165154155447
+    "three_inst_ratio_change_20": -0.30373165154155424
   },
   {
     "date": "2026-10-30",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.27,
+    "foreign_ratio": 1.26,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5558638601796191,
-    "three_inst_ratio": 0.7141361398203809,
+    "three_inst_ratio": 0.7041361398203809,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": -1939,
@@ -2930,14 +2930,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.35,
+    "foreign_ratio": 1.34,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5536415095208161,
-    "three_inst_ratio": 0.796358490479184,
+    "three_inst_ratio": 0.7863584904791839,
     "foreign_net": 16000,
     "trust_net": 0,
     "dealer_net": -382,
-    "three_inst_ratio_change_20": -0.11193382356325898
+    "three_inst_ratio_change_20": -0.12193382356325899
   },
   {
     "date": "2026-11-04",
@@ -2951,17 +2951,17 @@
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 549,
-    "three_inst_ratio_change_20": -0.16052982987892905
+    "three_inst_ratio_change_20": -0.15052982987892904
   },
   {
     "date": "2026-11-05",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.32,
+    "foreign_ratio": 1.31,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5512350285427569,
-    "three_inst_ratio": 0.7687649714572432,
+    "three_inst_ratio": 0.7587649714572432,
     "foreign_net": -29000,
     "trust_net": 0,
     "dealer_net": 392,
@@ -2972,10 +2972,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.33,
+    "foreign_ratio": 1.32,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5512350285427569,
-    "three_inst_ratio": 0.7787649714572432,
+    "three_inst_ratio": 0.7687649714572432,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -2993,7 +2993,7 @@
     "foreign_net": 25000,
     "trust_net": 0,
     "dealer_net": 151,
-    "three_inst_ratio_change_20": 0.07290656869569734
+    "three_inst_ratio_change_20": 0.08290656869569735
   },
   {
     "date": "2026-11-10",
@@ -3028,14 +3028,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.41,
+    "foreign_ratio": 1.4,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5488822522411473,
-    "three_inst_ratio": 0.8611177477588526,
+    "three_inst_ratio": 0.8511177477588526,
     "foreign_net": 25000,
     "trust_net": 0,
     "dealer_net": 597,
-    "three_inst_ratio_change_20": 0.16678609222780805
+    "three_inst_ratio_change_20": 0.15678609222780804
   },
   {
     "date": "2026-11-13",
@@ -3070,14 +3070,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.44,
+    "foreign_ratio": 1.43,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5476163562962596,
-    "three_inst_ratio": 0.8923836437037403,
+    "three_inst_ratio": 0.8823836437037403,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.26141422314651097
+    "three_inst_ratio_change_20": 0.25141422314651096
   },
   {
     "date": "2026-11-18",
@@ -3091,7 +3091,7 @@
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": -108,
-    "three_inst_ratio_change_20": 0.26263920124267504
+    "three_inst_ratio_change_20": 0.27263920124267504
   },
   {
     "date": "2026-11-19",
@@ -3119,7 +3119,7 @@
     "foreign_net": 52000,
     "trust_net": 0,
     "dealer_net": -451,
-    "three_inst_ratio_change_20": 0.33993676657952854
+    "three_inst_ratio_change_20": 0.34993676657952855
   },
   {
     "date": "2026-11-23",
@@ -3133,7 +3133,7 @@
     "foreign_net": 23000,
     "trust_net": 0,
     "dealer_net": 324,
-    "three_inst_ratio_change_20": 0.4816878612598502
+    "three_inst_ratio_change_20": 0.4916878612598502
   },
   {
     "date": "2026-11-24",
@@ -3147,7 +3147,7 @@
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.49212772813362937
+    "three_inst_ratio_change_20": 0.5021277281336294
   },
   {
     "date": "2026-11-25",
@@ -3161,31 +3161,31 @@
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 842,
-    "three_inst_ratio_change_20": 0.4838130320279346
+    "three_inst_ratio_change_20": 0.4938130320279346
   },
   {
     "date": "2026-11-26",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.71,
+    "foreign_ratio": 1.7,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5490945135814012,
-    "three_inst_ratio": 1.1609054864185988,
+    "three_inst_ratio": 1.1509054864185988,
     "foreign_net": -12000,
     "trust_net": 0,
     "dealer_net": -194,
-    "three_inst_ratio_change_20": 0.46181061480602126
+    "three_inst_ratio_change_20": 0.45181061480602125
   },
   {
     "date": "2026-11-27",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.73,
+    "foreign_ratio": 1.72,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5489308421865067,
-    "three_inst_ratio": 1.1810691578134933,
+    "three_inst_ratio": 1.1710691578134933,
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 64,
@@ -3196,66 +3196,66 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.73,
+    "foreign_ratio": 1.72,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.547273669313199,
-    "three_inst_ratio": 1.182726330686801,
+    "three_inst_ratio": 1.172726330686801,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 648,
-    "three_inst_ratio_change_20": 0.4353909265693401
+    "three_inst_ratio_change_20": 0.4253909265693401
   },
   {
     "date": "2026-12-01",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.73,
+    "foreign_ratio": 1.72,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5481457309641217,
-    "three_inst_ratio": 1.1818542690358784,
+    "three_inst_ratio": 1.1718542690358782,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": -341,
-    "three_inst_ratio_change_20": 0.3854957785566945
+    "three_inst_ratio_change_20": 0.38549577855669426
   },
   {
     "date": "2026-12-02",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.75,
+    "foreign_ratio": 1.74,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5390619685474727,
-    "three_inst_ratio": 1.2109380314525273,
+    "three_inst_ratio": 1.2009380314525273,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 3552,
-    "three_inst_ratio_change_20": 0.3931755472890134
+    "three_inst_ratio_change_20": 0.3831755472890134
   },
   {
     "date": "2026-12-03",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.75,
+    "foreign_ratio": 1.74,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5478158308087874,
-    "three_inst_ratio": 1.2021841691912125,
+    "three_inst_ratio": 1.1921841691912127,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -3423,
-    "three_inst_ratio_change_20": 0.4334191977339693
+    "three_inst_ratio_change_20": 0.43341919773396953
   },
   {
     "date": "2026-12-04",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.67,
+    "foreign_ratio": 1.66,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5492172671275721,
-    "three_inst_ratio": 1.1207827328724278,
+    "three_inst_ratio": 1.1107827328724278,
     "foreign_net": -32000,
     "trust_net": 0,
     "dealer_net": -548,
@@ -3266,28 +3266,28 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.66,
+    "foreign_ratio": 1.65,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5505880150598141,
-    "three_inst_ratio": 1.1094119849401858,
+    "three_inst_ratio": 1.0994119849401858,
     "foreign_net": -3980,
     "trust_net": 0,
     "dealer_net": -536,
-    "three_inst_ratio_change_20": 0.2702608512856134
+    "three_inst_ratio_change_20": 0.2602608512856134
   },
   {
     "date": "2026-12-08",
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.67,
+    "foreign_ratio": 1.66,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5443966330748178,
-    "three_inst_ratio": 1.1256033669251821,
+    "three_inst_ratio": 1.1156033669251821,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 2421,
-    "three_inst_ratio_change_20": 0.35624252929590083
+    "three_inst_ratio_change_20": 0.3462425292959008
   },
   {
     "date": "2026-12-09",
@@ -3308,10 +3308,10 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.48,
+    "foreign_ratio": 1.47,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.549406512177919,
-    "three_inst_ratio": 0.930593487822081,
+    "three_inst_ratio": 0.920593487822081,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": -48,
@@ -3336,14 +3336,14 @@
     "code": "7709",
     "name": "榮田",
     "market": "TPEX",
-    "foreign_ratio": 1.53,
+    "foreign_ratio": 1.52,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.5484398280018229,
-    "three_inst_ratio": 0.9815601719981771,
+    "three_inst_ratio": 0.9715601719981771,
     "foreign_net": -10000,
     "trust_net": 0,
     "dealer_net": 28,
-    "three_inst_ratio_change_20": 0.08917652829443679
+    "three_inst_ratio_change_20": 0.07917652829443678
   },
   {
     "date": "2026-12-15",
@@ -3357,7 +3357,7 @@
     "foreign_net": -6081,
     "trust_net": 0,
     "dealer_net": 258,
-    "three_inst_ratio_change_20": 0.06983632860510558
+    "three_inst_ratio_change_20": 0.07983632860510559
   },
   {
     "date": "2026-12-16",
@@ -3455,6 +3455,20 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 1501,
-    "three_inst_ratio_change_20": -0.1756627080352937
+    "three_inst_ratio_change_20": -0.1656627080352937
+  },
+  {
+    "date": "2026-12-28",
+    "code": "7709",
+    "name": "榮田",
+    "market": "TPEX",
+    "foreign_ratio": 1.5,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.5464808859941784,
+    "three_inst_ratio": 0.9535191140058216,
+    "foreign_net": -12000,
+    "trust_net": 0,
+    "dealer_net": -674,
+    "three_inst_ratio_change_20": -0.21755004380767173
   }
 ]

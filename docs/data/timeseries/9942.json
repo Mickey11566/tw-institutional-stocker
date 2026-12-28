@@ -277,7 +277,7 @@
     "foreign_net": -84000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 3.8748719813490213
   },
   {
     "date": "2025-10-09",
@@ -4380,5 +4380,19 @@
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": 0.013607446346450391
+  },
+  {
+    "date": "2026-12-28",
+    "code": "9942",
+    "name": "茂順",
+    "market": "TWSE",
+    "foreign_ratio": 4.13,
+    "trust_ratio": -0.0072148926929009784,
+    "dealer_ratio": -0.2712438907896123,
+    "three_inst_ratio": 3.8515412165174863,
+    "foreign_net": -6000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.021202482115484145
   }
 ]

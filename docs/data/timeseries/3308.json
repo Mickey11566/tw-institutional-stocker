@@ -1215,7 +1215,7 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.1471349999999999
+    "three_inst_ratio_change_20": -0.08880166666666667
   },
   {
     "date": "2026-01-16",
@@ -1229,7 +1229,7 @@
     "foreign_net": -17,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": -0.09380166666666667
+    "three_inst_ratio_change_20": -0.08546833333333326
   },
   {
     "date": "2026-01-19",
@@ -1243,7 +1243,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.08713499999999996
+    "three_inst_ratio_change_20": -0.0939916666666667
   },
   {
     "date": "2026-01-20",
@@ -1257,7 +1257,7 @@
     "foreign_net": -13000,
     "trust_net": 0,
     "dealer_net": -12000,
-    "three_inst_ratio_change_20": -0.13399166666666673
+    "three_inst_ratio_change_20": -0.12732500000000002
   },
   {
     "date": "2026-01-21",
@@ -1271,7 +1271,7 @@
     "foreign_net": -8000,
     "trust_net": 0,
     "dealer_net": -12000,
-    "three_inst_ratio_change_20": -0.15732500000000005
+    "three_inst_ratio_change_20": -0.16899166666666676
   },
   {
     "date": "2026-01-22",
@@ -1285,7 +1285,7 @@
     "foreign_net": 40044,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.102325
+    "three_inst_ratio_change_20": -0.1139916666666666
   },
   {
     "date": "2026-01-23",
@@ -1313,7 +1313,7 @@
     "foreign_net": 27000,
     "trust_net": 0,
     "dealer_net": -110,
-    "three_inst_ratio_change_20": -0.15084166666666665
+    "three_inst_ratio_change_20": -0.16084166666666666
   },
   {
     "date": "2026-01-27",
@@ -1327,7 +1327,7 @@
     "foreign_net": -26000,
     "trust_net": 0,
     "dealer_net": 7176,
-    "three_inst_ratio_change_20": -0.18888166666666661
+    "three_inst_ratio_change_20": -0.18255333333333335
   },
   {
     "date": "2026-01-28",
@@ -1341,7 +1341,7 @@
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.17255333333333334
+    "three_inst_ratio_change_20": -0.21255333333333326
   },
   {
     "date": "2026-01-29",
@@ -1355,7 +1355,7 @@
     "foreign_net": 42000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.13422
+    "three_inst_ratio_change_20": -0.1050000000000001
   },
   {
     "date": "2026-01-30",
@@ -1369,7 +1369,7 @@
     "foreign_net": 26000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": -0.06833333333333336
+    "three_inst_ratio_change_20": -0.08672500000000005
   },
   {
     "date": "2026-02-02",
@@ -1383,7 +1383,7 @@
     "foreign_net": 29000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": -0.038391666666666824
+    "three_inst_ratio_change_20": 0.11244666666666658
   },
   {
     "date": "2026-02-03",
@@ -1397,7 +1397,7 @@
     "foreign_net": 17000,
     "trust_net": 0,
     "dealer_net": 8432,
-    "three_inst_ratio_change_20": 0.15649999999999997
+    "three_inst_ratio_change_20": 0.17316666666666658
   },
   {
     "date": "2026-02-04",
@@ -1411,7 +1411,7 @@
     "foreign_net": 83000,
     "trust_net": 0,
     "dealer_net": 704,
-    "three_inst_ratio_change_20": 0.30433999999999994
+    "three_inst_ratio_change_20": 0.38434
   },
   {
     "date": "2026-02-05",
@@ -1439,7 +1439,7 @@
     "foreign_net": 20844,
     "trust_net": 0,
     "dealer_net": -32000,
-    "three_inst_ratio_change_20": 0.16577999999999993
+    "three_inst_ratio_change_20": 0.14911333333333326
   },
   {
     "date": "2026-02-09",
@@ -1453,7 +1453,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 6517,
-    "three_inst_ratio_change_20": 0.16997500000000004
+    "three_inst_ratio_change_20": 0.16915500000000006
   },
   {
     "date": "2026-02-10",
@@ -1467,7 +1467,7 @@
     "foreign_net": -54000,
     "trust_net": 0,
     "dealer_net": -3518,
-    "three_inst_ratio_change_20": 0.09329166666666677
+    "three_inst_ratio_change_20": 0.010108333333333386
   },
   {
     "date": "2026-02-11",
@@ -4394,5 +4394,19 @@
     "trust_net": 0,
     "dealer_net": -1000,
     "three_inst_ratio_change_20": -0.07166666666666677
+  },
+  {
+    "date": "2026-12-28",
+    "code": "3308",
+    "name": "聯德",
+    "market": "TWSE",
+    "foreign_ratio": 1.12,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.029871666666666668,
+    "three_inst_ratio": 1.1498716666666668,
+    "foreign_net": -11000,
+    "trust_net": 0,
+    "dealer_net": 2000,
+    "three_inst_ratio_change_20": -0.06499999999999972
   }
 ]

@@ -277,7 +277,7 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.08878999045890124
   },
   {
     "date": "2025-12-24",
@@ -291,7 +291,7 @@
     "foreign_net": 45000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.14878999045890123
+    "three_inst_ratio_change_20": -0.11121000954109878
   },
   {
     "date": "2025-12-26",
@@ -305,7 +305,7 @@
     "foreign_net": -16000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.1312100095410988
+    "three_inst_ratio_change_20": 0.028789990458901238
   },
   {
     "date": "2025-12-29",
@@ -333,7 +333,7 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06878999045890122
+    "three_inst_ratio_change_20": 0.05878999045890121
   },
   {
     "date": "2025-12-31",
@@ -347,7 +347,7 @@
     "foreign_net": 124000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.21878999045890124
+    "three_inst_ratio_change_20": 0.25
   },
   {
     "date": "2026-01-02",
@@ -361,7 +361,7 @@
     "foreign_net": -35000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.19999999999999996
+    "three_inst_ratio_change_20": 0.21999999999999997
   },
   {
     "date": "2026-01-05",
@@ -375,7 +375,7 @@
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.21247952774815326
+    "three_inst_ratio_change_20": 0.23247952774815328
   },
   {
     "date": "2026-01-06",
@@ -403,7 +403,7 @@
     "foreign_net": 14000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.3186783471185365
+    "three_inst_ratio_change_20": 0.34867834711853646
   },
   {
     "date": "2026-01-08",
@@ -417,7 +417,7 @@
     "foreign_net": 36000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.39743858324445985
+    "three_inst_ratio_change_20": 0.38743858324445984
   },
   {
     "date": "2026-01-09",
@@ -431,7 +431,7 @@
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 2000,
-    "three_inst_ratio_change_20": 0.379918110992613
+    "three_inst_ratio_change_20": 0.38991811099261303
   },
   {
     "date": "2026-01-12",
@@ -3666,5 +3666,19 @@
     "trust_net": 0,
     "dealer_net": 51000,
     "three_inst_ratio_change_20": 0.249264238697392
+  },
+  {
+    "date": "2026-12-28",
+    "code": "6614",
+    "name": "資拓宏宇",
+    "market": "TWSE",
+    "foreign_ratio": 0.89,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.8177060993692318,
+    "three_inst_ratio": 0.07229390063076824,
+    "foreign_net": 139000,
+    "trust_net": 0,
+    "dealer_net": -17000,
+    "three_inst_ratio_change_20": 0.3743870722084722
   }
 ]

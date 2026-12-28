@@ -4379,7 +4379,7 @@
     "foreign_net": -11000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.010000000000000009
+    "three_inst_ratio_change_20": -0.006940492580694402
   },
   {
     "date": "2026-12-24",
@@ -4393,6 +4393,20 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.003059507419305607
+    "three_inst_ratio_change_20": 0.0015297537096528036
+  },
+  {
+    "date": "2026-12-28",
+    "code": "1539",
+    "name": "巨庭",
+    "market": "TWSE",
+    "foreign_ratio": 1.01,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.03668196420376319,
+    "three_inst_ratio": 1.0466819642037632,
+    "foreign_net": -6000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.008470246290347205
   }
 ]

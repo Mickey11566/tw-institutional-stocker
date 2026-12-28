@@ -4,10 +4,10 @@
     "code": "7872",
     "name": "登豐",
     "market": "TPEX",
-    "foreign_ratio": 7.2,
+    "foreign_ratio": 7.19,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 7.2,
+    "three_inst_ratio": 7.19,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -67,6 +67,20 @@
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.0
+  },
+  {
+    "date": "2026-12-28",
+    "code": "7872",
+    "name": "登豐",
+    "market": "TPEX",
+    "foreign_ratio": 7.23,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.046002437538086534,
+    "three_inst_ratio": 7.183997562461914,
+    "foreign_net": 7000,
+    "trust_net": 0,
+    "dealer_net": -15098,
     "three_inst_ratio_change_20": 0.0
   }
 ]

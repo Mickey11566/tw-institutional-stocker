@@ -4,10 +4,10 @@
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.12,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.13,
+    "three_inst_ratio": 0.12,
     "foreign_net": -400,
     "trust_net": 0,
     "dealer_net": 0,
@@ -18,10 +18,10 @@
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.12,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.13,
+    "three_inst_ratio": 0.12,
     "foreign_net": -87,
     "trust_net": 0,
     "dealer_net": 0,
@@ -46,59 +46,31 @@
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
-    "foreign_ratio": 0.11,
+    "foreign_ratio": 0.1,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.11,
+    "three_inst_ratio": 0.1,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.01999999999999999
   },
   {
     "date": "2026-02-04",
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
-    "foreign_ratio": 0.1,
+    "foreign_ratio": 0.09,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.1,
+    "three_inst_ratio": 0.09,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.03
   },
   {
     "date": "2026-02-05",
-    "code": "2948",
-    "name": "寶陞",
-    "market": "TPEX",
-    "foreign_ratio": 0.09,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.09,
-    "foreign_net": -2000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
-  },
-  {
-    "date": "2026-02-10",
-    "code": "2948",
-    "name": "寶陞",
-    "market": "TPEX",
-    "foreign_ratio": 0.09,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.09,
-    "foreign_net": -1000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
-  },
-  {
-    "date": "2026-02-11",
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
@@ -106,13 +78,27 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.08,
-    "foreign_net": -3000,
+    "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.039999999999999994
   },
   {
-    "date": "2026-02-25",
+    "date": "2026-02-10",
+    "code": "2948",
+    "name": "寶陞",
+    "market": "TPEX",
+    "foreign_ratio": 0.08,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 0.08,
+    "foreign_net": -1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.03
+  },
+  {
+    "date": "2026-02-11",
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
@@ -120,10 +106,24 @@
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
     "three_inst_ratio": 0.07,
+    "foreign_net": -3000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.039999999999999994
+  },
+  {
+    "date": "2026-02-25",
+    "code": "2948",
+    "name": "寶陞",
+    "market": "TPEX",
+    "foreign_ratio": 0.06,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 0.06,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.05
   },
   {
     "date": "2026-03-03",
@@ -137,24 +137,10 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.05
   },
   {
     "date": "2026-03-04",
-    "code": "2948",
-    "name": "寶陞",
-    "market": "TPEX",
-    "foreign_ratio": 0.06,
-    "trust_ratio": 0.0,
-    "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.06,
-    "foreign_net": -2000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
-  },
-  {
-    "date": "2026-03-10",
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
@@ -165,35 +151,49 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.06
+  },
+  {
+    "date": "2026-03-10",
+    "code": "2948",
+    "name": "寶陞",
+    "market": "TPEX",
+    "foreign_ratio": 0.04,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 0.0,
+    "three_inst_ratio": 0.04,
+    "foreign_net": -2000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.07
   },
   {
     "date": "2026-03-11",
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
-    "foreign_ratio": 0.04,
+    "foreign_ratio": 0.03,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.04,
+    "three_inst_ratio": 0.03,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.08
   },
   {
     "date": "2026-03-12",
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
-    "foreign_ratio": 0.04,
+    "foreign_ratio": 0.03,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.04,
+    "three_inst_ratio": 0.03,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.07
   },
   {
     "date": "2026-03-20",
@@ -207,35 +207,35 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.05
   },
   {
     "date": "2026-03-23",
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
-    "foreign_ratio": 0.03,
+    "foreign_ratio": 0.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.03,
+    "three_inst_ratio": 0.02,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.05
   },
   {
     "date": "2026-03-25",
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
-    "foreign_ratio": 0.03,
+    "foreign_ratio": 0.02,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.03,
+    "three_inst_ratio": 0.02,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.05
   },
   {
     "date": "2026-04-02",
@@ -249,35 +249,35 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.030000000000000002
   },
   {
     "date": "2026-04-07",
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.04
   },
   {
     "date": "2026-04-08",
     "code": "2948",
     "name": "寶陞",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.04
   },
   {
     "date": "2026-05-11",
@@ -291,7 +291,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.12000000000000001
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-06-17",
@@ -305,6 +305,6 @@
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.13
+    "three_inst_ratio_change_20": -0.01
   }
 ]

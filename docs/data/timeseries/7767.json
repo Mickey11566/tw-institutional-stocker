@@ -4,10 +4,10 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.02,
+    "three_inst_ratio": 0.01,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -18,10 +18,10 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.12,
+    "foreign_ratio": 0.11,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.12,
+    "three_inst_ratio": 0.11,
     "foreign_net": 29000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -32,10 +32,10 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.12,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.13,
+    "three_inst_ratio": 0.12,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -60,10 +60,10 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 0.08,
+    "three_inst_ratio": 0.07,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -74,10 +74,10 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.03,
+    "foreign_ratio": 0.02,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01590033222591362,
-    "three_inst_ratio": 0.014099667774086378,
+    "three_inst_ratio": 0.00409966777408638,
     "foreign_net": -14000,
     "trust_net": 0,
     "dealer_net": -4786,
@@ -88,10 +88,10 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.02,
+    "foreign_ratio": 0.01,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.019222591362126246,
-    "three_inst_ratio": 0.0007774086378737541,
+    "three_inst_ratio": -0.009222591362126246,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": -1000,
@@ -130,14 +130,14 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.03,
+    "foreign_ratio": 0.02,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.009514950166112954,
+    "three_inst_ratio": -0.00048504983388704404,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.010485049833887044
   },
   {
     "date": "2026-01-12",
@@ -151,7 +151,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.11048504983388704
   },
   {
     "date": "2026-01-13",
@@ -165,10 +165,24 @@
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.11048504983388704
   },
   {
     "date": "2026-01-20",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.02,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.020485049833887044,
+    "three_inst_ratio": -0.00048504983388704404,
+    "foreign_net": -2000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.008737541528239202
+  },
+  {
+    "date": "2026-01-22",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -176,24 +190,10 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
     "three_inst_ratio": 0.009514950166112954,
-    "foreign_net": -2000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
-  },
-  {
-    "date": "2026-01-22",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.04,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.019514950166112956,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.009999999999999998
   },
   {
     "date": "2026-02-02",
@@ -207,21 +207,21 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.009999999999999998
   },
   {
     "date": "2026-02-03",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.04,
+    "foreign_ratio": 0.03,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.019514950166112956,
+    "three_inst_ratio": 0.009514950166112954,
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.009999999999999998
   },
   {
     "date": "2026-02-10",
@@ -235,35 +235,35 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.020000000000000004
   },
   {
     "date": "2026-02-11",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.08,
+    "foreign_ratio": 0.07,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.059514950166112954,
+    "three_inst_ratio": 0.04951495016611296,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.04000000000000001
   },
   {
     "date": "2026-02-24",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.12,
+    "foreign_ratio": 0.11,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.09951495016611295,
+    "three_inst_ratio": 0.08951495016611295,
     "foreign_net": 13000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.08
   },
   {
     "date": "2026-02-25",
@@ -277,7 +277,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.09
   },
   {
     "date": "2026-03-02",
@@ -291,7 +291,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.07951495016611294
+    "three_inst_ratio_change_20": 0.09999999999999999
   },
   {
     "date": "2026-03-04",
@@ -305,24 +305,10 @@
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.030485049833887043
+    "three_inst_ratio_change_20": 0.08
   },
   {
     "date": "2026-03-05",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.12,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.09951495016611295,
-    "foreign_net": 1000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.030485049833887057
-  },
-  {
-    "date": "2026-03-06",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -330,10 +316,24 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
     "three_inst_ratio": 0.08951495016611295,
+    "foreign_net": 1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.08
+  },
+  {
+    "date": "2026-03-06",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.1,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.020485049833887044,
+    "three_inst_ratio": 0.07951495016611296,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03951495016611295
+    "three_inst_ratio_change_20": 0.07
   },
   {
     "date": "2026-03-09",
@@ -347,21 +347,21 @@
     "foreign_net": -16000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.05048504983388705
+    "three_inst_ratio_change_20": 0.020000000000000004
   },
   {
     "date": "2026-03-10",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.05,
+    "foreign_ratio": 0.04,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.02951495016611296,
+    "three_inst_ratio": 0.019514950166112956,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01541528239202658
+    "three_inst_ratio_change_20": 0.010000000000000002
   },
   {
     "date": "2026-03-11",
@@ -375,10 +375,38 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.018737541528239202
+    "three_inst_ratio_change_20": 0.010000000000000002
   },
   {
     "date": "2026-03-13",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.04,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.020485049833887044,
+    "three_inst_ratio": 0.019514950166112956,
+    "foreign_net": 1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.010000000000000002
+  },
+  {
+    "date": "2026-03-16",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.05,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.020485049833887044,
+    "three_inst_ratio": 0.02951495016611296,
+    "foreign_net": 3000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.020000000000000004
+  },
+  {
+    "date": "2026-03-17",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -389,49 +417,21 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.028737541528239204
-  },
-  {
-    "date": "2026-03-16",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.06,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.03951495016611295,
-    "foreign_net": 3000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.039999999999999994
-  },
-  {
-    "date": "2026-03-17",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.06,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.03951495016611295,
-    "foreign_net": 1000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.029999999999999995
+    "three_inst_ratio_change_20": 0.020000000000000004
   },
   {
     "date": "2026-03-18",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.07,
+    "foreign_ratio": 0.06,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.04951495016611296,
+    "three_inst_ratio": 0.03951495016611295,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05
+    "three_inst_ratio_change_20": 0.029999999999999995
   },
   {
     "date": "2026-03-20",
@@ -445,7 +445,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.029999999999999995
+    "three_inst_ratio_change_20": 0.009999999999999992
   },
   {
     "date": "2026-03-23",
@@ -459,24 +459,38 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.029999999999999995
+    "three_inst_ratio_change_20": -0.010000000000000009
   },
   {
     "date": "2026-03-25",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.06,
+    "foreign_ratio": 0.05,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.03951495016611295,
+    "three_inst_ratio": 0.02951495016611296,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.019999999999999993
+    "three_inst_ratio_change_20": -0.06
   },
   {
     "date": "2026-03-26",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.07,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.020485049833887044,
+    "three_inst_ratio": 0.04951495016611296,
+    "foreign_net": 7000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.04999999999999999
+  },
+  {
+    "date": "2026-03-27",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -484,55 +498,27 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
     "three_inst_ratio": 0.059514950166112954,
-    "foreign_net": 7000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05
-  },
-  {
-    "date": "2026-03-27",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.09,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.06951495016611295,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.04999999999999999
+    "three_inst_ratio_change_20": -0.039999999999999994
   },
   {
     "date": "2026-03-30",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.1,
+    "foreign_ratio": 0.09,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.07951495016611296,
+    "three_inst_ratio": 0.06951495016611295,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05
+    "three_inst_ratio_change_20": -0.03
   },
   {
     "date": "2026-03-31",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.1,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.07951495016611296,
-    "foreign_net": -1000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
-  },
-  {
-    "date": "2026-04-10",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -540,10 +526,24 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
     "three_inst_ratio": 0.06951495016611295,
-    "foreign_net": -2000,
+    "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": -0.03
+  },
+  {
+    "date": "2026-04-10",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.08,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.020485049833887044,
+    "three_inst_ratio": 0.059514950166112954,
+    "foreign_net": -2000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.039999999999999994
   },
   {
     "date": "2026-04-13",
@@ -557,10 +557,24 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.03
+    "three_inst_ratio_change_20": 0.04999999999999999
   },
   {
     "date": "2026-04-15",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.1,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.020485049833887044,
+    "three_inst_ratio": 0.07951495016611296,
+    "foreign_net": 4000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.05
+  },
+  {
+    "date": "2026-05-11",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -568,24 +582,10 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
     "three_inst_ratio": 0.08951495016611295,
-    "foreign_net": 4000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
-  },
-  {
-    "date": "2026-05-11",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.12,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.09951495016611295,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.009999999999999995
+    "three_inst_ratio_change_20": 0.03
   },
   {
     "date": "2026-05-13",
@@ -599,17 +599,17 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.009999999999999995
+    "three_inst_ratio_change_20": 0.020000000000000004
   },
   {
     "date": "2026-05-28",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.11,
+    "foreign_ratio": 0.1,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.08951495016611295,
+    "three_inst_ratio": 0.07951495016611296,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -620,14 +620,14 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.11,
+    "foreign_ratio": 0.1,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.08951495016611295,
+    "three_inst_ratio": 0.07951495016611296,
     "foreign_net": 1060,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-06-16",
@@ -641,10 +641,38 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-06-17",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.09,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.020485049833887044,
+    "three_inst_ratio": 0.06951495016611295,
+    "foreign_net": -1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.020000000000000004
+  },
+  {
+    "date": "2026-06-18",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.1,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.020485049833887044,
+    "three_inst_ratio": 0.07951495016611296,
+    "foreign_net": 3000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.009999999999999995
+  },
+  {
+    "date": "2026-06-23",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -655,35 +683,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06
-  },
-  {
-    "date": "2026-06-18",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.11,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.08951495016611295,
-    "foreign_net": 3000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06
-  },
-  {
-    "date": "2026-06-23",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.11,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.08951495016611295,
-    "foreign_net": -1000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-06-24",
@@ -697,35 +697,35 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-06-25",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.11,
+    "foreign_ratio": 0.1,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.08951495016611295,
+    "three_inst_ratio": 0.07951495016611296,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.039999999999999994
+    "three_inst_ratio_change_20": -0.009999999999999995
   },
   {
     "date": "2026-06-29",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.11,
+    "foreign_ratio": 0.1,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.08951495016611295,
+    "three_inst_ratio": 0.07951495016611296,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-06-30",
@@ -739,49 +739,49 @@
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.020000000000000004
+    "three_inst_ratio_change_20": -0.020000000000000004
   },
   {
     "date": "2026-07-01",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.07,
+    "foreign_ratio": 0.06,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.04951495016611296,
+    "three_inst_ratio": 0.03951495016611295,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.010000000000000009
+    "three_inst_ratio_change_20": -0.04000000000000001
   },
   {
     "date": "2026-07-02",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.09,
+    "foreign_ratio": 0.08,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.06951495016611295,
+    "three_inst_ratio": 0.059514950166112954,
     "foreign_net": 6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.009999999999999995
+    "three_inst_ratio_change_20": -0.020000000000000004
   },
   {
     "date": "2026-07-03",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.12654485049833886,
+    "foreign_ratio": 0.12,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.10605980066445181,
+    "three_inst_ratio": 0.09951495016611295,
     "foreign_net": 11000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03654485049833886
+    "three_inst_ratio_change_20": 0.01999999999999999
   },
   {
     "date": "2026-07-14",
@@ -802,17 +802,31 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
+    "foreign_ratio": 0.13,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.020485049833887044,
+    "three_inst_ratio": 0.10951495016611296,
+    "foreign_net": 13000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.03
+  },
+  {
+    "date": "2026-07-16",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
     "foreign_ratio": 0.14,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
     "three_inst_ratio": 0.11951495016611297,
-    "foreign_net": 13000,
+    "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": 0.04000000000000001
   },
   {
-    "date": "2026-07-16",
+    "date": "2026-07-17",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -820,24 +834,10 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
     "three_inst_ratio": 0.12951495016611295,
-    "foreign_net": 4000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06
-  },
-  {
-    "date": "2026-07-17",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.16,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.13951495016611296,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.07
+    "three_inst_ratio_change_20": 0.06
   },
   {
     "date": "2026-07-20",
@@ -851,7 +851,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05
+    "three_inst_ratio_change_20": 0.06
   },
   {
     "date": "2026-07-21",
@@ -865,21 +865,21 @@
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03
+    "three_inst_ratio_change_20": 0.04999999999999999
   },
   {
     "date": "2026-07-22",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.14,
+    "foreign_ratio": 0.13,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.007196013289036544,
-    "three_inst_ratio": 0.13280398671096347,
+    "three_inst_ratio": 0.12280398671096346,
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 4000,
-    "three_inst_ratio_change_20": 0.043289036544850515
+    "three_inst_ratio_change_20": 0.0432890365448505
   },
   {
     "date": "2026-07-23",
@@ -907,7 +907,7 @@
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": 0.0033222591362126325
+    "three_inst_ratio_change_20": 0.013322259136212627
   },
   {
     "date": "2026-07-27",
@@ -928,14 +928,14 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.12,
+    "foreign_ratio": 0.11,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 0.09951495016611295,
+    "three_inst_ratio": 0.08951495016611295,
     "foreign_net": -7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01999999999999999
+    "three_inst_ratio_change_20": 0.009999999999999995
   },
   {
     "date": "2026-07-29",
@@ -949,35 +949,35 @@
     "foreign_net": -11000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.03
+    "three_inst_ratio_change_20": 0.0
   },
   {
     "date": "2026-07-30",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.09,
+    "foreign_ratio": 0.08,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0005514950166112956,
-    "three_inst_ratio": 0.0894485049833887,
+    "three_inst_ratio": 0.0794485049833887,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 6000,
-    "three_inst_ratio_change_20": -6.64451827242507e-05
+    "three_inst_ratio_change_20": 0.03993355481727576
   },
   {
     "date": "2026-07-31",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.09,
+    "foreign_ratio": 0.08,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0005514950166112956,
-    "three_inst_ratio": 0.0894485049833887,
+    "three_inst_ratio": 0.0794485049833887,
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -6.64451827242507e-05
+    "three_inst_ratio_change_20": 0.019933554817275753
   },
   {
     "date": "2026-08-03",
@@ -991,7 +991,7 @@
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.029933554817275748
+    "three_inst_ratio_change_20": 0.019933554817275753
   },
   {
     "date": "2026-08-04",
@@ -1005,35 +1005,35 @@
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": -2000,
-    "three_inst_ratio_change_20": 0.033289036544850506
+    "three_inst_ratio_change_20": 0.02328903654485051
   },
   {
     "date": "2026-08-05",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.14,
+    "foreign_ratio": 0.13,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.007196013289036544,
-    "three_inst_ratio": 0.13280398671096347,
+    "three_inst_ratio": 0.12280398671096346,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.07328903654485051
+    "three_inst_ratio_change_20": 0.02328903654485051
   },
   {
     "date": "2026-08-06",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.12,
+    "foreign_ratio": 0.11,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.007196013289036544,
-    "three_inst_ratio": 0.11280398671096345,
+    "three_inst_ratio": 0.10280398671096345,
     "foreign_net": -5971,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06328903654485049
+    "three_inst_ratio_change_20": 0.003289036544850507
   },
   {
     "date": "2026-08-07",
@@ -1047,45 +1047,45 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": 0.03661129568106314
+    "three_inst_ratio_change_20": 0.00661129568106314
   },
   {
     "date": "2026-08-10",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.14,
+    "foreign_ratio": 0.13,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0038737541528239203,
-    "three_inst_ratio": 0.13612624584717609,
+    "three_inst_ratio": 0.12612624584717608,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.030066445182724277
+    "three_inst_ratio_change_20": 0.02661129568106313
   },
   {
     "date": "2026-08-11",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.19,
+    "foreign_ratio": 0.18,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0038737541528239203,
-    "three_inst_ratio": 0.18612624584717608,
+    "three_inst_ratio": 0.17612624584717607,
     "foreign_net": 16000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.11661129568106313
+    "three_inst_ratio_change_20": 0.10661129568106312
   },
   {
     "date": "2026-08-12",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.17,
+    "foreign_ratio": 0.16,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.007196013289036544,
-    "three_inst_ratio": 0.16280398671096347,
+    "three_inst_ratio": 0.15280398671096346,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": -1000,
@@ -1103,35 +1103,35 @@
     "foreign_net": -14000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.016710963455149497
+    "three_inst_ratio_change_20": -0.006710963455149516
   },
   {
     "date": "2026-08-14",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.12,
+    "foreign_ratio": 0.11,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.007196013289036544,
-    "three_inst_ratio": 0.11280398671096345,
+    "three_inst_ratio": 0.10280398671096345,
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.026710963455149506
+    "three_inst_ratio_change_20": -0.026710963455149492
   },
   {
     "date": "2026-08-17",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.1,
+    "foreign_ratio": 0.09,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.007196013289036544,
-    "three_inst_ratio": 0.09280398671096346,
+    "three_inst_ratio": 0.08280398671096345,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.046710963455149496
+    "three_inst_ratio_change_20": -0.056710963455149505
   },
   {
     "date": "2026-08-18",
@@ -1159,63 +1159,63 @@
     "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.07332225913621263
+    "three_inst_ratio_change_20": -0.06332225913621262
   },
   {
     "date": "2026-08-20",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.11,
+    "foreign_ratio": 0.1,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.09948172757475084,
+    "three_inst_ratio": 0.08948172757475084,
     "foreign_net": 12000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.013322259136212614
+    "three_inst_ratio_change_20": -0.02332225913621261
   },
   {
     "date": "2026-08-21",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.14,
+    "foreign_ratio": 0.13,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.12948172757475085,
+    "three_inst_ratio": 0.11948172757475084,
     "foreign_net": 9000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.036644518272425264
+    "three_inst_ratio_change_20": 0.026644518272425255
   },
   {
     "date": "2026-08-24",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.2,
+    "foreign_ratio": 0.19,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.18948172757475085,
+    "three_inst_ratio": 0.17948172757475084,
     "foreign_net": 17000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06996677740863788
+    "three_inst_ratio_change_20": 0.05996677740863787
   },
   {
     "date": "2026-08-25",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.18,
+    "foreign_ratio": 0.17,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.16948172757475083,
+    "three_inst_ratio": 0.15948172757475085,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06996677740863788
+    "three_inst_ratio_change_20": 0.0699667774086379
   },
   {
     "date": "2026-08-26",
@@ -1243,10 +1243,24 @@
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05003322259136213
+    "three_inst_ratio_change_20": 0.06003322259136212
   },
   {
     "date": "2026-08-28",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.14,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.01051827242524917,
+    "three_inst_ratio": 0.12948172757475085,
+    "foreign_net": -1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.05003322259136214
+  },
+  {
+    "date": "2026-09-01",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -1254,24 +1268,10 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
     "three_inst_ratio": 0.13948172757475083,
-    "foreign_net": -1000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.05003322259136213
-  },
-  {
-    "date": "2026-09-01",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.16,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.14948172757475084,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.030033222591362138
+    "three_inst_ratio_change_20": 0.01667774086378737
   },
   {
     "date": "2026-09-02",
@@ -1292,14 +1292,14 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.16,
+    "foreign_ratio": 0.15,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.14948172757475084,
+    "three_inst_ratio": 0.13948172757475083,
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.01667774086378737
+    "three_inst_ratio_change_20": 0.036677740863787375
   },
   {
     "date": "2026-09-07",
@@ -1313,7 +1313,7 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03667774086378739
+    "three_inst_ratio_change_20": 0.02335548172757476
   },
   {
     "date": "2026-09-09",
@@ -1327,21 +1327,21 @@
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.02335548172757476
+    "three_inst_ratio_change_20": -0.02332225913621261
   },
   {
     "date": "2026-09-10",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.12,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.11948172757475084,
+    "three_inst_ratio": 0.10948172757475083,
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.016644518272425246
+    "three_inst_ratio_change_20": -0.0033222591362126186
   },
   {
     "date": "2026-09-11",
@@ -1355,35 +1355,35 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.06664451827242523
+    "three_inst_ratio_change_20": 0.016677740863787385
   },
   {
     "date": "2026-09-14",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.18,
+    "foreign_ratio": 0.17,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.16948172757475083,
+    "three_inst_ratio": 0.15948172757475085,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0066777408637873625
+    "three_inst_ratio_change_20": 0.0766777408637874
   },
   {
     "date": "2026-09-15",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.16,
+    "foreign_ratio": 0.15,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.14948172757475084,
+    "three_inst_ratio": 0.13948172757475083,
     "foreign_net": -8000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03667774086378739
+    "three_inst_ratio_change_20": 0.06999999999999999
   },
   {
     "date": "2026-09-16",
@@ -1397,38 +1397,52 @@
     "foreign_net": -5000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0166777408637874
+    "three_inst_ratio_change_20": 0.07
   },
   {
     "date": "2026-09-17",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.18,
+    "foreign_ratio": 0.17,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.16948172757475083,
+    "three_inst_ratio": 0.15948172757475085,
     "foreign_net": 10000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.07667774086378737
+    "three_inst_ratio_change_20": 0.07
   },
   {
     "date": "2026-09-18",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.2,
+    "foreign_ratio": 0.19,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.18948172757475085,
+    "three_inst_ratio": 0.17948172757475084,
     "foreign_net": 7000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.12000000000000001
+    "three_inst_ratio_change_20": 0.06
   },
   {
     "date": "2026-09-21",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.21,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.01051827242524917,
+    "three_inst_ratio": 0.19948172757475083,
+    "foreign_net": 5000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.01999999999999999
+  },
+  {
+    "date": "2026-09-22",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -1436,24 +1450,10 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
     "three_inst_ratio": 0.20948172757475084,
-    "foreign_net": 5000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.15
-  },
-  {
-    "date": "2026-09-22",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.23,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.21948172757475085,
     "foreign_net": 4000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.12000000000000001
+    "three_inst_ratio_change_20": 0.04999999999999999
   },
   {
     "date": "2026-09-24",
@@ -1467,21 +1467,21 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.09
+    "three_inst_ratio_change_20": 0.08000000000000002
   },
   {
     "date": "2026-09-29",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.24,
+    "foreign_ratio": 0.23,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.22948172757475083,
+    "three_inst_ratio": 0.21948172757475085,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.03999999999999998
+    "three_inst_ratio_change_20": 0.09
   },
   {
     "date": "2026-10-02",
@@ -1495,24 +1495,10 @@
     "foreign_net": 1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06
+    "three_inst_ratio_change_20": 0.07999999999999999
   },
   {
     "date": "2026-10-05",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.24,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.22948172757475083,
-    "foreign_net": -1000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06999999999999998
-  },
-  {
-    "date": "2026-10-06",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -1520,13 +1506,13 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
     "three_inst_ratio": 0.21948172757475085,
-    "foreign_net": -4000,
+    "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": 0.08000000000000002
   },
   {
-    "date": "2026-10-07",
+    "date": "2026-10-06",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -1534,10 +1520,24 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
     "three_inst_ratio": 0.20948172757475084,
-    "foreign_net": -3000,
+    "foreign_net": -4000,
     "trust_net": 0,
     "dealer_net": 0,
     "three_inst_ratio_change_20": 0.07
+  },
+  {
+    "date": "2026-10-07",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.21,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.01051827242524917,
+    "three_inst_ratio": 0.19948172757475083,
+    "foreign_net": -3000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.04999999999999999
   },
   {
     "date": "2026-10-12",
@@ -1551,10 +1551,24 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.04999999999999999
+    "three_inst_ratio_change_20": 0.06999999999999998
   },
   {
     "date": "2026-10-13",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.21,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.01051827242524917,
+    "three_inst_ratio": 0.19948172757475083,
+    "foreign_net": 1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.09
+  },
+  {
+    "date": "2026-10-14",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -1562,83 +1576,27 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
     "three_inst_ratio": 0.20948172757475084,
-    "foreign_net": 1000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06
-  },
-  {
-    "date": "2026-10-14",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.23,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.21948172757475085,
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.07
+    "three_inst_ratio_change_20": 0.09
   },
   {
     "date": "2026-10-15",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.2,
+    "foreign_ratio": 0.19,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.18948172757475085,
+    "three_inst_ratio": 0.17948172757475084,
     "foreign_net": -9000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.04000000000000001
+    "three_inst_ratio_change_20": 0.01999999999999999
   },
   {
     "date": "2026-10-16",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.19,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.17948172757475084,
-    "foreign_net": -2000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.04999999999999999
-  },
-  {
-    "date": "2026-10-19",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.19,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.17948172757475084,
-    "foreign_net": -1000,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06
-  },
-  {
-    "date": "2026-10-21",
-    "code": "7767",
-    "name": "仁大資訊",
-    "market": "TPEX",
-    "foreign_ratio": 0.19,
-    "trust_ratio": 0.0,
-    "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.17948172757475084,
-    "foreign_net": 0,
-    "trust_net": 0,
-    "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.06
-  },
-  {
-    "date": "2026-10-22",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
@@ -1646,38 +1604,80 @@
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
     "three_inst_ratio": 0.16948172757475083,
+    "foreign_net": -2000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.03
+  },
+  {
+    "date": "2026-10-19",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.18,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.01051827242524917,
+    "three_inst_ratio": 0.16948172757475083,
+    "foreign_net": -1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.03999999999999998
+  },
+  {
+    "date": "2026-10-21",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.18,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.01051827242524917,
+    "three_inst_ratio": 0.16948172757475083,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": -0.010000000000000009
+  },
+  {
+    "date": "2026-10-22",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 0.17,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.01051827242524917,
+    "three_inst_ratio": 0.15948172757475085,
     "foreign_net": -3000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": -0.03999999999999998
   },
   {
     "date": "2026-10-27",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.14,
+    "foreign_ratio": 0.13,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.12948172757475085,
+    "three_inst_ratio": 0.11948172757475084,
     "foreign_net": -13000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.01999999999999999
+    "three_inst_ratio_change_20": -0.09
   },
   {
     "date": "2026-10-28",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.12,
+    "foreign_ratio": 0.11,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.10948172757475083,
+    "three_inst_ratio": 0.09948172757475084,
     "foreign_net": -6000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.020000000000000018
+    "three_inst_ratio_change_20": -0.11
   },
   {
     "date": "2026-10-29",
@@ -1691,49 +1691,49 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.06
+    "three_inst_ratio_change_20": -0.11000000000000001
   },
   {
     "date": "2026-10-30",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.13,
+    "foreign_ratio": 0.12,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.11948172757475084,
+    "three_inst_ratio": 0.10948172757475083,
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.07
+    "three_inst_ratio_change_20": -0.11000000000000001
   },
   {
     "date": "2026-11-02",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.18,
+    "foreign_ratio": 0.17,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.16948172757475083,
+    "three_inst_ratio": 0.15948172757475085,
     "foreign_net": 15000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.04000000000000001
+    "three_inst_ratio_change_20": -0.06
   },
   {
     "date": "2026-11-03",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.31,
+    "foreign_ratio": 0.3,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01051827242524917,
-    "three_inst_ratio": 0.29948172757475083,
+    "three_inst_ratio": 0.2894817275747508,
     "foreign_net": 38000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.07999999999999999
+    "three_inst_ratio_change_20": 0.06999999999999998
   },
   {
     "date": "2026-11-04",
@@ -1747,7 +1747,7 @@
     "foreign_net": 44000,
     "trust_net": 0,
     "dealer_net": 26000,
-    "three_inst_ratio_change_20": 0.3063787375415282
+    "three_inst_ratio_change_20": 0.2963787375415282
   },
   {
     "date": "2026-11-05",
@@ -1761,59 +1761,59 @@
     "foreign_net": -58000,
     "trust_net": 0,
     "dealer_net": 21000,
-    "three_inst_ratio_change_20": 0.2061461794019933
+    "three_inst_ratio_change_20": 0.2161461794019933
   },
   {
     "date": "2026-11-06",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.36,
+    "foreign_ratio": 0.35,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0038737541528239203,
-    "three_inst_ratio": 0.35612624584717606,
+    "three_inst_ratio": 0.34612624584717605,
     "foreign_net": 19000,
     "trust_net": 0,
     "dealer_net": -45000,
-    "three_inst_ratio_change_20": 0.12664451827242523
+    "three_inst_ratio_change_20": 0.1366445182724252
   },
   {
     "date": "2026-11-09",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.49,
+    "foreign_ratio": 0.48,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0038737541528239203,
-    "three_inst_ratio": 0.48612624584717606,
+    "three_inst_ratio": 0.47612624584717606,
     "foreign_net": 40000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.25664451827242524
+    "three_inst_ratio_change_20": 0.2766445182724252
   },
   {
     "date": "2026-11-10",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.52,
+    "foreign_ratio": 0.51,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0038737541528239203,
-    "three_inst_ratio": 0.5161262458471761,
+    "three_inst_ratio": 0.5061262458471761,
     "foreign_net": 8000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.29664451827242533
+    "three_inst_ratio_change_20": 0.30664451827242534
   },
   {
     "date": "2026-11-11",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 0.98,
+    "foreign_ratio": 0.97,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0038737541528239203,
-    "three_inst_ratio": 0.9761262458471761,
+    "three_inst_ratio": 0.9661262458471761,
     "foreign_net": 137000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1838,14 +1838,14 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 1.37,
+    "foreign_ratio": 1.36,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 1.349514950166113,
+    "three_inst_ratio": 1.339514950166113,
     "foreign_net": 175198,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 1.140033222591362
+    "three_inst_ratio_change_20": 1.130033222591362
   },
   {
     "date": "2026-11-16",
@@ -1859,21 +1859,21 @@
     "foreign_net": 343000,
     "trust_net": 0,
     "dealer_net": 5676,
-    "three_inst_ratio_change_20": 2.3188903654485054
+    "three_inst_ratio_change_20": 2.3588903654485054
   },
   {
     "date": "2026-11-17",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 2.17,
+    "foreign_ratio": 2.16,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.12129568106312293,
-    "three_inst_ratio": 2.2912956810631226,
+    "three_inst_ratio": 2.281295681063123,
     "foreign_net": -113000,
     "trust_net": 0,
     "dealer_net": 37000,
-    "three_inst_ratio_change_20": 2.1018139534883717
+    "three_inst_ratio_change_20": 2.111813953488372
   },
   {
     "date": "2026-11-18",
@@ -1887,17 +1887,17 @@
     "foreign_net": 7209,
     "trust_net": 0,
     "dealer_net": -42676,
-    "three_inst_ratio_change_20": 1.990033222591362
+    "three_inst_ratio_change_20": 2.000033222591362
   },
   {
     "date": "2026-11-19",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 2.69,
+    "foreign_ratio": 2.68,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 2.669514950166113,
+    "three_inst_ratio": 2.659514950166113,
     "foreign_net": 134000,
     "trust_net": 0,
     "dealer_net": 0,
@@ -1915,7 +1915,7 @@
     "foreign_net": 326542,
     "trust_net": 0,
     "dealer_net": 1593,
-    "three_inst_ratio_change_20": 3.585325581395349
+    "three_inst_ratio_change_20": 3.5953255813953486
   },
   {
     "date": "2026-11-23",
@@ -1929,7 +1929,7 @@
     "foreign_net": -376449,
     "trust_net": 0,
     "dealer_net": -1593,
-    "three_inst_ratio_change_20": 2.360033222591362
+    "three_inst_ratio_change_20": 2.370033222591362
   },
   {
     "date": "2026-11-24",
@@ -1943,17 +1943,17 @@
     "foreign_net": 35780,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 2.520033222591362
+    "three_inst_ratio_change_20": 2.5300332225913618
   },
   {
     "date": "2026-11-25",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 4.01,
+    "foreign_ratio": 4.0,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.01256810631229236,
-    "three_inst_ratio": 3.9974318936877076,
+    "three_inst_ratio": 3.987431893687708,
     "foreign_net": 400000,
     "trust_net": 0,
     "dealer_net": 2383,
@@ -1978,10 +1978,10 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 1.18,
+    "foreign_ratio": 1.17,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020481727574750832,
-    "three_inst_ratio": 1.159518272425249,
+    "three_inst_ratio": 1.149518272425249,
     "foreign_net": -266456,
     "trust_net": 0,
     "dealer_net": 1,
@@ -1999,7 +1999,7 @@
     "foreign_net": -205628,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": 0.3300365448504984
+    "three_inst_ratio_change_20": 0.3400365448504984
   },
   {
     "date": "2026-12-01",
@@ -2013,7 +2013,7 @@
     "foreign_net": 505816,
     "trust_net": 0,
     "dealer_net": 3991,
-    "three_inst_ratio_change_20": 1.933295681063123
+    "three_inst_ratio_change_20": 1.943295681063123
   },
   {
     "date": "2026-12-02",
@@ -2034,14 +2034,14 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 2.39,
+    "foreign_ratio": 2.41,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0156312292358804,
-    "three_inst_ratio": 2.4056312292358806,
+    "three_inst_ratio": 2.4256312292358806,
     "foreign_net": 118372,
     "trust_net": 0,
     "dealer_net": 7879,
-    "three_inst_ratio_change_20": 1.9700033222591364
+    "three_inst_ratio_change_20": 1.9900033222591365
   },
   {
     "date": "2026-12-04",
@@ -2055,7 +2055,7 @@
     "foreign_net": 648890,
     "trust_net": 0,
     "dealer_net": 5049,
-    "three_inst_ratio_change_20": 4.286279069767442
+    "three_inst_ratio_change_20": 4.296279069767442
   },
   {
     "date": "2026-12-07",
@@ -2069,17 +2069,17 @@
     "foreign_net": -488601,
     "trust_net": 0,
     "dealer_net": 2080,
-    "three_inst_ratio_change_20": 2.5931893687707643
+    "three_inst_ratio_change_20": 2.603189368770764
   },
   {
     "date": "2026-12-08",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 2.89,
+    "foreign_ratio": 2.88,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 2.869514950166113,
+    "three_inst_ratio": 2.859514950166113,
     "foreign_net": -47204,
     "trust_net": 0,
     "dealer_net": -18000,
@@ -2090,14 +2090,14 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 2.55,
+    "foreign_ratio": 2.54,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.0200531561461794,
-    "three_inst_ratio": 2.5299468438538204,
+    "three_inst_ratio": 2.5199468438538206,
     "foreign_net": -110628,
     "trust_net": 0,
     "dealer_net": 130,
-    "three_inst_ratio_change_20": 1.5538205980066442
+    "three_inst_ratio_change_20": 1.5538205980066446
   },
   {
     "date": "2026-12-10",
@@ -2125,7 +2125,7 @@
     "foreign_net": -441257,
     "trust_net": 0,
     "dealer_net": 132,
-    "three_inst_ratio_change_20": 0.5433289036544848
+    "three_inst_ratio_change_20": 0.5533289036544848
   },
   {
     "date": "2026-12-14",
@@ -2146,56 +2146,56 @@
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 3.87,
+    "foreign_ratio": 4.06,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.007299003322259136,
-    "three_inst_ratio": 3.877299003322259,
+    "three_inst_ratio": 4.067299003322259,
     "foreign_net": 122568,
     "trust_net": 0,
     "dealer_net": -3313,
-    "three_inst_ratio_change_20": 1.5860033222591365
+    "three_inst_ratio_change_20": 1.7860033222591363
   },
   {
     "date": "2026-12-16",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 2.74,
+    "foreign_ratio": 2.73,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0123421926910299,
-    "three_inst_ratio": 2.7523421926910303,
+    "three_inst_ratio": 2.74234219269103,
     "foreign_net": -412485,
     "trust_net": 0,
     "dealer_net": 1518,
-    "three_inst_ratio_change_20": 0.5828272425249175
+    "three_inst_ratio_change_20": 0.5728272425249172
   },
   {
     "date": "2026-12-17",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 2.7,
+    "foreign_ratio": 2.69,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0009700996677740863,
-    "three_inst_ratio": 2.7009700996677743,
+    "three_inst_ratio": 2.690970099667774,
     "foreign_net": -12910,
     "trust_net": 0,
     "dealer_net": -3423,
-    "three_inst_ratio_change_20": 0.031455149501661506
+    "three_inst_ratio_change_20": 0.03145514950166106
   },
   {
     "date": "2026-12-18",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 6.82,
+    "foreign_ratio": 6.81,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 6.799514950166113,
+    "three_inst_ratio": 6.7895149501661125,
     "foreign_net": 1239732,
     "trust_net": 0,
     "dealer_net": -6458,
-    "three_inst_ratio_change_20": 3.0347076411960137
+    "three_inst_ratio_change_20": 3.024707641196013
   },
   {
     "date": "2026-12-21",
@@ -2237,20 +2237,34 @@
     "foreign_net": 64960,
     "trust_net": 0,
     "dealer_net": 9032,
-    "three_inst_ratio_change_20": -0.8879069767441861
+    "three_inst_ratio_change_20": -0.8779069767441863
   },
   {
     "date": "2026-12-24",
     "code": "7767",
     "name": "仁大資訊",
     "market": "TPEX",
-    "foreign_ratio": 1.41,
+    "foreign_ratio": 1.42,
     "trust_ratio": 0.0,
     "dealer_ratio": -0.020485049833887044,
-    "three_inst_ratio": 1.3895149501661128,
+    "three_inst_ratio": 1.3995149501661128,
     "foreign_net": -509730,
     "trust_net": 0,
     "dealer_net": -9033,
-    "three_inst_ratio_change_20": -0.6199999999999999
+    "three_inst_ratio_change_20": -0.6099999999999999
+  },
+  {
+    "date": "2026-12-28",
+    "code": "7767",
+    "name": "仁大資訊",
+    "market": "TPEX",
+    "foreign_ratio": 2.84,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.020485049833887044,
+    "three_inst_ratio": 2.8195149501661128,
+    "foreign_net": 427275,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 1.6699966777408637
   }
 ]

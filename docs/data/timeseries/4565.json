@@ -4,10 +4,10 @@
     "code": "4565",
     "name": "宏偉",
     "market": "TPEX",
-    "foreign_ratio": 6.71,
+    "foreign_ratio": 6.7,
     "trust_ratio": 0.0,
     "dealer_ratio": 0.0,
-    "three_inst_ratio": 6.71,
+    "three_inst_ratio": 6.7,
     "foreign_net": 88459,
     "trust_net": 0,
     "dealer_net": 0,
@@ -67,6 +67,20 @@
     "foreign_net": 2566,
     "trust_net": 0,
     "dealer_net": -1557,
+    "three_inst_ratio_change_20": 0.0
+  },
+  {
+    "date": "2026-12-28",
+    "code": "4565",
+    "name": "宏偉",
+    "market": "TPEX",
+    "foreign_ratio": 7.07,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.14527142857142858,
+    "three_inst_ratio": 6.924728571428572,
+    "foreign_net": 69632,
+    "trust_net": 0,
+    "dealer_net": -100133,
     "three_inst_ratio_change_20": 0.0
   }
 ]

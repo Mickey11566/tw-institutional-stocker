@@ -277,7 +277,7 @@
     "foreign_net": -40000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.0
+    "three_inst_ratio_change_20": 0.43295866741619576
   },
   {
     "date": "2025-10-13",
@@ -4281,7 +4281,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.1114793337080977
+    "three_inst_ratio_change_20": -0.13999999999999968
   },
   {
     "date": "2026-12-17",
@@ -4295,7 +4295,7 @@
     "foreign_net": -2000,
     "trust_net": 0,
     "dealer_net": -3000,
-    "three_inst_ratio_change_20": -0.1444380011242936
+    "three_inst_ratio_change_20": -0.15887600224858733
   },
   {
     "date": "2026-12-18",
@@ -4309,7 +4309,7 @@
     "foreign_net": -1000,
     "trust_net": 0,
     "dealer_net": 1000,
-    "three_inst_ratio_change_20": -0.1673966685404893
+    "three_inst_ratio_change_20": -0.17443800112429342
   },
   {
     "date": "2026-12-21",
@@ -4323,7 +4323,7 @@
     "foreign_net": 2000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.16443800112429363
+    "three_inst_ratio_change_20": -0.02556199887570676
   },
   {
     "date": "2026-12-22",
@@ -4337,7 +4337,7 @@
     "foreign_net": 16000,
     "trust_net": 0,
     "dealer_net": 0,
-    "three_inst_ratio_change_20": -0.005561998875706742
+    "three_inst_ratio_change_20": -0.0070413325838045715
   },
   {
     "date": "2026-12-23",
@@ -4351,6 +4351,20 @@
     "foreign_net": 3000,
     "trust_net": 0,
     "dealer_net": -1000,
-    "three_inst_ratio_change_20": 0.0014793337080978297
+    "three_inst_ratio_change_20": 0.03147933370809808
+  },
+  {
+    "date": "2026-12-28",
+    "code": "4440",
+    "name": "宜新實業",
+    "market": "TWSE",
+    "foreign_ratio": 2.44,
+    "trust_ratio": 0.0,
+    "dealer_ratio": -0.31778602917246074,
+    "three_inst_ratio": 2.122213970827539,
+    "foreign_net": -1000,
+    "trust_net": 0,
+    "dealer_net": 0,
+    "three_inst_ratio_change_20": 0.01704133258380436
   }
 ]

@@ -487,7 +487,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -485425,
-    "three_inst_ratio_change_20": -14.397900775685455
+    "three_inst_ratio_change_20": -12.00634928382826
   },
   {
     "date": "2025-11-07",
@@ -501,7 +501,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1146515,
-    "three_inst_ratio_change_20": -13.84207091251036
+    "three_inst_ratio_change_20": -9.881783993979665
   },
   {
     "date": "2025-11-10",
@@ -515,7 +515,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -973963,
-    "three_inst_ratio_change_20": -14.314247657714393
+    "three_inst_ratio_change_20": -9.106084878396963
   },
   {
     "date": "2025-11-11",
@@ -529,7 +529,7 @@
     "foreign_net": 5000,
     "trust_net": 0,
     "dealer_net": -977179,
-    "three_inst_ratio_change_20": -14.78798351801066
+    "three_inst_ratio_change_20": -11.072905876002094
   },
   {
     "date": "2025-11-12",
@@ -543,7 +543,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -1033893,
-    "three_inst_ratio_change_20": -15.289214295390538
+    "three_inst_ratio_change_20": -11.685591978914823
   },
   {
     "date": "2025-11-13",
@@ -557,7 +557,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 67903,
-    "three_inst_ratio_change_20": -12.864743465191346
+    "three_inst_ratio_change_20": -11.652672640572824
   },
   {
     "date": "2025-11-14",
@@ -571,7 +571,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 1006407,
-    "three_inst_ratio_change_20": -10.844060879016707
+    "three_inst_ratio_change_20": -11.200725481071688
   },
   {
     "date": "2025-11-17",
@@ -585,7 +585,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": -37460,
-    "three_inst_ratio_change_20": -9.614389734521836
+    "three_inst_ratio_change_20": -11.218930197363552
   },
   {
     "date": "2025-11-18",
@@ -599,7 +599,7 @@
     "foreign_net": 0,
     "trust_net": 0,
     "dealer_net": 330329,
-    "three_inst_ratio_change_20": -10.946942417800392
+    "three_inst_ratio_change_20": -11.058397743333243
   },
   {
     "date": "2025-11-19",
@@ -4338,5 +4338,19 @@
     "trust_net": 0,
     "dealer_net": -65010,
     "three_inst_ratio_change_20": -3.330728161048242
+  },
+  {
+    "date": "2026-12-28",
+    "code": "00706L",
+    "name": "期元大S&P日圓正2",
+    "market": "TWSE",
+    "foreign_ratio": 0.18,
+    "trust_ratio": 0.0,
+    "dealer_ratio": 55.0364922462614,
+    "three_inst_ratio": 55.2164922462614,
+    "foreign_net": 0,
+    "trust_net": 0,
+    "dealer_net": -114666,
+    "three_inst_ratio_change_20": -3.7769786171588677
   }
 ]
