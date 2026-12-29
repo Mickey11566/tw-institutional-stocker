@@ -458,13 +458,13 @@
     "code": "2881",
     "name": "富邦金",
     "market": "TWSE",
-    "net_shares": -8985135,
-    "net_lots": -8985,
-    "pct_cap": -0.0641,
+    "net_shares": -8889135,
+    "net_lots": -8889,
+    "pct_cap": -0.0635,
     "foreign_lots": 29130,
-    "trust_lots": -39600,
+    "trust_lots": -39504,
     "dealer_lots": 1485,
-    "change": -0.0641,
+    "change": -0.0635,
     "date": "2026-12-29"
   },
   {
@@ -952,13 +952,13 @@
     "code": "2330",
     "name": "台積電",
     "market": "TWSE",
-    "net_shares": -3538598,
-    "net_lots": -3539,
-    "pct_cap": -0.0136,
+    "net_shares": -3542488,
+    "net_lots": -3542,
+    "pct_cap": -0.0137,
     "foreign_lots": -8426,
-    "trust_lots": 2024,
+    "trust_lots": 2020,
     "dealer_lots": 2864,
-    "change": -0.0136,
+    "change": -0.0137,
     "date": "2026-12-29"
   },
   {
@@ -1820,19 +1820,6 @@
     "date": "2026-12-29"
   },
   {
-    "code": "3105",
-    "name": "穩懋",
-    "market": "TPEX",
-    "net_shares": -1489889,
-    "net_lots": -1490,
-    "pct_cap": -0.3514,
-    "foreign_lots": -2798,
-    "trust_lots": 436,
-    "dealer_lots": 872,
-    "change": -0.3514,
-    "date": "2026-12-29"
-  },
-  {
     "code": "00991B",
     "name": "貝萊德A級公司債",
     "market": "TWSE",
@@ -2597,6 +2584,19 @@
     "trust_lots": 0,
     "dealer_lots": -15,
     "change": -0.0814,
+    "date": "2026-12-29"
+  },
+  {
+    "code": "4968",
+    "name": "立積",
+    "market": "TWSE",
+    "net_shares": -808337,
+    "net_lots": -808,
+    "pct_cap": -0.8766,
+    "foreign_lots": -813,
+    "trust_lots": 0,
+    "dealer_lots": 4,
+    "change": -0.8766,
     "date": "2026-12-29"
   }
 ]
