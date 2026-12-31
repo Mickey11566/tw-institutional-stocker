@@ -24,6 +24,7 @@
 - `top_three_inst_change_{w}_{up,down}.json`（w ∈ 5/20/60/120）— 舊版合成估計指標（向下相容，僅供參考）
 - `timeseries/{code}.json` — 個股時序，含官方 `foreign_ratio` 與每日 `foreign_net` / `trust_net` / `dealer_net`（股）
 - `stock_three_inst_latest.json` — 全市場最新快照
+- `big_holders.json` — 大戶（持有超過 1,000 張）合計占幾 %、和 1／4／12 週前差多少。來源：臺灣集中保管結算所「[集保戶股權分散表](https://data.gov.tw/dataset/11452)」，依[政府資料開放授權條款第 1 版](https://data.gov.tw/license)使用。每週的原始數字存在 `data/big_holders/`（從 2026/12/24 開始，過去的抓不到）
 - `broker_*.json` / `target_broker_trades.json` / `main_force_latest.json` / `main_force_rankings.json`（主力 3/5/10/20 日累計，成交日標記）— 券商分點主力（富邦 e-Broker，熱門股＋法人榜活躍股約 85 檔）。**2026/12/30 起來源網站移除，停在 12/29，不再更新**
 
 ## 結構概覽

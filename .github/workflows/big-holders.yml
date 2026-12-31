@@ -1,0 +1,36 @@
+name: Update big holders
+
+# 集保多半在週末公布這一週的大戶持股；平日的 update.yml 也會抓，這裡讓週末就看得到
+on:
+  schedule:
+    - cron: "17 4 * * 6,0"  # 週六、週日台北時間 12:17
+  workflow_dispatch:
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - run: python update_big_holders.py
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/big_holders docs/data/big_holders.json
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: 大戶持股 ($(date -u '+%Y-%m-%d'))"
+          git pull --rebase origin main
+          git push origin HEAD:main

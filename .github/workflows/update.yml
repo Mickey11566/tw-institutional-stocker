@@ -54,6 +54,11 @@ jobs:
         run: |
           python build_stock_three_inst_latest.py
 
+      # 集保每週公布一次，檔案只有最新一週，所以每天都看，有新的就存
+      - name: Update big holders
+        continue-on-error: true  # 不能影響法人的更新
+        run: python update_big_holders.py
+
       - name: Commit and push changes
         run: bash save.sh
 
