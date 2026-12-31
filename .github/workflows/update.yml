@@ -13,7 +13,7 @@ on:
   workflow_dispatch:
     inputs:
       final:
-        description: "晚上補抓最終版用：true＝只更新法人資料、不重抓券商分點；會等外資持股公布後再更新一次"
+        description: "晚上補抓最終版用：true＝等外資持股公布後再更新一次"
         required: false
         default: "false"
 
@@ -46,12 +46,6 @@ jobs:
           python -m pip install --upgrade pip
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
-      - name: Install Playwright browsers
-        if: inputs.final != 'true'
-        run: |
-          playwright install chromium
-          playwright install-deps chromium
-
       - name: Run update_all.py
         run: |
           python update_all.py
@@ -59,16 +53,6 @@ jobs:
       - name: Build latest three-inst snapshot
         run: |
           python build_stock_three_inst_latest.py
-
-      - name: Run update_broker.py
-        if: inputs.final != 'true'
-        run: |
-          python update_broker.py --active --delay 1.2
-
-      - name: Rebuild broker stats
-        if: inputs.final != 'true'
-        run: |
-          python analyze_broker_stats.py
 
       - name: Commit and push changes
         run: bash save.sh
