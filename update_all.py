@@ -323,11 +323,22 @@ def closed_days(paths: list[str], target_date: date) -> set[date]:
     return {d for d in iter_trading_days(start, target_date - timedelta(days=10)) if d not in known}
 
 
+def is_planned_holiday(day: date) -> bool:
+    """這天在不在證交所公布的年度休市日裡。表裡也有「開始交易日」「最後交易日」，那幾天有開盤。"""
+    url = "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule"
+    report = SESSION.get(url, params={"date": f"{day:%Y}0101", "response": "json"}, timeout=20).json()
+    names = [row[1] for row in report["data"] if row[0] == day.isoformat()]
+    return bool(names) and not any("開始交易" in n or "最後交易" in n for n in names)
+
+
 def is_trading_day(day: date) -> bool:
     """這天有沒有開盤，看證交所的每月成交資訊（颱風假也看得出來）；問不到就當作有，寧可多提醒。"""
     url = "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK"
     try:
         report = SESSION.get(url, params={"date": f"{day:%Y%m}01", "response": "json"}, timeout=20).json()
+        if "沒有符合條件" in report.get("stat", ""):
+            # 這個月還沒有成交資料：月初就休市（例如 2027-01-01）是這樣，改看年度休市日
+            return not is_planned_holiday(day)
         rows = report["data"]
     except Exception as e:  # noqa: BLE001
         print(f"[WARN] 查不到 {day} 有沒有開盤，當作有：{e}")

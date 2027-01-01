@@ -68,6 +68,21 @@ class OneMarketMissingTest(unittest.TestCase):
         with mock.patch.object(u.SESSION, "get", side_effect=OSError("斷線")), mock.patch("builtins.print"):
             self.assertTrue(u.is_trading_day(date(2026, 12, 28)))
 
+    def test_月初就休市_改看年度休市日(self):
+        no_rows = mock.Mock(json=lambda: {"stat": "很抱歉，沒有符合條件的資料!"})
+        holidays = mock.Mock(json=lambda: {"stat": "ok", "data": [
+            ["2027-01-01", "中華民國開國紀念日", ""],
+            ["2027-01-04", "國曆新年開始交易日", ""],
+            ["2027-02-01", "農曆春節前最後交易日", ""],
+        ]})
+        with mock.patch.object(u.SESSION, "get", side_effect=lambda url, **_: holidays if "holiday" in url else no_rows):
+            self.assertFalse(u.is_trading_day(date(2027, 1, 1)))
+            self.assertTrue(u.is_trading_day(date(2027, 1, 4)))  # 有開盤，資料卻沒出來：要提醒
+            self.assertTrue(u.is_trading_day(date(2027, 2, 1)))
+            self.assertTrue(u.is_trading_day(date(2027, 3, 2)))  # 不在表裡就是有開盤
+        with mock.patch.object(u.SESSION, "get", side_effect=[no_rows, OSError("斷線")]), mock.patch("builtins.print"):
+            self.assertTrue(u.is_trading_day(date(2027, 1, 1)))  # 休市日也問不到，當作有
+
 
 class FinalDataTest(unittest.TestCase):
     def setUp(self):
